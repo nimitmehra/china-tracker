@@ -3,10 +3,10 @@
   "last_updated": "2026-11-26",
   "active_runner": "antigravity",
   "schedule_ist": {
-    "daily_time": "07:30",
-    "sunday_synthesis_time": "08:00",
+    "daily_time": "14:30",
+    "sunday_synthesis_time": "14:30",
     "timezone": "Asia/Kolkata",
-    "note": "Default 07:30 IST captures overnight US/EU/LatAm moves + prior Shanghai/HK close. Change to 14:30 IST for post-Shanghai/HK close."
+    "note": "14:30 IST captures same-day Shanghai (12:30 IST) and Hong Kong (13:30 IST) market closes plus overnight US/EU/LatAm moves."
   },
   "calibration_status": "empirically_locked_2026-11-26",
   "eval_report": "evals/2026-11-26-pareto-eval/EVAL_REPORT.md",
