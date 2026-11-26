@@ -1,0 +1,33 @@
+{
+  "id": "india-china-sr-eastern-corps-mechanism",
+  "name": "India–China Special Representatives (SR) & Eastern Sector Corps Commander Mechanism",
+  "type": "institution",
+  "cluster": "india_direct",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "The Special Representatives channel—led by Indian NSA Ajit Doval and Chinese Foreign Minister Wang Yi—is the highest political dialogue for managing the India–China boundary dispute, supported operationally by local military Corps Commander talks. In 2026, expanding Corps Commander negotiations into the Eastern Sector created a formal crisis-management valve to prevent accidental clashes ahead of winter.",
+  "summary": "Nov 2026 baseline (07-india-china-direct): Following the 25th SR Talks eight-point consensus in Beijing (Aug 25, 2026), Indian and Chinese military teams completed a second, nearly 10-day round of Eastern Sector Corps Commander talks in early-to-mid November 2026 to establish winter patrol protocols in Arunachal Pradesh.",
+  "current": {
+    "status": "Following the 25th SR Talks eight-point consensus in Beijing (Aug 25, 2026), Indian and Chinese military teams completed a second, nearly 10-day round of Eastern Sector Corps Commander talks in early-to-mid November 2026 to establish winter patrol protocols in Arunachal Pradesh."
+  },
+  "active_triggers": [],
+  "top_edges": [],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Following the 25th SR Talks eight-point consensus in Beijing (Aug 25, 2026), Indian and Chinese military teams completed a second, nearly 10-day round of Eastern Sector Corps Commander talks in early-to-mid November 2026 to establish winter patrol protocols in Arunachal Pradesh.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 07-india-china-direct (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Following the 25th SR Talks eight-point consensus in Beijing (Aug 25, 2026), Indian and Chinese military teams completed a second, nearly 10-day round of Eastern Sector Corps Commander talks in early-to-mid November 2026 to establish winter",
+      "signal_count": 1
+    }
+  ]
+}

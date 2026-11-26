@@ -1,0 +1,33 @@
+{
+  "id": "twentieth-politburo",
+  "name": "20th CCP Politburo",
+  "type": "institution",
+  "cluster": "ccp",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "The 24-member executive council elected at the 2022 20th Party Congress that sits atop China's Party-state and oversees major political, economic, and military decisions. Losing four sitting members in a single five-year term marks an unprecedented rate of elite turnover in post-Mao Chinese politics.",
+  "summary": "Nov 2026 baseline (01-ccp-politics-society): Depleted to 20 active seats following the 2026-11-24 probe of Chen Jining, who became the fourth sitting member purged since 2022 after He Weidong, Zhang Youxia, and Ma Xingrui.",
+  "current": {
+    "status": "Depleted to 20 active seats following the 2026-11-24 probe of Chen Jining, who became the fourth sitting member purged since 2022 after He Weidong, Zhang Youxia, and Ma Xingrui."
+  },
+  "active_triggers": [],
+  "top_edges": [],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Depleted to 20 active seats following the 2026-11-24 probe of Chen Jining, who became the fourth sitting member purged since 2022 after He Weidong, Zhang Youxia, and Ma Xingrui.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 01-ccp-politics-society (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Depleted to 20 active seats following the 2026-11-24 probe of Chen Jining, who became the fourth sitting member purged since 2022 after He Weidong, Zhang Youxia, and Ma Xingrui.",
+      "signal_count": 1
+    }
+  ]
+}

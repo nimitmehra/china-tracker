@@ -1,0 +1,33 @@
+{
+  "id": "unitree-robotics",
+  "name": "Unitree Robotics",
+  "type": "company_champion",
+  "cluster": "hardtech_space",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "Unitree Robotics is a Hangzhou-based robotics firm that popularized low-cost quadruped and bipedal humanoid robots for research, education, and commercial markets. Its 2026 IPO on Shanghai's STAR Market made it a bellwether public benchmark for China's domestic robotics hardware dominance.",
+  "summary": "Nov 2026 baseline (04-hardtech-robotics-space): Publicly traded on Shanghai's STAR Market since its 2026-08-19 IPO debut under ticker 688836, shipping tens of thousands of lower-cost bipedal and quadruped units globally.",
+  "current": {
+    "status": "Publicly traded on Shanghai's STAR Market since its 2026-08-19 IPO debut under ticker 688836, shipping tens of thousands of lower-cost bipedal and quadruped units globally."
+  },
+  "active_triggers": [],
+  "top_edges": [],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Publicly traded on Shanghai's STAR Market since its 2026-08-19 IPO debut under ticker 688836, shipping tens of thousands of lower-cost bipedal and quadruped units globally.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 04-hardtech-robotics-space (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Publicly traded on Shanghai's STAR Market since its 2026-08-19 IPO debut under ticker 688836, shipping tens of thousands of lower-cost bipedal and quadruped units globally.",
+      "signal_count": 1
+    }
+  ]
+}

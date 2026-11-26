@@ -1,0 +1,43 @@
+{
+  "id": "russia-china-financial-dialogue",
+  "name": "Russia–China Financial Dialogue",
+  "type": "institution",
+  "cluster": "wider_world",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "A high-level bilateral forum between the finance ministries and financial regulators of China and Russia designed to coordinate macroeconomic policy and sanctions-resistant payment channels. It matters because it provides the institutional backbone allowing Beijing and Moscow to sustain record energy trade and dual-use commerce despite Western secondary sanctions.",
+  "summary": "Nov 2026 baseline (06-china-wider-world): Held its 12th session in late November 2026, with Russian and Chinese finance ministers pledging expanded non-Western financial infrastructure amid G7 dual-use warnings and EU shadow-fleet sanctions.",
+  "current": {
+    "status": "Held its 12th session in late November 2026, with Russian and Chinese finance ministers pledging expanded non-Western financial infrastructure amid G7 dual-use warnings and EU shadow-fleet sanctions."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "ustr-section-301-excess-capacity-2026",
+      "type": "sanctions_friction",
+      "weight": 4.5,
+      "directness": 2,
+      "last_activated": "2026-11-26",
+      "activation_count": 3,
+      "context": "12th Russia-China Financial Dialogue expands non-Western payment rails amid G7 dual-use warnings."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Held its 12th session in late November 2026, with Russian and Chinese finance ministers pledging expanded non-Western financial infrastructure amid G7 dual-use warnings and EU shadow-fleet sanctions.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 06-china-wider-world (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Held its 12th session in late November 2026, with Russian and Chinese finance ministers pledging expanded non-Western financial infrastructure amid G7 dual-use warnings and EU shadow-fleet sanctions.",
+      "signal_count": 1
+    }
+  ]
+}

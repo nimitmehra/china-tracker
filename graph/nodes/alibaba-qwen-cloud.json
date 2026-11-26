@@ -1,0 +1,33 @@
+{
+  "id": "alibaba-qwen-cloud",
+  "name": "Alibaba Cloud & Qwen",
+  "type": "tech_lab",
+  "cluster": "ai_semis",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "Alibaba Cloud is China's largest cloud infrastructure provider, and its Qwen research team produces one of the world's most widely adopted families of open-weight large language models. It matters because Alibaba sits at the intersection of China's global open-source AI influence and the severe capital-allocation strain of funding massive power-intensive data centers amid a brutal domestic token price war.",
+  "summary": "Nov 2026 baseline (03-ai-compute-semis): On 2026-11-26, Alibaba sold $482M in ZTO Express shares—its second major divestment in two months—to sharpen capital focus on its Qwen3.8 model family, proprietary Zhenwu V900 silicon, and 20 GW global data-center buildout.",
+  "current": {
+    "status": "On 2026-11-26, Alibaba sold $482M in ZTO Express shares—its second major divestment in two months—to sharpen capital focus on its Qwen3.8 model family, proprietary Zhenwu V900 silicon, and 20 GW global data-center buildout."
+  },
+  "active_triggers": [],
+  "top_edges": [],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "On 2026-11-26, Alibaba sold $482M in ZTO Express shares—its second major divestment in two months—to sharpen capital focus on its Qwen3.8 model family, proprietary Zhenwu V900 silicon, and 20 GW global data-center buildout.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 03-ai-compute-semis (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "On 2026-11-26, Alibaba sold $482M in ZTO Express shares—its second major divestment in two months—to sharpen capital focus on its Qwen3.8 model family, proprietary Zhenwu V900 silicon, and 20 GW global data-center buildout.",
+      "signal_count": 1
+    }
+  ]
+}

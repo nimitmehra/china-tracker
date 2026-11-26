@@ -1,0 +1,66 @@
+{
+  "id": "deepseek",
+  "name": "DeepSeek",
+  "type": "tech_lab",
+  "cluster": "ai_semis",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "DeepSeek is a Hangzhou frontier AI laboratory spun out of a quantitative hedge fund that specializes in ultra-low-cost, open-weight Mixture-of-Experts and reasoning models. It matters because its aggressive open releases and low API pricing repeatedly compress global AI monetization margins while demonstrating China's ability to train near-frontier models despite US GPU export controls.",
+  "summary": "Nov 2026 baseline (03-ai-compute-semis): DeepSeek's V4 preview (up to 1.6T parameters, 1M-token context) narrowed the Western benchmark gap to ~3% on LiveBench while running natively on Huawei Ascend chips, triggering a domestic hyperscaler procurement rush for Huawei silicon.",
+  "current": {
+    "status": "DeepSeek's V4 preview (up to 1.6T parameters, 1M-token context) narrowed the Western benchmark gap to ~3% on LiveBench while running natively on Huawei Ascend chips, triggering a domestic hyperscaler procurement rush for Huawei silicon."
+  },
+  "active_triggers": [
+    {
+      "id": "deepseek-v4-full-open-release",
+      "condition": "DeepSeek publishes full open weights and independent inference-cost verification for V4 running natively on Huawei Ascend clusters",
+      "status": "watching",
+      "cascade": [
+        "deepseek",
+        "huawei-ascend-ecosystem",
+        "nvidia-china-corridor",
+        "alibaba-qwen-cloud"
+      ],
+      "added": "2026-11-26",
+      "note_2026-11-26": "Preview narrowed LiveBench gap to ~3%; Ascend deployment driving domestic procurement."
+    }
+  ],
+  "top_edges": [
+    {
+      "to": "alibaba-qwen-cloud",
+      "type": "open_weight_competition",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "DeepSeek V4's ultra-low pricing intensifies China's AI token price war, forcing Alibaba asset sales ($482M ZTO) to fund Qwen3.8."
+    },
+    {
+      "to": "nvidia-china-corridor",
+      "type": "efficiency_shock",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "Near-frontier Chinese MoE efficiency (~3% LiveBench gap) pressures Western AI capex & Nvidia (-34.5% 3M)."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "DeepSeek's V4 preview (up to 1.6T parameters, 1M-token context) narrowed the Western benchmark gap to ~3% on LiveBench while running natively on Huawei Ascend chips, triggering a domestic hyperscaler procurement rush for Huawei silicon.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 03-ai-compute-semis (2026-11-26)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "DeepSeek's V4 preview (up to 1.6T parameters, 1M-token context) narrowed the Western benchmark gap to ~3% on LiveBench while running natively on Huawei Ascend chips, triggering a domestic hyperscaler procurement rush for Huawei silicon.",
+      "signal_count": 1
+    }
+  ]
+}

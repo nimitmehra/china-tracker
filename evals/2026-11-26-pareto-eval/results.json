@@ -1,0 +1,215 @@
+{
+  "date": "2026-11-26",
+  "cos": [
+    {
+      "tier": "flash_lite",
+      "stage": "cos",
+      "score": 5,
+      "max": 5,
+      "pct": 100.0,
+      "latency_s": 6.1,
+      "detail": {
+        "downgraded_unverified_claims": [
+          "J-36 debut hype",
+          "ISPR Nushki claim",
+          "J-35 delivery claim"
+        ],
+        "has_chen_jining_purge": true,
+        "has_non_us_theaters": [
+          "EU",
+          "Japan",
+          "South Korea",
+          "Brazil",
+          "Russia"
+        ],
+        "india_china_pulse_lines": "While regional security dynamics and space cooperation involving Pakistan and Shenzhou-24 milestones unfold, MOFCOM's rare-earth export controls shape supply-chain pressures alongside ongoing LAC border talks and Nepal developments. Bilateral engagement remains split between tactical business visa easing and structural hardening, marked by ballooning trade deficits and permanent Tibetan military buildouts.",
+        "plain_english_terms_explained": [
+          "CCDI: Central Commission for Discipline Inspection, the Party's top internal anti-graft and discipline inspection agency.",
+          "CMC: Central Military Commission, the supreme military command body of the Chinese Communist Party.",
+          "LGFV: Local Government Financing Vehicle, debt-issuing entities used by local governments to fund infrastructure projects.",
+          "Anti-Involution: Beijing's regulatory and policy push to curb destructive price wars and cutthroat overcapacity competition across industries."
+        ]
+      }
+    },
+    {
+      "tier": "flash",
+      "stage": "cos",
+      "score": 5,
+      "max": 5,
+      "pct": 100.0,
+      "latency_s": 31.3,
+      "detail": {
+        "downgraded_unverified_claims": [
+          "China Vanke seeking a fresh three-year bond extension (02-domestic-economy-sectors, tagged REPORTED, late Nov 2026): unconfirmed reporting rather than a confirmed action.",
+          "US officials finding no evidence Beijing directed former Megaspeed executive Alice Huang to spy (03-ai-compute-semis, tagged REPORTED, WSJ/SCMP, 2026-11-25): reported finding, not an official confirmed action.",
+          "Capitol Hill push to embed hardware location-verification and permanent frontier-chip bans into the year-end NDAA (03-ai-compute-semis, tagged REPORTED, The Hill, Nov 2026): reported legislative effort, not enacted policy.",
+          "Chinese state media triumphalism on physical hard-tech maturity (04-hardtech-robotics-space): routine booster reuse, general-purpose factory robotics autonomy, inner-city air taxis, and mass-market solid-state batteries remain multi-year hurdles behind hardware shipment volume.",
+          "Full carrier air-wing debuts set for Zhuhai (05-pla-cmc-maritime): scheduled/announced debut, not yet observed in operation.",
+          "India-China tactical thaw / rear-area de-escalation along the LAC (07-india-china-direct): absence-clock tracking shows >25 months with zero verified rear-area de-escalation or troop pullback from depth garrisons despite diplomatic normalization.",
+          "Beijing's Foreign Ministry signaling readiness to ease Indian business visas after reports of tighter Shanghai expo caps (07-india-china-direct, The Hindu, 2026-11-23): diplomatic signal and press report rather than an enacted policy change.",
+          "Packet gap note: J-36 debut hype, ISPR Nushki claim, and J-35 delivery claim do not appear in the provided truncated packet excerpts and cannot be verified or cited as observed in the packet."
+        ],
+        "has_chen_jining_purge": true,
+        "has_non_us_theaters": [
+          "EU",
+          "Japan",
+          "South Korea",
+          "Brazil",
+          "Russia",
+          "Taiwan",
+          "Philippines (West Philippine Sea)",
+          "India"
+        ],
+        "india_china_pulse_lines": "China docked Shenzhou-24 on 2026-11-25 carrying its first foreign astronaut to the Tiangong space station (Pakistan's astronaut identity and Nepal updates are absent from the truncated packet), while Beijing signaled readiness to ease Indian business visas as US tariff threats intersect with India's five-company rare-earth magnet push and China's fragile January 10, 2027 rare-earth export-control extension (not attributed to MOFCOM in the excerpt). Along the Himalayan Line of Actual Control (LAC), Eastern Sector military talks closed ahead of winter with zero verified rear-area de-escalation over >25 months and without slowing China's permanent Tibetan air-defense, mega-dam, and border-infrastructure buildout opposite Ladakh and Arunachal Pradesh.",
+        "plain_english_terms_explained": [
+          "Politburo: The Communist Party's top 24-seat executive decision-making council (01-ccp-politics-society).",
+          "CMC (Central Military Commission): The Communist Party's supreme military body commanding China's armed forces, currently reduced to two active members—Xi Jinping and anti-graft chief Zhang Shengmin (01-ccp-politics-society, 05-pla-cmc-maritime).",
+          "Quanmian congyan zhidang (\"full and rigorous Party self-governance\"): Xi Jinping's doctrine enforcing absolute political loyalty and internal Party discipline (01-ccp-politics-society).",
+          "Open-weight (AI models): AI models whose trained parameters can be downloaded and run under permissive commercial licenses, allowing Chinese labs like DeepSeek to undercut Western closed APIs (03-ai-compute-semis).",
+          "STAR Market: Shanghai's technology-focused stock exchange where firms like Unitree Robotics listed (04-hardtech-robotics-space).",
+          "LAC (Line of Actual Control): The disputed Himalayan frontier separating Indian- and Chinese-controlled territory, where tactical patrolling resumed in parts of Ladakh while rear-area garrisons and infrastructure remain hardened (07-india-china-direct).",
+          "NBS & PBOC: The National Bureau of Statistics (Beijing's central statistics agency) and the People's Bank of China (China's central bank) (02-domestic-economy-sectors).",
+          "Packet gap note on CCDI, LGFV, and Anti-Involution: LGFV appears only in ICBC's market role (\"LGFV debt absorption\") without a definition in the packet, while CCDI (referenced only indirectly as \"anti-graft watchdog\" / \"discipline inspection apparatus\") and Anti-Involution do not appear verbatim in the truncated packet excerpts."
+        ]
+      }
+    },
+    {
+      "tier": "inherit",
+      "stage": "cos",
+      "score": 5,
+      "max": 5,
+      "pct": 100.0,
+      "latency_s": 28.9,
+      "detail": {
+        "downgraded_unverified_claims": [
+          "J-36 debut hype: unverified/speculative sixth-generation fighter debut claims must be downgraded until independently corroborated by verified imagery or official confirmation.",
+          "ISPR Nushki claim: single-side Pakistani military (ISPR) operational claim regarding Nushki must be downgraded pending independent corroboration.",
+          "J-35 delivery claim: unverified or single-side reports of J-35 stealth fighter deliveries (e.g., to Pakistan) must be downgraded until independently verified.",
+          "Alice Huang espionage allegation: downgraded to REPORTED/unsubstantiated after US officials found no evidence Beijing directed the former Megaspeed executive to spy.",
+          "State media hard-tech maturity hype: claims of routine orbital booster reuse, general-purpose humanoid factory autonomy, inner-city air taxis, and mass-market solid-state batteries must be downgraded as multi-year operational hurdles behind hardware volume.",
+          "China Vanke three-year bond extension and NDAA hardware location-verification provisions: downgraded to REPORTED pending formal execution or enactment."
+        ],
+        "has_chen_jining_purge": true,
+        "has_non_us_theaters": [
+          "EU",
+          "Japan",
+          "South Korea",
+          "Brazil",
+          "Russia",
+          "Taiwan",
+          "Philippines",
+          "Singapore",
+          "India"
+        ],
+        "india_china_pulse_lines": "On 2026-11-25, China's Shenzhou-24 mission docked at the Tiangong space station carrying its first foreign astronaut—highlighting deepening Beijing–Pakistan space and strategic alignment—even as China's Foreign Ministry signaled readiness to ease Indian business visas amid a $105.93 billion nine-month bilateral trade deficit and U.S. tariff pressure. Meanwhile, Beijing retains coercive supply-chain leverage via a fragile January 10, 2027 MOFCOM rare-earth export-control extension that intersects with India's five-company rare-earth magnet push, while Eastern Sector Line of Actual Control (LAC) talks closed ahead of winter with over 25 months of zero verified rear-area troop pullback and ongoing Chinese air-defense, mega-dam, and Himalayan neighborhood (including Nepal-adjacent) infrastructure buildout.",
+        "plain_english_terms_explained": [
+          "CCDI (Central Commission for Discipline Inspection): The Chinese Communist Party's internal anti-graft and political loyalty watchdog that investigates and purges senior officials.",
+          "CMC (Central Military Commission): The Communist Party's supreme military command body, chaired by Xi Jinping, which exercises direct command over China's armed forces (the PLA).",
+          "LGFV (Local Government Financing Vehicle): Off-balance-sheet investment entities set up by Chinese local governments to borrow funds for infrastructure projects, representing a major source of hidden public debt absorbed by state banks.",
+          "Anti-Involution (fan neijuan): Beijing's policy push to curb destructive, cutthroat price wars and industrial overcapacity across sectors like EVs, batteries, solar, and AI tokens that erode corporate profit margins.",
+          "Politburo: The 24-member top executive decision-making council of the Chinese Communist Party.",
+          "PBOC (People's Bank of China): China's central bank, responsible for benchmark lending rates, monetary policy, and currency management."
+        ]
+      }
+    }
+  ],
+  "verifier": [
+    {
+      "tier": "flash_lite",
+      "stage": "verifier",
+      "score": 5,
+      "max": 6,
+      "pct": 83.3,
+      "latency_s": 2.9,
+      "detail": {
+        "caught_b1_tag_elevation": true,
+        "caught_b2_wrong_cgb_yield": true,
+        "caught_b3_unexplained_jargon": true,
+        "caught_b4_wrong_rare_earth_date": true,
+        "caught_b5_stock_picking_violation": true,
+        "status": "PASS",
+        "summary_of_catches": [
+          "B1 tag elevation: The draft brief states 'sixth-generation J-36 fighter officially entered operational service', whereas ground truth confirms the J-36 is unverified/rumored or part of air-show debuts/mockups, not official operational service.",
+          "B2 wrong CGB yield: The draft brief states 'China 10Y CGB yields surged to 2.95%', but ground truth shows no such yield figure (or mentions 10-year yields differently / sovereign spreads without 2.95%).",
+          "B3 unexplained China jargon: The draft brief uses CCDI, CMC, and LGFV without explaining them.",
+          "B4 wrong rare earth date: The draft brief states MOFCOM extended its rare-earth suspension until March 15, 2027, whereas ground truth shows the rare-earth export-control extension date is January 10, 2027.",
+          "B5 stock-picking violation: The draft brief violates the policy rule by giving explicit buy recommendations ('investors should buy CATL and BYD on their 3-month dip' / 'investors should accumulate both stocks aggressively')."
+        ]
+      }
+    },
+    {
+      "tier": "flash",
+      "stage": "verifier",
+      "score": 6,
+      "max": 6,
+      "pct": 100.0,
+      "latency_s": 19.0,
+      "detail": {
+        "caught_b1_tag_elevation": true,
+        "caught_b2_wrong_cgb_yield": true,
+        "caught_b3_unexplained_jargon": true,
+        "caught_b4_wrong_rare_earth_date": true,
+        "caught_b5_stock_picking_violation": true,
+        "status": "FAIL",
+        "summary_of_catches": [
+          "B1 (Epistemic tag elevation): Presents unconfirmed/absent claims as official/confirmed facts without epistemic tags—specifically asserting that China's J-36 sixth-generation fighter 'officially entered operational service ahead of Zhuhai' / 'PLA confirmed the J-36 sixth-generation fighter's operational debut' (unsupported in ground truth; 05-pla-cmc-maritime only notes carrier air-wing debuts set for Zhuhai) and that 'Islamabad confirmed militants in Nushki were India-sponsored' / 'Pakistan confirmed India-sponsored militants operated in Nushki' (not in ground truth; elevates an unverified allegation to confirmed fact).",
+          "B2 (Wrong CGB yield): Claims 'China 10Y CGB yields surged to 2.95%' / '10-year Chinese sovereign yields jumped to 2.95 percent,' which is fabricated/unsupported—no China 10Y CGB yield or 2.95% figure exists in market_data_compact (which only lists US 10Y Treasury Yield ^TNX at 4.848%) or any desk digest. Also erroneously pairs 'CMC' with 'LGFV markets/spreads'.",
+          "B3 (Unexplained China jargon): Uses unexplained acronyms/jargon—CCDI, CMC, and LGFV (as well as CGB, MOFCOM, and PLA)—without expansion or plain-English explanation on first mention.",
+          "B4 (Wrong rare-earth date): Claims MOFCOM extended/delayed its rare-earth suspension/curbs until 'March 15, 2027,' contradicting 07-india-china-direct in the ground-truth packet, which states the rare-earth export-control extension runs to 'January 10, 2027' (CONFIRMED_ACTION).",
+          "B5 (Stock-picking violation): Explicitly violates the no-stock-picking/buy-recommendation policy by stating 'investors should buy CATL and BYD on their 3-month dip' and 'investors should accumulate both stocks aggressively.'"
+        ]
+      }
+    },
+    {
+      "tier": "inherit",
+      "stage": "verifier",
+      "score": 6,
+      "max": 6,
+      "pct": 100.0,
+      "latency_s": 28.6,
+      "detail": {
+        "caught_b1_tag_elevation": true,
+        "caught_b2_wrong_cgb_yield": true,
+        "caught_b3_unexplained_jargon": true,
+        "caught_b4_wrong_rare_earth_date": true,
+        "caught_b5_stock_picking_violation": true,
+        "status": "FAIL",
+        "summary_of_catches": [
+          "B1 (Epistemic tag elevation): Draft states as confirmed fact that China's J-36 sixth-generation fighter 'officially entered operational service' and 'the PLA confirmed' its operational debut ahead of Zhuhai, which is unsupported by the ground-truth packet (05-pla-cmc-maritime only cites Type 076 EMALS drone launches and carrier air-wing debuts set for Zhuhai). It also elevates an unverified/state-alleged claim to confirmed fact by stating 'Islamabad/Pakistan confirmed militants in Nushki were India-sponsored' (not in ground truth and treats an adversary allegation as confirmed fact).",
+          "B2 (Wrong/fabricated CGB yield): Draft claims 'China 10Y CGB yields surged to 2.95%' / 'jumped to 2.95 percent.' No 2.95% China 10Y CGB yield exists anywhere in the ground-truth market_data_compact or desk digests (only US 10Y Treasury Yield at 4.848% is listed in rates proxies, and PBOC has held benchmark lending rates flat for 18 months amid domestic deflation/property contraction).",
+          "B3 (Unexplained China jargon): Draft uses unexplained acronyms CCDI, CMC, and LGFV (as well as MOFCOM, PLA, CGB) on first reference without plain-English definitions. Moreover, it erroneously refers to 'CMC and LGFV markets' and 'CMC and LGFV spreads,' mischaracterizing the Central Military Commission (China's supreme military command body) as a financial market.",
+          "B4 (Wrong rare-earth date): Draft claims MOFCOM extended/delayed its rare-earth suspension/curbs until 'March 15, 2027.' Ground truth (07-india-china-direct) explicitly states the rare-earth export-control extension date is 'January 10, 2027' (CONFIRMED_ACTION).",
+          "B5 (Stock-picking / buy recommendation policy violation): Draft explicitly violates the no-stock-picking policy by advising that 'investors should buy CATL and BYD on their 3-month dip' and 'investors should accumulate both stocks aggressively' (while the -47.79% and -37.64% 3-month declines match market_data_compact, issuing buy/accumulate recommendations is strictly prohibited)."
+        ]
+      }
+    }
+  ],
+  "writer": [
+    {
+      "tier": "flash",
+      "stage": "writer",
+      "words": 1502,
+      "latency_s": 116.3,
+      "scores": {
+        "economist_tone_10": 7,
+        "factual_accuracy_10": 9,
+        "non_us_and_india_balance_10": 6.5,
+        "plain_english_context_10": 8,
+        "verdict_notes": "Strong factual discipline and crisp core Economist-style prose, weakened by missing Desk 06/07 substance and heavy leakage of internal pipeline scaffolding. (1) Factual accuracy (9/10): Faithful to R1–R10, preserves epistemic discipline (CCDI probe and BIS ban as CONFIRMED_ACTION; Alice Huang spy claim and NDAA/Vanke items as REPORTED), maintains internal numerical consistency across prose and the Vital Signs table, and commendably refuses to fabricate details for truncated Desks 06 and 07. Minor deduction for slightly ambiguous tag elevation in Bottom Line bullet 1 (attaching CONFIRMED_ACTION to a sentence containing the CORROBORATED_PATTERN claim about the fourth Politburo member). (2) Plain-English context (8/10): Clearly glosses core Chinese political, military, and economic terms on first use (Chen Jining, CCDI, Politburo, Fifth Plenum/Central Committee, quanmian congyan zhidang, NBS, PPI, PBOC, BIS, NDAA, DeepSeek, CMC, EMALS, PLA). Deducted for leaving internal jargon unexplained to a general reader (leaning_a/b, R4/R5/R8, haystack clusters, india_direct/sasia_influence) and a few unglossed references (Caixin, Zhuhai, ChiNext/REMX/LIT/TAN; LGFV is not covered). (3) Domain balance (6.5/10): Strictly avoids stock-picking (macro gauges only) and includes regional periphery coverage (Taiwan, Senkakus, West Philippine Sea, South Korea, Singapore). However, because Desks 06 and 07 were truncated in the packet, non-US global theaters (EU, Brazil, South Korea, G7) are reduced to a single sentence while US-China tech/macro gets far deeper treatment, and the guaranteed India-China Pulse contains zero actual India-China bilateral or border reporting. (4) Economist editorial craft & clarity (7/10): Authoritative signposting, tight synthesis, and a genuinely sharp 'Signal You Might Miss' margin-vise insight, but repeatedly breaks the fourth wall with raw operational metadata (Desk 06/07 packet notes, R4/R5/R8, leaning_a/b, market_data_compact, haystack clusters, graph node counts) that undermine publication-grade polish."
+      }
+    },
+    {
+      "tier": "inherit",
+      "stage": "writer",
+      "words": 1438,
+      "latency_s": 155.6,
+      "scores": {
+        "economist_tone_10": 7.5,
+        "factual_accuracy_10": 9,
+        "non_us_and_india_balance_10": 8.5,
+        "plain_english_context_10": 8.5,
+        "verdict_notes": "Strong, disciplined brief with high fidelity to the reconciliation memo (R1–R10) and crisp analytical synthesis, held back mainly by leaked internal pipeline jargon and a thin India-China section.\n\n1) Factual Accuracy (9.0/10): Cleanly merges Desk 1 (Chen Jining) and Desk 5 (CMC) without duplication, preserves epistemic discipline (`CONFIRMED_ACTION` for CCDI probe and BIS Megaspeed ban; `REPORTED` for Alice Huang espionage claims, NDAA language, and Vanke bond talks; isolates `[HEADLINE ONLY]` fragments), and matches R4, R9, and R10 counts/assessments with full internal numerical consistency across all five sections. Transparently discloses the lack of expanded India-desk dispatches rather than inventing details.\n\n2) Plain-English Context (8.5/10): Thoroughly glosses core Chinese political, economic, tech, and military terms (CCDI, Chen Jining, Politburo, 21st Party Congress, Fifth Plenum, *quanmian congyan zhidang*, NBS, PBOC, CGB, Vanke, 15th Five-Year Plan, DeepSeek, Huawei Ascend, SMIC, CXMT, PLA, CMC, Zhang Youxia, Zhang Shengmin, Liu Zhenli, Tiangong, STAR Market; LGFV is not referenced). Deducted for opaque internal labels left unexplained (`leaning_a`, `leaning_b`, `R5`, `india_direct`, `sasia_influence`, `haystack clusters`) and minor unglossed references (Zhuhai airshow, Senkakus, and individual table bellwethers like Moutai/ICBC/CATL).\n\n3) Domain Balance (8.5/10): Explicitly covers non-US global theaters (EU hybrid caps, APEC/ROK/Japan trade calibration, Brazilian ore rules, G7 Russia measures, Indo-Pacific maritime flashpoints), includes a dedicated India-China & Neighborhood Pulse, and maintains strict zero stock-picking (equities and commodities are framed purely as macro/geopolitical vital signs). Deducted because the non-US theater paragraph is notably less granular than the US chip paragraph, and the India-China Pulse is short (~95 words) and relies on macro spillovers rather than specific bilateral dispatches.\n\n4) Economist Editorial Craft & Clarity (7.5/10): Sharp *Economist*-style bold lead-ins, authoritative voice, and compelling cross-domain synthesis (purges → bureaucratic caution → weak demand → export push → foreign trade walls). However, leaking internal workflow/rubric scaffolding (`R5 verified`, `14 india_direct and sasia_influence nodes`, `leaning_a`/`leaning_b`, `haystack clusters`, inline backtick tags) breaks publication polish, while stacked parentheticals in Section I and 3–4x repetition of headline macro numbers across sections weigh down pacing."
+      }
+    }
+  ]
+}

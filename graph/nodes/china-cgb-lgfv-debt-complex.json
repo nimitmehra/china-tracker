@@ -1,0 +1,46 @@
+{
+  "id": "china-cgb-lgfv-debt-complex",
+  "name": "Chinese Government Bonds (CGB) & LGFV Debt Swap Complex",
+  "type": "macro_pillar",
+  "cluster": "markets_commodities",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "Chinese Government Bonds are Beijing's sovereign debt benchmarks and serve as the cleanest real-time gauge of domestic deflation expectations, while Local Government Financing Vehicles (LGFVs) are off-balance-sheet municipal borrowing arms used to fund infrastructure. Beijing's multi-year program swapping opaque LGFV debt into official municipal bonds lowers systemic default risk but channels cautious banks and insurers heavily into long-dated sovereign bonds.",
+  "summary": "Nov 2026 baseline (09-quant-markets-commodities): In late November 2026, 10Y CGB yields hover near 1.62% (roughly 323 bps below US 10Y Treasuries) and 30Y CGBs near 2.04%–2.08% as ongoing LGFV refinancing bond swaps compress institutional yield alternatives.",
+  "current": {
+    "status": "In late November 2026, 10Y CGB yields hover near 1.62% (roughly 323 bps below US 10Y Treasuries) and 30Y CGBs near 2.04%–2.08% as ongoing LGFV refinancing bond swaps compress institutional yield alternatives."
+  },
+  "active_triggers": [
+    {
+      "id": "cgb-10y-below-150",
+      "condition": "China 10-year sovereign bond yield breaks decisively below 1.50% (signaling entrenched Japanification pricing)",
+      "status": "watching",
+      "cascade": [
+        "china-cgb-lgfv-debt-complex",
+        "pboc-cfets-fx-regime",
+        "anti-involution-campaign"
+      ],
+      "added": "2026-11-26",
+      "note_2026-11-26": "Trading near 1.62% (30Y 2.04–2.08%), ~323 bps below US 10Y."
+    }
+  ],
+  "top_edges": [],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "In late November 2026, 10Y CGB yields hover near 1.62% (roughly 323 bps below US 10Y Treasuries) and 30Y CGBs near 2.04%–2.08% as ongoing LGFV refinancing bond swaps compress institutional yield alternatives.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 09-quant-markets-commodities (2026-11-26)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "In late November 2026, 10Y CGB yields hover near 1.62% (roughly 323 bps below US 10Y Treasuries) and 30Y CGBs near 2.04%–2.08% as ongoing LGFV refinancing bond swaps compress institutional yield alternatives.",
+      "signal_count": 1
+    }
+  ]
+}

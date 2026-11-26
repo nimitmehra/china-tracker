@@ -1,0 +1,113 @@
+{
+  "last_updated": "2026-11-26",
+  "clusters": [
+    {
+      "id": "anti-india-global-south-narrative",
+      "title": "Spamouflage / Dragonbridge & Global South Anti-India Narrative Ops",
+      "status": "corroborated_pattern",
+      "linked_nodes": [
+        "spamouflage-dragonbridge",
+        "india-china-sr-eastern-corps-mechanism"
+      ],
+      "promotion_threshold": "3+ independent needles across distinct channels/geographies + OSINT corroboration",
+      "needles": [
+        {
+          "date": "2026-11-26",
+          "channel": "OSINT Threat Report (Graphika/DFRLab)",
+          "epistemic": "CORROBORATED_PATTERN",
+          "detail": "AI-generated Spamouflage personas targeted India-based Tibetan Parliament-in-Exile elections and overseas human-rights events.",
+          "source": "Graphika / DFRLab (2026)"
+        },
+        {
+          "date": "2026-11-26",
+          "channel": "Regional Think Tank (ASPI)",
+          "epistemic": "CORROBORATED_PATTERN",
+          "detail": "Documented amplification of Indian domestic fault lines (e.g., Manipur) alongside state-media BRI syndication in Africa and Brazil.",
+          "source": "ASPI Strategist / US State Dept (2026)"
+        },
+        {
+          "date": "2026-11-26",
+          "channel": "Short-Form Video / Social",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "detail": "Proxy short-video accounts circulating misattributed urban-decay clips abroad to degrade India's infrastructure reputation.",
+          "source": "India Today (2026)"
+        }
+      ],
+      "falsifier": "Independent attribution showing campaigns are purely commercial click-farms unrelated to CCP United Front / MPS networks."
+    },
+    {
+      "id": "batanes-luzon-cognitive-cable-probe",
+      "title": "Batanes Islands Sovereignty Narrative & Luzon Subsea-Cable Gray-Zone",
+      "status": "collecting",
+      "linked_nodes": [
+        "china-maritime-militia",
+        "luzon-strait-bashi-channel"
+      ],
+      "promotion_threshold": "3+ independent needles (academic narrative + CCG/CMM patrol creep + cable incident/intercept)",
+      "needles": [
+        {
+          "date": "2026-11-25",
+          "channel": "Chinese Academic Commentary",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "detail": "Chinese academic circles floated sovereignty-adjacent narratives on the Philippines' northernmost Batanes Islands coinciding with Manila's BrahMos deployment.",
+          "source": "Forbes (Nov 2026)"
+        },
+        {
+          "date": "2026-11-26",
+          "channel": "Maritime OSINT",
+          "epistemic": "CORROBORATED_PATTERN",
+          "detail": "Taiwan security officials flagged CMM trawlers operating alongside CCG cutters off eastern/southwestern Taiwan near trans-Pacific subsea cables.",
+          "source": "The Hindu / Asia Times (Nov 2026)"
+        }
+      ],
+      "falsifier": "No official MFA/CCG echo and absence of CMM/CCG patrol expansion north of Luzon over next 90 days."
+    },
+    {
+      "id": "india-visa-centralization-and-rerouting",
+      "title": "Consular Visa Control & Third-Country Chinese Rerouting Into India",
+      "status": "collecting",
+      "linked_nodes": [
+        "india-dgtr-igcr-trade-remedies",
+        "china-mofcom-rare-earth-controls"
+      ],
+      "promotion_threshold": "3+ independent needles (consular vetting shifts + customs circumvention seizures + industry testimony)",
+      "needles": [
+        {
+          "date": "2026-11-23",
+          "channel": "Consular / Business Travel",
+          "epistemic": "REPORTED",
+          "detail": "Beijing ended third-party visa-center intake in India in late 2026, routing executive/engineer applications directly through the New Delhi Embassy and Mumbai Consulate.",
+          "source": "Indian Eagle (Nov 2026)"
+        },
+        {
+          "date": "2026-11-26",
+          "channel": "Customs Regulation",
+          "epistemic": "CONFIRMED_ACTION",
+          "detail": "India's Customs Notification No. 28/2026 tightened IGCR and Rules-of-Origin checks to block third-country rerouting of Chinese intermediates.",
+          "source": "TaxGuru / Desk 07 (2026)"
+        }
+      ],
+      "falsifier": "Streamlined visa processing times (<7 days) and decline in DGTR circumvention findings."
+    },
+    {
+      "id": "distant-water-fishing-dual-use",
+      "title": "Distant-Water Fishing Dark-Fleet Bathymetric & EEZ Probing",
+      "status": "collecting",
+      "linked_nodes": [
+        "china-maritime-militia",
+        "chinese-ior-dual-use-survey-fleet"
+      ],
+      "promotion_threshold": "3+ independent needles (grid-pattern AIS-dark tracks + coastal state boarding/seizure + equipment confirmation)",
+      "needles": [
+        {
+          "date": "2026-11-26",
+          "channel": "Maritime Research (ORF)",
+          "epistemic": "REPORTED",
+          "detail": "Observed grid-pattern AIS-dark tracks by Chinese distant-water trawlers off South America and IOR edges; military tasking remains circumstantial.",
+          "source": "ORF (2026)"
+        }
+      ],
+      "falsifier": "Independent vessel inspections confirm purely commercial squid/fishery gear without hydrographic sensors."
+    }
+  ]
+}

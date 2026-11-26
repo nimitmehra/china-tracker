@@ -1,0 +1,33 @@
+{
+  "id": "catl-debrecen",
+  "name": "CATL Debrecen Gigafactory",
+  "type": "capability",
+  "cluster": "hardtech_space",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "The Debrecen gigafactory in Hungary is the largest overseas battery plant built by CATL, the world's dominant Chinese EV battery manufacturer, with planned capacity up to 100 GWh. It serves as Beijing's flagship industrial beachhead inside the European Union to bypass trade tariffs and lock in European automaker supply chains.",
+  "summary": "Nov 2026 baseline (04-hardtech-robotics-space): Entered trial cell production on its first two manufacturing lines on 2026-09-22, supplying major European automakers including BMW, Mercedes-Benz, and Volkswagen.",
+  "current": {
+    "status": "Entered trial cell production on its first two manufacturing lines on 2026-09-22, supplying major European automakers including BMW, Mercedes-Benz, and Volkswagen."
+  },
+  "active_triggers": [],
+  "top_edges": [],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Entered trial cell production on its first two manufacturing lines on 2026-09-22, supplying major European automakers including BMW, Mercedes-Benz, and Volkswagen.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 04-hardtech-robotics-space (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Entered trial cell production on its first two manufacturing lines on 2026-09-22, supplying major European automakers including BMW, Mercedes-Benz, and Volkswagen.",
+      "signal_count": 1
+    }
+  ]
+}

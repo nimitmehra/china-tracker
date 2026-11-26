@@ -1,0 +1,43 @@
+{
+  "id": "nvidia-china-corridor",
+  "name": "Nvidia China Export-Control Corridor",
+  "type": "corridor_zone",
+  "cluster": "ai_semis",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "This corridor encompasses US Commerce Department (BIS) export controls governing Nvidia's AI chips—from banned flagship Blackwell processors to contested H20/H200 licenses and overseas cloud rentals—and their spillover onto global partners like TSMC and ASML. It matters because every tightening or loophole in this policy corridor directly dictates both Chinese frontier AI compute access and the pace of Beijing's irreversible pivot to domestic silicon.",
+  "summary": "Nov 2026 baseline (03-ai-compute-semis): Nvidia's board unanimously reinstated CEO Jensen Huang on 2026-11-23 after President Trump's intervention and a 2026-11-25 WSJ report finding no Beijing espionage direction, yet Congress is advancing three stricter NDAA chip-control bills alongside active SEC and DOJ probes.",
+  "current": {
+    "status": "Nvidia's board unanimously reinstated CEO Jensen Huang on 2026-11-23 after President Trump's intervention and a 2026-11-25 WSJ report finding no Beijing espionage direction, yet Congress is advancing three stricter NDAA chip-control bills alongside active SEC and DOJ probes."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "huawei-ascend-ecosystem",
+      "type": "import_substitution",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 5,
+      "context": "US GPU export controls accelerate China's irreversible pivot to Huawei Ascend & Tau Scaling Law."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Nvidia's board unanimously reinstated CEO Jensen Huang on 2026-11-23 after President Trump's intervention and a 2026-11-25 WSJ report finding no Beijing espionage direction, yet Congress is advancing three stricter NDAA chip-control bills alongside active SEC and DOJ probes.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 03-ai-compute-semis (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Nvidia's board unanimously reinstated CEO Jensen Huang on 2026-11-23 after President Trump's intervention and a 2026-11-25 WSJ report finding no Beijing espionage direction, yet Congress is advancing three stricter NDAA chip-control bills a",
+      "signal_count": 1
+    }
+  ]
+}

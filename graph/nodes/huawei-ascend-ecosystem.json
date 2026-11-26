@@ -1,0 +1,43 @@
+{
+  "id": "huawei-ascend-ecosystem",
+  "name": "Huawei Ascend & Tau Scaling Ecosystem",
+  "type": "capability",
+  "cluster": "ai_semis",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "Huawei's Ascend processor line and CloudMatrix super-clusters form China's primary domestic alternative to Nvidia's restricted AI graphics chips, backed by Huawei semiconductor chief He Tingbo's Tau Scaling Law (optimizing signal delay and 3D packaging rather than shrinking transistors). It matters because Huawei anchors Beijing's effort to build an end-to-end, sanctions-proof AI hardware and software stack spanning EDA tools, accelerators, and optical interconnects.",
+  "summary": "Nov 2026 baseline (03-ai-compute-semis): On 2026-11-24, Huawei and Hangzhou partner Phlexing Technology announced domestic EDA chip-design breakthroughs built around Huawei's Tau Scaling Law as UBS projected domestic AI accelerators could capture 88% of China's market by 2028.",
+  "current": {
+    "status": "On 2026-11-24, Huawei and Hangzhou partner Phlexing Technology announced domestic EDA chip-design breakthroughs built around Huawei's Tau Scaling Law as UBS projected domestic AI accelerators could capture 88% of China's market by 2028."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "deepseek",
+      "type": "native_compute_stack",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 5,
+      "context": "DeepSeek V4 preview runs natively on Huawei Ascend clusters, driving domestic hyperscaler Ascend orders."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "On 2026-11-24, Huawei and Hangzhou partner Phlexing Technology announced domestic EDA chip-design breakthroughs built around Huawei's Tau Scaling Law as UBS projected domestic AI accelerators could capture 88% of China's market by 2028.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 03-ai-compute-semis (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "On 2026-11-24, Huawei and Hangzhou partner Phlexing Technology announced domestic EDA chip-design breakthroughs built around Huawei's Tau Scaling Law as UBS projected domestic AI accelerators could capture 88% of China's market by 2028.",
+      "signal_count": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "china-merchants-port-holdings",
+  "name": "China Merchants Port Holdings",
+  "type": "company_champion",
+  "cluster": "sasia_influence",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "China Merchants Port Holdings is a major Chinese state-owned port operator best known in South Asia for holding the 99-year lease on Sri Lanka's Hambantota Port. Its commercial decisions serve as a leading indicator of Beijing's risk appetite and diplomatic friction in key Indian Ocean maritime chokepoints.",
+  "summary": "Nov 2026 baseline (08-pakistan-sasia-influence): In Oct 2026, China Merchants formally exited its $392 million Colombo Port logistics hub joint venture amid IMF-driven tax changes, approval delays, and regional geopolitical scrutiny.",
+  "current": {
+    "status": "In Oct 2026, China Merchants formally exited its $392 million Colombo Port logistics hub joint venture amid IMF-driven tax changes, approval delays, and regional geopolitical scrutiny."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "chinese-ior-dual-use-survey-fleet",
+      "type": "ior_port_realignment",
+      "weight": 7.5,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 3,
+      "context": "Colombo hub exit (Oct 2026) and Sri Lankan scrutiny pushed Chinese survey ship calls toward Maldives."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "In Oct 2026, China Merchants formally exited its $392 million Colombo Port logistics hub joint venture amid IMF-driven tax changes, approval delays, and regional geopolitical scrutiny.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 08-pakistan-sasia-influence (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "In Oct 2026, China Merchants formally exited its $392 million Colombo Port logistics hub joint venture amid IMF-driven tax changes, approval delays, and regional geopolitical scrutiny.",
+      "signal_count": 1
+    }
+  ]
+}

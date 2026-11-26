@@ -1,0 +1,43 @@
+{
+  "id": "peoples-bank-of-china",
+  "name": "People's Bank of China (PBOC)",
+  "type": "institution",
+  "cluster": "economy",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "China's central bank, which sets monetary policy, manages banking-system liquidity, oversees interest-rate benchmarks like the Loan Prime Rate (LPR), and guides the renminbi exchange rate. Its policy calibration determines whether credit flows revive domestic demand or stay constrained to protect commercial banks' thin net interest margins.",
+  "summary": "Nov 2026 baseline (02-domestic-economy-sectors): Held the 1-year LPR at 3.0% (18th straight month) and 5-year LPR at 3.5% on November 20, 2026, while dropping near-term easing language in its Q3 report and piloting DR001-linked floating loan benchmarks.",
+  "current": {
+    "status": "Held the 1-year LPR at 3.0% (18th straight month) and 5-year LPR at 3.5% on November 20, 2026, while dropping near-term easing language in its Q3 report and piloting DR001-linked floating loan benchmarks."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "pboc-cfets-fx-regime",
+      "type": "currency_management",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 5,
+      "context": "PBOC raised FX RRR to 6% on Nov 15 and held LPR flat 18 months, anchoring USD/CNY near 6.659."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Held the 1-year LPR at 3.0% (18th straight month) and 5-year LPR at 3.5% on November 20, 2026, while dropping near-term easing language in its Q3 report and piloting DR001-linked floating loan benchmarks.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 02-domestic-economy-sectors (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Held the 1-year LPR at 3.0% (18th straight month) and 5-year LPR at 3.5% on November 20, 2026, while dropping near-term easing language in its Q3 report and piloting DR001-linked floating loan benchmarks.",
+      "signal_count": 1
+    }
+  ]
+}

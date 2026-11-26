@@ -1,0 +1,43 @@
+{
+  "id": "cpec-lockin-vs-decay",
+  "title": "China-Pakistan Axis: Permanent Military-Space Foil vs. CPEC Commercial Decay",
+  "camp_a": "China cements Pakistan as a permanent two-front strategic foil via Hangor AIP submarines, J-35 intent, Shenzhou-24 space flight, and sovereign debt rollovers",
+  "camp_b": "Balochistan insurgent attacks, circular power debt, and stalled Gwadar/ML-1 projects turn CPEC into an unviable financial sinkhole",
+  "current_lean": "balanced",
+  "confidence": "high",
+  "last_updated": "2026-11-26",
+  "summary": "Both halves of the thesis are simultaneously true in late 2026: military-space integration hit a historic high on Nov 25 with Pakistan's first astronaut aboard Shenzhou-24 and PNS Hangor's commissioning, while CPEC's commercial rail/port backbone remains trapped by debt rollovers ($4B in Nov) and security decay.",
+  "evidence_for_a": [
+    {
+      "date": "2026-11-25",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Pakistani astronaut docked at Tiangong aboard Shenzhou-24; PNS Hangor commissioned Apr 2026; Beijing rolled over $4B in loans Nov 2026.",
+      "sources": [
+        "Desk 08 Baseline"
+      ]
+    }
+  ],
+  "evidence_for_b": [
+    {
+      "date": "2026-11-26",
+      "epistemic": "CORROBORATED_PATTERN",
+      "evidence": "Gwadar Port remains severely underutilized, ML-1 railway financing stays stalled, and Balochistan insurgent threats restrict Chinese worker mobility.",
+      "sources": [
+        "Desk 08 Baseline"
+      ]
+    }
+  ],
+  "falsifiers": {
+    "favors_a_if": [
+      "ML-1 reaches financial close and first J-35 stealth airframes deliver to Pakistan"
+    ],
+    "favors_b_if": [
+      "Beijing refuses a sovereign debt rollover or suspends Chinese staffing across Balochistan"
+    ]
+  },
+  "linked_nodes": [
+    "cpec-2-0",
+    "shenzhou-24-suparco",
+    "hangor-class-submarines"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "fifteenth-five-year-plan",
+  "name": "15th Five-Year Plan (2026–2030)",
+  "type": "macro_pillar",
+  "cluster": "ccp",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "China's overarching five-year economic and social blueprint—drafted at the late-2025 Fourth Plenum and implemented starting in 2026—designed to pivot growth from real estate toward high-tech \"new quality productive forces\" and supply-chain security. Its political success hinges on whether industrial upgrading can absorb millions of unemployed graduates and shore up a strained domestic social contract.",
+  "summary": "Nov 2026 baseline (01-ccp-politics-society): Actively promoted across November 2026 issues of Qiushi and People's Daily alongside APEC Shenzhen messaging, even as Beijing think tank CF40 warns tech gains have yet to lift household consumption.",
+  "current": {
+    "status": "Actively promoted across November 2026 issues of Qiushi and People's Daily alongside APEC Shenzhen messaging, even as Beijing think tank CF40 warns tech gains have yet to lift household consumption."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "anti-involution-campaign",
+      "type": "policy_mandate",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "Aims to curb below-cost overcapacity wars across solar, EVs, steel, and platforms."
+    },
+    {
+      "to": "huawei-ascend-ecosystem",
+      "type": "state_industrial_backing",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "State procurement and EDA breakthroughs (Phlexing Nov 24) target 88% domestic AI chip share by 2028."
+    },
+    {
+      "to": "xpeng-iron",
+      "type": "aging_workforce_automation",
+      "weight": 7.5,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 3,
+      "context": "Beijing backs embodied AI & humanoids to offset sub-8M annual births and a shrinking labor force."
+    },
+    {
+      "to": "ehang-caac-low-altitude",
+      "type": "pillar_industry",
+      "weight": 4.5,
+      "directness": 2,
+      "last_activated": "2026-11-26",
+      "activation_count": 3,
+      "context": "July 2026 Civil Aviation Law formalizes Beijing's push to commercialize low-altitude eVTOL airspace."
+    },
+    {
+      "to": "ustc-zuchongzhi-quantum",
+      "type": "frontier_parity",
+      "weight": 4.5,
+      "directness": 2,
+      "last_activated": "2026-11-26",
+      "activation_count": 3,
+      "context": "105-qubit Zuchongzhi 3.0/3.2 sustains China's state-funded quantum race with US labs."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Actively promoted across November 2026 issues of Qiushi and People's Daily alongside APEC Shenzhen messaging, even as Beijing think tank CF40 warns tech gains have yet to lift household consumption.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 01-ccp-politics-society (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Actively promoted across November 2026 issues of Qiushi and People's Daily alongside APEC Shenzhen messaging, even as Beijing think tank CF40 warns tech gains have yet to lift household consumption.",
+      "signal_count": 1
+    }
+  ]
+}

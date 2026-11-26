@@ -1,0 +1,56 @@
+{
+  "id": "cmec-kyaukphyu",
+  "name": "China-Myanmar Economic Corridor (CMEC) & Kyaukphyu SEZ",
+  "type": "corridor_zone",
+  "cluster": "sasia_influence",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "CMEC is China's strategic corridor linking landlocked Yunnan province to the Bay of Bengal via oil-gas pipelines, planned railways, and the Kyaukphyu deep-sea port and Special Economic Zone in Myanmar's Rakhine State. It gives Beijing vital Indian Ocean access bypassing the Malacca Strait, making Myanmar's civil war a direct threat to Chinese energy security.",
+  "summary": "Nov 2026 baseline (08-pakistan-sasia-influence): In early Nov 2026, Chinese Foreign Minister Wang Yi pressed junta Investment Minister Aung Kyaw Hoe to accelerate CMEC and protect Chinese assets even as the Arakan Army encircles Kyaukphyu.",
+  "current": {
+    "status": "In early Nov 2026, Chinese Foreign Minister Wang Yi pressed junta Investment Minister Aung Kyaw Hoe to accelerate CMEC and protect Chinese assets even as the Arakan Army encircles Kyaukphyu."
+  },
+  "active_triggers": [
+    {
+      "id": "arakan-army-kyaukphyu-breach",
+      "condition": "Arakan Army disrupts Kyaukphyu deep-sea port or China-Myanmar oil/gas pipeline operations in Rakhine State",
+      "status": "watching",
+      "cascade": [
+        "cmec-kyaukphyu",
+        "cpec-2-0",
+        "chinese-ior-dual-use-survey-fleet"
+      ],
+      "added": "2026-11-26",
+      "note_2026-11-26": "Wang Yi pressed junta early Nov to protect CMEC assets as encirclement tightens."
+    }
+  ],
+  "top_edges": [
+    {
+      "to": "cpec-2-0",
+      "type": "malacca_bypass_pair",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "Both CMEC (Kyaukphyu) and CPEC (Gwadar) seek Indian Ocean bypasses of Malacca, yet both face acute insurgent risk."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "In early Nov 2026, Chinese Foreign Minister Wang Yi pressed junta Investment Minister Aung Kyaw Hoe to accelerate CMEC and protect Chinese assets even as the Arakan Army encircles Kyaukphyu.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 08-pakistan-sasia-influence (2026-11-26)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "In early Nov 2026, Chinese Foreign Minister Wang Yi pressed junta Investment Minister Aung Kyaw Hoe to accelerate CMEC and protect Chinese assets even as the Arakan Army encircles Kyaukphyu.",
+      "signal_count": 1
+    }
+  ]
+}

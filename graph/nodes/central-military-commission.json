@@ -1,0 +1,84 @@
+{
+  "id": "central-military-commission",
+  "name": "Central Military Commission (CMC)",
+  "type": "institution",
+  "cluster": "pla_maritime",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "The Central Military Commission is the Chinese Communist Party's supreme command organ that directly controls the People's Liberation Army, meaning the armed forces answer to the Party rather than the state. Watching CMC vacancies and PLA Daily loyalty editorials is the primary barometer of Xi Jinping's trust in his senior generals and Beijing's appetite for high-risk military operations.",
+  "summary": "Nov 2026 baseline (05-pla-cmc-maritime): As of November 2026, the seven-seat body installed in 2022 remains hollowed out to just two active members—Xi Jinping and Zhang Shengmin—following the January 2026 purges of Zhang Youxia and Liu Zhenli and no operational replacements at October's Fifth Plenum.",
+  "current": {
+    "status": "As of November 2026, the seven-seat body installed in 2022 remains hollowed out to just two active members—Xi Jinping and Zhang Shengmin—following the January 2026 purges of Zhang Youxia and Liu Zhenli and no operational replacements at October's Fifth Plenum."
+  },
+  "active_triggers": [
+    {
+      "id": "cmc-operational-replacements",
+      "condition": "Xi appoints combat-experienced uniformed officers to replenish the 5 vacant seats on the 7-member CMC",
+      "status": "watching",
+      "cascade": [
+        "central-military-commission",
+        "zhang-shengmin",
+        "pla-rocket-force",
+        "type-003-fujian"
+      ],
+      "added": "2026-11-26",
+      "note_2026-11-26": "Hollowed to Xi + political commissar Zhang Shengmin post-Oct Fifth Plenum."
+    }
+  ],
+  "top_edges": [
+    {
+      "to": "pla-rocket-force",
+      "type": "purge_vs_expansion",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "Despite 2023–26 commander purges, PLARF expanded to ~620 nuclear warheads and continuous silo work."
+    },
+    {
+      "to": "pla-tibetan-xinjiang-lac-infrastructure",
+      "type": "frontier_modernization",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "High-altitude airbases and hardened SAM bays compress PLA mobilization timelines on the LAC."
+    },
+    {
+      "to": "type-003-fujian",
+      "type": "modernization_continuity",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "Commissioned Nov 2025, Fujian's 2026 EMALS trials show hardware modernization continuing despite CMC vacancies."
+    },
+    {
+      "to": "china-maritime-militia",
+      "type": "low_risk_coercion",
+      "weight": 6.0,
+      "directness": 2,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "CMC leadership caution favors persistent below-threshold maritime militia coercion over kinetic war."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "As of November 2026, the seven-seat body installed in 2022 remains hollowed out to just two active members—Xi Jinping and Zhang Shengmin—following the January 2026 purges of Zhang Youxia and Liu Zhenli and no operational replacements at October's Fifth Plenum.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 05-pla-cmc-maritime (2026-11-26)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "As of November 2026, the seven-seat body installed in 2022 remains hollowed out to just two active members—Xi Jinping and Zhang Shengmin—following the January 2026 purges of Zhang Youxia and Liu Zhenli and no operational replacements at Oct",
+      "signal_count": 1
+    }
+  ]
+}

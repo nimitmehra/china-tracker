@@ -1,0 +1,43 @@
+{
+  "id": "byd",
+  "name": "BYD Company",
+  "type": "company_champion",
+  "cluster": "markets_commodities",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "BYD is China's largest electric-vehicle and plug-in hybrid automaker, vertically integrated from battery cells to finished cars. Its pricing behavior and overseas factory acquisitions serve as a real-time diagnostic of China's domestic auto price war and Beijing's strategy for routing industrial exports around Western tariff barriers.",
+  "summary": "Nov 2026 baseline (09-quant-markets-commodities): In late November 2026, BYD shares traded near HK$56.90 (-37.64% 3M) amid domestic EV price-war pressure as the automaker entered exclusive talks with INEOS Automotive to acquire its Hambach, France manufacturing plant.",
+  "current": {
+    "status": "In late November 2026, BYD shares traded near HK$56.90 (-37.64% 3M) amid domestic EV price-war pressure as the automaker entered exclusive talks with INEOS Automotive to acquire its Hambach, France manufacturing plant."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "byd-global-factories",
+      "type": "tariff_bypass_expansion",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "BYD builds Hungary & Brazil complexes (plus INEOS France talks) to bypass EU/LatAm tariffs."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "In late November 2026, BYD shares traded near HK$56.90 (-37.64% 3M) amid domestic EV price-war pressure as the automaker entered exclusive talks with INEOS Automotive to acquire its Hambach, France manufacturing plant.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 09-quant-markets-commodities (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "In late November 2026, BYD shares traded near HK$56.90 (-37.64% 3M) amid domestic EV price-war pressure as the automaker entered exclusive talks with INEOS Automotive to acquire its Hambach, France manufacturing plant.",
+      "signal_count": 1
+    }
+  ]
+}

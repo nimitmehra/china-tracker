@@ -1,0 +1,46 @@
+{
+  "id": "pla-surge-vs-purge-drag",
+  "title": "PLA Readiness: Surging Multi-Theater Hardware vs. CMC Purge Drag",
+  "camp_a": "Rapid commissioning of Type 003 Fujian, Type 076 Sichuan drone carrier, ~620 nuclear warheads, and 240+ daily maritime militia hulls builds overwhelming regional coercion",
+  "camp_b": "Hollowing the 7-seat CMC down to just Xi and anti-graft commissar Zhang Shengmin paralyzes joint-command trust and raises caution against high-risk kinetic war",
+  "current_lean": "balanced",
+  "confidence": "high",
+  "last_updated": "2026-11-26",
+  "summary": "The PLA exhibits a stark hardware-vs-command split: platforms like the Sichuan (first GJ-21 stealth-drone EMALS launch Oct 30) and PLARF (~620 warheads) advance rapidly, yet the CMC has zero combat-experienced uniformed deputies left after the Zhang Youxia and Liu Zhenli purges—tilting Beijing toward persistent gray-zone coercion over major kinetic gambles.",
+  "evidence_for_a": [
+    {
+      "date": "2026-10-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Type 076 Sichuan completed maiden GJ-21 stealth drone EMALS catapult launches; PLARF reached ~620 warheads; CMM sustains 240+ daily hulls in SCS.",
+      "sources": [
+        "Desk 05 Baseline"
+      ]
+    }
+  ],
+  "evidence_for_b": [
+    {
+      "date": "2026-10-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Fifth Plenum left 5 of 7 CMC seats empty, leaving only Xi and political commissar Zhang Shengmin atop the military.",
+      "sources": [
+        "Desk 01 & Desk 05"
+      ]
+    }
+  ],
+  "falsifiers": {
+    "favors_a_if": [
+      "Xi replenishes CMC with combat commanders and PLA executes sustained multi-theater joint blockade exercises"
+    ],
+    "favors_b_if": [
+      "Purges expand into Eastern/Southern Theater Commands or Fujian operational readiness slips past 2027"
+    ]
+  },
+  "linked_nodes": [
+    "central-military-commission",
+    "zhang-shengmin",
+    "type-003-fujian",
+    "type-076-sichuan",
+    "pla-rocket-force",
+    "china-maritime-militia"
+  ]
+}

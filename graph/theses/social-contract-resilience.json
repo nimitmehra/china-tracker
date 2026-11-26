@@ -1,0 +1,46 @@
+{
+  "id": "social-contract-resilience",
+  "title": "CCP Social Contract: Technocratic Stability vs. Demographic & Elite Strain",
+  "camp_a": "CCP preserves tight control through Party discipline, targeted welfare, and robotic automation offsetting aging demographics",
+  "camp_b": "17.2% youth unemployment across 12.7M graduates, sub-8M births, wage compression, and cascading elite purges erode quiet legitimacy and cadre initiative",
+  "current_lean": "leaning_b",
+  "confidence": "medium",
+  "last_updated": "2026-11-26",
+  "summary": "Beijing faces no organized political challenge, but elite paralysis and household pessimism are compounding: Chen Jining's Nov 24 purge makes four ousted 20th Politburo members ahead of 2027, while 12.7M graduates hit 17.2% youth unemployment and CF40 warns high-tech gains are failing to lift household incomes.",
+  "evidence_for_a": [
+    {
+      "date": "2026-11-25",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Chinese EV/robotics leaders (XPeng IRON, Unitree) are rapidly scaling automation to counter demographic contraction, while overall urban unemployment sits at 5.1%.",
+      "sources": [
+        "Desk 02 & Desk 04"
+      ]
+    }
+  ],
+  "evidence_for_b": [
+    {
+      "date": "2026-11-24",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "CCDI probe of Shanghai boss Chen Jining deepens cadre risk-aversion after 33 Fifth Plenum expulsions; Oct youth unemployment stands at 17.2% with sub-8M annual births.",
+      "sources": [
+        "Xinhua / Desk 01"
+      ]
+    }
+  ],
+  "falsifiers": {
+    "favors_a_if": [
+      "Youth unemployment falls sustainably below 12% and household consumption share of GDP visibly rebounds"
+    ],
+    "favors_b_if": [
+      "Local wage-arrears protests spread across multiple provinces or Shanghai's leadership vacuum triggers measurable foreign capital flight"
+    ]
+  },
+  "linked_nodes": [
+    "xi-jinping",
+    "chen-jining",
+    "ccdi",
+    "twentieth-politburo",
+    "fifth-plenum-20th-cc",
+    "xpeng-iron"
+  ]
+}

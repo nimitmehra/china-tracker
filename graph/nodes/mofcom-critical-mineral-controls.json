@@ -1,0 +1,65 @@
+{
+  "id": "mofcom-critical-mineral-controls",
+  "name": "MOFCOM Critical-Mineral Export Control Regime",
+  "type": "commodity_chokepoint",
+  "cluster": "markets_commodities",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "China's Ministry of Commerce (MOFCOM) administers dual-use export licensing and bans over critical minerals—including rare earths, gallium, germanium, antimony, and graphite—where China dominates global refining and processing. By alternating between tight restrictions and short tactical pauses, MOFCOM uses supply-chain chokepoints as bilateral bargaining leverage while destabilizing the financing economics of rival Western mining projects.",
+  "summary": "Nov 2026 baseline (09-quant-markets-commodities): On Nov 24–25, 2026, MOFCOM extended its pause on US-targeted gallium, germanium, antimony, superhard-material, and graphite curbs until January 27, 2027, aligning with a January 10, 2027 rare-earth cliff and triggering a sell-off in Western critical-mineral equities.",
+  "current": {
+    "status": "On Nov 24–25, 2026, MOFCOM extended its pause on US-targeted gallium, germanium, antimony, superhard-material, and graphite curbs until January 27, 2027, aligning with a January 10, 2027 rare-earth cliff and triggering a sell-off in Western critical-mineral equities."
+  },
+  "active_triggers": [
+    {
+      "id": "jan27-critical-mineral-cliff",
+      "condition": "Beijing lets the 2027-01-27 pause on US-targeted gallium, germanium, antimony, and graphite curbs expire OR snaps back controls early",
+      "status": "watching",
+      "cascade": [
+        "mofcom-critical-mineral-controls",
+        "ustr-section-301-excess-capacity-2026",
+        "china-mofcom-rare-earth-controls"
+      ],
+      "added": "2026-11-26",
+      "note_2026-11-26": "Pause extended Nov 24–25 to Jan 27, 2027, hitting REMX -19.19% 1M."
+    }
+  ],
+  "top_edges": [
+    {
+      "to": "china-mofcom-rare-earth-controls",
+      "type": "shared_export_regime",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 5,
+      "context": "MOFCOM manages both US-targeted critical minerals (Jan 27 cliff) and global/India rare-earth magnet licensing (Jan 10 cliff)."
+    },
+    {
+      "to": "ustr-section-301-excess-capacity-2026",
+      "type": "asymmetric_retaliation",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 5,
+      "context": "Beijing uses Jan 27, 2027 gallium/germanium/antimony/graphite cliff as tactical leverage against US tariffs."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "On Nov 24–25, 2026, MOFCOM extended its pause on US-targeted gallium, germanium, antimony, superhard-material, and graphite curbs until January 27, 2027, aligning with a January 10, 2027 rare-earth cliff and triggering a sell-off in Western critical-mineral equities.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 09-quant-markets-commodities (2026-11-26)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "On Nov 24–25, 2026, MOFCOM extended its pause on US-targeted gallium, germanium, antimony, superhard-material, and graphite curbs until January 27, 2027, aligning with a January 10, 2027 rare-earth cliff and triggering a sell-off in Western",
+      "signal_count": 1
+    }
+  ]
+}

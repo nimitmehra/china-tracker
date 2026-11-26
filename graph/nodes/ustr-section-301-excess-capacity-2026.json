@@ -1,0 +1,33 @@
+{
+  "id": "ustr-section-301-excess-capacity-2026",
+  "name": "USTR Section 301 Structural Excess Capacity Probe",
+  "type": "macro_pillar",
+  "cluster": "wider_world",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "A formal US Trade Representative investigation conducted under Section 301 of the US Trade Act of 1974 targeting foreign industrial subsidies and chronic manufacturing overproduction. Unlike emergency tariffs that face court challenges, Section 301 provides durable statutory authority for Washington to levy stacked punitive duties on China and transshipment-exposed trading partners.",
+  "summary": "Nov 2026 baseline (06-china-wider-world): Unveiled in late November 2026 days after APEC Shenzhen, proposing an additional 20% tariff on Chinese goods stacked atop existing ~25% Section 301 duties while also citing 13–15 other economies.",
+  "current": {
+    "status": "Unveiled in late November 2026 days after APEC Shenzhen, proposing an additional 20% tariff on Chinese goods stacked atop existing ~25% Section 301 duties while also citing 13–15 other economies."
+  },
+  "active_triggers": [],
+  "top_edges": [],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Unveiled in late November 2026 days after APEC Shenzhen, proposing an additional 20% tariff on Chinese goods stacked atop existing ~25% Section 301 duties while also citing 13–15 other economies.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 06-china-wider-world (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Unveiled in late November 2026 days after APEC Shenzhen, proposing an additional 20% tariff on Chinese goods stacked atop existing ~25% Section 301 duties while also citing 13–15 other economies.",
+      "signal_count": 1
+    }
+  ]
+}

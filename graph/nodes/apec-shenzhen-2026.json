@@ -1,0 +1,52 @@
+{
+  "id": "apec-shenzhen-2026",
+  "name": "33rd APEC Economic Leaders' Meeting (Shenzhen)",
+  "type": "institution",
+  "cluster": "wider_world",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "The annual summit of 21 Pacific Rim economies, hosted by China in its flagship technology hub of Shenzhen in November 2026. Beijing used the forum to promote regional trade integration and Greater Bay Area connectivity as an ideological counterweight to US tariff enforcement.",
+  "summary": "Nov 2026 baseline (06-china-wider-world): Concluded November 19, 2026 with the adoption of the Shenzhen Outlook declaration alongside a Trump–Xi bilateral, a China–ROK FTA breakthrough, and a visible Sino-Japanese diplomatic freeze.",
+  "current": {
+    "status": "Concluded November 19, 2026 with the adoption of the Shenzhen Outlook declaration alongside a Trump–Xi bilateral, a China–ROK FTA breakthrough, and a visible Sino-Japanese diplomatic freeze."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "china-rok-fta-phase-2",
+      "type": "regional_wedge",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "Xi and South Korea's Lee Jae Myung concluded FTA Phase 2 in Shenzhen (Nov 18), deepening services/supply ties."
+    },
+    {
+      "to": "sanae-takaichi",
+      "type": "diplomatic_freeze",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "Xi snubbed Japanese PM Takaichi at APEC Shenzhen over Taiwan remarks while courting Seoul."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Concluded November 19, 2026 with the adoption of the Shenzhen Outlook declaration alongside a Trump–Xi bilateral, a China–ROK FTA breakthrough, and a visible Sino-Japanese diplomatic freeze.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 06-china-wider-world (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Concluded November 19, 2026 with the adoption of the Shenzhen Outlook declaration alongside a Trump–Xi bilateral, a China–ROK FTA breakthrough, and a visible Sino-Japanese diplomatic freeze.",
+      "signal_count": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "shenzhou-24-suparco",
+  "name": "Shenzhou-24 / SUPARCO Space Mission",
+  "type": "capability",
+  "cluster": "sasia_influence",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "Shenzhou-24 is a Chinese crewed spacecraft mission to the Tiangong space station developed in partnership with SUPARCO, Pakistan's national space agency. Beyond scientific prestige, it signals deepening China-Pakistan aerospace and dual-use space diplomacy aimed at projecting \"iron-brother\" alignment across South Asia.",
+  "summary": "Nov 2026 baseline (08-pakistan-sasia-influence): On 2026-11-25, payload specialist Muhammad Zeeshan Ali docked at Tiangong aboard Shenzhou-24 for a 5–10 day scientific mission, marking China's first foreign astronaut on a crewed flight.",
+  "current": {
+    "status": "On 2026-11-25, payload specialist Muhammad Zeeshan Ali docked at Tiangong aboard Shenzhou-24 for a 5–10 day scientific mission, marking China's first foreign astronaut on a crewed flight."
+  },
+  "active_triggers": [],
+  "top_edges": [],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "On 2026-11-25, payload specialist Muhammad Zeeshan Ali docked at Tiangong aboard Shenzhou-24 for a 5–10 day scientific mission, marking China's first foreign astronaut on a crewed flight.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 08-pakistan-sasia-influence (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "On 2026-11-25, payload specialist Muhammad Zeeshan Ali docked at Tiangong aboard Shenzhou-24 for a 5–10 day scientific mission, marking China's first foreign astronaut on a crewed flight.",
+      "signal_count": 1
+    }
+  ]
+}

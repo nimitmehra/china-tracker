@@ -1,0 +1,33 @@
+{
+  "id": "kweichow-moutai",
+  "name": "Kweichow Moutai",
+  "type": "company_champion",
+  "cluster": "markets_commodities",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "Kweichow Moutai is China's flagship state-controlled producer of high-end baijiu grain liquor, historically purchased for corporate banquets, gifting, and real-estate dealmaking. Analysts treat Moutai's stock and wholesale pricing as a high-signal proxy for domestic luxury consumption, business confidence, and onshore institutional risk appetite.",
+  "summary": "Nov 2026 baseline (09-quant-markets-commodities): In late November 2026, Kweichow Moutai traded steadily near RMB 1,469 (+10.39% 1M, +15.41% 3M) as onshore institutional investors and ETFs rotated into its cash flows and dividends for defensive shelter despite subdued liquor retail sales.",
+  "current": {
+    "status": "In late November 2026, Kweichow Moutai traded steadily near RMB 1,469 (+10.39% 1M, +15.41% 3M) as onshore institutional investors and ETFs rotated into its cash flows and dividends for defensive shelter despite subdued liquor retail sales."
+  },
+  "active_triggers": [],
+  "top_edges": [],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "In late November 2026, Kweichow Moutai traded steadily near RMB 1,469 (+10.39% 1M, +15.41% 3M) as onshore institutional investors and ETFs rotated into its cash flows and dividends for defensive shelter despite subdued liquor retail sales.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 09-quant-markets-commodities (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "In late November 2026, Kweichow Moutai traded steadily near RMB 1,469 (+10.39% 1M, +15.41% 3M) as onshore institutional investors and ETFs rotated into its cash flows and dividends for defensive shelter despite subdued liquor retail sales.",
+      "signal_count": 1
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "cpec-2-0",
+  "name": "China-Pakistan Economic Corridor (CPEC 2.0)",
+  "type": "corridor_zone",
+  "cluster": "sasia_influence",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "CPEC is China's flagship Belt and Road overland corridor connecting Xinjiang to Pakistan's Arabian Sea port of Gwadar via highways, energy grids, and planned railways. Its \"CPEC 2.0\" rebrand shifts focus from debt-heavy infrastructure toward agriculture, IT, and Balochistan minerals, but it remains critical as a strategic bypass of the Malacca Strait and a barometer of Beijing's debt exposure in Islamabad.",
+  "summary": "Nov 2026 baseline (08-pakistan-sasia-influence): In Nov 2026, Beijing rolled over $4 billion in Pakistani loans to maintain liquidity while Gwadar underutilization, ML-1 financing delays, and Balochistan insurgent threats keep physical expansion stalled.",
+  "current": {
+    "status": "In Nov 2026, Beijing rolled over $4 billion in Pakistani loans to maintain liquidity while Gwadar underutilization, ML-1 financing delays, and Balochistan insurgent threats keep physical expansion stalled."
+  },
+  "active_triggers": [
+    {
+      "id": "cpec-worker-security-or-ml1",
+      "condition": "Major insurgent attack halting Chinese CPEC workforces OR formal financing close on ML-1 railway upgrade",
+      "status": "watching",
+      "cascade": [
+        "cpec-2-0",
+        "hangor-class-submarines",
+        "shenzhou-24-suparco"
+      ],
+      "added": "2026-11-26",
+      "note_2026-11-26": "$4B Chinese debt rollover kept liquidity afloat Nov 2026; Gwadar/ML-1 still stalled."
+    }
+  ],
+  "top_edges": [
+    {
+      "to": "hangor-class-submarines",
+      "type": "iron_brother_security",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "China pairs $4B debt rollovers and stalled CPEC 2.0 with 8 AIP Hangor submarines (PNS Hangor commissioned Apr 2026)."
+    },
+    {
+      "to": "shenzhou-24-suparco",
+      "type": "space_diplomacy",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "Nov 25 Shenzhou-24 launch of Pakistan's first astronaut projects strategic solidarity despite CPEC commercial friction."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "In Nov 2026, Beijing rolled over $4 billion in Pakistani loans to maintain liquidity while Gwadar underutilization, ML-1 financing delays, and Balochistan insurgent threats keep physical expansion stalled.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 08-pakistan-sasia-influence (2026-11-26)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "In Nov 2026, Beijing rolled over $4 billion in Pakistani loans to maintain liquidity while Gwadar underutilization, ML-1 financing delays, and Balochistan insurgent threats keep physical expansion stalled.",
+      "signal_count": 1
+    }
+  ]
+}

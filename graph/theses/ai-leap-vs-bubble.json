@@ -1,0 +1,62 @@
+{
+  "id": "ai-leap-vs-bubble",
+  "title": "China AI: Structural Efficiency Leap vs. Bursting Bubble",
+  "camp_a": "Structural efficiency leap (DeepSeek V4, Qwen3.8, Kimi + Huawei Ascend/SMIC) matching US frontier at a fraction of cost despite export curbs",
+  "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
+  "current_lean": "leaning_a",
+  "confidence": "medium",
+  "last_updated": "2026-11-26",
+  "summary": "Frontier capability is unambiguously surging—DeepSeek V4 narrowed the LiveBench gap to ~3% running natively on Huawei Ascend, and Huawei/Phlexing unveiled domestic EDA breakthroughs—yet Alibaba's asset sales ($482M ZTO) and Baidu's -37.6% 3M slump expose brutal domestic monetization strain and CXMT's 20–30% HBM yield ceiling.",
+  "evidence_for_a": [
+    {
+      "date": "2026-11-24",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Huawei & Phlexing announced domestic EDA chip-design breakthroughs built on Huawei's Tau Scaling Law; UBS projects domestic AI accelerators hit 88% China share by 2028.",
+      "sources": [
+        "Desk 03 Baseline"
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "epistemic": "CORROBORATED_PATTERN",
+      "evidence": "DeepSeek V4 preview (1.6T params, 1M context) narrowed Western benchmark gap to ~3% on LiveBench while running natively on Huawei Ascend.",
+      "sources": [
+        "Desk 03 Baseline"
+      ]
+    }
+  ],
+  "evidence_for_b": [
+    {
+      "date": "2026-11-26",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Alibaba sold $482M of ZTO shares to fund 20 GW AI capex amid token price wars; Baidu fell -37.55% 3M and Alibaba -28.57% 3M on monetization anxiety.",
+      "sources": [
+        "Desk 03 & Desk 09"
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "epistemic": "REPORTED",
+      "evidence": "CXMT HBM3/HBM3E sampling yields sit near 20–30% versus SK Hynix's ~70%, constraining large-scale domestic cluster unit economics.",
+      "sources": [
+        "Desk 03 Baseline"
+      ]
+    }
+  ],
+  "falsifiers": {
+    "favors_a_if": [
+      "DeepSeek V4 open weights ship with verified Ascend parity and Chinese cloud AI revenue margins expand in Q1 2027"
+    ],
+    "favors_b_if": [
+      "Major Chinese AI lab shuts down/merges under cash burn or domestic HBM yields stay below 35% through mid-2027"
+    ]
+  },
+  "linked_nodes": [
+    "deepseek",
+    "huawei-ascend-ecosystem",
+    "alibaba-qwen-cloud",
+    "smic",
+    "cxmt",
+    "nvidia-china-corridor"
+  ]
+}

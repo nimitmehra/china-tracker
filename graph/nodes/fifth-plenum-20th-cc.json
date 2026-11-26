@@ -1,0 +1,43 @@
+{
+  "id": "fifth-plenum-20th-cc",
+  "name": "Fifth Plenum of the 20th Central Committee",
+  "type": "macro_pillar",
+  "cluster": "ccp",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "A major closed-door meeting of the CCP's roughly 205 top national, provincial, and military leaders held October 26–29, 2026 in Beijing. Breaking from recent precedent by centering on \"full and rigorous Party self-governance\" rather than economic planning, it institutionalized the Party's pre-2027 loyalty purge.",
+  "summary": "Nov 2026 baseline (01-ccp-politics-society): Concluded on 2026-10-29 with historically low attendance (162 full members), 33 formal expulsions, and expanded vetting for 2,360 delegates to the 21st Party Congress.",
+  "current": {
+    "status": "Concluded on 2026-10-29 with historically low attendance (162 full members), 33 formal expulsions, and expanded vetting for 2,360 delegates to the 21st Party Congress."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "ccdi",
+      "type": "discipline_mandate",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "Oct 2026 Fifth Plenum ratified 33 senior expulsions and tightened vetting of 2,360 Congress delegates."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Concluded on 2026-10-29 with historically low attendance (162 full members), 33 formal expulsions, and expanded vetting for 2,360 delegates to the 21st Party Congress.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 01-ccp-politics-society (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Concluded on 2026-10-29 with historically low attendance (162 full members), 33 formal expulsions, and expanded vetting for 2,360 delegates to the 21st Party Congress.",
+      "signal_count": 1
+    }
+  ]
+}

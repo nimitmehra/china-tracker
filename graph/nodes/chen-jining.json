@@ -1,0 +1,65 @@
+{
+  "id": "chen-jining",
+  "name": "Chen Jining",
+  "type": "person",
+  "cluster": "ccp",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "A 62-year-old UK-trained environmental scientist who rose from Tsinghua University President and Beijing Mayor to become Shanghai Communist Party Secretary and a sitting member of China's 24-seat Politburo. Because the Shanghai Party chief post is a traditional launching pad to China's supreme Politburo Standing Committee, his sudden purge jolts both 2027 succession math and foreign business confidence.",
+  "summary": "Nov 2026 baseline (01-ccp-politics-society): Placed under formal CCDI investigation on 2026-11-24 for suspected serious violations of discipline and law, five days after his last public appearance in Shanghai, with no permanent successor yet named.",
+  "current": {
+    "status": "Placed under formal CCDI investigation on 2026-11-24 for suspected serious violations of discipline and law, five days after his last public appearance in Shanghai, with no permanent successor yet named."
+  },
+  "active_triggers": [
+    {
+      "id": "shanghai-successor-named",
+      "condition": "Beijing names a permanent Shanghai Party Secretary and clarifies whether Chen Jining's probe expands to Tsinghua/environment or municipal technocrats",
+      "status": "watching",
+      "cascade": [
+        "twentieth-politburo",
+        "shanghai-municipal-leadership",
+        "xi-jinping"
+      ],
+      "added": "2026-11-26",
+      "note_2026-11-26": "CCDI probe announced Nov 24; dual leadership vacuum active in Shanghai."
+    }
+  ],
+  "top_edges": [
+    {
+      "to": "shanghai-municipal-leadership",
+      "type": "governance_vacuum",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "Leaves Shanghai in rare dual leadership transition alongside acting mayor Zhu Zhongming."
+    },
+    {
+      "to": "twentieth-politburo",
+      "type": "elite_attrition",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "Fourth sitting 20th Politburo member purged since 2022, depleting council to 20 active seats."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Placed under formal CCDI investigation on 2026-11-24 for suspected serious violations of discipline and law, five days after his last public appearance in Shanghai, with no permanent successor yet named.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 01-ccp-politics-society (2026-11-26)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Placed under formal CCDI investigation on 2026-11-24 for suspected serious violations of discipline and law, five days after his last public appearance in Shanghai, with no permanent successor yet named.",
+      "signal_count": 1
+    }
+  ]
+}

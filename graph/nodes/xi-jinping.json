@@ -1,0 +1,61 @@
+{
+  "id": "xi-jinping",
+  "name": "Xi Jinping",
+  "type": "person",
+  "cluster": "ccp",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "General Secretary of the Chinese Communist Party, President of China, and Chairman of the Central Military Commission, serving as China's paramount leader since 2012. His governance relies on centralized ideological discipline and relentless anti-corruption purges that increasingly target even senior technocrats and military officers he personally promoted.",
+  "summary": "Nov 2026 baseline (01-ccp-politics-society): Using the Fifth Plenum discipline mandate and sweeping CCDI investigations—including Chen Jining's November 2026 ouster—to enforce loyalty and tighten delegate vetting ahead of an expected fourth term at the late-2027 21st Party Congress.",
+  "current": {
+    "status": "Using the Fifth Plenum discipline mandate and sweeping CCDI investigations—including Chen Jining's November 2026 ouster—to enforce loyalty and tighten delegate vetting ahead of an expected fourth term at the late-2027 21st Party Congress."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "ccdi",
+      "type": "institutional_control",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 5,
+      "context": "Xi uses CCDI as primary political-loyalty enforcer ahead of the 2027 21st Party Congress."
+    },
+    {
+      "to": "central-military-commission",
+      "type": "command_purge",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 5,
+      "context": "Purges of Zhang Youxia and Liu Zhenli hollowed the 7-seat CMC down to Xi and Zhang Shengmin."
+    },
+    {
+      "to": "fifteenth-five-year-plan",
+      "type": "strategic_direction",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "Anchors 2026–2030 pivot from real estate to high-tech 'new quality productive forces'."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Using the Fifth Plenum discipline mandate and sweeping CCDI investigations—including Chen Jining's November 2026 ouster—to enforce loyalty and tighten delegate vetting ahead of an expected fourth term at the late-2027 21st Party Congress.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 01-ccp-politics-society (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Using the Fifth Plenum discipline mandate and sweeping CCDI investigations—including Chen Jining's November 2026 ouster—to enforce loyalty and tighten delegate vetting ahead of an expected fourth term at the late-2027 21st Party Congress.",
+      "signal_count": 1
+    }
+  ]
+}

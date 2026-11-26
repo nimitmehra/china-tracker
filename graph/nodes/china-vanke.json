@@ -1,0 +1,65 @@
+{
+  "id": "china-vanke",
+  "name": "China Vanke Co.",
+  "type": "company_champion",
+  "cluster": "economy",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "One of China's largest and historically most financially conservative property developers, backed by state-owned Shenzhen Metro Group. Because markets long viewed Vanke as a bellwether for surviving state-affiliated developers, its recurring debt extensions signal how deeply the property slump continues to drain sector liquidity.",
+  "summary": "Nov 2026 baseline (02-domestic-economy-sectors): Reportedly negotiating a three-year principal extension on an onshore RMB 1.2 billion (~$180 million) bond maturing December 15, 2026, with proposed upfront cash repayments falling well below half of the 40% offered in January. In late November 2026, Vanke's Hong Kong shares fell to record lows around HK$1.74 (-21.97% 1M) after reporting an ~RMB 8.99B Q3 net loss and seeking a three-year extension on a RMB 1.2B onshore bond due in December.",
+  "current": {
+    "status": "Reportedly negotiating a three-year principal extension on an onshore RMB 1.2 billion (~$180 million) bond maturing December 15, 2026, with proposed upfront cash repayments falling well below half of the 40% offered in January."
+  },
+  "active_triggers": [
+    {
+      "id": "vanke-dec15-bond-extension",
+      "condition": "Outcome of China Vanke's RMB 1.2B onshore bond maturing 2026-12-15 (3-year extension vs default/Shenzhen Metro bailout)",
+      "status": "watching",
+      "cascade": [
+        "china-vanke",
+        "china-cgb-lgfv-debt-complex",
+        "peoples-bank-of-china"
+      ],
+      "added": "2026-11-26",
+      "note_2026-11-26": "HK shares at HK$1.74 (-21.97% 1M) after ~RMB 8.99B Q3 loss."
+    }
+  ],
+  "top_edges": [
+    {
+      "to": "china-cgb-lgfv-debt-complex",
+      "type": "property_credit_stress",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "Vanke RMB 8.99B Q3 loss & 3-year bond extension request underscore ongoing real-estate drag."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Reportedly negotiating a three-year principal extension on an onshore RMB 1.2 billion (~$180 million) bond maturing December 15, 2026, with proposed upfront cash repayments falling well below half of the 40% offered in January.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 02-domestic-economy-sectors (2026-11-26)"
+      ],
+      "significance": "high"
+    },
+    {
+      "date": "2026-11-26",
+      "headline": "In late November 2026, Vanke's Hong Kong shares fell to record lows around HK$1.74 (-21.97% 1M) after reporting an ~RMB 8.99B Q3 net loss and seeking a three-year extension on a RMB 1.2B onshore bond due in December.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 09-quant-markets-commodities (2026-11-26)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Reportedly negotiating a three-year principal extension on an onshore RMB 1.2 billion (~$180 million) bond maturing December 15, 2026, with proposed upfront cash repayments falling well below half of the 40% offered in January.",
+      "signal_count": 1
+    }
+  ]
+}

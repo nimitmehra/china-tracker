@@ -1,0 +1,43 @@
+{
+  "id": "hangor-class-submarines",
+  "name": "Hangor-Class Submarine Program",
+  "type": "capability",
+  "cluster": "sasia_influence",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "The Hangor-class is an eight-submarine, ~$4.8–5 billion Pakistani procurement based on China's Type 039A/B Yuan-class diesel-electric boats equipped with Air-Independent Propulsion (AIP) for extended underwater endurance. Four hulls are built in China and four at Karachi Shipyard, substantially upgrading Pakistan's sea-denial posture against India in the North Arabian Sea.",
+  "summary": "Nov 2026 baseline (08-pakistan-sasia-influence): Pakistan commissioned lead vessel PNS Hangor at Sanya on 2026-04-30, with subsequent hulls launching in Wuhan while Islamabad simultaneously expands FY2026–27 budgets for J-35 stealth fighter acquisitions.",
+  "current": {
+    "status": "Pakistan commissioned lead vessel PNS Hangor at Sanya on 2026-04-30, with subsequent hulls launching in Wuhan while Islamabad simultaneously expands FY2026–27 budgets for J-35 stealth fighter acquisitions."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "chinese-ior-dual-use-survey-fleet",
+      "type": "ior_maritime_synergy",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "Chinese bathymetric mapping in IOR plus Pakistani AIP submarines tighten maritime pressure in the North Arabian Sea."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Pakistan commissioned lead vessel PNS Hangor at Sanya on 2026-04-30, with subsequent hulls launching in Wuhan while Islamabad simultaneously expands FY2026–27 budgets for J-35 stealth fighter acquisitions.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 08-pakistan-sasia-influence (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Pakistan commissioned lead vessel PNS Hangor at Sanya on 2026-04-30, with subsequent hulls launching in Wuhan while Islamabad simultaneously expands FY2026–27 budgets for J-35 stealth fighter acquisitions.",
+      "signal_count": 1
+    }
+  ]
+}

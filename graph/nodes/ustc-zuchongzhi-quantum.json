@@ -1,0 +1,33 @@
+{
+  "id": "ustc-zuchongzhi-quantum",
+  "name": "USTC Zuchongzhi Quantum Program",
+  "type": "tech_lab",
+  "cluster": "hardtech_space",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "Developed at the University of Science and Technology of China (USTC) in Hefei under prominent physicist Pan Jianwei, the Zuchongzhi series is China's flagship superconducting quantum processor program. It matters as the core state-backed effort to maintain computational and cryptographic parity with leading US quantum labs such as Google.",
+  "summary": "Nov 2026 baseline (04-hardtech-robotics-space): Demonstrated 105-qubit superconducting Zuchongzhi 3.0/3.2 quantum processors in 2026 while parallel Chinese commercial ecosystems like Origin Quantum expanded cloud-accessible quantum hardware.",
+  "current": {
+    "status": "Demonstrated 105-qubit superconducting Zuchongzhi 3.0/3.2 quantum processors in 2026 while parallel Chinese commercial ecosystems like Origin Quantum expanded cloud-accessible quantum hardware."
+  },
+  "active_triggers": [],
+  "top_edges": [],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Demonstrated 105-qubit superconducting Zuchongzhi 3.0/3.2 quantum processors in 2026 while parallel Chinese commercial ecosystems like Origin Quantum expanded cloud-accessible quantum hardware.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 04-hardtech-robotics-space (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Demonstrated 105-qubit superconducting Zuchongzhi 3.0/3.2 quantum processors in 2026 while parallel Chinese commercial ecosystems like Origin Quantum expanded cloud-accessible quantum hardware.",
+      "signal_count": 1
+    }
+  ]
+}

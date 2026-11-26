@@ -1,0 +1,33 @@
+{
+  "id": "india-dgtr-igcr-trade-remedies",
+  "name": "India Directorate General of Trade Remedies (DGTR) & IGCR Customs Regime",
+  "type": "institution",
+  "cluster": "india_direct",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "DGTR is the investigative arm of India's Ministry of Commerce that recommends anti-dumping and anti-subsidy duties to protect domestic industry from underpriced imports, paired with Customs origin-verification rules (IGCR). As India's China trade deficit passed $105.93B in 9M 2026, DGTR has become New Delhi's primary legal shield against Chinese industrial overcapacity dumping.",
+  "summary": "Nov 2026 baseline (07-india-china-direct): Throughout 2026, DGTR stepped up anti-dumping and countervailing probes on Chinese chemicals, copper tubes, optical lenses, titanium dioxide, and PCB tools, reinforced by Customs Notification No. 28/2026 enforcing strict IGCR and origin rules.",
+  "current": {
+    "status": "Throughout 2026, DGTR stepped up anti-dumping and countervailing probes on Chinese chemicals, copper tubes, optical lenses, titanium dioxide, and PCB tools, reinforced by Customs Notification No. 28/2026 enforcing strict IGCR and origin rules."
+  },
+  "active_triggers": [],
+  "top_edges": [],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Throughout 2026, DGTR stepped up anti-dumping and countervailing probes on Chinese chemicals, copper tubes, optical lenses, titanium dioxide, and PCB tools, reinforced by Customs Notification No. 28/2026 enforcing strict IGCR and origin rules.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 07-india-china-direct (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Throughout 2026, DGTR stepped up anti-dumping and countervailing probes on Chinese chemicals, copper tubes, optical lenses, titanium dioxide, and PCB tools, reinforced by Customs Notification No. 28/2026 enforcing strict IGCR and origin rul",
+      "signal_count": 1
+    }
+  ]
+}

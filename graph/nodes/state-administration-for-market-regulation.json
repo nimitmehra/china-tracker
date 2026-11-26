@@ -1,0 +1,43 @@
+{
+  "id": "state-administration-for-market-regulation",
+  "name": "State Administration for Market Regulation (SAMR)",
+  "type": "institution",
+  "cluster": "economy",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "China's unified antitrust, food safety, pricing, and market-conduct regulator overseeing both industrial supply chains and consumer tech platforms. In 2026 it has become the main enforcement arm for Beijing's 'anti-involution' crackdown on below-cost dumping and predatory platform subsidy wars.",
+  "summary": "Nov 2026 baseline (02-domestic-economy-sectors): Concluding public consultation in November 2026 on a sweeping Draft PRC Food Safety Law overhaul (154 to 191 articles) targeting online delivery and livestreaming platforms, following over RMB 3.6 billion in April platform fines and June anti-subsidy rules.",
+  "current": {
+    "status": "Concluding public consultation in November 2026 on a sweeping Draft PRC Food Safety Law overhaul (154 to 191 articles) targeting online delivery and livestreaming platforms, following over RMB 3.6 billion in April platform fines and June anti-subsidy rules."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "anti-involution-campaign",
+      "type": "regulatory_enforcement",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "SAMR enforces RMB 3.6B+ platform fines and Nov 2026 Food Safety Law overhaul against subsidy wars."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Concluding public consultation in November 2026 on a sweeping Draft PRC Food Safety Law overhaul (154 to 191 articles) targeting online delivery and livestreaming platforms, following over RMB 3.6 billion in April platform fines and June anti-subsidy rules.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 02-domestic-economy-sectors (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Concluding public consultation in November 2026 on a sweeping Draft PRC Food Safety Law overhaul (154 to 191 articles) targeting online delivery and livestreaming platforms, following over RMB 3.6 billion in April platform fines and June an",
+      "signal_count": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "pla-rocket-force",
+  "name": "PLA Rocket Force (PLARF)",
+  "type": "institution",
+  "cluster": "pla_maritime",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "The PLA Rocket Force is the independent military branch commanding China's land-based nuclear and conventional ballistic and cruise missiles, including anti-ship 'carrier-killer' missiles. Its rapid nuclear warhead and silo expansion underpins Beijing's effort to deter U.S. intervention in a Western Pacific conflict.",
+  "summary": "Nov 2026 baseline (05-pla-cmc-maritime): Despite losing senior commanders to the 2023–2026 anti-graft purges, international trackers estimate the PLARF expanded to roughly 620 nuclear warheads in 2026 alongside continued ICBM silo construction and higher readiness drills.",
+  "current": {
+    "status": "Despite losing senior commanders to the 2023–2026 anti-graft purges, international trackers estimate the PLARF expanded to roughly 620 nuclear warheads in 2026 alongside continued ICBM silo construction and higher readiness drills."
+  },
+  "active_triggers": [],
+  "top_edges": [],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Despite losing senior commanders to the 2023–2026 anti-graft purges, international trackers estimate the PLARF expanded to roughly 620 nuclear warheads in 2026 alongside continued ICBM silo construction and higher readiness drills.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 05-pla-cmc-maritime (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Despite losing senior commanders to the 2023–2026 anti-graft purges, international trackers estimate the PLARF expanded to roughly 620 nuclear warheads in 2026 alongside continued ICBM silo construction and higher readiness drills.",
+      "signal_count": 1
+    }
+  ]
+}

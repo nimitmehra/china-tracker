@@ -1,0 +1,43 @@
+{
+  "id": "pboc-cfets-fx-regime",
+  "name": "People's Bank of China (PBOC) & CFETS Yuan Fixing Regime",
+  "type": "institution",
+  "cluster": "markets_commodities",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "The PBOC is China's central bank, which manages the onshore yuan through the China Foreign Exchange Trade System (CFETS) by setting a daily midpoint fixing with a strict plus-or-minus 2% trading band. Monitoring the gap between the daily fix, onshore CNY, and freely traded offshore CNH reveals whether Beijing is absorbing capital-flight pressure or actively steering currency expectations.",
+  "summary": "Nov 2026 baseline (09-quant-markets-commodities): As of late November 2026, the PBOC fixed USD/CNY at 6.7096 on Nov 26 (spot ~6.659) after raising the FX RRR from 4% to 6% effective Nov 15 to curb volatility and one-sided FX momentum.",
+  "current": {
+    "status": "As of late November 2026, the PBOC fixed USD/CNY at 6.7096 on Nov 26 (spot ~6.659) after raising the FX RRR from 4% to 6% effective Nov 15 to curb volatility and one-sided FX momentum."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "ustr-section-301-excess-capacity-2026",
+      "type": "tariff_fx_tension",
+      "weight": 4.5,
+      "directness": 2,
+      "last_activated": "2026-11-26",
+      "activation_count": 3,
+      "context": "Stronger yuan management (~6.66) resists competitive devaluation despite stacked US tariff threats."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "As of late November 2026, the PBOC fixed USD/CNY at 6.7096 on Nov 26 (spot ~6.659) after raising the FX RRR from 4% to 6% effective Nov 15 to curb volatility and one-sided FX momentum.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 09-quant-markets-commodities (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "As of late November 2026, the PBOC fixed USD/CNY at 6.7096 on Nov 26 (spot ~6.659) after raising the FX RRR from 4% to 6% effective Nov 15 to curb volatility and one-sided FX momentum.",
+      "signal_count": 1
+    }
+  ]
+}

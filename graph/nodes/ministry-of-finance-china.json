@@ -1,0 +1,43 @@
+{
+  "id": "ministry-of-finance-china",
+  "name": "Ministry of Finance (MoF)",
+  "type": "institution",
+  "cluster": "economy",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "China's cabinet-level fiscal ministry that manages central government budgets, sovereign and special treasury bond issuance, tax policy, and local government debt quotas. It is the primary institution capable of deploying direct fiscal stimulus or restructuring off-balance-sheet municipal debt when monetary easing loses traction.",
+  "summary": "Nov 2026 baseline (02-domestic-economy-sectors): Entering the 15th Five-Year Plan (2026–2030), the MoF is prioritizing execution of previously allocated special treasury bonds and the RMB 10 trillion LGFV hidden-debt swap rather than unveiling a sudden late-2026 headline stimulus package.",
+  "current": {
+    "status": "Entering the 15th Five-Year Plan (2026–2030), the MoF is prioritizing execution of previously allocated special treasury bonds and the RMB 10 trillion LGFV hidden-debt swap rather than unveiling a sudden late-2026 headline stimulus package."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "local-government-financing-vehicles",
+      "type": "debt_swap",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 5,
+      "context": "RMB 10T special bond swap cuts LGFV borrowing costs >250 bps while phasing out legacy shells."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Entering the 15th Five-Year Plan (2026–2030), the MoF is prioritizing execution of previously allocated special treasury bonds and the RMB 10 trillion LGFV hidden-debt swap rather than unveiling a sudden late-2026 headline stimulus package.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 02-domestic-economy-sectors (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Entering the 15th Five-Year Plan (2026–2030), the MoF is prioritizing execution of previously allocated special treasury bonds and the RMB 10 trillion LGFV hidden-debt swap rather than unveiling a sudden late-2026 headline stimulus package.",
+      "signal_count": 1
+    }
+  ]
+}

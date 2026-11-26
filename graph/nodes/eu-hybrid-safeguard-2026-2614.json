@@ -1,0 +1,57 @@
+{
+  "id": "eu-hybrid-safeguard-2026-2614",
+  "name": "Commission Implementing Regulation (EU) 2026/2614",
+  "type": "macro_pillar",
+  "cluster": "wider_world",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "This European Commission trade regulation imposes strict quantitative border caps on imported hybrid vehicles (HEVs, PHEVs, and MHEVs) entering the EU under WTO safeguard rules. It matters because it closes the major tariff loophole Chinese automakers used after Brussels levied up to 45% anti-subsidy duties on pure electric cars, blocking excess units outright rather than merely taxing them.",
+  "summary": "Nov 2026 baseline (06-china-wider-world): Takes effect December 1, 2026 for an initial 200-day safeguard window capping Chinese hybrid exports at 191,780 units across three phased tranches.",
+  "current": {
+    "status": "Takes effect December 1, 2026 for an initial 200-day safeguard window capping Chinese hybrid exports at 191,780 units across three phased tranches."
+  },
+  "active_triggers": [
+    {
+      "id": "eu-hybrid-quota-dec1-enforcement",
+      "condition": "EU Commission Regulation 2026/2614 takes effect 2026-12-01 (191,780-unit 200-day cap + EREV exclusion) and triggers Beijing retaliatory duties",
+      "status": "watching",
+      "cascade": [
+        "eu-hybrid-safeguard-2026-2614",
+        "byd-global-factories",
+        "catl-debrecen",
+        "byd"
+      ],
+      "added": "2026-11-26",
+      "note_2026-11-26": "EREVs carved out into harsher up-to-45% BEV tariff bucket."
+    }
+  ],
+  "top_edges": [
+    {
+      "to": "byd-global-factories",
+      "type": "localization_pressure",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "Quantitative EU hybrid quotas and EREV exclusion accelerate BYD's Hungary & France plant push."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Takes effect December 1, 2026 for an initial 200-day safeguard window capping Chinese hybrid exports at 191,780 units across three phased tranches.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 06-china-wider-world (2026-11-26)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Takes effect December 1, 2026 for an initial 200-day safeguard window capping Chinese hybrid exports at 191,780 units across three phased tranches.",
+      "signal_count": 1
+    }
+  ]
+}

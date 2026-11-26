@@ -1,0 +1,21 @@
+# Credentials & local secrets (never commit)
+telegram_bot_token.txt
+telegram_chat_id.txt
+imessage_recipient.txt
+.env
+*.env
+state/publish-config.json
+
+# OS & Python cache
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Transient runtime artifacts
+logs/*.log
+backups/
+staging/*/pre-sweep-feeds.md
+staging/*/market-data-raw*.txt

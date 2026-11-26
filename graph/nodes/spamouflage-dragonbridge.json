@@ -1,0 +1,52 @@
+{
+  "id": "spamouflage-dragonbridge",
+  "name": "Spamouflage / Dragonbridge Network",
+  "type": "influence_vector",
+  "cluster": "sasia_influence",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "Spamouflage (also tracked as Dragonbridge) is a prolific, covert Chinese state-linked online influence operation spanning Meta, X, YouTube, and short-video platforms. While its organic engagement is often low, its growing use of generative AI to exploit Indian domestic tensions and shape Global South perceptions makes it a persistent cognitive-warfare vector.",
+  "summary": "Nov 2026 baseline (08-pakistan-sasia-influence): Throughout 2026, Graphika and DFRLab documented the network deploying AI-generated personas to target India-based Tibetan exile elections and disrupt overseas human-rights events alongside Global South narrative syndication.",
+  "current": {
+    "status": "Throughout 2026, Graphika and DFRLab documented the network deploying AI-generated personas to target India-based Tibetan exile elections and disrupt overseas human-rights events alongside Global South narrative syndication."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "india-china-sr-eastern-corps-mechanism",
+      "type": "cognitive_pressure",
+      "weight": 4.5,
+      "directness": 2,
+      "last_activated": "2026-11-26",
+      "activation_count": 3,
+      "context": "AI-augmented Spamouflage campaigns target Tibetan exile elections and Indian domestic fault lines alongside Global South messaging."
+    },
+    {
+      "to": "brazil-cimce-mineral-list",
+      "type": "global_south_narrative",
+      "weight": 3.0,
+      "directness": 2,
+      "last_activated": "2026-11-26",
+      "activation_count": 2,
+      "context": "State-media syndication and narrative laundering seek to soften Global South pushback in Africa and Brazil."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Throughout 2026, Graphika and DFRLab documented the network deploying AI-generated personas to target India-based Tibetan exile elections and disrupt overseas human-rights events alongside Global South narrative syndication.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 08-pakistan-sasia-influence (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Throughout 2026, Graphika and DFRLab documented the network deploying AI-generated personas to target India-based Tibetan exile elections and disrupt overseas human-rights events alongside Global South narrative syndication.",
+      "signal_count": 1
+    }
+  ]
+}

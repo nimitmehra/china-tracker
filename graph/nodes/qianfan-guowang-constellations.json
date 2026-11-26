@@ -1,0 +1,43 @@
+{
+  "id": "qianfan-guowang-constellations",
+  "name": "Qianfan (Spacesail) & Guowang (SatNet) Constellations",
+  "type": "capability",
+  "cluster": "hardtech_space",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "Qianfan (backed by the Shanghai municipal government) and Guowang (directed by China's central state) are China's two planned low-Earth orbit broadband satellite mega-constellations intended to rival SpaceX's Starlink. Together they represent tens of thousands of planned satellites aimed at securing global communications sovereignty and dual-use orbital infrastructure.",
+  "summary": "Nov 2026 baseline (04-hardtech-robotics-space): Qianfan reached roughly 275 active satellites in low-Earth orbit by late November 2026, while Guowang continues procurement and early deployment pending higher-cadence reusable rocket capacity.",
+  "current": {
+    "status": "Qianfan reached roughly 275 active satellites in low-Earth orbit by late November 2026, while Guowang continues procurement and early deployment pending higher-cadence reusable rocket capacity."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "shenzhou-24-suparco",
+      "type": "aerospace_ecosystem",
+      "weight": 4.5,
+      "directness": 2,
+      "last_activated": "2026-11-26",
+      "activation_count": 3,
+      "context": "China's orbital expansion extends dual-use space diplomacy to Pakistan's SUPARCO."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Qianfan reached roughly 275 active satellites in low-Earth orbit by late November 2026, while Guowang continues procurement and early deployment pending higher-cadence reusable rocket capacity.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 04-hardtech-robotics-space (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Qianfan reached roughly 275 active satellites in low-Earth orbit by late November 2026, while Guowang continues procurement and early deployment pending higher-cadence reusable rocket capacity.",
+      "signal_count": 1
+    }
+  ]
+}

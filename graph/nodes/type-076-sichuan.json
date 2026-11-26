@@ -1,0 +1,43 @@
+{
+  "id": "type-076-sichuan",
+  "name": "Type 076 Amphibious Assault Ship Sichuan (Hull 51)",
+  "type": "capability",
+  "cluster": "pla_maritime",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "Displacing over 40,000 tonnes, the Sichuan is a next-generation Chinese amphibious assault ship uniquely fitted with an electromagnetic catapult and arresting gear to operate fixed-wing stealth combat drones. It gives Beijing a pioneering hybrid drone-carrier capability designed to deliver persistent unmanned surveillance and precision strike in Taiwan or South China Sea contingencies.",
+  "summary": "Nov 2026 baseline (05-pla-cmc-maritime): Chinese state media announced on October 30, 2026, that the Sichuan completed its maiden electromagnetic catapult launches and arrested recoveries of the GJ-21 stealth strike-reconnaissance drone following April 2026 South China Sea trials.",
+  "current": {
+    "status": "Chinese state media announced on October 30, 2026, that the Sichuan completed its maiden electromagnetic catapult launches and arrested recoveries of the GJ-21 stealth strike-reconnaissance drone following April 2026 South China Sea trials."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "luzon-strait-bashi-channel",
+      "type": "taiwan_scs_projection",
+      "weight": 7.5,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 3,
+      "context": "Drone-carrier strike capability heightens pressure on the Luzon Strait/Bashi Channel chokepoint."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Chinese state media announced on October 30, 2026, that the Sichuan completed its maiden electromagnetic catapult launches and arrested recoveries of the GJ-21 stealth strike-reconnaissance drone following April 2026 South China Sea trials.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 05-pla-cmc-maritime (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Chinese state media announced on October 30, 2026, that the Sichuan completed its maiden electromagnetic catapult launches and arrested recoveries of the GJ-21 stealth strike-reconnaissance drone following April 2026 South China Sea trials.",
+      "signal_count": 1
+    }
+  ]
+}

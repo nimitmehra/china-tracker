@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Diagnostic economic X-ray of China's bond market, key sectors, and dual buyer/supplier commodity power (NOT stock-picking).",
+  "alert_thresholds": {
+    "daily_pct": 2.0,
+    "monthly_pct": 10.0
+  },
+  "yfinance_assets": {
+    "china_fx_and_rates_proxies": [
+      {"ticker": "CNY=X", "name": "USD/CNY (Onshore)", "role": "PBOC managed band & tariff/capital-flow gauge"},
+      {"ticker": "CNH=F", "name": "USD/CNH Futures (Offshore)", "role": "Market-driven offshore yuan stress vs onshore fix"},
+      {"ticker": "^TNX", "name": "US 10Y Treasury Yield (%)", "role": "Anchor for US-China yield differential"},
+      {"ticker": "DX-Y.NYB", "name": "US Dollar Index (DXY)", "role": "Global FX pressure on yuan"}
+    ],
+    "china_equity_benchmarks": [
+      {"ticker": "ASHR", "name": "CSI 300 A-Shares ETF (ASHR)", "role": "Domestic onshore large-cap & state-team sentiment"},
+      {"ticker": "000001.SS", "name": "Shanghai Composite", "role": "SOE / domestic retail benchmark"},
+      {"ticker": "CNXT", "name": "ChiNext Growth/Tech ETF (CNXT)", "role": "Domestic tech, EV & battery sentiment"},
+      {"ticker": "^HSI", "name": "Hang Seng Index (HK)", "role": "Offshore global capital view on China"},
+      {"ticker": "3033.HK", "name": "CSOP Hang Seng Tech ETF", "role": "Offshore China internet/AI/semis barometer"},
+      {"ticker": "FXI", "name": "iShares China Large-Cap ETF", "role": "US-hours offshore China proxy"},
+      {"ticker": "KWEB", "name": "KraneShares China Internet ETF", "role": "US-hours China consumer/AI platform proxy"}
+    ],
+    "china_sector_bellwethers": [
+      {"ticker": "9988.HK", "name": "Alibaba (HK)", "sector": "AI/Cloud & E-Commerce", "role": "Qwen AI capex + domestic retail pulse"},
+      {"ticker": "0700.HK", "name": "Tencent (HK)", "sector": "Internet/Gaming/AI", "role": "WeChat ecosystem & private-sector regulatory climate"},
+      {"ticker": "9888.HK", "name": "Baidu (HK)", "sector": "AI/Autonomous", "role": "Domestic AI monetization & robotaxi gauge"},
+      {"ticker": "3690.HK", "name": "Meituan (HK)", "sector": "Local Services/Labor", "role": "Urban consumer spending & gig-economy barometer"},
+      {"ticker": "0981.HK", "name": "SMIC (HK)", "sector": "Semiconductors", "role": "Domestic chip localization & export-control shock gauge"},
+      {"ticker": "1810.HK", "name": "Xiaomi (HK)", "sector": "Hardware/EV/Ecosystem", "role": "Chinese consumer hardware & EV momentum"},
+      {"ticker": "1211.HK", "name": "BYD (HK)", "sector": "EVs & Batteries", "role": "China EV dominance, price war & global export push"},
+      {"ticker": "300750.SZ", "name": "CATL (Shenzhen)", "sector": "Batteries", "role": "Global EV/grid battery supply-chain bellwether"},
+      {"ticker": "600519.SS", "name": "Kweichow Moutai (Shanghai)", "sector": "Consumer/Deflation", "role": "Purest domestic luxury/business-banquet deflation indicator"},
+      {"ticker": "2202.HK", "name": "China Vanke (HK)", "sector": "Property/Credit", "role": "State-linked developer solvency & property stress gauge"},
+      {"ticker": "1398.HK", "name": "ICBC (HK)", "sector": "State Banks", "role": "NIM squeeze, LGFV debt absorption & national-team support"}
+    ],
+    "china_buyer_commodities": [
+      {"ticker": "HG=F", "name": "Copper Futures", "role": "China buys ~55% of global refined copper (grid/EV/construction pulse)"},
+      {"ticker": "BZ=F", "name": "Brent Crude", "role": "World's largest crude importer; refinery runs & Iran/Russia flows"},
+      {"ticker": "ZS=F", "name": "Soybeans Futures", "role": "China buys ~60% of global seaborne soy (US vs Brazil trade weapon)"},
+      {"ticker": "NG=F", "name": "US NatGas (Ref)", "role": "Global gas context alongside Asian JKM LNG"},
+      {"ticker": "GC=F", "name": "Gold Futures", "role": "PBOC reserve diversification & Chinese household safe-haven buying"},
+      {"ticker": "ALI=F", "name": "Aluminum Futures", "role": "China produces & consumes ~60% globally; overcapacity/export gauge"}
+    ],
+    "china_supplier_proxies": [
+      {"ticker": "REMX", "name": "VanEck Rare Earth/Strategic Metals ETF", "role": "Market reaction to Chinese rare-earth/critical-mineral curbs"},
+      {"ticker": "LIT", "name": "Global X Lithium & Battery Tech ETF", "role": "China dominates >65% of lithium refining & battery chemicals"},
+      {"ticker": "TAN", "name": "Invesco Solar ETF", "role": "China controls >80% of polysilicon/wafer/cell supply chain"},
+      {"ticker": "BDRY", "name": "Breakwave Dry Bulk Shipping ETF", "role": "China iron-ore & coal seaborne demand proxy"},
+      {"ticker": "NVDA", "name": "Nvidia (Global Spillover Ref)", "role": "US-China AI export-control & DeepSeek efficiency shock barometer"}
+    ]
+  },
+  "fred_series": [
+    {"id": "DEXCHUS", "name": "China/US FX Rate (FRED)"},
+    {"id": "IRLTLT01CNM156N", "name": "China Long-Term 10Y Bond Yield (Monthly FRED)"},
+    {"id": "DGS10", "name": "US 10Y Constant Maturity (%)"}
+  ],
+  "web_searched_physical_indicators": [
+    {"name": "China 10Y & 30Y CGB Sovereign Yield (daily live)", "category": "bonds", "cadence": "daily", "why": "Purest real-time barometer of Chinese deflation expectations and stimulus credibility"},
+    {"name": "PBOC Daily CNY Midpoint Fix vs Spot", "category": "fx", "cadence": "daily", "why": "Shows whether PBOC is defending the yuan or allowing controlled depreciation"},
+    {"name": "Dalian / Singapore 62% Fe Iron Ore ($/t)", "category": "buyer_commodity", "cadence": "daily", "why": "China buys ~70% of seaborne iron ore; direct pulse of property/steel demand"},
+    {"name": "China Lithium Carbonate Spot (CNY/t)", "category": "supplier_commodity", "cadence": "weekly_or_breaking", "why": "EV battery supply glut vs margin squeeze"},
+    {"name": "Rare Earths (NdPr, Dysprosium, Terbium) & Critical Minerals (Ga/Ge/Sb/W/Graphite) Export Curbs", "category": "supplier_restriction", "cadence": "daily_alert", "why": "Tracks Beijing's active weaponization of processing monopolies"},
+    {"name": "Polysilicon / Solar Wafer Spot & Chinese Steel Export Volume", "category": "supplier_overcapacity", "cadence": "weekly_or_breaking", "why": "Tracks Chinese manufacturing overcapacity dumping into EU, Brazil, ASEAN & India"},
+    {"name": "Urea / Fertilizer Export Quotas & Pharma API Price/Delay Signals", "category": "india_supply_chokepoint", "cadence": "weekly_or_breaking", "why": "Direct supply-chain leverage over Indian agriculture and pharmaceuticals"},
+    {"name": "Shanghai Containerized Freight Index (SCFI)", "category": "logistics", "cadence": "weekly", "why": "Tracks Chinese export surge, tariff front-running & shipping bottlenecks"}
+  ]
+}

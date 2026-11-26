@@ -1,0 +1,43 @@
+{
+  "id": "local-government-financing-vehicles",
+  "name": "Local Government Financing Vehicles (LGFVs)",
+  "type": "macro_pillar",
+  "cluster": "economy",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "Off-balance-sheet investment companies created by Chinese municipal governments to borrow money for infrastructure and land development outside official fiscal quotas. Resolving their massive hidden debt without triggering regional bank defaults is central to restoring local fiscal capacity across China.",
+  "summary": "Nov 2026 baseline (02-domestic-economy-sectors): Beijing's RMB 10 trillion debt-swap rollout remains on schedule in late 2026, cutting average LGFV borrowing costs by over 2.5 percentage points and phasing out most legacy shells, though Fitch Ratings warns self-sufficiency remains weak.",
+  "current": {
+    "status": "Beijing's RMB 10 trillion debt-swap rollout remains on schedule in late 2026, cutting average LGFV borrowing costs by over 2.5 percentage points and phasing out most legacy shells, though Fitch Ratings warns self-sufficiency remains weak."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "china-cgb-lgfv-debt-complex",
+      "type": "yield_compression",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "Lower LGFV default risk reduces high-yield supply, pushing Chinese banks/insurers into 10Y/30Y CGBs."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Beijing's RMB 10 trillion debt-swap rollout remains on schedule in late 2026, cutting average LGFV borrowing costs by over 2.5 percentage points and phasing out most legacy shells, though Fitch Ratings warns self-sufficiency remains weak.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 02-domestic-economy-sectors (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Beijing's RMB 10 trillion debt-swap rollout remains on schedule in late 2026, cutting average LGFV borrowing costs by over 2.5 percentage points and phasing out most legacy shells, though Fitch Ratings warns self-sufficiency remains weak.",
+      "signal_count": 1
+    }
+  ]
+}

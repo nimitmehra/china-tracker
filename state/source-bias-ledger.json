@@ -1,0 +1,73 @@
+{
+  "last_updated": "2026-11-26",
+  "rings": {
+    "ring_1_inside_china": [
+      {
+        "source": "Xinhua / People's Daily / Qiushi",
+        "slant": "CCP ideological core",
+        "rule": "Read as official Party signaling & slogan drops, NEVER as objective fact."
+      },
+      {
+        "source": "PLA Daily (Jiefangjun Bao)",
+        "slant": "CMC military organ",
+        "rule": "Editorials on 'collective leadership' or 'rectification' are leading indicators of internal PLA purges."
+      },
+      {
+        "source": "Global Times / CGTN (English)",
+        "slant": "External nationalist propaganda",
+        "rule": "Compare against Chinese-language Xinhua/MOFCOM; divergence reveals bark vs. actual policy."
+      },
+      {
+        "source": "Caixin / Yicai / SCMP",
+        "slant": "Technocratic financial press",
+        "rule": "Best domestic economic stress barometer; deleted Caixin/WeChat pieces (tracked via CDT) are gold-tier signals."
+      },
+      {
+        "source": "China Digital Times (CDT) / Pekingnology / NPC Observer",
+        "slant": "Open-web translation & censorship bridges",
+        "rule": "Primary English windows into WeChat debates, leaked censorship directives, and official attendance/absence clocks."
+      }
+    ],
+    "ring_2_south_asia_neighborhood": [
+      {
+        "source": "Dawn / Business Recorder (Pakistan)",
+        "slant": "Independent Pakistani broadsheet/business",
+        "rule": "Crucial counterweight to ISPR claims and CPEC propaganda; strong on IMF/debt rollovers."
+      },
+      {
+        "source": "The Daily Star / Dhaka Tribune (Bangladesh)",
+        "slant": "Mainstream Bangladeshi press",
+        "rule": "Best mirror on Mongla/Teesta deals and domestic political balancing between Beijing and Delhi."
+      },
+      {
+        "source": "Kathmandu Post (Nepal) / Daily Mirror (Sri Lanka) / The Irrawaddy (Myanmar)",
+        "slant": "Local independent/exile press",
+        "rule": "Exposes local debt pushback, Colombo port exits, and Rakhine/Kyaukphyu battlefield ground truth omitted by Xinhua."
+      }
+    ],
+    "ring_3_global_south_and_mirrors": [
+      {
+        "source": "Straits Times / Lianhe Zaobao (Singapore)",
+        "slant": "ASEAN regional bellwether",
+        "rule": "Tracks ASEAN hedging, Megaspeed/chip-smuggling fallout, and Chinese diaspora framing."
+      },
+      {
+        "source": "Local Press in Brazil, Japan, South Korea, EU, Philippines",
+        "slant": "Counterparty mirrors",
+        "rule": "Always pair side-by-side with China MFA readouts to isolate the mirror-framing delta."
+      }
+    ],
+    "ring_4_technical_and_osint": [
+      {
+        "source": "HuggingFace / GitHub / LiveBench / SemiAnalysis / TechInsights",
+        "slant": "Primary technical verification",
+        "rule": "Ground-truth check on DeepSeek/Qwen/Kimi weights, inference costs, SMIC nodes, and CXMT HBM yields."
+      },
+      {
+        "source": "CSIS AMTI / ChinaPower / USNI News / Graphika / DFRLab / ASPI",
+        "slant": "Independent OSINT & threat research",
+        "rule": "Authoritative for satellite imagery, CMM vessel counts, and Spamouflage/influence attribution."
+      }
+    ]
+  }
+}

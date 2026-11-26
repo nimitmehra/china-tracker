@@ -1,0 +1,36 @@
+{
+  "last_updated": "2026-11-26",
+  "total_nodes": 63,
+  "total_edges": 64,
+  "total_theses": 7,
+  "haystack_clusters": 4,
+  "open_triggers": 12,
+  "briefs_generated": 1,
+  "node_types": {
+    "capability": 13,
+    "commodity_chokepoint": 3,
+    "company_champion": 9,
+    "corridor_zone": 6,
+    "influence_vector": 1,
+    "institution": 14,
+    "macro_pillar": 10,
+    "person": 4,
+    "tech_lab": 3
+  },
+  "clusters": {
+    "ai_semis": 7,
+    "ccp": 7,
+    "economy": 7,
+    "hardtech_space": 8,
+    "india_direct": 7,
+    "markets_commodities": 6,
+    "pla_maritime": 7,
+    "sasia_influence": 7,
+    "wider_world": 7
+  },
+  "layer_thresholds": {
+    "layer_1_min_connections": 8,
+    "layer_2_min_connections": 4,
+    "layer_3_min_connections": 1
+  }
+}

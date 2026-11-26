@@ -1,0 +1,33 @@
+{
+  "id": "china-rok-fta-phase-2",
+  "name": "China–South Korea FTA Phase 2",
+  "type": "macro_pillar",
+  "cluster": "wider_world",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "A major bilateral upgrade to the 2015 China–South Korea Free Trade Agreement that expands market opening beyond physical goods into services, cross-border investment, and financial cooperation. It matters because it deepens supply-chain integration between Beijing and a key US treaty ally even as Washington pressures partners to de-risk from Chinese overcapacity.",
+  "summary": "Nov 2026 baseline (06-china-wider-world): China and South Korea formally announced the substantial conclusion of Phase 2 negotiations during the Xi Jinping–Lee Jae Myung bilateral in Shenzhen on November 18, 2026.",
+  "current": {
+    "status": "China and South Korea formally announced the substantial conclusion of Phase 2 negotiations during the Xi Jinping–Lee Jae Myung bilateral in Shenzhen on November 18, 2026."
+  },
+  "active_triggers": [],
+  "top_edges": [],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "China and South Korea formally announced the substantial conclusion of Phase 2 negotiations during the Xi Jinping–Lee Jae Myung bilateral in Shenzhen on November 18, 2026.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 06-china-wider-world (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "China and South Korea formally announced the substantial conclusion of Phase 2 negotiations during the Xi Jinping–Lee Jae Myung bilateral in Shenzhen on November 18, 2026.",
+      "signal_count": 1
+    }
+  ]
+}

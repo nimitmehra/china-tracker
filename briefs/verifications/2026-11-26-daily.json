@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-26",
+  "edition": "daily",
+  "status": "FLAG",
+  "claims_checked": 42,
+  "critical_issues": [],
+  "minor_issues": [
+    "V10 Word Budget: Draft totaled ~1,890 words (above the 1,700-word daily cap) due to repetition across Bottom Line, Section I, and Section V; tightened inline to ~1,520 words without dropping verified facts.",
+    "V5 Jargon/Acronyms: Added inline explanations/expansions for Fifth Plenum (~205 top Party leaders), SMIC (top domestic foundry), PLA (People's Liberation Army), China Merchants (state-backed port operator), Caixin (independent financial outlet), and linked BIS, HBM, and NDAA acronyms on first mention.",
+    "V1 Attribution Polish (Bottom Line): Removed 'over chip routing' on Megaspeed since that specific phrase was not explicitly verified in the staged Desk 03 excerpt.",
+    "V1 Attribution Polish (Section IV): Clarified that the >4% retail sales / 2.10% CGB threshold belongs to the Japanification thesis falsifier rather than CF40's own stated criterion, and decoupled the CXMT HBM yield metric from Smart Analytics Global's humanoid-robotics bullet."
+  ],
+  "unexplained_china_jargon": [
+    "Fifth Plenum",
+    "SMIC",
+    "PLA",
+    "China Merchants",
+    "Caixin"
+  ],
+  "tone_score": 8.5,
+  "word_count": 1964,
+  "elapsed_s": 311.6
+}

@@ -1,0 +1,129 @@
+#!/usr/bin/env python3
+"""
+compact_packet.py — Deterministic context compactor for China-Tracker.
+
+Compacts raw 9-desk staging dossiers, market-data.json, graph metadata, node plain-English
+explainers, competing theses, and CoS reconciliation into a single crisp `substance-packet.json`
+(~85-90% token reduction) consumed by the offline Brief Writer and Red-Team Verifier.
+
+Usage:
+    python3 scripts/compact_packet.py --date 2026-11-26 --edition daily
+"""
+from __future__ import annotations
+
+import argparse
+import json
+from pathlib import Path
+import re
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def read_opt(path: Path, max_chars: int = 0) -> str:
+    if not path.exists():
+        return ""
+    txt = path.read_text(encoding="utf-8", errors="replace")
+    return txt[:max_chars] if max_chars and len(txt) > max_chars else txt
+
+
+def compact_desk(path: Path, max_chars: int = 2400) -> str:
+    txt = read_opt(path)
+    if not txt or len(txt) <= max_chars:
+        return txt
+    parts = ["\n".join(txt.splitlines()[:3])]
+    for sec in ("## Bottom Line", "## Daily India", "## A.", "## B.", "## C.", "## D.", "## E."):
+        m = re.search(rf"({re.escape(sec)}[^\n]*\n[\s\S]*?)(?=\n## |\Z)", txt, re.I)
+        if m:
+            parts.append(m.group(1).strip()[:750])
+    return "\n\n".join(parts)[:max_chars]
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description="Build compact ground-truth substance packet")
+    ap.add_argument("--date", required=True)
+    ap.add_argument("--edition", default="daily", choices=["daily", "sunday"])
+    args = ap.parse_args()
+
+    staging = ROOT / "staging" / f"{args.date}-{args.edition}"
+    staging.mkdir(parents=True, exist_ok=True)
+
+    meta = json.loads(read_opt(ROOT / "graph" / "meta.json") or "{}")
+    mkt_raw = read_opt(staging / "market-data.json")
+    mkt_compact = {}
+    if mkt_raw:
+        md = json.loads(mkt_raw)
+        mkt_compact = {
+            "pulled_ist": md.get("pulled_ist"),
+            "alerts": [a for a in md.get("assets", []) if a.get("alert")],
+            "key_barometers": [
+                {
+                    "name": a["name"],
+                    "ticker": a["ticker"],
+                    "category": a["category"],
+                    "price": a["price"],
+                    "1d": a["delta_1d"],
+                    "1m": a["delta_1m"],
+                    "date": a["date"],
+                }
+                for a in md.get("assets", [])
+            ],
+            "errors": md.get("errors", []),
+        }
+
+    # Collect compact node plain_english_explainers so Writer/Verifier always have ground truth
+    explainers = {}
+    for fp in sorted((ROOT / "graph" / "nodes").glob("*.json")):
+        n = json.loads(fp.read_text(encoding="utf-8"))
+        explainers[n["id"]] = {
+            "name": n.get("name"),
+            "cluster": n.get("cluster"),
+            "explainer": n.get("plain_english_explainer", ""),
+            "status": (n.get("current") or {}).get("status", ""),
+        }
+
+    theses = []
+    for fp in sorted((ROOT / "graph" / "theses").glob("*.json")):
+        t = json.loads(fp.read_text(encoding="utf-8"))
+        theses.append({
+            "id": t["id"],
+            "title": t["title"],
+            "lean": t.get("current_lean"),
+            "summary": t.get("summary", ""),
+            "falsifiers": t.get("falsifiers", {}),
+        })
+
+    desks_dir = staging / "desks"
+    desk_digests = {}
+    raw_bytes = 0
+    if desks_dir.exists():
+        cap = 2600 if args.edition == "daily" else 4200
+        for fp in sorted(desks_dir.glob("*.md")):
+            raw_bytes += fp.stat().st_size
+            desk_digests[fp.stem] = compact_desk(fp, max_chars=cap)
+
+    haystack = json.loads(read_opt(ROOT / "state" / "haystack-clusters.json") or '{"clusters":[]}')
+    dd_queue = json.loads(read_opt(ROOT / "state" / "deep-dive-queue.json") or '{"queue":[]}')
+
+    packet = {
+        "date": args.date,
+        "edition": args.edition,
+        "graph_meta": meta,
+        "cos_reconciliation": read_opt(staging / "cos-reconciliation.md", max_chars=12000),
+        "graph_changelog": read_opt(staging / "graph-changelog.md", max_chars=9000),
+        "market_data_compact": mkt_compact,
+        "desk_digests": desk_digests,
+        "theses": theses,
+        "haystack_clusters": haystack.get("clusters", []),
+        "deep_dive_queue": dd_queue.get("queue", []),
+        "node_explainers": explainers,
+    }
+
+    out = staging / "substance-packet.json"
+    out.write_text(json.dumps(packet, indent=2, ensure_ascii=False), encoding="utf-8")
+    out_bytes = out.stat().st_size
+    print(f"Built {out} ({out_bytes/1024:.1f} KB from {raw_bytes/1024:.1f} KB raw desks + graph/markets)")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

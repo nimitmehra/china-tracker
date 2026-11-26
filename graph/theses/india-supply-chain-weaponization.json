@@ -1,0 +1,44 @@
+{
+  "id": "india-supply-chain-weaponization",
+  "title": "India-China Trade: Asymmetric Supply-Chain Weaponization vs. Tactical Friction",
+  "camp_a": "Beijing actively wields rare-earth magnet licensing, consular visa centralization, and export dumping as asymmetric leverage over Indian industry",
+  "camp_b": "Commercial interdependence keeps trade flowing ($105.93B 9M-2026 deficit) while tactical border/flight normalization stabilizes bilateral business",
+  "current_lean": "leaning_a",
+  "confidence": "medium",
+  "last_updated": "2026-11-26",
+  "summary": "Even amid tactical LAC winter patrol talks, structural leverage is sharpening: MOFCOM extended its secondary rare-earth pause only to Jan 10, 2027 (keeping heavy rare-earth magnets licensed), Beijing centralized Indian visa vetting directly into its embassy/consulates, and New Delhi responded with a ₹7,280-crore REPM magnet scheme and IGCR anti-circumvention customs rules.",
+  "evidence_for_a": [
+    {
+      "date": "2026-11-26",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "MOFCOM granted only a 2-month rare-earth pause to Jan 10, 2027; India launched ₹7,280-crore REPM magnet scheme and Customs Notification 28/2026 against rerouted Chinese intermediates.",
+      "sources": [
+        "Desk 07 Baseline"
+      ]
+    }
+  ],
+  "evidence_for_b": [
+    {
+      "date": "2026-11-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "25th SR Talks consensus and Nov Eastern Sector Corps Commander talks stabilized winter border protocols alongside resumed commercial flights and $105.93B 9M trade volume.",
+      "sources": [
+        "Desk 07 Baseline"
+      ]
+    }
+  ],
+  "falsifiers": {
+    "favors_a_if": [
+      "MOFCOM snaps back secondary rare-earth curbs on Jan 10, 2027 or halts equipment/technician visas for Indian solar/EV fabs"
+    ],
+    "favors_b_if": [
+      "Beijing issues multi-year rare-earth/magnet licensing certainty and approves streamlined Indian industrial joint ventures"
+    ]
+  },
+  "linked_nodes": [
+    "china-mofcom-rare-earth-controls",
+    "india-repm-magnet-scheme",
+    "india-dgtr-igcr-trade-remedies",
+    "india-china-sr-eastern-corps-mechanism"
+  ]
+}

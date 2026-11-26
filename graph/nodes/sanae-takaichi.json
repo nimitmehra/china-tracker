@@ -1,0 +1,33 @@
+{
+  "id": "sanae-takaichi",
+  "name": "Sanae Takaichi",
+  "type": "person",
+  "cluster": "wider_world",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "The Prime Minister of Japan, a conservative leader whose prior remarks on Taiwan and regional security triggered sharp pushback from Beijing. Her diplomatic deep freeze with Xi Jinping illustrates China's willingness to weaponize leader-level access against Tokyo while courting Seoul.",
+  "summary": "Nov 2026 baseline (06-china-wider-world): Faced a frosty reception and zero formal bilateral talks with Xi Jinping at APEC Shenzhen in November 2026, while deepening energy and supply-chain shuttle diplomacy with South Korea's Lee Jae Myung.",
+  "current": {
+    "status": "Faced a frosty reception and zero formal bilateral talks with Xi Jinping at APEC Shenzhen in November 2026, while deepening energy and supply-chain shuttle diplomacy with South Korea's Lee Jae Myung."
+  },
+  "active_triggers": [],
+  "top_edges": [],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Faced a frosty reception and zero formal bilateral talks with Xi Jinping at APEC Shenzhen in November 2026, while deepening energy and supply-chain shuttle diplomacy with South Korea's Lee Jae Myung.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 06-china-wider-world (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Faced a frosty reception and zero formal bilateral talks with Xi Jinping at APEC Shenzhen in November 2026, while deepening energy and supply-chain shuttle diplomacy with South Korea's Lee Jae Myung.",
+      "signal_count": 1
+    }
+  ]
+}

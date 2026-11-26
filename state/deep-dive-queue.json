@@ -1,0 +1,45 @@
+{
+  "last_updated": "2026-11-26",
+  "policy": "Principal-triggered ONLY via /deep-dive-china <slug>. Never auto-runs.",
+  "queue": [
+    {
+      "slug": "deepseek-v4-huawei-ascend-stack",
+      "title": "DeepSeek V4, Qwen3.8 & Huawei Ascend Tau Stack: Real Compute Independence or Yield-Capped Hype?",
+      "template": "Template A (Frontier Tech / AI Lab)",
+      "linked_nodes": [
+        "deepseek",
+        "huawei-ascend-ecosystem",
+        "smic",
+        "cxmt",
+        "alibaba-qwen-cloud"
+      ],
+      "pitch": "Evaluates whether DeepSeek V4 native Ascend runs + Phlexing EDA breakthroughs overcome CXMT's 20–30% HBM yields and Alibaba/Baidu monetization squeeze."
+    },
+    {
+      "slug": "chen-jining-purge-cmc-hollowing",
+      "title": "Inside Xi's Pre-2027 Purge Wave: Chen Jining, the Depleted Politburo & the 2-Man CMC",
+      "template": "Template B/C (Elite Politics & Military Command)",
+      "linked_nodes": [
+        "chen-jining",
+        "xi-jinping",
+        "ccdi",
+        "twentieth-politburo",
+        "central-military-commission",
+        "zhang-shengmin"
+      ],
+      "pitch": "Plain-English map of why four ousted Politburo members and a hollowed CMC paralyze local cadres while reshaping PLA risk appetite."
+    },
+    {
+      "slug": "jan-2027-mofcom-mineral-cliff-india-repm",
+      "title": "China's January 2027 Critical-Mineral Cliff (Rare Earths, Ga/Ge/Sb/Graphite) & India's REPM Counter-Play",
+      "template": "Template D (Macro / Supply-Chain Chokepoint)",
+      "linked_nodes": [
+        "mofcom-critical-mineral-controls",
+        "china-mofcom-rare-earth-controls",
+        "india-repm-magnet-scheme",
+        "brazil-cimce-mineral-list"
+      ],
+      "pitch": "Audits China's two-way choke-and-flood leverage across rare earths and critical minerals ahead of the Jan 10 & Jan 27, 2027 deadlines."
+    }
+  ]
+}

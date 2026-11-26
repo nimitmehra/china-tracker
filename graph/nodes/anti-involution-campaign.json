@@ -1,0 +1,79 @@
+{
+  "id": "anti-involution-campaign",
+  "name": "Anti-Involution Campaign (Fan Neijuan)",
+  "type": "macro_pillar",
+  "cluster": "economy",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "Beijing's cross-ministerial policy campaign aimed at halting destructive, zero-sum price wars ('involution' or neijuan) driven by chronic overcapacity across Chinese manufacturing and internet platforms. Its success or failure determines whether Chinese firms restore domestic profitability and reduce the export dumping fueling U.S. and European tariff retaliation.",
+  "summary": "Nov 2026 baseline (02-domestic-economy-sectors): Active across solar, EVs, steel, and digital delivery platforms in November 2026 via SAMR/MIIT cost-accounting standards and subsidy curbs, yet major solar manufacturers still booked heavy Q3 2026 losses and auto margins remain compressed.",
+  "current": {
+    "status": "Active across solar, EVs, steel, and digital delivery platforms in November 2026 via SAMR/MIIT cost-accounting standards and subsidy curbs, yet major solar manufacturers still booked heavy Q3 2026 losses and auto margins remain compressed."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "byd",
+      "type": "margin_pressure",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "Domestic EV price-war curbs and margin compression weigh on BYD (-37.6% 3M) and push overseas expansion."
+    },
+    {
+      "to": "eu-hybrid-safeguard-2026-2614",
+      "type": "overcapacity_backlash",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 5,
+      "context": "Chinese hybrid export surge after EU BEV tariffs triggered EU Reg 2026/2614 capping hybrids at 191,780 units Dec 1."
+    },
+    {
+      "to": "india-dgtr-igcr-trade-remedies",
+      "type": "dumping_countermeasure",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "India's $105.93B 9M-2026 China deficit triggered intensified DGTR anti-dumping probes & IGCR origin rules."
+    },
+    {
+      "to": "ustr-section-301-excess-capacity-2026",
+      "type": "us_tariff_escalation",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 5,
+      "context": "Chronic Chinese manufacturing overcapacity triggered USTR's late-Nov proposal for stacked +20% Section 301 tariffs."
+    },
+    {
+      "to": "catl",
+      "type": "overcapacity_adjustment",
+      "weight": 7.5,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 3,
+      "context": "Energy-storage output cuts and battery-cell glut pushed CATL -47.8% 3M below RMB 1T cap."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Active across solar, EVs, steel, and digital delivery platforms in November 2026 via SAMR/MIIT cost-accounting standards and subsidy curbs, yet major solar manufacturers still booked heavy Q3 2026 losses and auto margins remain compressed.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 02-domestic-economy-sectors (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Active across solar, EVs, steel, and digital delivery platforms in November 2026 via SAMR/MIIT cost-accounting standards and subsidy curbs, yet major solar manufacturers still booked heavy Q3 2026 losses and auto margins remain compressed.",
+      "signal_count": 1
+    }
+  ]
+}

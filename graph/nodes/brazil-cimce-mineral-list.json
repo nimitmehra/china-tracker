@@ -1,0 +1,33 @@
+{
+  "id": "brazil-cimce-mineral-list",
+  "name": "Brazil CIMCE 27 Critical Minerals Framework",
+  "type": "macro_pillar",
+  "cluster": "wider_world",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "A strategic list of 27 critical minerals approved by Brazil's National Council for Industrialization of Critical and Strategic Minerals (CIMCE) that ties government incentives to local refining and value-added manufacturing. It matters because it signals growing pushback from key Global South partners against serving purely as raw-ore suppliers for China's dominant midstream refining sector.",
+  "summary": "Nov 2026 baseline (06-china-wider-world): Approved in November 2026 to anchor federal financing around domestic mineral processing alongside Brazil's phased tariff barriers on imported Chinese electric vehicles.",
+  "current": {
+    "status": "Approved in November 2026 to anchor federal financing around domestic mineral processing alongside Brazil's phased tariff barriers on imported Chinese electric vehicles."
+  },
+  "active_triggers": [],
+  "top_edges": [],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Approved in November 2026 to anchor federal financing around domestic mineral processing alongside Brazil's phased tariff barriers on imported Chinese electric vehicles.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 06-china-wider-world (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Approved in November 2026 to anchor federal financing around domestic mineral processing alongside Brazil's phased tariff barriers on imported Chinese electric vehicles.",
+      "signal_count": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "byd-global-factories",
+  "name": "BYD Overseas Manufacturing Hubs (Hungary & Brazil)",
+  "type": "capability",
+  "cluster": "hardtech_space",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "BYD, China's largest electric-vehicle and plug-in hybrid manufacturer, is constructing localized passenger-car complexes in Szeged (Hungary) and Camaçari (Brazil) to serve Europe and Latin America directly. These plants test whether Chinese EV champions can sustain their domestic cost advantage while navigating foreign labor rules, local-content laws, and tariff scrutiny.",
+  "summary": "Nov 2026 baseline (04-hardtech-robotics-space): Mass production at BYD's Szeged, Hungary EV plant is targeted for Q4 2026 after phased ramp adjustments, while its Camaçari, Brazil complex is scaling output following early-2026 subcontractor labor reviews.",
+  "current": {
+    "status": "Mass production at BYD's Szeged, Hungary EV plant is targeted for Q4 2026 after phased ramp adjustments, while its Camaçari, Brazil complex is scaling output following early-2026 subcontractor labor reviews."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "brazil-cimce-mineral-list",
+      "type": "global_south_pushback",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "Brazil pairs phased Chinese EV tariffs with Nov 2026 CIMCE 27-mineral local-refining rules to resist raw-ore dependency."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Mass production at BYD's Szeged, Hungary EV plant is targeted for Q4 2026 after phased ramp adjustments, while its Camaçari, Brazil complex is scaling output following early-2026 subcontractor labor reviews.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 04-hardtech-robotics-space (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Mass production at BYD's Szeged, Hungary EV plant is targeted for Q4 2026 after phased ramp adjustments, while its Camaçari, Brazil complex is scaling output following early-2026 subcontractor labor reviews.",
+      "signal_count": 1
+    }
+  ]
+}

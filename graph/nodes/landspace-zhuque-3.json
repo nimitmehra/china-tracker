@@ -1,0 +1,43 @@
+{
+  "id": "landspace-zhuque-3",
+  "name": "LandSpace Zhuque-3 Reusable Rocket",
+  "type": "capability",
+  "cluster": "hardtech_space",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "Zhuque-3 is a stainless-steel, liquid methane-fueled reusable launch vehicle built by Beijing-based private space company LandSpace and designed for up to 20 first-stage reuses. It represents China's closest commercial counterpart to SpaceX's Falcon 9 and is critical to lowering launch costs for China's satellite mega-constellations.",
+  "summary": "Nov 2026 baseline (04-hardtech-robotics-space): Completed China's first powered vertical land recovery of an orbital-class first-stage booster during the Zhuque-3 Y2 mission on 2026-08-19, with booster reflight cadence now the critical 2027 watch.",
+  "current": {
+    "status": "Completed China's first powered vertical land recovery of an orbital-class first-stage booster during the Zhuque-3 Y2 mission on 2026-08-19, with booster reflight cadence now the critical 2027 watch."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "qianfan-guowang-constellations",
+      "type": "launch_cadence_enabler",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "Zhuque-3's Aug 2026 vertical booster recovery unlocks lower-cost deployment for Qianfan (~275 sats) & Guowang."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Completed China's first powered vertical land recovery of an orbital-class first-stage booster during the Zhuque-3 Y2 mission on 2026-08-19, with booster reflight cadence now the critical 2027 watch.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 04-hardtech-robotics-space (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Completed China's first powered vertical land recovery of an orbital-class first-stage booster during the Zhuque-3 Y2 mission on 2026-08-19, with booster reflight cadence now the critical 2027 watch.",
+      "signal_count": 1
+    }
+  ]
+}

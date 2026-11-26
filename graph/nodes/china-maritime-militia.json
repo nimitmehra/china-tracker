@@ -1,0 +1,56 @@
+{
+  "id": "china-maritime-militia",
+  "name": "China Maritime Militia (CMM)",
+  "type": "capability",
+  "cluster": "pla_maritime",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
+  "summary": "Nov 2026 baseline (05-pla-cmc-maritime): In November 2026, the CMM sustained 240+ daily average hulls in the South China Sea—contributing to a post-ASEAN rebound to 48 Chinese maritime/naval vessels in the West Philippine Sea—while expanding gray-zone patrols near Taiwan's eastern and southwestern coasts.",
+  "current": {
+    "status": "In November 2026, the CMM sustained 240+ daily average hulls in the South China Sea—contributing to a post-ASEAN rebound to 48 Chinese maritime/naval vessels in the West Philippine Sea—while expanding gray-zone patrols near Taiwan's eastern and southwestern coasts."
+  },
+  "active_triggers": [
+    {
+      "id": "scs-kinetic-ramming-or-cable-cut",
+      "condition": "Confirmed fatal collision, Philippine/Taiwan resupply blockade, or subsea cable disruption linked to CMM/CCG vessels in SCS or Luzon Strait",
+      "status": "watching",
+      "cascade": [
+        "china-maritime-militia",
+        "luzon-strait-bashi-channel",
+        "type-076-sichuan"
+      ],
+      "added": "2026-11-26",
+      "note_2026-11-26": "240+ daily CMM hulls in SCS; 48 vessels back in West Philippine Sea post-ASEAN."
+    }
+  ],
+  "top_edges": [
+    {
+      "to": "luzon-strait-bashi-channel",
+      "type": "gray_zone_coercion",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 5,
+      "context": "240+ daily CMM hulls in SCS & 48 vessels in West Philippine Sea drive Manila's Nov 24–27 BrahMos Luzon drills."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "In November 2026, the CMM sustained 240+ daily average hulls in the South China Sea—contributing to a post-ASEAN rebound to 48 Chinese maritime/naval vessels in the West Philippine Sea—while expanding gray-zone patrols near Taiwan's eastern and southwestern coasts.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 05-pla-cmc-maritime (2026-11-26)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "In November 2026, the CMM sustained 240+ daily average hulls in the South China Sea—contributing to a post-ASEAN rebound to 48 Chinese maritime/naval vessels in the West Philippine Sea—while expanding gray-zone patrols near Taiwan's eastern",
+      "signal_count": 1
+    }
+  ]
+}

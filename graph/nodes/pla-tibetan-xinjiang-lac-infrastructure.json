@@ -1,0 +1,43 @@
+{
+  "id": "pla-tibetan-xinjiang-lac-infrastructure",
+  "name": "PLA Dual-Use Tibetan & Xinjiang Air-Defense/Airfield Network",
+  "type": "capability",
+  "cluster": "india_direct",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "This network comprises hardened People's Liberation Army (PLA) airbases, surface-to-air missile shelters, drone hubs, and dual-use transport corridors spanning Tibet and southern Xinjiang opposite India's northern frontier. It matters because permanent high-altitude basing compresses Chinese mobilization timelines and neutralizes the buffer benefits of localized border disengagement.",
+  "summary": "Nov 2026 baseline (07-india-china-direct): As of 2026 satellite imagery assessments, China has forward-deployed 12 J-20 stealth fighters across Hotan and Damxung airbases, constructed retractable-roof HQ-9 SAM shelters near Gar County/Pangong Tso, and operationalized a 4,300m-altitude UAV test hub near Shiquanhe.",
+  "current": {
+    "status": "As of 2026 satellite imagery assessments, China has forward-deployed 12 J-20 stealth fighters across Hotan and Damxung airbases, constructed retractable-roof HQ-9 SAM shelters near Gar County/Pangong Tso, and operationalized a 4,300m-altitude UAV test hub near Shiquanhe."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "india-china-sr-eastern-corps-mechanism",
+      "type": "tactical_thaw_vs_buildup",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 4,
+      "context": "Permanent J-20 basing, HQ-9 shelters & Shiquanhe UAV hub persist alongside Nov Eastern Sector winter patrol talks."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "As of 2026 satellite imagery assessments, China has forward-deployed 12 J-20 stealth fighters across Hotan and Damxung airbases, constructed retractable-roof HQ-9 SAM shelters near Gar County/Pangong Tso, and operationalized a 4,300m-altitude UAV test hub near Shiquanhe.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 07-india-china-direct (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "As of 2026 satellite imagery assessments, China has forward-deployed 12 J-20 stealth fighters across Hotan and Damxung airbases, constructed retractable-roof HQ-9 SAM shelters near Gar County/Pangong Tso, and operationalized a 4,300m-altitu",
+      "signal_count": 1
+    }
+  ]
+}

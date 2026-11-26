@@ -1,0 +1,56 @@
+{
+  "id": "china-mofcom-rare-earth-controls",
+  "name": "China Ministry of Commerce (MOFCOM) Rare-Earth Export Control Regime",
+  "type": "commodity_chokepoint",
+  "cluster": "india_direct",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "MOFCOM is China's central trade ministry that administers export licenses and dual-use technology controls across global supply chains. Because China controls roughly 90% of global rare-earth refining and supplies ~85% of India's permanent magnets, MOFCOM licensing decisions directly dictate production risk for Indian EV, wind, and defense manufacturers.",
+  "summary": "Nov 2026 baseline (07-india-china-direct): As of November 2026, MOFCOM extended its temporary suspension of secondary rare-earth export curbs by only two months to January 10, 2027, while maintaining strict export licensing on heavy rare earths vital for permanent magnets.",
+  "current": {
+    "status": "As of November 2026, MOFCOM extended its temporary suspension of secondary rare-earth export curbs by only two months to January 10, 2027, while maintaining strict export licensing on heavy rare earths vital for permanent magnets."
+  },
+  "active_triggers": [
+    {
+      "id": "jan10-rare-earth-cliff",
+      "condition": "MOFCOM lets the 2027-01-10 suspension of secondary rare-earth export curbs expire or tightens magnet licensing to Indian OEMs",
+      "status": "watching",
+      "cascade": [
+        "china-mofcom-rare-earth-controls",
+        "india-repm-magnet-scheme",
+        "india-dgtr-igcr-trade-remedies"
+      ],
+      "added": "2026-11-26",
+      "note_2026-11-26": "Two-month extension only; heavy rare earths remain under strict export licensing."
+    }
+  ],
+  "top_edges": [
+    {
+      "to": "india-repm-magnet-scheme",
+      "type": "supply_chain_response",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 5,
+      "context": "China's ~85% share of India's permanent magnets & Jan 10 deadline drove New Delhi's ₹7,280-crore REPM scheme."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "As of November 2026, MOFCOM extended its temporary suspension of secondary rare-earth export curbs by only two months to January 10, 2027, while maintaining strict export licensing on heavy rare earths vital for permanent magnets.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 07-india-china-direct (2026-11-26)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "As of November 2026, MOFCOM extended its temporary suspension of secondary rare-earth export curbs by only two months to January 10, 2027, while maintaining strict export licensing on heavy rare earths vital for permanent magnets.",
+      "signal_count": 1
+    }
+  ]
+}

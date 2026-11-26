@@ -1,0 +1,514 @@
+[
+  {
+    "current_status": "Placed under formal CCDI investigation on 2026-11-24 for suspected serious violations of discipline and law, five days after his last public appearance in Shanghai, with no permanent successor yet named.",
+    "id": "chen-jining",
+    "name": "Chen Jining",
+    "plain_english_explainer": "A 62-year-old UK-trained environmental scientist who rose from Tsinghua University President and Beijing Mayor to become Shanghai Communist Party Secretary and a sitting member of China's 24-seat Politburo. Because the Shanghai Party chief post is a traditional launching pad to China's supreme Politburo Standing Committee, his sudden purge jolts both 2027 succession math and foreign business confidence.",
+    "type": "person",
+    "desk": "01-ccp-politics-society"
+  },
+  {
+    "current_status": "Using the Fifth Plenum discipline mandate and sweeping CCDI investigations—including Chen Jining's November 2026 ouster—to enforce loyalty and tighten delegate vetting ahead of an expected fourth term at the late-2027 21st Party Congress.",
+    "id": "xi-jinping",
+    "name": "Xi Jinping",
+    "plain_english_explainer": "General Secretary of the Chinese Communist Party, President of China, and Chairman of the Central Military Commission, serving as China's paramount leader since 2012. His governance relies on centralized ideological discipline and relentless anti-corruption purges that increasingly target even senior technocrats and military officers he personally promoted.",
+    "type": "person",
+    "desk": "01-ccp-politics-society"
+  },
+  {
+    "current_status": "Spearheading the November 2026 probe into Chen Jining after driving the expulsion of 33 senior officials ratified at October's Fifth Plenum.",
+    "id": "ccdi",
+    "name": "Central Commission for Discipline Inspection (CCDI)",
+    "plain_english_explainer": "The Chinese Communist Party's powerful internal anti-corruption and political-loyalty watchdog, operating outside the regular court system to detain and investigate Party officials. Its standard phrase—\"suspected serious violations of discipline and law\"—serves as the definitive public signal that a senior official's political career is over.",
+    "type": "institution",
+    "desk": "01-ccp-politics-society"
+  },
+  {
+    "current_status": "Depleted to 20 active seats following the 2026-11-24 probe of Chen Jining, who became the fourth sitting member purged since 2022 after He Weidong, Zhang Youxia, and Ma Xingrui.",
+    "id": "twentieth-politburo",
+    "name": "20th CCP Politburo",
+    "plain_english_explainer": "The 24-member executive council elected at the 2022 20th Party Congress that sits atop China's Party-state and oversees major political, economic, and military decisions. Losing four sitting members in a single five-year term marks an unprecedented rate of elite turnover in post-Mao Chinese politics.",
+    "type": "institution",
+    "desk": "01-ccp-politics-society"
+  },
+  {
+    "current_status": "Concluded on 2026-10-29 with historically low attendance (162 full members), 33 formal expulsions, and expanded vetting for 2,360 delegates to the 21st Party Congress.",
+    "id": "fifth-plenum-20th-cc",
+    "name": "Fifth Plenum of the 20th Central Committee",
+    "plain_english_explainer": "A major closed-door meeting of the CCP's roughly 205 top national, provincial, and military leaders held October 26–29, 2026 in Beijing. Breaking from recent precedent by centering on \"full and rigorous Party self-governance\" rather than economic planning, it institutionalized the Party's pre-2027 loyalty purge.",
+    "type": "event",
+    "desk": "01-ccp-politics-society"
+  },
+  {
+    "current_status": "Operating in a rare dual transition as of 2026-11-26—with Zhu Zhongming as acting mayor following Gong Zheng's autumn resignation and no permanent Party Secretary named to replace Chen Jining—while local leaders hold loyalty pledges.",
+    "id": "shanghai-municipal-leadership",
+    "name": "Shanghai Municipal Leadership",
+    "plain_english_explainer": "The Party and municipal governing apparatus overseeing China's premier financial, shipping, and foreign-investment hub. Because Shanghai's top leadership serves as both a barometer for international business predictability and a stepping stone to Beijing's highest offices, simultaneous vacancies at the top signal acute governance stress.",
+    "type": "institution",
+    "desk": "01-ccp-politics-society"
+  },
+  {
+    "current_status": "Actively promoted across November 2026 issues of Qiushi and People's Daily alongside APEC Shenzhen messaging, even as Beijing think tank CF40 warns tech gains have yet to lift household consumption.",
+    "id": "fifteenth-five-year-plan",
+    "name": "15th Five-Year Plan (2026–2030)",
+    "plain_english_explainer": "China's overarching five-year economic and social blueprint—drafted at the late-2025 Fourth Plenum and implemented starting in 2026—designed to pivot growth from real estate toward high-tech \"new quality productive forces\" and supply-chain security. Its political success hinges on whether industrial upgrading can absorb millions of unemployed graduates and shore up a strained domestic social contract.",
+    "type": "policy_concept",
+    "desk": "01-ccp-politics-society"
+  },
+  {
+    "current_status": "Released October 2026 macro prints in November showing a stark split between +17.6% high-tech industrial growth and +5.7% PPI versus +0.4% retail sales, -8.1% FAI, and a contracting 49.3 Manufacturing PMI.",
+    "id": "national-bureau-of-statistics",
+    "name": "National Bureau of Statistics (NBS)",
+    "plain_english_explainer": "China's central government agency responsible for collecting and publishing official macroeconomic statistics including GDP, inflation, retail sales, investment, and industrial output. Its monthly releases set the official baseline for Beijing's economic narrative and are cross-checked by analysts against corporate earnings and private surveys for real-economy truth.",
+    "type": "government_agency",
+    "desk": "02-domestic-economy-sectors"
+  },
+  {
+    "current_status": "Held the 1-year LPR at 3.0% (18th straight month) and 5-year LPR at 3.5% on November 20, 2026, while dropping near-term easing language in its Q3 report and piloting DR001-linked floating loan benchmarks.",
+    "id": "peoples-bank-of-china",
+    "name": "People's Bank of China (PBOC)",
+    "plain_english_explainer": "China's central bank, which sets monetary policy, manages banking-system liquidity, oversees interest-rate benchmarks like the Loan Prime Rate (LPR), and guides the renminbi exchange rate. Its policy calibration determines whether credit flows revive domestic demand or stay constrained to protect commercial banks' thin net interest margins.",
+    "type": "central_bank",
+    "desk": "02-domestic-economy-sectors"
+  },
+  {
+    "current_status": "Entering the 15th Five-Year Plan (2026–2030), the MoF is prioritizing execution of previously allocated special treasury bonds and the RMB 10 trillion LGFV hidden-debt swap rather than unveiling a sudden late-2026 headline stimulus package.",
+    "id": "ministry-of-finance-china",
+    "name": "Ministry of Finance (MoF)",
+    "plain_english_explainer": "China's cabinet-level fiscal ministry that manages central government budgets, sovereign and special treasury bond issuance, tax policy, and local government debt quotas. It is the primary institution capable of deploying direct fiscal stimulus or restructuring off-balance-sheet municipal debt when monetary easing loses traction.",
+    "type": "government_agency",
+    "desk": "02-domestic-economy-sectors"
+  },
+  {
+    "current_status": "Concluding public consultation in November 2026 on a sweeping Draft PRC Food Safety Law overhaul (154 to 191 articles) targeting online delivery and livestreaming platforms, following over RMB 3.6 billion in April platform fines and June anti-subsidy rules.",
+    "id": "state-administration-for-market-regulation",
+    "name": "State Administration for Market Regulation (SAMR)",
+    "plain_english_explainer": "China's unified antitrust, food safety, pricing, and market-conduct regulator overseeing both industrial supply chains and consumer tech platforms. In 2026 it has become the main enforcement arm for Beijing's 'anti-involution' crackdown on below-cost dumping and predatory platform subsidy wars.",
+    "type": "regulator",
+    "desk": "02-domestic-economy-sectors"
+  },
+  {
+    "current_status": "Reportedly negotiating a three-year principal extension on an onshore RMB 1.2 billion (~$180 million) bond maturing December 15, 2026, with proposed upfront cash repayments falling well below half of the 40% offered in January.",
+    "id": "china-vanke",
+    "name": "China Vanke Co.",
+    "plain_english_explainer": "One of China's largest and historically most financially conservative property developers, backed by state-owned Shenzhen Metro Group. Because markets long viewed Vanke as a bellwether for surviving state-affiliated developers, its recurring debt extensions signal how deeply the property slump continues to drain sector liquidity.",
+    "type": "corporation",
+    "desk": "02-domestic-economy-sectors"
+  },
+  {
+    "current_status": "Beijing's RMB 10 trillion debt-swap rollout remains on schedule in late 2026, cutting average LGFV borrowing costs by over 2.5 percentage points and phasing out most legacy shells, though Fitch Ratings warns self-sufficiency remains weak.",
+    "id": "local-government-financing-vehicles",
+    "name": "Local Government Financing Vehicles (LGFVs)",
+    "plain_english_explainer": "Off-balance-sheet investment companies created by Chinese municipal governments to borrow money for infrastructure and land development outside official fiscal quotas. Resolving their massive hidden debt without triggering regional bank defaults is central to restoring local fiscal capacity across China.",
+    "type": "policy_mechanism",
+    "desk": "02-domestic-economy-sectors"
+  },
+  {
+    "current_status": "Active across solar, EVs, steel, and digital delivery platforms in November 2026 via SAMR/MIIT cost-accounting standards and subsidy curbs, yet major solar manufacturers still booked heavy Q3 2026 losses and auto margins remain compressed.",
+    "id": "anti-involution-campaign",
+    "name": "Anti-Involution Campaign (Fan Neijuan)",
+    "plain_english_explainer": "Beijing's cross-ministerial policy campaign aimed at halting destructive, zero-sum price wars ('involution' or neijuan) driven by chronic overcapacity across Chinese manufacturing and internet platforms. Its success or failure determines whether Chinese firms restore domestic profitability and reduce the export dumping fueling U.S. and European tariff retaliation.",
+    "type": "policy_campaign",
+    "desk": "02-domestic-economy-sectors"
+  },
+  {
+    "current_status": "On 2026-11-24, Huawei and Hangzhou partner Phlexing Technology announced domestic EDA chip-design breakthroughs built around Huawei's Tau Scaling Law as UBS projected domestic AI accelerators could capture 88% of China's market by 2028.",
+    "id": "huawei-ascend-ecosystem",
+    "name": "Huawei Ascend & Tau Scaling Ecosystem",
+    "plain_english_explainer": "Huawei's Ascend processor line and CloudMatrix super-clusters form China's primary domestic alternative to Nvidia's restricted AI graphics chips, backed by Huawei semiconductor chief He Tingbo's Tau Scaling Law (optimizing signal delay and 3D packaging rather than shrinking transistors). It matters because Huawei anchors Beijing's effort to build an end-to-end, sanctions-proof AI hardware and software stack spanning EDA tools, accelerators, and optical interconnects.",
+    "type": "compute-stack",
+    "desk": "03-ai-compute-semis"
+  },
+  {
+    "current_status": "DeepSeek's V4 preview (up to 1.6T parameters, 1M-token context) narrowed the Western benchmark gap to ~3% on LiveBench while running natively on Huawei Ascend chips, triggering a domestic hyperscaler procurement rush for Huawei silicon.",
+    "id": "deepseek",
+    "name": "DeepSeek",
+    "plain_english_explainer": "DeepSeek is a Hangzhou frontier AI laboratory spun out of a quantitative hedge fund that specializes in ultra-low-cost, open-weight Mixture-of-Experts and reasoning models. It matters because its aggressive open releases and low API pricing repeatedly compress global AI monetization margins while demonstrating China's ability to train near-frontier models despite US GPU export controls.",
+    "type": "frontier-ai-lab",
+    "desk": "03-ai-compute-semis"
+  },
+  {
+    "current_status": "SMIC has pushed into pilot and early production on 5nm-class (N+3) processors for domestic clients like Huawei via DUV multi-patterning, trading high fabrication costs and lower yields for strategic self-reliance.",
+    "id": "smic",
+    "name": "SMIC (Semiconductor Manufacturing International Corp.)",
+    "plain_english_explainer": "SMIC is China's largest state-backed contract semiconductor foundry, responsible for fabricating advanced logic chips for domestic designers cut off from Taiwan's TSMC. It matters because SMIC's ability to squeeze 5nm-class output out of older Deep Ultraviolet (DUV) lithography machines sets the physical volume ceiling for China's domestic AI accelerators.",
+    "type": "semiconductor-foundry",
+    "desk": "03-ai-compute-semis"
+  },
+  {
+    "current_status": "Fresh off a blockbuster Shanghai STAR Market IPO, CXMT is sampling HBM3/HBM3E memory to Huawei at an estimated 20–30% yield—well below SK Hynix's ~70%—prioritizing strategic supply over unit economics.",
+    "id": "cxmt",
+    "name": "CXMT (ChangXin Memory Technologies)",
+    "plain_english_explainer": "CXMT is China's national champion in DRAM memory manufacturing, now holding roughly 8% of global DRAM market share and spearheading China's domestic High-Bandwidth Memory (HBM) program. It matters because HBM is the single most critical memory bottleneck preventing domestic AI accelerators like Huawei's Ascend from matching Nvidia's cluster performance at scale.",
+    "type": "memory-manufacturer",
+    "desk": "03-ai-compute-semis"
+  },
+  {
+    "current_status": "On 2026-11-23, US BIS placed Megaspeed International and six Southeast Asian affiliates on the Entity List over suspected illicit Nvidia GPU diversion to China, coinciding with Jensen Huang's reinstatement as Nvidia CEO.",
+    "id": "megaspeed-international",
+    "name": "Megaspeed International",
+    "plain_english_explainer": "Megaspeed International is a Singapore-based data-center operator and Nvidia hardware partner investigated by US authorities as a potential conduit for diverting restricted AI GPUs into China. It matters because its blacklisting—and CEO Jensen Huang's ties to former Megaspeed executive Alice Huang—became the flashpoint triggering bipartisan US congressional legislation to mandate chip location-verification and seal Southeast Asian smuggling routes.",
+    "type": "intermediary",
+    "desk": "03-ai-compute-semis"
+  },
+  {
+    "current_status": "Nvidia's board unanimously reinstated CEO Jensen Huang on 2026-11-23 after President Trump's intervention and a 2026-11-25 WSJ report finding no Beijing espionage direction, yet Congress is advancing three stricter NDAA chip-control bills alongside active SEC and DOJ probes.",
+    "id": "nvidia-china-corridor",
+    "name": "Nvidia China Export-Control Corridor",
+    "plain_english_explainer": "This corridor encompasses US Commerce Department (BIS) export controls governing Nvidia's AI chips—from banned flagship Blackwell processors to contested H20/H200 licenses and overseas cloud rentals—and their spillover onto global partners like TSMC and ASML. It matters because every tightening or loophole in this policy corridor directly dictates both Chinese frontier AI compute access and the pace of Beijing's irreversible pivot to domestic silicon.",
+    "type": "policy-corridor",
+    "desk": "03-ai-compute-semis"
+  },
+  {
+    "current_status": "On 2026-11-26, Alibaba sold $482M in ZTO Express shares—its second major divestment in two months—to sharpen capital focus on its Qwen3.8 model family, proprietary Zhenwu V900 silicon, and 20 GW global data-center buildout.",
+    "id": "alibaba-qwen-cloud",
+    "name": "Alibaba Cloud & Qwen",
+    "plain_english_explainer": "Alibaba Cloud is China's largest cloud infrastructure provider, and its Qwen research team produces one of the world's most widely adopted families of open-weight large language models. It matters because Alibaba sits at the intersection of China's global open-source AI influence and the severe capital-allocation strain of funding massive power-intensive data centers amid a brutal domestic token price war.",
+    "type": "hyperscaler-ai-lab",
+    "desk": "03-ai-compute-semis"
+  },
+  {
+    "current_status": "Unveiled at XPeng AI Day on 2026-11-25 with January 2027 hardware production slated for Q1 showroom trials and Q2 external release, though no retail price has been announced.",
+    "id": "xpeng-iron",
+    "name": "XPeng IRON Humanoid Robot",
+    "plain_english_explainer": "IRON is the flagship general-purpose humanoid robot built by Chinese electric-vehicle maker XPeng, combining 1,500+ tactile sensors with the same in-house Turing AI chips that power XPeng's self-driving cars. It matters because Chinese EV manufacturers are aggressively cross-subsidizing robotics with automotive silicon and supply chains to capture physical AI leadership.",
+    "type": "product",
+    "desk": "04-hardtech-robotics-space"
+  },
+  {
+    "current_status": "Publicly traded on Shanghai's STAR Market since its 2026-08-19 IPO debut under ticker 688836, shipping tens of thousands of lower-cost bipedal and quadruped units globally.",
+    "id": "unitree-robotics",
+    "name": "Unitree Robotics",
+    "plain_english_explainer": "Unitree Robotics is a Hangzhou-based robotics firm that popularized low-cost quadruped and bipedal humanoid robots for research, education, and commercial markets. Its 2026 IPO on Shanghai's STAR Market made it a bellwether public benchmark for China's domestic robotics hardware dominance.",
+    "type": "company",
+    "desk": "04-hardtech-robotics-space"
+  },
+  {
+    "current_status": "Entered trial cell production on its first two manufacturing lines on 2026-09-22, supplying major European automakers including BMW, Mercedes-Benz, and Volkswagen.",
+    "id": "catl-debrecen",
+    "name": "CATL Debrecen Gigafactory",
+    "plain_english_explainer": "The Debrecen gigafactory in Hungary is the largest overseas battery plant built by CATL, the world's dominant Chinese EV battery manufacturer, with planned capacity up to 100 GWh. It serves as Beijing's flagship industrial beachhead inside the European Union to bypass trade tariffs and lock in European automaker supply chains.",
+    "type": "facility",
+    "desk": "04-hardtech-robotics-space"
+  },
+  {
+    "current_status": "Mass production at BYD's Szeged, Hungary EV plant is targeted for Q4 2026 after phased ramp adjustments, while its Camaçari, Brazil complex is scaling output following early-2026 subcontractor labor reviews.",
+    "id": "byd-global-factories",
+    "name": "BYD Overseas Manufacturing Hubs (Hungary & Brazil)",
+    "plain_english_explainer": "BYD, China's largest electric-vehicle and plug-in hybrid manufacturer, is constructing localized passenger-car complexes in Szeged (Hungary) and Camaçari (Brazil) to serve Europe and Latin America directly. These plants test whether Chinese EV champions can sustain their domestic cost advantage while navigating foreign labor rules, local-content laws, and tariff scrutiny.",
+    "type": "facility",
+    "desk": "04-hardtech-robotics-space"
+  },
+  {
+    "current_status": "Completed China's first powered vertical land recovery of an orbital-class first-stage booster during the Zhuque-3 Y2 mission on 2026-08-19, with booster reflight cadence now the critical 2027 watch.",
+    "id": "landspace-zhuque-3",
+    "name": "LandSpace Zhuque-3 Reusable Rocket",
+    "plain_english_explainer": "Zhuque-3 is a stainless-steel, liquid methane-fueled reusable launch vehicle built by Beijing-based private space company LandSpace and designed for up to 20 first-stage reuses. It represents China's closest commercial counterpart to SpaceX's Falcon 9 and is critical to lowering launch costs for China's satellite mega-constellations.",
+    "type": "space_system",
+    "desk": "04-hardtech-robotics-space"
+  },
+  {
+    "current_status": "Qianfan reached roughly 275 active satellites in low-Earth orbit by late November 2026, while Guowang continues procurement and early deployment pending higher-cadence reusable rocket capacity.",
+    "id": "qianfan-guowang-constellations",
+    "name": "Qianfan (Spacesail) & Guowang (SatNet) Constellations",
+    "plain_english_explainer": "Qianfan (backed by the Shanghai municipal government) and Guowang (directed by China's central state) are China's two planned low-Earth orbit broadband satellite mega-constellations intended to rival SpaceX's Starlink. Together they represent tens of thousands of planned satellites aimed at securing global communications sovereignty and dual-use orbital infrastructure.",
+    "type": "space_program",
+    "desk": "04-hardtech-robotics-space"
+  },
+  {
+    "current_status": "Operating under China's revised Civil Aviation Law enacted 2026-07-01, EHang runs ticketed EH216-S tourist flights in Guangzhou and Hefei while inner-city urban commuting remains tightly gated by CAAC safety sequencing.",
+    "id": "ehang-caac-low-altitude",
+    "name": "EHang & CAAC Low-Altitude Economy Framework",
+    "plain_english_explainer": "EHang is a Guangzhou-based pioneer of pilotless passenger air taxis (eVTOLs) and the only firm globally holding a full triad of type, production, and commercial operator approvals from the Civil Aviation Administration of China (CAAC). Together with China's 2026 Civil Aviation Law, it anchors Beijing's push to turn airspace below 300 meters into a regulated national pillar industry.",
+    "type": "regulatory_ecosystem",
+    "desk": "04-hardtech-robotics-space"
+  },
+  {
+    "current_status": "Demonstrated 105-qubit superconducting Zuchongzhi 3.0/3.2 quantum processors in 2026 while parallel Chinese commercial ecosystems like Origin Quantum expanded cloud-accessible quantum hardware.",
+    "id": "ustc-zuchongzhi-quantum",
+    "name": "USTC Zuchongzhi Quantum Program",
+    "plain_english_explainer": "Developed at the University of Science and Technology of China (USTC) in Hefei under prominent physicist Pan Jianwei, the Zuchongzhi series is China's flagship superconducting quantum processor program. It matters as the core state-backed effort to maintain computational and cryptographic parity with leading US quantum labs such as Google.",
+    "type": "research_program",
+    "desk": "04-hardtech-robotics-space"
+  },
+  {
+    "current_status": "As of November 2026, he serves as CMC Vice Chairman and the sole uniformed PLA officer on the 24-member Politburo following his October 29 Fifth Plenum elevation, effectively acting as Xi Jinping's chief military vetting enforcer.",
+    "id": "zhang-shengmin",
+    "name": "Zhang Shengmin",
+    "plain_english_explainer": "A four-star PLA general and head of the military's anti-corruption discipline commission, Zhang Shengmin is a political commissar rather than a battlefield commander. His rise signals that Xi Jinping currently prioritizes political loyalty and internal purge enforcement over operational combat experience at the top of the Chinese military.",
+    "type": "person",
+    "desk": "05-pla-cmc-maritime"
+  },
+  {
+    "current_status": "As of November 2026, the seven-seat body installed in 2022 remains hollowed out to just two active members—Xi Jinping and Zhang Shengmin—following the January 2026 purges of Zhang Youxia and Liu Zhenli and no operational replacements at October's Fifth Plenum.",
+    "id": "central-military-commission",
+    "name": "Central Military Commission (CMC)",
+    "plain_english_explainer": "The Central Military Commission is the Chinese Communist Party's supreme command organ that directly controls the People's Liberation Army, meaning the armed forces answer to the Party rather than the state. Watching CMC vacancies and PLA Daily loyalty editorials is the primary barometer of Xi Jinping's trust in his senior generals and Beijing's appetite for high-risk military operations.",
+    "type": "party-military-organ",
+    "desk": "05-pla-cmc-maritime"
+  },
+  {
+    "current_status": "Commissioned on November 5, 2025, the Fujian spent 2026 executing intensive cross-theater sea trials and catapult integration work-ups with its J-35, J-15T, and KJ-600 air wing ahead of full combat capability.",
+    "id": "type-003-fujian",
+    "name": "Type 003 Aircraft Carrier Fujian (CV-18)",
+    "plain_english_explainer": "China's third and most advanced aircraft carrier, the Fujian is the first Chinese flattop equipped with an Electromagnetic Aircraft Launch System (EMALS) rather than a ski-jump ramp. Electromagnetic catapults allow the carrier to launch heavier stealth fighters and fixed-wing radar planes, closing a decades-long gap with U.S. Navy supercarriers.",
+    "type": "military-platform",
+    "desk": "05-pla-cmc-maritime"
+  },
+  {
+    "current_status": "Chinese state media announced on October 30, 2026, that the Sichuan completed its maiden electromagnetic catapult launches and arrested recoveries of the GJ-21 stealth strike-reconnaissance drone following April 2026 South China Sea trials.",
+    "id": "type-076-sichuan",
+    "name": "Type 076 Amphibious Assault Ship Sichuan (Hull 51)",
+    "plain_english_explainer": "Displacing over 40,000 tonnes, the Sichuan is a next-generation Chinese amphibious assault ship uniquely fitted with an electromagnetic catapult and arresting gear to operate fixed-wing stealth combat drones. It gives Beijing a pioneering hybrid drone-carrier capability designed to deliver persistent unmanned surveillance and precision strike in Taiwan or South China Sea contingencies.",
+    "type": "military-platform",
+    "desk": "05-pla-cmc-maritime"
+  },
+  {
+    "current_status": "In November 2026, the CMM sustained 240+ daily average hulls in the South China Sea—contributing to a post-ASEAN rebound to 48 Chinese maritime/naval vessels in the West Philippine Sea—while expanding gray-zone patrols near Taiwan's eastern and southwestern coasts.",
+    "id": "china-maritime-militia",
+    "name": "China Maritime Militia (CMM)",
+    "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
+    "type": "paramilitary-force",
+    "desk": "05-pla-cmc-maritime"
+  },
+  {
+    "current_status": "Despite losing senior commanders to the 2023–2026 anti-graft purges, international trackers estimate the PLARF expanded to roughly 620 nuclear warheads in 2026 alongside continued ICBM silo construction and higher readiness drills.",
+    "id": "pla-rocket-force",
+    "name": "PLA Rocket Force (PLARF)",
+    "plain_english_explainer": "The PLA Rocket Force is the independent military branch commanding China's land-based nuclear and conventional ballistic and cruise missiles, including anti-ship 'carrier-killer' missiles. Its rapid nuclear warhead and silo expansion underpins Beijing's effort to deter U.S. intervention in a Western Pacific conflict.",
+    "type": "military-branch",
+    "desk": "05-pla-cmc-maritime"
+  },
+  {
+    "current_status": "In late November 2026, Philippine forces deployed warships and a BrahMos missile battery to the Luzon Strait (Nov 24–27 drills) to deter Taiwan-contingency spillover just as Chinese academic circles floated provocative claims regarding nearby Batanes Islands.",
+    "id": "luzon-strait-bashi-channel",
+    "name": "Luzon Strait / Bashi Channel Corridor",
+    "plain_english_explainer": "The Luzon Strait and its northern Bashi Channel form the critical deep-water maritime chokepoint separating Taiwan from the northern Philippines. It is the primary transit route for Chinese naval task forces and submarines breaking out into the Philippine Sea, as well as a vital hub for trans-Pacific undersea telecom cables.",
+    "type": "strategic-corridor",
+    "desk": "05-pla-cmc-maritime"
+  },
+  {
+    "current_status": "Takes effect December 1, 2026 for an initial 200-day safeguard window capping Chinese hybrid exports at 191,780 units across three phased tranches.",
+    "id": "eu-hybrid-safeguard-2026-2614",
+    "name": "Commission Implementing Regulation (EU) 2026/2614",
+    "plain_english_explainer": "This European Commission trade regulation imposes strict quantitative border caps on imported hybrid vehicles (HEVs, PHEVs, and MHEVs) entering the EU under WTO safeguard rules. It matters because it closes the major tariff loophole Chinese automakers used after Brussels levied up to 45% anti-subsidy duties on pure electric cars, blocking excess units outright rather than merely taxing them.",
+    "type": "policy_instrument",
+    "desk": "06-china-wider-world"
+  },
+  {
+    "current_status": "Concluded November 19, 2026 with the adoption of the Shenzhen Outlook declaration alongside a Trump–Xi bilateral, a China–ROK FTA breakthrough, and a visible Sino-Japanese diplomatic freeze.",
+    "id": "apec-shenzhen-2026",
+    "name": "33rd APEC Economic Leaders' Meeting (Shenzhen)",
+    "plain_english_explainer": "The annual summit of 21 Pacific Rim economies, hosted by China in its flagship technology hub of Shenzhen in November 2026. Beijing used the forum to promote regional trade integration and Greater Bay Area connectivity as an ideological counterweight to US tariff enforcement.",
+    "type": "diplomatic_forum",
+    "desk": "06-china-wider-world"
+  },
+  {
+    "current_status": "China and South Korea formally announced the substantial conclusion of Phase 2 negotiations during the Xi Jinping–Lee Jae Myung bilateral in Shenzhen on November 18, 2026.",
+    "id": "china-rok-fta-phase-2",
+    "name": "China–South Korea FTA Phase 2",
+    "plain_english_explainer": "A major bilateral upgrade to the 2015 China–South Korea Free Trade Agreement that expands market opening beyond physical goods into services, cross-border investment, and financial cooperation. It matters because it deepens supply-chain integration between Beijing and a key US treaty ally even as Washington pressures partners to de-risk from Chinese overcapacity.",
+    "type": "trade_agreement",
+    "desk": "06-china-wider-world"
+  },
+  {
+    "current_status": "Faced a frosty reception and zero formal bilateral talks with Xi Jinping at APEC Shenzhen in November 2026, while deepening energy and supply-chain shuttle diplomacy with South Korea's Lee Jae Myung.",
+    "id": "sanae-takaichi",
+    "name": "Sanae Takaichi",
+    "plain_english_explainer": "The Prime Minister of Japan, a conservative leader whose prior remarks on Taiwan and regional security triggered sharp pushback from Beijing. Her diplomatic deep freeze with Xi Jinping illustrates China's willingness to weaponize leader-level access against Tokyo while courting Seoul.",
+    "type": "foreign_leader",
+    "desk": "06-china-wider-world"
+  },
+  {
+    "current_status": "Approved in November 2026 to anchor federal financing around domestic mineral processing alongside Brazil's phased tariff barriers on imported Chinese electric vehicles.",
+    "id": "brazil-cimce-mineral-list",
+    "name": "Brazil CIMCE 27 Critical Minerals Framework",
+    "plain_english_explainer": "A strategic list of 27 critical minerals approved by Brazil's National Council for Industrialization of Critical and Strategic Minerals (CIMCE) that ties government incentives to local refining and value-added manufacturing. It matters because it signals growing pushback from key Global South partners against serving purely as raw-ore suppliers for China's dominant midstream refining sector.",
+    "type": "policy_instrument",
+    "desk": "06-china-wider-world"
+  },
+  {
+    "current_status": "Held its 12th session in late November 2026, with Russian and Chinese finance ministers pledging expanded non-Western financial infrastructure amid G7 dual-use warnings and EU shadow-fleet sanctions.",
+    "id": "russia-china-financial-dialogue",
+    "name": "Russia–China Financial Dialogue",
+    "plain_english_explainer": "A high-level bilateral forum between the finance ministries and financial regulators of China and Russia designed to coordinate macroeconomic policy and sanctions-resistant payment channels. It matters because it provides the institutional backbone allowing Beijing and Moscow to sustain record energy trade and dual-use commerce despite Western secondary sanctions.",
+    "type": "bilateral_mechanism",
+    "desk": "06-china-wider-world"
+  },
+  {
+    "current_status": "Unveiled in late November 2026 days after APEC Shenzhen, proposing an additional 20% tariff on Chinese goods stacked atop existing ~25% Section 301 duties while also citing 13–15 other economies.",
+    "id": "ustr-section-301-excess-capacity-2026",
+    "name": "USTR Section 301 Structural Excess Capacity Probe",
+    "plain_english_explainer": "A formal US Trade Representative investigation conducted under Section 301 of the US Trade Act of 1974 targeting foreign industrial subsidies and chronic manufacturing overproduction. Unlike emergency tariffs that face court challenges, Section 301 provides durable statutory authority for Washington to levy stacked punitive duties on China and transshipment-exposed trading partners.",
+    "type": "trade_action",
+    "desk": "06-china-wider-world"
+  },
+  {
+    "current_status": "As of November 2026, MOFCOM extended its temporary suspension of secondary rare-earth export curbs by only two months to January 10, 2027, while maintaining strict export licensing on heavy rare earths vital for permanent magnets.",
+    "id": "china-mofcom-rare-earth-controls",
+    "name": "China Ministry of Commerce (MOFCOM) Rare-Earth Export Control Regime",
+    "plain_english_explainer": "MOFCOM is China's central trade ministry that administers export licenses and dual-use technology controls across global supply chains. Because China controls roughly 90% of global rare-earth refining and supplies ~85% of India's permanent magnets, MOFCOM licensing decisions directly dictate production risk for Indian EV, wind, and defense manufacturers.",
+    "type": "policy-regime",
+    "desk": "07-india-china-direct"
+  },
+  {
+    "current_status": "As of 2026 satellite imagery assessments, China has forward-deployed 12 J-20 stealth fighters across Hotan and Damxung airbases, constructed retractable-roof HQ-9 SAM shelters near Gar County/Pangong Tso, and operationalized a 4,300m-altitude UAV test hub near Shiquanhe.",
+    "id": "pla-tibetan-xinjiang-lac-infrastructure",
+    "name": "PLA Dual-Use Tibetan & Xinjiang Air-Defense/Airfield Network",
+    "plain_english_explainer": "This network comprises hardened People's Liberation Army (PLA) airbases, surface-to-air missile shelters, drone hubs, and dual-use transport corridors spanning Tibet and southern Xinjiang opposite India's northern frontier. It matters because permanent high-altitude basing compresses Chinese mobilization timelines and neutralizes the buffer benefits of localized border disengagement.",
+    "type": "military-infrastructure",
+    "desk": "07-india-china-direct"
+  },
+  {
+    "current_status": "As of late 2026 geospatial tracking by EarthSense Labs, widespread cascade dam construction and Namcha Barwa tunneling are actively progressing roughly 40–50 km north of the Arunachal Pradesh border.",
+    "id": "yarlung-tsangpo-medog-hydropower",
+    "name": "Yarlung Tsangpo (Medog) 60 GW Cascade Hydropower Project",
+    "plain_english_explainer": "The Medog project is China's massive multi-dam hydropower and tunneling mega-project on the lower Yarlung Tsangpo river in southeastern Tibet before it enters India as the Siang/Brahmaputra. It poses a long-term strategic and water-security vulnerability for northeast India due to potential downstream flow manipulation and dual-use frontier engineering.",
+    "type": "infrastructure-corridor",
+    "desk": "07-india-china-direct"
+  },
+  {
+    "current_status": "Following the 25th SR Talks eight-point consensus in Beijing (Aug 25, 2026), Indian and Chinese military teams completed a second, nearly 10-day round of Eastern Sector Corps Commander talks in early-to-mid November 2026 to establish winter patrol protocols in Arunachal Pradesh.",
+    "id": "india-china-sr-eastern-corps-mechanism",
+    "name": "India–China Special Representatives (SR) & Eastern Sector Corps Commander Mechanism",
+    "plain_english_explainer": "The Special Representatives channel—led by Indian NSA Ajit Doval and Chinese Foreign Minister Wang Yi—is the highest political dialogue for managing the India–China boundary dispute, supported operationally by local military Corps Commander talks. In 2026, expanding Corps Commander negotiations into the Eastern Sector created a formal crisis-management valve to prevent accidental clashes ahead of winter.",
+    "type": "diplomatic-mechanism",
+    "desk": "07-india-china-direct"
+  },
+  {
+    "current_status": "In 2026, Beijing's survey vessels sustain persistent Indian Ocean sweeps and shifted port replenishment calls from Sri Lanka to President Mohamed Muizzu's Maldives under continuous Indian Navy surveillance.",
+    "id": "chinese-ior-dual-use-survey-fleet",
+    "name": "Chinese Dual-Use Marine Research & Tracking Fleet (Xiang Yang Hong / Shi Yan / Yuan Wang / Da Yang)",
+    "plain_english_explainer": "These civilian-flagged Chinese oceanographic, geophysical, and space-tracking ships operate across the Indian Ocean officially for marine science and satellite telemetry. Indian and Western navies classify them as dual-use military-civil fusion assets because seabed bathymetry and thermal-layer mapping directly support People's Liberation Army Navy (PLAN) submarine operations and missile-test monitoring.",
+    "type": "maritime-fleet",
+    "desk": "07-india-china-direct"
+  },
+  {
+    "current_status": "In late November 2026, five Indian corporate challengers—Coal India, ReNew, Midwest Energy, Prozeal Green Energy, and GMDC (with NMDC)—alongside state-run IREL advanced domestic rare-earth permanent magnet initiatives to chip away at China's ~85% import share.",
+    "id": "india-repm-magnet-scheme",
+    "name": "India ₹7,280-Crore Sintered Rare Earth Permanent Magnet (REPM) Scheme",
+    "plain_english_explainer": "The REPM scheme and accompanying coastal Rare Earth Corridors in Odisha, Kerala, and Tamil Nadu represent New Delhi's flagship industrial policy to build domestic rare-earth separation and magnet-manufacturing capacity. It directly targets India's acute midstream vulnerability to Chinese magnet export controls across EVs, renewables, and defense systems.",
+    "type": "industrial-policy",
+    "desk": "07-india-china-direct"
+  },
+  {
+    "current_status": "Throughout 2026, DGTR stepped up anti-dumping and countervailing probes on Chinese chemicals, copper tubes, optical lenses, titanium dioxide, and PCB tools, reinforced by Customs Notification No. 28/2026 enforcing strict IGCR and origin rules.",
+    "id": "india-dgtr-igcr-trade-remedies",
+    "name": "India Directorate General of Trade Remedies (DGTR) & IGCR Customs Regime",
+    "plain_english_explainer": "DGTR is the investigative arm of India's Ministry of Commerce that recommends anti-dumping and anti-subsidy duties to protect domestic industry from underpriced imports, paired with Customs origin-verification rules (IGCR). As India's China trade deficit passed $105.93B in 9M 2026, DGTR has become New Delhi's primary legal shield against Chinese industrial overcapacity dumping.",
+    "type": "regulatory-body",
+    "desk": "07-india-china-direct"
+  },
+  {
+    "current_status": "In Nov 2026, Beijing rolled over $4 billion in Pakistani loans to maintain liquidity while Gwadar underutilization, ML-1 financing delays, and Balochistan insurgent threats keep physical expansion stalled.",
+    "id": "cpec-2-0",
+    "name": "China-Pakistan Economic Corridor (CPEC 2.0)",
+    "plain_english_explainer": "CPEC is China's flagship Belt and Road overland corridor connecting Xinjiang to Pakistan's Arabian Sea port of Gwadar via highways, energy grids, and planned railways. Its \"CPEC 2.0\" rebrand shifts focus from debt-heavy infrastructure toward agriculture, IT, and Balochistan minerals, but it remains critical as a strategic bypass of the Malacca Strait and a barometer of Beijing's debt exposure in Islamabad.",
+    "type": "corridor",
+    "desk": "08-pakistan-sasia-influence"
+  },
+  {
+    "current_status": "On 2026-11-25, payload specialist Muhammad Zeeshan Ali docked at Tiangong aboard Shenzhou-24 for a 5–10 day scientific mission, marking China's first foreign astronaut on a crewed flight.",
+    "id": "shenzhou-24-suparco",
+    "name": "Shenzhou-24 / SUPARCO Space Mission",
+    "plain_english_explainer": "Shenzhou-24 is a Chinese crewed spacecraft mission to the Tiangong space station developed in partnership with SUPARCO, Pakistan's national space agency. Beyond scientific prestige, it signals deepening China-Pakistan aerospace and dual-use space diplomacy aimed at projecting \"iron-brother\" alignment across South Asia.",
+    "type": "program",
+    "desk": "08-pakistan-sasia-influence"
+  },
+  {
+    "current_status": "Pakistan commissioned lead vessel PNS Hangor at Sanya on 2026-04-30, with subsequent hulls launching in Wuhan while Islamabad simultaneously expands FY2026–27 budgets for J-35 stealth fighter acquisitions.",
+    "id": "hangor-class-submarines",
+    "name": "Hangor-Class Submarine Program",
+    "plain_english_explainer": "The Hangor-class is an eight-submarine, ~$4.8–5 billion Pakistani procurement based on China's Type 039A/B Yuan-class diesel-electric boats equipped with Air-Independent Propulsion (AIP) for extended underwater endurance. Four hulls are built in China and four at Karachi Shipyard, substantially upgrading Pakistan's sea-denial posture against India in the North Arabian Sea.",
+    "type": "military-program",
+    "desk": "08-pakistan-sasia-influence"
+  },
+  {
+    "current_status": "In early Nov 2026, Chinese Foreign Minister Wang Yi pressed junta Investment Minister Aung Kyaw Hoe to accelerate CMEC and protect Chinese assets even as the Arakan Army encircles Kyaukphyu.",
+    "id": "cmec-kyaukphyu",
+    "name": "China-Myanmar Economic Corridor (CMEC) & Kyaukphyu SEZ",
+    "plain_english_explainer": "CMEC is China's strategic corridor linking landlocked Yunnan province to the Bay of Bengal via oil-gas pipelines, planned railways, and the Kyaukphyu deep-sea port and Special Economic Zone in Myanmar's Rakhine State. It gives Beijing vital Indian Ocean access bypassing the Malacca Strait, making Myanmar's civil war a direct threat to Chinese energy security.",
+    "type": "corridor",
+    "desk": "08-pakistan-sasia-influence"
+  },
+  {
+    "current_status": "In Oct 2026, China Merchants formally exited its $392 million Colombo Port logistics hub joint venture amid IMF-driven tax changes, approval delays, and regional geopolitical scrutiny.",
+    "id": "china-merchants-port-holdings",
+    "name": "China Merchants Port Holdings",
+    "plain_english_explainer": "China Merchants Port Holdings is a major Chinese state-owned port operator best known in South Asia for holding the 99-year lease on Sri Lanka's Hambantota Port. Its commercial decisions serve as a leading indicator of Beijing's risk appetite and diplomatic friction in key Indian Ocean maritime chokepoints.",
+    "type": "state-enterprise",
+    "desk": "08-pakistan-sasia-influence"
+  },
+  {
+    "current_status": "Following PM Tarique Rahman's Jun 2026 Beijing visit, Dhaka locked in a $335.78 million China Exim Bank loan for Mongla Port while advancing Chinese-backed feasibility talks on Teesta management.",
+    "id": "teesta-mongla-corridor",
+    "name": "Teesta River & Mongla Port BRI Projects",
+    "plain_english_explainer": "This infrastructure cluster pairs Chinese Export-Import Bank financing to modernize Bangladesh's Mongla Port with Beijing's bid to fund comprehensive dredging and river management along the transboundary Teesta River. Because the Teesta sits near India's narrow Siliguri Corridor, Chinese hydrological and port presence in Bangladesh represents Beijing's sharpest eastern strategic wedge in South Asia.",
+    "type": "infrastructure-cluster",
+    "desk": "08-pakistan-sasia-influence"
+  },
+  {
+    "current_status": "Throughout 2026, Graphika and DFRLab documented the network deploying AI-generated personas to target India-based Tibetan exile elections and disrupt overseas human-rights events alongside Global South narrative syndication.",
+    "id": "spamouflage-dragonbridge",
+    "name": "Spamouflage / Dragonbridge Network",
+    "plain_english_explainer": "Spamouflage (also tracked as Dragonbridge) is a prolific, covert Chinese state-linked online influence operation spanning Meta, X, YouTube, and short-video platforms. While its organic engagement is often low, its growing use of generative AI to exploit Indian domestic tensions and shape Global South perceptions makes it a persistent cognitive-warfare vector.",
+    "type": "influence-network",
+    "desk": "08-pakistan-sasia-influence"
+  },
+  {
+    "current_status": "As of late November 2026, the PBOC fixed USD/CNY at 6.7096 on Nov 26 (spot ~6.659) after raising the FX RRR from 4% to 6% effective Nov 15 to curb volatility and one-sided FX momentum.",
+    "id": "pboc-cfets-fx-regime",
+    "name": "People's Bank of China (PBOC) & CFETS Yuan Fixing Regime",
+    "plain_english_explainer": "The PBOC is China's central bank, which manages the onshore yuan through the China Foreign Exchange Trade System (CFETS) by setting a daily midpoint fixing with a strict plus-or-minus 2% trading band. Monitoring the gap between the daily fix, onshore CNY, and freely traded offshore CNH reveals whether Beijing is absorbing capital-flight pressure or actively steering currency expectations.",
+    "type": "institution",
+    "desk": "09-quant-markets-commodities"
+  },
+  {
+    "current_status": "In late November 2026, 10Y CGB yields hover near 1.62% (roughly 323 bps below US 10Y Treasuries) and 30Y CGBs near 2.04%–2.08% as ongoing LGFV refinancing bond swaps compress institutional yield alternatives.",
+    "id": "china-cgb-lgfv-debt-complex",
+    "name": "Chinese Government Bonds (CGB) & LGFV Debt Swap Complex",
+    "plain_english_explainer": "Chinese Government Bonds are Beijing's sovereign debt benchmarks and serve as the cleanest real-time gauge of domestic deflation expectations, while Local Government Financing Vehicles (LGFVs) are off-balance-sheet municipal borrowing arms used to fund infrastructure. Beijing's multi-year program swapping opaque LGFV debt into official municipal bonds lowers systemic default risk but channels cautious banks and insurers heavily into long-dated sovereign bonds.",
+    "type": "market-mechanism",
+    "desk": "09-quant-markets-commodities"
+  },
+  {
+    "current_status": "On Nov 24–25, 2026, MOFCOM extended its pause on US-targeted gallium, germanium, antimony, superhard-material, and graphite curbs until January 27, 2027, aligning with a January 10, 2027 rare-earth cliff and triggering a sell-off in Western critical-mineral equities.",
+    "id": "mofcom-critical-mineral-controls",
+    "name": "MOFCOM Critical-Mineral Export Control Regime",
+    "plain_english_explainer": "China's Ministry of Commerce (MOFCOM) administers dual-use export licensing and bans over critical minerals—including rare earths, gallium, germanium, antimony, and graphite—where China dominates global refining and processing. By alternating between tight restrictions and short tactical pauses, MOFCOM uses supply-chain chokepoints as bilateral bargaining leverage while destabilizing the financing economics of rival Western mining projects.",
+    "type": "policy-regime",
+    "desk": "09-quant-markets-commodities"
+  },
+  {
+    "current_status": "In late November 2026, Vanke's Hong Kong shares fell to record lows around HK$1.74 (-21.97% 1M) after reporting an ~RMB 8.99B Q3 net loss and seeking a three-year extension on a RMB 1.2B onshore bond due in December.",
+    "id": "china-vanke",
+    "name": "China Vanke",
+    "plain_english_explainer": "China Vanke is one of China's largest state-backed residential property developers, widely watched by global credit desks as the bellwether for whether implicit municipal backing still protects quasi-state real estate firms. Persistent Vanke bond extensions signal that China's multi-year housing slump continues to erode developer solvency and suppress upstream demand for steel and iron ore.",
+    "type": "company",
+    "desk": "09-quant-markets-commodities"
+  },
+  {
+    "current_status": "In late November 2026, CATL's Shenzhen shares slipped to RMB 204.22 (-47.79% 3M), breaking below an RMB 1 trillion market capitalization on reported November energy-storage output cuts despite upcoming December inclusion in the expanded Hang Seng Tech Index.",
+    "id": "catl",
+    "name": "Contemporary Amperex Technology (CATL)",
+    "plain_english_explainer": "CATL is the world's largest electric-vehicle and grid energy-storage battery manufacturer, anchoring China's global dominance across lithium refining and cell production. Its equity performance and production schedules act as a leading indicator for global EV demand, battery-chemical pricing, and industrial overcapacity pressure.",
+    "type": "company",
+    "desk": "09-quant-markets-commodities"
+  },
+  {
+    "current_status": "In late November 2026, BYD shares traded near HK$56.90 (-37.64% 3M) amid domestic EV price-war pressure as the automaker entered exclusive talks with INEOS Automotive to acquire its Hambach, France manufacturing plant.",
+    "id": "byd",
+    "name": "BYD Company",
+    "plain_english_explainer": "BYD is China's largest electric-vehicle and plug-in hybrid automaker, vertically integrated from battery cells to finished cars. Its pricing behavior and overseas factory acquisitions serve as a real-time diagnostic of China's domestic auto price war and Beijing's strategy for routing industrial exports around Western tariff barriers.",
+    "type": "company",
+    "desk": "09-quant-markets-commodities"
+  },
+  {
+    "current_status": "In late November 2026, Kweichow Moutai traded steadily near RMB 1,469 (+10.39% 1M, +15.41% 3M) as onshore institutional investors and ETFs rotated into its cash flows and dividends for defensive shelter despite subdued liquor retail sales.",
+    "id": "kweichow-moutai",
+    "name": "Kweichow Moutai",
+    "plain_english_explainer": "Kweichow Moutai is China's flagship state-controlled producer of high-end baijiu grain liquor, historically purchased for corporate banquets, gifting, and real-estate dealmaking. Analysts treat Moutai's stock and wholesale pricing as a high-signal proxy for domestic luxury consumption, business confidence, and onshore institutional risk appetite.",
+    "type": "company",
+    "desk": "09-quant-markets-commodities"
+  }
+]

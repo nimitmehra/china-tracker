@@ -1,0 +1,33 @@
+{
+  "id": "shanghai-municipal-leadership",
+  "name": "Shanghai Municipal Leadership",
+  "type": "institution",
+  "cluster": "ccp",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "The Party and municipal governing apparatus overseeing China's premier financial, shipping, and foreign-investment hub. Because Shanghai's top leadership serves as both a barometer for international business predictability and a stepping stone to Beijing's highest offices, simultaneous vacancies at the top signal acute governance stress.",
+  "summary": "Nov 2026 baseline (01-ccp-politics-society): Operating in a rare dual transition as of 2026-11-26—with Zhu Zhongming as acting mayor following Gong Zheng's autumn resignation and no permanent Party Secretary named to replace Chen Jining—while local leaders hold loyalty pledges.",
+  "current": {
+    "status": "Operating in a rare dual transition as of 2026-11-26—with Zhu Zhongming as acting mayor following Gong Zheng's autumn resignation and no permanent Party Secretary named to replace Chen Jining—while local leaders hold loyalty pledges."
+  },
+  "active_triggers": [],
+  "top_edges": [],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Operating in a rare dual transition as of 2026-11-26—with Zhu Zhongming as acting mayor following Gong Zheng's autumn resignation and no permanent Party Secretary named to replace Chen Jining—while local leaders hold loyalty pledges.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 01-ccp-politics-society (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Operating in a rare dual transition as of 2026-11-26—with Zhu Zhongming as acting mayor following Gong Zheng's autumn resignation and no permanent Party Secretary named to replace Chen Jining—while local leaders hold loyalty pledges.",
+      "signal_count": 1
+    }
+  ]
+}

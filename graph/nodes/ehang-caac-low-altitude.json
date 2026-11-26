@@ -1,0 +1,33 @@
+{
+  "id": "ehang-caac-low-altitude",
+  "name": "EHang & CAAC Low-Altitude Economy Framework",
+  "type": "macro_pillar",
+  "cluster": "hardtech_space",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "EHang is a Guangzhou-based pioneer of pilotless passenger air taxis (eVTOLs) and the only firm globally holding a full triad of type, production, and commercial operator approvals from the Civil Aviation Administration of China (CAAC). Together with China's 2026 Civil Aviation Law, it anchors Beijing's push to turn airspace below 300 meters into a regulated national pillar industry.",
+  "summary": "Nov 2026 baseline (04-hardtech-robotics-space): Operating under China's revised Civil Aviation Law enacted 2026-07-01, EHang runs ticketed EH216-S tourist flights in Guangzhou and Hefei while inner-city urban commuting remains tightly gated by CAAC safety sequencing.",
+  "current": {
+    "status": "Operating under China's revised Civil Aviation Law enacted 2026-07-01, EHang runs ticketed EH216-S tourist flights in Guangzhou and Hefei while inner-city urban commuting remains tightly gated by CAAC safety sequencing."
+  },
+  "active_triggers": [],
+  "top_edges": [],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Operating under China's revised Civil Aviation Law enacted 2026-07-01, EHang runs ticketed EH216-S tourist flights in Guangzhou and Hefei while inner-city urban commuting remains tightly gated by CAAC safety sequencing.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 04-hardtech-robotics-space (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Operating under China's revised Civil Aviation Law enacted 2026-07-01, EHang runs ticketed EH216-S tourist flights in Guangzhou and Hefei while inner-city urban commuting remains tightly gated by CAAC safety sequencing.",
+      "signal_count": 1
+    }
+  ]
+}

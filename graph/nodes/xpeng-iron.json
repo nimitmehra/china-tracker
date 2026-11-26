@@ -1,0 +1,43 @@
+{
+  "id": "xpeng-iron",
+  "name": "XPeng IRON Humanoid Robot",
+  "type": "capability",
+  "cluster": "hardtech_space",
+  "created": "2026-11-26",
+  "last_updated": "2026-11-26",
+  "plain_english_explainer": "IRON is the flagship general-purpose humanoid robot built by Chinese electric-vehicle maker XPeng, combining 1,500+ tactile sensors with the same in-house Turing AI chips that power XPeng's self-driving cars. It matters because Chinese EV manufacturers are aggressively cross-subsidizing robotics with automotive silicon and supply chains to capture physical AI leadership.",
+  "summary": "Nov 2026 baseline (04-hardtech-robotics-space): Unveiled at XPeng AI Day on 2026-11-25 with January 2027 hardware production slated for Q1 showroom trials and Q2 external release, though no retail price has been announced.",
+  "current": {
+    "status": "Unveiled at XPeng AI Day on 2026-11-25 with January 2027 hardware production slated for Q1 showroom trials and Q2 external release, though no retail price has been announced."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "unitree-robotics",
+      "type": "humanoid_ecosystem",
+      "weight": 7.5,
+      "directness": 1,
+      "last_activated": "2026-11-26",
+      "activation_count": 3,
+      "context": "EV-maker silicon (XPeng Turing) and STAR-listed Unitree anchor China's global robotics hardware lead."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-26",
+      "headline": "Unveiled at XPeng AI Day on 2026-11-25 with January 2027 hardware production slated for Q1 showroom trials and Q2 external release, though no retail price has been announced.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Baseline Backfill Desk 04-hardtech-robotics-space (2026-11-26)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Unveiled at XPeng AI Day on 2026-11-25 with January 2027 hardware production slated for Q1 showroom trials and Q2 external release, though no retail price has been announced.",
+      "signal_count": 1
+    }
+  ]
+}

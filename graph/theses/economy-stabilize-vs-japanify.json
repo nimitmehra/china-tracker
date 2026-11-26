@@ -1,0 +1,46 @@
+{
+  "id": "economy-stabilize-vs-japanify",
+  "title": "Domestic Economy: High-Tech Floor vs. Japanification Trap",
+  "camp_a": "High-tech manufacturing (+17.6% YoY) plus the RMB 10T LGFV debt swap establish a durable 4.5%–5.0% growth floor",
+  "camp_b": "Fourth-year property collapse (-21.6%), stalled retail (+0.4%), and 1.62% 10Y CGB yields lock China into a prolonged balance-sheet deflation trap",
+  "current_lean": "leaning_b",
+  "confidence": "high",
+  "last_updated": "2026-11-26",
+  "summary": "China's two-speed economy is splitting wider: export-linked high-tech manufacturing holds headline GDP near 4.6%, but 10Y sovereign yields at 1.62%, +0.4% retail sales, -8.1% FAI, China Vanke's latest bond extension, and an 18-month PBOC LPR freeze confirm domestic demand remains trapped in balance-sheet caution.",
+  "evidence_for_a": [
+    {
+      "date": "2026-11-26",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Q1–Q3 GDP tracked 4.6% with Oct high-tech manufacturing +17.6% YoY; RMB 10T LGFV swap cut municipal borrowing costs by >250 bps.",
+      "sources": [
+        "NBS / Desk 02"
+      ]
+    }
+  ],
+  "evidence_for_b": [
+    {
+      "date": "2026-11-26",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Oct retail plunged to +0.4% YoY, FAI -8.1%, property investment -21.6%, 10Y CGB yield ~1.62% (323 bps below US 10Y), and China Vanke seeks a 3-year bond extension at HK$1.74.",
+      "sources": [
+        "NBS / yfinance / Desk 02 & 09"
+      ]
+    }
+  ],
+  "falsifiers": {
+    "favors_a_if": [
+      "Retail sales sustain >4% YoY and 10Y CGB yields climb above 2.10% on genuine household reflation"
+    ],
+    "favors_b_if": [
+      "10Y CGB breaks below 1.50% and Vanke or a major regional bank requires emergency state bailout"
+    ]
+  },
+  "linked_nodes": [
+    "national-bureau-of-statistics",
+    "peoples-bank-of-china",
+    "china-cgb-lgfv-debt-complex",
+    "china-vanke",
+    "local-government-financing-vehicles",
+    "anti-involution-campaign"
+  ]
+}
