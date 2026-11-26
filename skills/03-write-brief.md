@@ -4,14 +4,15 @@
 
 ---
 
-## 1. Core Craft Rules (Non-Negotiable)
+## 1. Core Craft Rules (Non-Negotiable — v2.1 Crisp Scannable Standard)
 
-1. **Economist World-in-Brief Prose:** Flowing, self-contained paragraphs (4–5 sentences each): *What happened → Plain-English Who/Why context → Counterparty / other side → What to watch next*. No stacked sub-bullets inside Section I; express epistemic tags via natural English verbs (*"Beijing confirmed..."*, *"Caixin reported..."*, *"researchers allege..., though Beijing denies..."*), never clunky parenthetical audit tags.
-2. **The "Explain It To Me" Plain-English Rule:** Whenever a Chinese official, Party organ (`CMC`, `CCDI`, `NDRC`, `UFWD`), faction, or slogan (`LGFV`, `"dual circulation"`) appears, weave **1–2 crisp sentences** explaining *who/what it is, its tie to Xi or the real economy, and how a shift ripples across politics, sectors, or abroad*. Never assume China-insider familiarity.
-3. **Domain Balance Guardrail:** No single desk may exceed **50% of Section I**. Never let US–China headlines swallow China's domestic economy, frontier tech, non-US global partners (Europe, Japan, SK, ASEAN, Brazil, Africa), or India/South Asia.
-4. **Guaranteed Daily India–China Pulse:** Every Mon–Sat brief includes Section II directly summarizing verified India–China & South Asia developments from Desks 7 & 8 (or cleanly confirming quiet status in 1–2 lines).
-5. **Zero Portfolio / Stock-Picking Framing:** China's bonds, yuan, equities, and commodities are strictly **economic X-rays**—explain what Beijing is doing and what is happening in China's economy and global raw-material supply chains, never give buy/sell advice.
-6. **Deduplication:** Check the previous brief in `briefs/`. Never give a full paragraph to a story whose facts have not materially changed; reference prior threads in one line only if advancing them.
+1. **One Story = One Short `### Headline` + Short Focused Paragraph:** Never cram 3–4 separate developments into one dense paragraph. Give each Section I item a crisp `### Headline` (3–8 words) followed by 3–4 short, plain-English sentences covering **one coherent story** (*What happened → 1-line Who/What context → Concrete impact / what to watch*). If a military purge and a Shanghai political purge are distinct stories, split them into separate `###` items.
+2. **Crisp, One-Line Plain-English Explainers (Zero Verbose Stacking):** Explain unfamiliar Chinese officials, Party organs (`CCDI`, `CMC`, `NDRC`, `UFWD`), or policy terms (`LGFV`, `"dual circulation"`) in **one simple, natural phrase** (e.g., *"China's anti-corruption watchdog, the CCDI"*). Never pile 3–4 parenthetical definitions into one sentence.
+3. **Every Fact Needs Its "So What?" Implication:** Never drop a dangling statistic or fact (e.g., *"100 officers disappeared"*). Always state in one plain sentence what it *implies* for Beijing's behavior, readiness, economy, or neighbors—or explicitly note if no implication is clear yet.
+4. **Domain Balance Guardrail:** No single desk may exceed **50% of Section I**. Never let US–China headlines swallow China's domestic economy, frontier tech, non-US global partners (Europe, Japan, SK, ASEAN, Brazil, Africa), or India/South Asia.
+5. **Bulleted India–China & Neighborhood Pulse:** Section II MUST use crisp, separate **bold-labeled bullets** (e.g., **Visas & Trade**, **Rare Earths**, **LAC Border**, **Pakistan**, **Neighborhood**) rather than one clubbed paragraph, so each thread is visually distinct and scannable.
+6. **Specific Sector Labels in Section III (`Lens` Column):** Never write generic `Sector`. Always specify `Sector — Property`, `Sector — EVs`, `Sector — State Banks`, `Sector — AI/Cloud`, `Buyer — Industrial`, `Supplier — Critical Minerals`, etc. Zero stock-picking advice.
+7. **Deduplication:** Check the previous brief in `briefs/`. Never repeat a story whose facts have not materially changed.
 
 ---
 

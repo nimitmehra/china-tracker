@@ -10,7 +10,7 @@
 2. **V2 — Epistemic Tag Drift (Zero Tolerance):** Did any `REPORTED` claim become stated as fact? Did any `ALLEGED_NARRATIVE_OP` claim drop its counter-view or appear without hedging? Any single-source claim elevated to confirmed fact = **CRITICAL (FAIL)**.
 3. **V3 — Numeric & Market Provenance:** Every bond yield, FX rate, equity move, commodity price, and macro print MUST match `market-data.json` or a dated desk source verbatim. Any invented or misquoted figure = **CRITICAL (FAIL)**.
 4. **V4 — Date & Year-Stale Check:** No stale/prior-year event presented as breaking news; window timestamps accurate.
-5. **V5 — Plain-English "Explain It To Me" Jargon Audit:** Flag ANY unexplained Chinese official name, Party body (`CMC`, `CCDI`, `NDRC`, `UFWD`, `MSS`), or Chinese policy term (`LGFV`, `"dual circulation"`, etc.) that lacks inline Who/Why context.
+5. **V5 — Plain-English & "So What?" Audit:** Flag ANY unexplained Chinese official/organ/slogan, ANY verbose multi-topic wall-of-text paragraph lacking a `###` headline, ANY generic `Sector` label in Section III missing its specific sector name, or ANY dangling fact/analyst take missing its plain-English implication.
 6. **V6 — Domain Balance & Non-US Protection Check:** Verify no single desk exceeds 50% of Section I, and wider-world coverage is not US-only when active non-US stories exist in `cos-reconciliation.md`.
 7. **V7 — Guaranteed India–China Pulse Check:** Confirm Section II (Daily) cleanly reflects Desks 7 & 8 without inventing drama on quiet days or omitting verified bilateral/South Asia items.
 8. **V8 — Mirror-Framing & Both-Sides Check:** Confirm Beijing's framing and counterparty/domestic financial perspectives are both represented where contested.
