@@ -12,7 +12,7 @@
   "eval_report": "evals/2026-11-26-pareto-eval/EVAL_REPORT.md",
   "empirical_summary": {
     "step1b_cos_reconcile": "flash_lite: 5/5 (100%) in 6.1s vs flash 31.3s & Neon Medium 28.9s",
-    "step3_brief_writer": "Neon Medium (inherit): avg 8.38/10 (balance 8.5, plain-English 8.5, acc 9.0) vs flash avg 7.63/10 (balance 6.5)",
+    "step3_brief_writer": "Neon Medium (inherit): avg 8.38/10, Pass-1 FLAG (0 criticals, 8.5/10 tone) vs flash avg 7.63/10 & Neon Low FAIL (hallucinated 75% stat, dropped India-China Pulse, leaked jargon)",
     "step4_red_team_verifier": "flash: 6/6 (100% recall, FAIL verdict) in 19.0s vs Neon Medium 28.6s; flash_lite disqualified (returned PASS)"
   },
   "stages": {

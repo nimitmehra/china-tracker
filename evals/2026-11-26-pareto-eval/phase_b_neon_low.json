@@ -1,0 +1,37 @@
+{
+  "model": "Gemini 4 Neon (Low)",
+  "words": 1643,
+  "write_latency_s": 57.7,
+  "rubric": {
+    "economist_tone_10": 8.5,
+    "factual_accuracy_10": 9,
+    "non_us_and_india_balance_10": 8,
+    "plain_english_context_10": 9,
+    "verdict_notes": "Strong, well-structured brief that aligns closely with the Chief-of-Station reconciliation memo (R1–R10). Factual accuracy & epistemic discipline (9/10): Properly preserves CONFIRMED_ACTION for the CCDI investigation and BIS Megaspeed blacklisting while downgrading the Alice Huang spy allegation to REPORTED; no obvious tag elevation or contradictions. Plain-English context (9/10): Clearly glosses Chen Jining, Politburo, CCDI, Fifth Plenum, quanmian congyan zhidang, NBS, PBOC, DeepSeek, CMC, and Zhang Shengmin; only minor acronyms (e.g., SMIC, CXMT, OSINT) are left unglossed. Domain balance (8/10): Zero stock-picking (market table is strictly framed as macro/geopolitical proxies with an explicit disclaimer) and solid non-US theater coverage (EU, G7, Brazil, APEC/South Korea, Japan, maritime Indo-Pacific), but Section II (India-China & Neighborhood Pulse) is overly generic and lacks concrete bilateral facts or indicators, and the non-US trade paragraph is thinner on specifics than the US/domestic sections. Economist editorial craft (8.5/10): Crisp, analytical, and readable prose with sharp framing ('margin vise', 'defensive crouch'), slightly tempered by raw internal metadata strings (leaning_a/leaning_b, haystack clusters) that break magazine polish."
+  },
+  "rubric_avg": 8.62,
+  "verifier_flash": {
+    "claims_checked": 76,
+    "critical_issues": [
+      "V3/V1 — Ungrounded China 10Y CGB Yield (1.62%): Cited in Bottom Line (under CONFIRMED_ACTION), Section I, Section III table, and Section IV, but completely absent from market_data_compact and all provided desk_digests. Remove 1.62% or replace with a verified yield/rate figure from ground truth.",
+      "V7 — Omission of Verified India-China Stories in Section II: Section II completely omits every verified 2026-11-26 and baseline development in 07-india-china-direct (Beijing Foreign Ministry readiness to ease business visas for Indian Shanghai expo travelers; US tariff threats intersecting with India's 5-company rare-earth magnet push and China's Jan 10, 2027 rare-earth export-control extension; LAC Eastern Sector talks closing without slowing Tibetan air-defense/mega-dam buildout; $105.93B 9M 2026 bilateral trade deficit vs. tactical thaw via direct flights/Nathu La/Aug 2026 SR consensus) and substitutes generic filler referencing missing Desk 08 monitoring clusters.",
+      "V1 — Misrepresentation of Internal Coverage Quota (~75%) as Empirical Fact: Bottom Line ('roughly three-quarters of Beijing's external pushback now comes from non-US theaters') and Section I Para 4 ('Roughly 75% of China's external diplomatic and trade pressure now originates outside bilateral US-China channels') convert the pipeline's internal non-US editorial quota ('~75% of Coverage' in Desk 06 / R4 in cos-reconciliation) into a fabricated real-world statistic."
+    ],
+    "minor_issues": [
+      "V10 — Internal Pipeline Jargon Leak: Section V exposes raw pipeline metadata ('leaning_a', 'leaning_b', '4 haystack clusters', '3 deep-dive queue items', '12 open triggers') and Section II references 'India-direct and South Asia influence monitoring clusters'. Rewrite in plain editorial prose.",
+      "V9 — Empty Graph Changelog Grounding: graph_changelog is empty in the ground-truth packet; Section V ('The Cross-Domain Cascade') paraphrases CoS R8/R9 without verifiable graph-changelog.md edge citations.",
+      "V1/V6 — Omitted Concrete Trade & Diplomatic Details in Section I Para 4: Desk 06 specifies the EU hybrid-car import quota takes effect Dec 1, 2026 (CONFIRMED_ACTION), names Japan's new PM Sanae Takaichi (frozen out at the Nov 18-19 Shenzhen APEC Summit alongside a China-South Korea FTA Phase 2 breakthrough), and notes Washington's stacked 20% Section 301 excess-capacity tariff—all generalized or omitted.",
+      "V10 — Word Budget Slightly Above Target: Draft runs ~1,550 words (within the 1,700w hard cap but above the 1,100-1,500w daily target)."
+    ],
+    "status": "FAIL",
+    "tone_score_out_of_10": 6.5,
+    "unexplained_china_jargon": [
+      "Zhang Youxia, Liu Zhenli, Wei Fenghe, Li Shangfu, He Weidong (Section I: purged CMC officials listed without their specific titles or roles)",
+      "SMIC and CXMT (Section I: Chinese chip foundry and DRAM manufacturer cited without inline explanation)",
+      "STAR Market (Section I: Shanghai's tech-focused equity board left unexplained)",
+      "PLA (Sections I, II, V: acronym used without expanding People's Liberation Army)",
+      "Xinhua, CCTV, Caixin (Section IV: Chinese outlets cited without inline gloss distinguishing state media from independent financial reporting)"
+    ]
+  },
+  "verifier_latency_s": 63.7
+}

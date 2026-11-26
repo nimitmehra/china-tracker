@@ -25,7 +25,13 @@
 | `flash` | 1502 | 116.3s | 9 | 8 | 6.5 | 7 | 7.62 |
 | `inherit` | 1438 | 155.6s | 9 | 8.5 | 8.5 | 7.5 | 8.38 |
 
-## 2. Empirical Pareto Winners (Written to `config/model-routing.json`)
+## 2. Phase B — `Gemini 4 Neon (Low)` Writer Stress Test (Pinned `flash` Verifier)
+| Writer Model | Words | Latency | Pass-1 `flash` Verifier | Verifier Tone | Decision |
+|---|---:|---:|---|---:|---|
+| `Gemini 4 Neon (Low)` | 1,643 | 57.7s | **`FAIL`** (metadata-to-fact "75%" hallucination, dropped India-China Pulse, leaked `leaning_a`/`haystack` jargon) | 6.5/10 | **Disqualified** |
+| **`Gemini 4 Neon (Medium)`** 🏆 | **1,438** | 155.6s | **`FLAG`** (0 criticals, Pass-1 clean) | **8.5/10** | **Locked Winner** |
+
+## 3. Empirical Pareto Winners (Locked in `config/model-routing.json`)
 - **Stage 1B (CoS Reconcile):** `flash_lite`
 - **Stage 3 (Brief Writer):** `inherit`
 - **Stage 4 (Red-Team Verifier):** `flash`
