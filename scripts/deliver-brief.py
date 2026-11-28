@@ -22,6 +22,10 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parent.parent
+GITHUB_BRIEF_URL_TEMPLATE = (
+    "https://github.com/nimitmehra/china-tracker/blob/main/briefs/{date}-{edition}.md"
+)
+GITHUB_VIEWER_URL = "https://nimitmehra.com/china-tracker/viewer.html"
 
 
 def read_cred(path: Path) -> str | None:
@@ -57,7 +61,10 @@ def build_summary(brief_text: str, date_str: str, edition: str) -> str:
     if ind_pulse:
         parts.extend(["INDIA-CHINA PULSE:", _truncate_clean(re.sub(r"\*\*", "", ind_pulse), 1400), ""])
     if sig:
-        parts.extend(["SIGNAL YOU MIGHT MISS:", _truncate_clean(re.sub(r"\*\*", "", sig), 750), ""])
+        parts.extend(["SIGNAL YOU MIGHT MISS:", _truncate_clean(re.sub(r"\*\*", "", sig), 700), ""])
+    github_url = GITHUB_BRIEF_URL_TEMPLATE.format(date=date_str, edition=edition)
+    parts.append(f"Full brief (GitHub): {github_url}")
+    parts.append(f"Graph viewer: {GITHUB_VIEWER_URL}")
     parts.append("Full Economist brief attached (.md).")
     return _truncate_clean("\n".join(parts), 3900)
 
