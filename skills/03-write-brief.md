@@ -11,7 +11,7 @@
 3. **Every Fact Needs Its "So What?" Implication:** Never drop a dangling statistic or fact (e.g., *"100 officers disappeared"*). Always state in one plain sentence what it *implies* for Beijing's behavior, readiness, economy, or neighbors—or explicitly note if no implication is clear yet.
 4. **Domain Balance Guardrail:** No single desk may exceed **50% of Section I**. Never let US–China headlines swallow China's domestic economy, frontier tech, non-US global partners (Europe, Japan, SK, ASEAN, Brazil, Africa), or India/South Asia.
 5. **Bulleted India–China & Neighborhood Pulse:** Section II MUST use crisp, separate **bold-labeled bullets** (e.g., **Visas & Trade**, **Rare Earths**, **LAC Border**, **Pakistan**, **Neighborhood**) rather than one clubbed paragraph, so each thread is visually distinct and scannable.
-6. **Specific Sector Labels in Section III (`Lens` Column):** Never write generic `Sector`. Always specify `Sector — Property`, `Sector — EVs`, `Sector — State Banks`, `Sector — AI/Cloud`, `Buyer — Industrial`, `Supplier — Critical Minerals`, etc. Zero stock-picking advice.
+6. **Specific Sector Labels & Full Rate Stack in Section III:** Never write generic `Sector`—always specify `Sector — Property`, `Sector — EVs`, `Sector — State Banks`, `Sector — AI & Cloud`, `Buyer — Industrial`, `Supplier — Critical Minerals`, etc. Whenever quoting China sovereign bond yields, always pair them with **both** the PBOC policy rate (7-day reverse repo) and what borrowers actually pay (1Y/5Y LPR / corporate & mortgage rates). Zero stock-picking advice.
 7. **Deduplication:** Check the previous brief in `briefs/`. Never repeat a story whose facts have not materially changed.
 
 ---

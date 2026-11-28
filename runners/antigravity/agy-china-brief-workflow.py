@@ -25,9 +25,9 @@ import time
 from datetime import date
 from pathlib import Path
 
-ROOT = Path(WORKSPACES[0]) if WORKSPACES else Path("/Users/nimitmehra/manus/China-Tracker")
+ROOT = Path(WORKSPACES[0]) if WORKSPACES else Path("/Users/nimitmehra/manus/china-tracker")
 if not (ROOT / "config" / "model-routing.json").exists():
-    ROOT = Path("/Users/nimitmehra/manus/China-Tracker")
+    ROOT = Path("/Users/nimitmehra/manus/china-tracker")
 
 run_date = (args or {}).get("date") or date.today().isoformat()
 edition = (args or {}).get("edition", "daily")

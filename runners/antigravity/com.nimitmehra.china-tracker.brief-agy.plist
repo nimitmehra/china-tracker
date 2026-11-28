@@ -2,25 +2,88 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-  <key>Label</key>
-  <string>com.nimitmehra.china-tracker.brief-agy</string>
-  <key>ProgramArguments</key>
-  <array>
-    <string>/bin/bash</string>
-    <string>/Users/nimitmehra/manus/China-Tracker/runners/antigravity/run-china-brief-agy.sh</string>
-  </array>
-  <key>StartCalendarInterval</key>
-  <dict>
-    <key>Hour</key>
-    <integer>14</integer>
-    <key>Minute</key>
-    <integer>30</integer>
-  </dict>
-  <key>WorkingDirectory</key>
-  <string>/Users/nimitmehra/manus/China-Tracker</string>
-  <key>StandardOutPath</key>
-  <string>/Users/nimitmehra/manus/China-Tracker/logs/launchd-stdout.log</string>
-  <key>StandardErrorPath</key>
-  <string>/Users/nimitmehra/manus/China-Tracker/logs/launchd-stderr.log</string>
+    <key>Label</key>
+    <string>com.nimitmehra.china-tracker.brief-agy</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/nimitmehra/manus/china-tracker/runners/antigravity/run-china-brief-agy.sh</string>
+        <string>--publish</string>
+        <string>--notify</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/nimitmehra/manus/china-tracker</string>
+
+    <!-- ============================================================
+         CHINA-TRACKER STRATEGIC OBSERVATORY — ANTIGRAVITY AUTOMATED RUNNER
+         ============================================================
+         Scheduled daily (Mon-Sun) at 14:30 IST (post-Shanghai/HK close).
+         Mon-Sat runs Daily edition (36h lookback); Sun runs Sunday Synthesis (168h).
+         Runs end-to-end:
+           Step 0:   Python pre-sweep (backup, RSS/CDT/press, China bonds/FX/commodities, open triggers)
+           Step 1:   9 parallel blind intel desks (gemini-4-neon-low, 7-of-9 tolerance)
+           Step 2:   Single-mutator graph/thesis/haystack update + validate + viewer + compact_packet
+           Step 3-4: CoS [flash_lite] -> Economist Brief v2.1 [gemini-4-neon-medium] ->
+                     Red-Team Verifier [flash] (+ up to 2 surgical rewrites)
+           Step 5A:  Verifier-gated GitHub commit + push (PASS or FLAG)
+           Step 5B:  Telegram delivery (summary + full .md attachment)
+
+         TO RELOAD:
+           cp runners/antigravity/com.nimitmehra.china-tracker.brief-agy.plist ~/Library/LaunchAgents/
+           launchctl bootout gui/$(id -u) ~/Library/LaunchAgents/com.nimitmehra.china-tracker.brief-agy.plist 2>/dev/null || true
+           launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.nimitmehra.china-tracker.brief-agy.plist
+
+         TO RUN MANUALLY RIGHT NOW:
+           bash runners/antigravity/run-china-brief-agy.sh --publish --notify
+         ============================================================ -->
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>14</integer>
+        <key>Minute</key>
+        <integer>30</integer>
+    </dict>
+
+    <key>StandardOutPath</key>
+    <string>/Users/nimitmehra/manus/china-tracker/logs/launchd-stdout.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/Users/nimitmehra/manus/china-tracker/logs/launchd-stderr.log</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/Users/nimitmehra/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <key>HOME</key>
+        <string>/Users/nimitmehra</string>
+        <key>TZ</key>
+        <string>Asia/Kolkata</string>
+    </dict>
+
+    <key>SoftResourceLimits</key>
+    <dict>
+        <key>NumberOfFiles</key>
+        <integer>65536</integer>
+    </dict>
+
+    <key>LowPriorityIO</key>
+    <true/>
+
+    <key>Nice</key>
+    <integer>5</integer>
+
+    <key>RunAtLoad</key>
+    <false/>
+
+    <key>WakeSystem</key>
+    <true/>
+
+    <key>ProcessType</key>
+    <string>Background</string>
+
+    <key>ExitTimeOut</key>
+    <integer>7200</integer>
 </dict>
 </plist>

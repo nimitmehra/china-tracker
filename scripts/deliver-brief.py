@@ -31,24 +31,35 @@ def read_cred(path: Path) -> str | None:
     return val or None
 
 
+def _truncate_clean(text: str, limit: int) -> str:
+    if len(text) <= limit:
+        return text
+    cut = text[:limit].rsplit(" ", 1)[0].rstrip(" ,;:-")
+    return cut + "…"
+
+
 def build_summary(brief_text: str, date_str: str, edition: str) -> str:
     title = f"China Observatory Brief — {date_str} ({edition.title()})"
-    m_bl = re.search(r"\*\*Bottom Line:\*\*\s*\n([\s\S]+?)(?=\n---|\n##)", brief_text)
+    m_bl = re.search(
+        r"(?:\*\*Bottom Line:\*\*|##\s+(?:1\.\s+)?The Week in China|\*\*The Week in China:?\*\*)\s*\n([\s\S]+?)(?=\n---|\n##)",
+        brief_text,
+    )
     bottom_line = m_bl.group(1).strip() if m_bl else ""
     m_ind = re.search(r"## II\. India[–-]China[^\n]*\n+([\s\S]+?)(?=\n---|\n##)", brief_text)
     ind_pulse = m_ind.group(1).strip() if m_ind else ""
     m_sig = re.search(r"\*\*The Signal You Might Miss:[^\n]*\*\*\s*\n+([\s\S]+?)(?=\n\*\*|\n---|\Z)", brief_text)
-    sig = m_sig.group(1).strip()[:500] if m_sig else ""
+    sig = m_sig.group(1).strip() if m_sig else ""
 
     parts = [title, ""]
     if bottom_line:
-        parts.extend(["BOTTOM LINE:", re.sub(r"\*\*", "", bottom_line), ""])
+        label = "THE WEEK IN CHINA:" if edition == "sunday" else "BOTTOM LINE:"
+        parts.extend([label, _truncate_clean(re.sub(r"\*\*", "", bottom_line), 1300), ""])
     if ind_pulse:
-        parts.extend(["INDIA-CHINA PULSE:", re.sub(r"\*\*", "", ind_pulse)[:500], ""])
+        parts.extend(["INDIA-CHINA PULSE:", _truncate_clean(re.sub(r"\*\*", "", ind_pulse), 1400), ""])
     if sig:
-        parts.extend(["SIGNAL YOU MIGHT MISS:", re.sub(r"\*\*", "", sig), ""])
+        parts.extend(["SIGNAL YOU MIGHT MISS:", _truncate_clean(re.sub(r"\*\*", "", sig), 750), ""])
     parts.append("Full Economist brief attached (.md).")
-    return "\n".join(parts)[:3800]
+    return _truncate_clean("\n".join(parts), 3900)
 
 
 def send_text(token: str, chat_id: str, text: str) -> dict:
