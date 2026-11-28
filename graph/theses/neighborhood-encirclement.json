@@ -5,7 +5,7 @@
   "camp_b": "Local sovereignty politics, IMF debt guardrails, active civil war in Myanmar, and Indian counter-diplomacy sharply cap Beijing's durable control",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "summary": "Beijing is winning selective maritime and hydrological wedges—locking in a $335.8M Mongla Port loan and Teesta talks in Bangladesh plus Maldives survey-ship replenishment—but suffered three major 2026 setbacks: Nepal's PM Balendra Shah pivoted to a $1.6B Indian package (Nov 22–23), China Merchants exited its $392M Colombo hub, and the Arakan Army encircled Kyaukphyu.",
   "evidence_for_a": [
     {
@@ -24,6 +24,14 @@
       "evidence": "Nepal PM Balendra Shah secured $1.6B Indian aid package bypassing Beijing; China Merchants exited $392M Colombo hub (Oct); Arakan Army encircles Kyaukphyu.",
       "sources": [
         "Desk 08 Baseline"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Bangladesh PM's adviser conditioned CMBEC on Rakhine stabilization while Beijing shielded Myanmar's junta post-ICJ ruling; Sri Lanka's Daily FT exposed a Chinese Embassy 'visa wall' clashing with CMG's Colombo media blitz.",
+      "sources": [
+        "The Daily Star / The Irrawaddy / Daily FT / Desk 08"
       ]
     }
   ],

@@ -4,24 +4,25 @@
   "type": "company_champion",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "plain_english_explainer": "One of China's largest and historically most financially conservative property developers, backed by state-owned Shenzhen Metro Group. Because markets long viewed Vanke as a bellwether for surviving state-affiliated developers, its recurring debt extensions signal how deeply the property slump continues to drain sector liquidity.",
-  "summary": "Nov 2026 baseline (02-domestic-economy-sectors): Reportedly negotiating a three-year principal extension on an onshore RMB 1.2 billion (~$180 million) bond maturing December 15, 2026, with proposed upfront cash repayments falling well below half of the 40% offered in January. In late November 2026, Vanke's Hong Kong shares fell to record lows around HK$1.74 (-21.97% 1M) after reporting an ~RMB 8.99B Q3 net loss and seeking a three-year extension on a RMB 1.2B onshore bond due in December.",
+  "summary": "China Vanke formally proposed paying 5% cash upfront and deferring 95% of its RMB 1.2B (~$180M) Dec 15 onshore bond by three years to Dec 2029, with a creditor vote scheduled for Dec 8, 2026. Despite a +4.02% 1D liquidity bounce to HK$1.81 on Beijing's 'national team' pledge, shares remain down -17.73% 1M after an ~RMB 8.99B Q3 loss.",
   "current": {
-    "status": "Reportedly negotiating a three-year principal extension on an onshore RMB 1.2 billion (~$180 million) bond maturing December 15, 2026, with proposed upfront cash repayments falling well below half of the 40% offered in January."
+    "status": "Formal 5% upfront / 95% 3-year deferral tabled on RMB 1.2B Dec 15 bond; creditor vote Dec 8, 2026 (HK$1.81, -17.73% 1M)."
   },
   "active_triggers": [
     {
       "id": "vanke-dec15-bond-extension",
       "condition": "Outcome of China Vanke's RMB 1.2B onshore bond maturing 2026-12-15 (3-year extension vs default/Shenzhen Metro bailout)",
-      "status": "watching",
+      "status": "active",
       "cascade": [
         "china-vanke",
         "china-cgb-lgfv-debt-complex",
         "peoples-bank-of-china"
       ],
       "added": "2026-11-26",
-      "note_2026-11-26": "HK shares at HK$1.74 (-21.97% 1M) after ~RMB 8.99B Q3 loss."
+      "note_2026-11-26": "HK shares at HK$1.74 (-21.97% 1M) after ~RMB 8.99B Q3 loss.",
+      "note_2026-11-28": "Formal 5% upfront / 95% 3-year deferral tabled Nov 27–28; creditor vote scheduled 2026-12-08."
     }
   ],
   "top_edges": [
@@ -30,12 +31,24 @@
       "type": "property_credit_stress",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-11-26",
-      "activation_count": 4,
-      "context": "Vanke RMB 8.99B Q3 loss & 3-year bond extension request underscore ongoing real-estate drag."
+      "last_activated": "2026-11-28",
+      "activation_count": 5,
+      "context": "Formal 5% upfront / 95% 3-year deferral tabled Nov 27–28; Dec 8 vote."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-28",
+      "headline": "Vanke formally tabled second-extension terms for its RMB 1.2B Dec 15 onshore bond—5% cash upfront and 95% deferred 3 years to Dec 2029—with creditor vote set for Dec 8; HK shares bounced +4.02% 1D to HK$1.81 (-17.73% 1M) on State Council liquidity pledge.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "The Edge Malaysia (2026-11-27)",
+        "Economic Times (2026-11-27)",
+        "Caixin Global (2026-11-27)",
+        "market-data.json (2026-11-28)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-26",
       "headline": "Reportedly negotiating a three-year principal extension on an onshore RMB 1.2 billion (~$180 million) bond maturing December 15, 2026, with proposed upfront cash repayments falling well below half of the 40% offered in January.",

@@ -4,7 +4,7 @@
   "type": "company_champion",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "plain_english_explainer": "China Merchants Port Holdings is a major Chinese state-owned port operator best known in South Asia for holding the 99-year lease on Sri Lanka's Hambantota Port. Its commercial decisions serve as a leading indicator of Beijing's risk appetite and diplomatic friction in key Indian Ocean maritime chokepoints.",
   "summary": "Nov 2026 baseline (08-pakistan-sasia-influence): In Oct 2026, China Merchants formally exited its $392 million Colombo Port logistics hub joint venture amid IMF-driven tax changes, approval delays, and regional geopolitical scrutiny.",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "chinese-ior-dual-use-survey-fleet",
       "type": "ior_port_realignment",
-      "weight": 7.5,
+      "weight": 7.25,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-28",
+      "headline": "China Media Group (CMG) co-hosted Colombo film festival with PM Amarasuriya (Nov 27–28), while Sri Lanka's Daily FT exposed local trader anger over China's asymmetric Colombo Embassy 'visa wall.'",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Xinhua / CGTN (2026-11-28)",
+        "Daily FT Sri Lanka (2026-11-28)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-26",
       "headline": "In Oct 2026, China Merchants formally exited its $392 million Colombo Port logistics hub joint venture amid IMF-driven tax changes, approval delays, and regional geopolitical scrutiny.",

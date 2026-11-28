@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "plain_english_explainer": "The Medog project is China's massive multi-dam hydropower and tunneling mega-project on the lower Yarlung Tsangpo river in southeastern Tibet before it enters India as the Siang/Brahmaputra. It poses a long-term strategic and water-security vulnerability for northeast India due to potential downstream flow manipulation and dual-use frontier engineering.",
   "summary": "Nov 2026 baseline (07-india-china-direct): As of late 2026 geospatial tracking by EarthSense Labs, widespread cascade dam construction and Namcha Barwa tunneling are actively progressing roughly 40–50 km north of the Arunachal Pradesh border.",
   "current": {
@@ -20,14 +20,15 @@
         "india-china-sr-eastern-corps-mechanism"
       ],
       "added": "2026-11-26",
-      "note_2026-11-26": "EarthSense Labs confirms active cascade dam & tunneling 40–50 km north of border."
+      "note_2026-11-26": "EarthSense Labs confirms active cascade dam & tunneling 40–50 km north of border.",
+      "note_2026-11-28": "No new satellite OSINT of primary river diversion; local Arunachal protests persist against India's 9.2 BCM SUMP buffer."
     }
   ],
   "top_edges": [
     {
       "to": "india-china-sr-eastern-corps-mechanism",
       "type": "water_security_friction",
-      "weight": 10.0,
+      "weight": 9.67,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -35,6 +36,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-28",
+      "headline": "No new satellite OSINT of river diversion/cofferdam closure; Nov 27 Indian policy reporting highlighted indigenous Arunachal resistance to India's 9.2 BCM Siang Upper Multipurpose Project (SUMP) buffer.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "India Today NE / GKToday (2026-11-27)"
+      ],
+      "significance": "low"
+    },
     {
       "date": "2026-11-26",
       "headline": "As of late 2026 geospatial tracking by EarthSense Labs, widespread cascade dam construction and Namcha Barwa tunneling are actively progressing roughly 40–50 km north of the Arunachal Pradesh border.",

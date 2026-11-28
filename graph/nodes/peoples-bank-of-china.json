@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "plain_english_explainer": "China's central bank, which sets monetary policy, manages banking-system liquidity, oversees interest-rate benchmarks like the Loan Prime Rate (LPR), and guides the renminbi exchange rate. Its policy calibration determines whether credit flows revive domestic demand or stay constrained to protect commercial banks' thin net interest margins.",
   "summary": "Nov 2026 baseline (02-domestic-economy-sectors): Held the 1-year LPR at 3.0% (18th straight month) and 5-year LPR at 3.5% on November 20, 2026, while dropping near-term easing language in its Q3 report and piloting DR001-linked floating loan benchmarks.",
   "current": {
@@ -17,12 +17,22 @@
       "type": "currency_management",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-11-26",
-      "activation_count": 5,
-      "context": "PBOC raised FX RRR to 6% on Nov 15 and held LPR flat 18 months, anchoring USD/CNY near 6.659."
+      "last_activated": "2026-11-28",
+      "activation_count": 6,
+      "context": "PBOC fixed USD/CNY ~534 pips weaker than spot (6.7075 vs 6.6541) while holding LPRs flat."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-28",
+      "headline": "PBOC held 1Y/5Y LPRs frozen at 3.0%/3.5% for an 18th month (using overnight reverse repo at 1.25% as daily anchor since Nov 2), as the State Council leaned on Central Huijin equity support instead of rate cuts.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "State Council gov.cn (2026-11-27)",
+        "TradingEconomics (2026-11-27)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-26",
       "headline": "Held the 1-year LPR at 3.0% (18th straight month) and 5-year LPR at 3.5% on November 20, 2026, while dropping near-term easing language in its Q3 report and piloting DR001-linked floating loan benchmarks.",

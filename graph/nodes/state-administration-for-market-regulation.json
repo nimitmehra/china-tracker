@@ -15,7 +15,7 @@
     {
       "to": "anti-involution-campaign",
       "type": "regulatory_enforcement",
-      "weight": 10.0,
+      "weight": 9.67,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,

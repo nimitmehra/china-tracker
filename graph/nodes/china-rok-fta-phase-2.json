@@ -4,7 +4,7 @@
   "type": "macro_pillar",
   "cluster": "wider_world",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "plain_english_explainer": "A major bilateral upgrade to the 2015 China–South Korea Free Trade Agreement that expands market opening beyond physical goods into services, cross-border investment, and financial cooperation. It matters because it deepens supply-chain integration between Beijing and a key US treaty ally even as Washington pressures partners to de-risk from Chinese overcapacity.",
   "summary": "Nov 2026 baseline (06-china-wider-world): China and South Korea formally announced the substantial conclusion of Phase 2 negotiations during the Xi Jinping–Lee Jae Myung bilateral in Shenzhen on November 18, 2026.",
   "current": {
@@ -13,6 +13,16 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-11-28",
+      "headline": "China's IAEA Ambassador Li Song formally objected to South Korea's nuclear-powered submarine safeguards (Nov 27–28, backed by US State Dept under Article 14), exposing the security ceiling of the Nov 18 APEC Shenzhen trade thaw.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "VOA English News (2026-11-28)",
+        "Korea Herald / Chosun (2026-11-27)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-26",
       "headline": "China and South Korea formally announced the substantial conclusion of Phase 2 negotiations during the Xi Jinping–Lee Jae Myung bilateral in Shenzhen on November 18, 2026.",

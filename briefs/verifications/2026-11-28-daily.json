@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-28",
+  "edition": "daily",
+  "status": "FLAG",
+  "claims_checked": 46,
+  "critical_issues": [],
+  "minor_issues": [
+    "V4 Tense Mismatch (Bottom Line): Draft states Nathu La border trade \"closed for winter\", whereas Desk 07 confirms it closes on November 30 (two days after the Nov 28 brief date). Fixed inline to \"closing November 30\".",
+    "V1/V3 Instrument & Attribution Precision: Section I labeled CNXT as \"ChiNext growth index\" rather than \"ChiNext ETF\", wrote \"eight civilian barges and vessels\" (only four were barges), and attributed DeepSeek's Concordia AI audit directly to DeepSeek publishing; Section IV conflated China Daily with Xinhua/Global Times on Senkaku patrol framing. Fixed inline.",
+    "V3 Exact Decimal Match (Section III): ICBC price (HK$7.625), US 10Y (4.936%), Copper ($5.517/lb), and several 1M percentage moves were rounded differently from market_data_compact; standardized inline to match market_data_compact verbatim.",
+    "V5 Plain-English Micro-Polish: Section III used raw chemical symbols \"Ga/Ge/Sb\" instead of spelling out gallium, germanium, and antimony; Section II used \"ML-1\" without spelling out \"Main Line-1 (ML-1)\"; Section I omitted a brief parenthetical explaining the MATCH Act; Section IV lacked \"satellite\" after \"Yaogan-49\". Fixed inline.",
+    "V10 Word Budget: Original draft totaled ~1,792 prose words, slightly exceeding the 1,700-word Daily ceiling. Tightened redundant phrasing inline without dropping facts or explainers to bring total under 1,700 words."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 8.5,
+  "word_count": 1944,
+  "elapsed_s": 428.5
+}

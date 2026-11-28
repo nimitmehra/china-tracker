@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "plain_english_explainer": "Huawei's Ascend processor line and CloudMatrix super-clusters form China's primary domestic alternative to Nvidia's restricted AI graphics chips, backed by Huawei semiconductor chief He Tingbo's Tau Scaling Law (optimizing signal delay and 3D packaging rather than shrinking transistors). It matters because Huawei anchors Beijing's effort to build an end-to-end, sanctions-proof AI hardware and software stack spanning EDA tools, accelerators, and optical interconnects.",
   "summary": "Nov 2026 baseline (03-ai-compute-semis): On 2026-11-24, Huawei and Hangzhou partner Phlexing Technology announced domestic EDA chip-design breakthroughs built around Huawei's Tau Scaling Law as UBS projected domestic AI accelerators could capture 88% of China's market by 2028.",
   "current": {
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-28",
+      "headline": "Huawei founder Ren Zhengfei (NYT interview, Nov 27–28) credited US curbs with accelerating domestic R&D ($27B+/yr) across Ascend 950 clustering, 'Tao EDA,' and Tau Scaling Law.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Chosun Ilbo (2026-11-27)",
+        "Tech in Asia (2026-11-27)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-26",
       "headline": "On 2026-11-24, Huawei and Hangzhou partner Phlexing Technology announced domestic EDA chip-design breakthroughs built around Huawei's Tau Scaling Law as UBS projected domestic AI accelerators could capture 88% of China's market by 2028.",

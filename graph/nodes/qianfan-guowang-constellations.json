@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "hardtech_space",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "plain_english_explainer": "Qianfan (backed by the Shanghai municipal government) and Guowang (directed by China's central state) are China's two planned low-Earth orbit broadband satellite mega-constellations intended to rival SpaceX's Starlink. Together they represent tens of thousands of planned satellites aimed at securing global communications sovereignty and dual-use orbital infrastructure.",
   "summary": "Nov 2026 baseline (04-hardtech-robotics-space): Qianfan reached roughly 275 active satellites in low-Earth orbit by late November 2026, while Guowang continues procurement and early deployment pending higher-cadence reusable rocket capacity.",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "aerospace_ecosystem",
-      "weight": 4.5,
+      "weight": 4.35,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -23,6 +23,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-28",
+      "headline": "China launched Yaogan-49 (Group 01) on Long March-2D (681st flight) on Nov 26, same day Hainan's HICAL floated self-propelled offshore rocket-recovery vessel Tianju to accelerate turnaround for Guowang (~249 sats) and Qianfan/G60 (~266 sats).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "China Daily (2026-11-26)",
+        "Pandaily (2026-11-26)",
+        "KeepTrack / Tech Times (2026-11-27)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-26",
       "headline": "Qianfan reached roughly 275 active satellites in low-Earth orbit by late November 2026, while Guowang continues procurement and early deployment pending higher-cadence reusable rocket capacity.",

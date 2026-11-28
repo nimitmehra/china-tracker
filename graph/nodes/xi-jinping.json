@@ -4,7 +4,7 @@
   "type": "person",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "plain_english_explainer": "General Secretary of the Chinese Communist Party, President of China, and Chairman of the Central Military Commission, serving as China's paramount leader since 2012. His governance relies on centralized ideological discipline and relentless anti-corruption purges that increasingly target even senior technocrats and military officers he personally promoted.",
   "summary": "Nov 2026 baseline (01-ccp-politics-society): Using the Fifth Plenum discipline mandate and sweeping CCDI investigations—including Chen Jining's November 2026 ouster—to enforce loyalty and tighten delegate vetting ahead of an expected fourth term at the late-2027 21st Party Congress.",
   "current": {
@@ -33,7 +33,7 @@
     {
       "to": "fifteenth-five-year-plan",
       "type": "strategic_direction",
-      "weight": 10.0,
+      "weight": 9.67,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -41,6 +41,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-28",
+      "headline": "State Secrets Protection publisher Gold Wall Press publicized a death sentence for former central official 'Ma' over espionage (Nov 23 release, Nov 26–27 coverage), reinforcing Xi's cadre security campaign.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "The Guardian (2026-11-26)",
+        "CBS News (2026-11-26)"
+      ],
+      "significance": "low"
+    },
     {
       "date": "2026-11-26",
       "headline": "Using the Fifth Plenum discipline mandate and sweeping CCDI investigations—including Chen Jining's November 2026 ouster—to enforce loyalty and tighten delegate vetting ahead of an expected fourth term at the late-2027 21st Party Congress.",

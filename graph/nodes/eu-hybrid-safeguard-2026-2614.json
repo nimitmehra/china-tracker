@@ -4,7 +4,7 @@
   "type": "macro_pillar",
   "cluster": "wider_world",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "plain_english_explainer": "This European Commission trade regulation imposes strict quantitative border caps on imported hybrid vehicles (HEVs, PHEVs, and MHEVs) entering the EU under WTO safeguard rules. It matters because it closes the major tariff loophole Chinese automakers used after Brussels levied up to 45% anti-subsidy duties on pure electric cars, blocking excess units outright rather than merely taxing them.",
   "summary": "Nov 2026 baseline (06-china-wider-world): Takes effect December 1, 2026 for an initial 200-day safeguard window capping Chinese hybrid exports at 191,780 units across three phased tranches.",
   "current": {
@@ -22,7 +22,8 @@
         "byd"
       ],
       "added": "2026-11-26",
-      "note_2026-11-26": "EREVs carved out into harsher up-to-45% BEV tariff bucket."
+      "note_2026-11-26": "EREVs carved out into harsher up-to-45% BEV tariff bucket.",
+      "note_2026-11-28": "Takes effect 2026-12-01; MOFCOM reserved WTO rights but withheld retaliatory duties; BYD in exclusive talks for INEOS Hambach, France plant."
     }
   ],
   "top_edges": [
@@ -31,12 +32,23 @@
       "type": "localization_pressure",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-11-26",
-      "activation_count": 4,
-      "context": "Quantitative EU hybrid quotas and EREV exclusion accelerate BYD's Hungary & France plant push."
+      "last_activated": "2026-11-28",
+      "activation_count": 5,
+      "context": "BYD in exclusive talks for INEOS Hambach, France plant ahead of Dec 1 EU hybrid cap."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-28",
+      "headline": "Ahead of Dec 1 enforcement, MOFCOM spokesperson He Yadong voiced dissatisfaction and reserved WTO rights but withheld retaliatory duties; BYD pursues INEOS Hambach, France plant.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Caixin Global (2026-11-27)",
+        "SCMP (2026-11-28)",
+        "Global Times (2026-11-27)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-26",
       "headline": "Takes effect December 1, 2026 for an initial 200-day safeguard window capping Chinese hybrid exports at 191,780 units across three phased tranches.",

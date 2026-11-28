@@ -5,7 +5,7 @@
   "camp_b": "Fourth-year property collapse (-21.6%), stalled retail (+0.4%), and 1.62% 10Y CGB yields lock China into a prolonged balance-sheet deflation trap",
   "current_lean": "leaning_b",
   "confidence": "high",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "summary": "China's two-speed economy is splitting wider: export-linked high-tech manufacturing holds headline GDP near 4.6%, but 10Y sovereign yields at 1.62%, +0.4% retail sales, -8.1% FAI, China Vanke's latest bond extension, and an 18-month PBOC LPR freeze confirm domestic demand remains trapped in balance-sheet caution.",
   "evidence_for_a": [
     {
@@ -14,6 +14,14 @@
       "evidence": "Q1–Q3 GDP tracked 4.6% with Oct high-tech manufacturing +17.6% YoY; RMB 10T LGFV swap cut municipal borrowing costs by >250 bps.",
       "sources": [
         "NBS / Desk 02"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Oct industrial profits surged +20.1% YoY (electronics +100%) and State Council mobilized the 'national team' (Central Huijin) on Nov 27, sparking China's biggest equity rally in 2 years (ASHR +4.24%, CNXT +11.43%).",
+      "sources": [
+        "NBS / State Council / Desk 02 & 09"
       ]
     }
   ],
@@ -24,6 +32,14 @@
       "evidence": "Oct retail plunged to +0.4% YoY, FAI -8.1%, property investment -21.6%, 10Y CGB yield ~1.62% (323 bps below US 10Y), and China Vanke seeks a 3-year bond extension at HK$1.74.",
       "sources": [
         "NBS / yfinance / Desk 02 & 09"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "10Y CGB yield stayed pinned at 1.60%–1.61% (~333 bps below US 10Y), Vanke tabled a 5% upfront / 95% 3-year bond deferral (Dec 8 vote), CFLP import logistics fell -0.6% YoY, and lithium/polysilicon remained in physical glut.",
+      "sources": [
+        "TradingEconomics / Caixin / CFLP / Desk 02 & 09"
       ]
     }
   ],

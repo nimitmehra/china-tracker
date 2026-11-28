@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -31,6 +31,13 @@
           "epistemic": "ALLEGED_NARRATIVE_OP",
           "detail": "Proxy short-video accounts circulating misattributed urban-decay clips abroad to degrade India's infrastructure reputation.",
           "source": "India Today (2026)"
+        },
+        {
+          "date": "2026-11-28",
+          "channel": "OSINT Influence Monitoring",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "detail": "OSINT monitors (Global Influence Ops, ASPI) flag GoLaxy-style synthetic-persona tooling and cross-border vlogger framing targeting Indian infrastructure narratives (no new takedown in window).",
+          "source": "Global Influence Ops / ASPI / Desk 08 (2026-11-28)"
         }
       ],
       "falsifier": "Independent attribution showing campaigns are purely commercial click-farms unrelated to CCP United Front / MPS networks."
@@ -105,6 +112,13 @@
           "epistemic": "REPORTED",
           "detail": "Observed grid-pattern AIS-dark tracks by Chinese distant-water trawlers off South America and IOR edges; military tasking remains circumstantial.",
           "source": "ORF (2026)"
+        },
+        {
+          "date": "2026-11-28",
+          "channel": "Policy / Maritime Monitoring",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "detail": "US congressional pressure to sanction 29 Chinese DWF support ships and Beijing's refusal to sign the Mombasa Declaration on fisheries transparency (background; no new kinetic IOR incident).",
+          "source": "Desk 05 (2026-11-28)"
         }
       ],
       "falsifier": "Independent vessel inspections confirm purely commercial squid/fishery gear without hydrographic sensors."

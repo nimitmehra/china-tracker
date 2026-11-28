@@ -4,7 +4,7 @@
   "type": "company_champion",
   "cluster": "hardtech_space",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "plain_english_explainer": "Unitree Robotics is a Hangzhou-based robotics firm that popularized low-cost quadruped and bipedal humanoid robots for research, education, and commercial markets. Its 2026 IPO on Shanghai's STAR Market made it a bellwether public benchmark for China's domestic robotics hardware dominance.",
   "summary": "Nov 2026 baseline (04-hardtech-robotics-space): Publicly traded on Shanghai's STAR Market since its 2026-08-19 IPO debut under ticker 688836, shipping tens of thousands of lower-cost bipedal and quadruped units globally.",
   "current": {
@@ -13,6 +13,16 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-11-28",
+      "headline": "Goldman Sachs initiated STAR Market-listed Unitree (688836.SS) at Sell (RMB 347.10 target, -48% downside vs RMB 666 close), projecting ~6% 2035 global share vs >15% priced in.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-11-27)",
+        "TechFlow / BigGo Finance (2026-11-27)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-26",
       "headline": "Publicly traded on Shanghai's STAR Market since its 2026-08-19 IPO debut under ticker 688836, shipping tens of thousands of lower-cost bipedal and quadruped units globally.",

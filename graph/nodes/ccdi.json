@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "plain_english_explainer": "The Chinese Communist Party's powerful internal anti-corruption and political-loyalty watchdog, operating outside the regular court system to detain and investigate Party officials. Its standard phrase—\"suspected serious violations of discipline and law\"—serves as the definitive public signal that a senior official's political career is over.",
   "summary": "Nov 2026 baseline (01-ccp-politics-society): Spearheading the November 2026 probe into Chen Jining after driving the expulsion of 33 senior officials ratified at October's Fifth Plenum.",
   "current": {
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-28",
+      "headline": "China Resources Land President Xu Rong resigned (Nov 25 HKEX filing, 'personal affairs') amid Caixin reporting (Nov 28) he was taken away for official investigation, extending anti-graft scrutiny to central SOE property executives.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "Caixin Global (2026-11-28)",
+        "SCMP (2026-11-27)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-26",
       "headline": "Spearheading the November 2026 probe into Chen Jining after driving the expulsion of 33 senior officials ratified at October's Fifth Plenum.",

@@ -15,7 +15,7 @@
     {
       "to": "india-china-sr-eastern-corps-mechanism",
       "type": "tactical_thaw_vs_buildup",
-      "weight": 10.0,
+      "weight": 9.67,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,

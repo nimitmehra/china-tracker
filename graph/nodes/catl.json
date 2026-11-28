@@ -4,7 +4,7 @@
   "type": "company_champion",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "plain_english_explainer": "CATL is the world's largest electric-vehicle and grid energy-storage battery manufacturer, anchoring China's global dominance across lithium refining and cell production. Its equity performance and production schedules act as a leading indicator for global EV demand, battery-chemical pricing, and industrial overcapacity pressure.",
   "summary": "Nov 2026 baseline (09-quant-markets-commodities): In late November 2026, CATL's Shenzhen shares slipped to RMB 204.22 (-47.79% 3M), breaking below an RMB 1 trillion market capitalization on reported November energy-storage output cuts despite upcoming December inclusion in the expanded Hang Seng Tech Index.",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "catl-debrecen",
       "type": "eu_localization",
-      "weight": 10.0,
+      "weight": 9.67,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -23,6 +23,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-28",
+      "headline": "CATL CEO Robin Zeng rated sulfide all-solid-state batteries at TRL 4/9 (20 Ah trial, ~500 Wh/kg, 2027 niche pilot, ~2030 mass EV), tempering Beijing's 2030 push; CATL (300750.SZ) bounced +5.71% 1D (-44.34% 3M).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "InsideEVs (2026-11-27)",
+        "Electrek (2026-11-27)",
+        "market-data.json (2026-11-28)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-26",
       "headline": "In late November 2026, CATL's Shenzhen shares slipped to RMB 204.22 (-47.79% 3M), breaking below an RMB 1 trillion market capitalization on reported November energy-storage output cuts despite upcoming December inclusion in the expanded Hang Seng Tech Index.",

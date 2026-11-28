@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "plain_english_explainer": "The Special Representatives channel—led by Indian NSA Ajit Doval and Chinese Foreign Minister Wang Yi—is the highest political dialogue for managing the India–China boundary dispute, supported operationally by local military Corps Commander talks. In 2026, expanding Corps Commander negotiations into the Eastern Sector created a formal crisis-management valve to prevent accidental clashes ahead of winter.",
   "summary": "Nov 2026 baseline (07-india-china-direct): Following the 25th SR Talks eight-point consensus in Beijing (Aug 25, 2026), Indian and Chinese military teams completed a second, nearly 10-day round of Eastern Sector Corps Commander talks in early-to-mid November 2026 to establish winter patrol protocols in Arunachal Pradesh.",
   "current": {
@@ -13,6 +13,17 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-11-28",
+      "headline": "Sikkim's Nathu La border trade closes for winter on Nov 30, completing its first uneventful season since Aug 1 reopening; China's MND called the LAC 'generally stable' post-Eastern Sector talks.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Sikkim Commerce Dept (2026-11)",
+        "ThePrint / UNI India (2026-11-27)",
+        "SCMP (2026-11-27)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-26",
       "headline": "Following the 25th SR Talks eight-point consensus in Beijing (Aug 25, 2026), Indian and Chinese military teams completed a second, nearly 10-day round of Eastern Sector Corps Commander talks in early-to-mid November 2026 to establish winter patrol protocols in Arunachal Pradesh.",

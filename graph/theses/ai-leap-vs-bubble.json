@@ -5,7 +5,7 @@
   "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "summary": "Frontier capability is unambiguously surging—DeepSeek V4 narrowed the LiveBench gap to ~3% running natively on Huawei Ascend, and Huawei/Phlexing unveiled domestic EDA breakthroughs—yet Alibaba's asset sales ($482M ZTO) and Baidu's -37.6% 3M slump expose brutal domestic monetization strain and CXMT's 20–30% HBM yield ceiling.",
   "evidence_for_a": [
     {
@@ -22,6 +22,14 @@
       "evidence": "DeepSeek V4 preview (1.6T params, 1M context) narrowed Western benchmark gap to ~3% on LiveBench while running natively on Huawei Ascend.",
       "sources": [
         "Desk 03 Baseline"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "DeepSeek V4 Pro open weights underwent Concordia AI safety audit; Huawei's Ren Zhengfei touted $27B+/yr R&D and 'Tao EDA'; Dutch Trade Minister vowed to block the US MATCH Act over ASML's ~350 China DUV scanners.",
+      "sources": [
+        "SCMP / Chosun Ilbo / Desk 03 & 06"
       ]
     }
   ],
@@ -40,6 +48,14 @@
       "evidence": "CXMT HBM3/HBM3E sampling yields sit near 20–30% versus SK Hynix's ~70%, constraining large-scale domestic cluster unit economics.",
       "sources": [
         "Desk 03 Baseline"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Apple pulled MiniMax's Talkie globally over child safety; Goldman Sachs initiated Unitree Robotics at Sell (-48% downside); CATL rated sulfide solid-state batteries at TRL 4/9.",
+      "sources": [
+        "Caixin / SCMP / InsideEVs / Desk 03 & 04"
       ]
     }
   ],

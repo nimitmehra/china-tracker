@@ -4,7 +4,7 @@
   "type": "commodity_chokepoint",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "plain_english_explainer": "MOFCOM is China's central trade ministry that administers export licenses and dual-use technology controls across global supply chains. Because China controls roughly 90% of global rare-earth refining and supplies ~85% of India's permanent magnets, MOFCOM licensing decisions directly dictate production risk for Indian EV, wind, and defense manufacturers.",
   "summary": "Nov 2026 baseline (07-india-china-direct): As of November 2026, MOFCOM extended its temporary suspension of secondary rare-earth export curbs by only two months to January 10, 2027, while maintaining strict export licensing on heavy rare earths vital for permanent magnets.",
   "current": {
@@ -21,7 +21,8 @@
         "india-dgtr-igcr-trade-remedies"
       ],
       "added": "2026-11-26",
-      "note_2026-11-26": "Two-month extension only; heavy rare earths remain under strict export licensing."
+      "note_2026-11-26": "Two-month extension only; heavy rare earths remain under strict export licensing.",
+      "note_2026-11-28": "Jan 10 cliff unchanged; controls widened to TBMs (Nov 18), drawing Global Times pushback against India's ₹11,000-cr TBM scheme."
     }
   ],
   "top_edges": [
@@ -33,9 +34,29 @@
       "last_activated": "2026-11-26",
       "activation_count": 5,
       "context": "China's ~85% share of India's permanent magnets & Jan 10 deadline drove New Delhi's ₹7,280-crore REPM scheme."
+    },
+    {
+      "to": "india-dgtr-igcr-trade-remedies",
+      "type": "export_control_escalation",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-11-28",
+      "activation_count": 2,
+      "context": "Nov 18 TBM controls & Global Times pushback on India's ₹11,000-cr TBM localization scheme."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-28",
+      "headline": "No new MOFCOM circular on Jan 10, 2027 rare-earth cliff; export-control friction widened to heavy machinery as Global Times (Nov 27) pushed back on 'anti-China' framing of India's ₹11,000-cr TBM localization scheme post-Nov 18 MOFCOM/GAC TBM controls.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "The Indian Express (2026-11-27)",
+        "Global Times (2026-11-27)",
+        "Business Standard (2026-11)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-26",
       "headline": "As of November 2026, MOFCOM extended its temporary suspension of secondary rare-earth export curbs by only two months to January 10, 2027, while maintaining strict export licensing on heavy rare earths vital for permanent magnets.",

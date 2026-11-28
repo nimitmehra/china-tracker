@@ -5,7 +5,7 @@
   "camp_b": "Commercial interdependence keeps trade flowing ($105.93B 9M-2026 deficit) while tactical border/flight normalization stabilizes bilateral business",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "summary": "Even amid tactical LAC winter patrol talks, structural leverage is sharpening: MOFCOM extended its secondary rare-earth pause only to Jan 10, 2027 (keeping heavy rare-earth magnets licensed), Beijing centralized Indian visa vetting directly into its embassy/consulates, and New Delhi responded with a ₹7,280-crore REPM magnet scheme and IGCR anti-circumvention customs rules.",
   "evidence_for_a": [
     {
@@ -14,6 +14,14 @@
       "evidence": "MOFCOM granted only a 2-month rare-earth pause to Jan 10, 2027; India launched ₹7,280-crore REPM magnet scheme and Customs Notification 28/2026 against rerouted Chinese intermediates.",
       "sources": [
         "Desk 07 Baseline"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Export-control friction widened from rare earths to heavy machinery: Global Times (Nov 27) pushed back on 'anti-China' framing of India's ₹11,000-cr TBM localization scheme launched after Nov 18 MOFCOM/GAC TBM controls.",
+      "sources": [
+        "The Indian Express / Global Times / Desk 07"
       ]
     }
   ],
@@ -24,6 +32,14 @@
       "evidence": "25th SR Talks consensus and Nov Eastern Sector Corps Commander talks stabilized winter border protocols alongside resumed commercial flights and $105.93B 9M trade volume.",
       "sources": [
         "Desk 07 Baseline"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Sikkim's Nathu La border trade closes Nov 30 after completing its first uneventful post-2020 season since Aug 1 reopening.",
+      "sources": [
+        "Sikkim Commerce Dept / ThePrint / Desk 07"
       ]
     }
   ],

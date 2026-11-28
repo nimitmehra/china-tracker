@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "plain_english_explainer": "Displacing over 40,000 tonnes, the Sichuan is a next-generation Chinese amphibious assault ship uniquely fitted with an electromagnetic catapult and arresting gear to operate fixed-wing stealth combat drones. It gives Beijing a pioneering hybrid drone-carrier capability designed to deliver persistent unmanned surveillance and precision strike in Taiwan or South China Sea contingencies.",
   "summary": "Nov 2026 baseline (05-pla-cmc-maritime): Chinese state media announced on October 30, 2026, that the Sichuan completed its maiden electromagnetic catapult launches and arrested recoveries of the GJ-21 stealth strike-reconnaissance drone following April 2026 South China Sea trials.",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "luzon-strait-bashi-channel",
       "type": "taiwan_scs_projection",
-      "weight": 7.5,
+      "weight": 7.25,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-28",
+      "headline": "Planet Labs/Vantor imagery (ingeniSPACE, Nov 27) showed PLA assembling an 800m makeshift floating bridge using 8 civilian vessels at Dacheng Bay, Fujian (~280 km from Taiwan, Nov 1–16); Taiwan MND tracked 33 PLA sorties (27 median-line crossings), 8 PLAN ships, and 4 official ships on Nov 28 local election day.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "BusinessWorld / ingeniSPACE (2026-11-27)",
+        "Taiwan News / Taiwan MND (2026-11-28)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-26",
       "headline": "Chinese state media announced on October 30, 2026, that the Sichuan completed its maiden electromagnetic catapult launches and arrested recoveries of the GJ-21 stealth strike-reconnaissance drone following April 2026 South China Sea trials.",

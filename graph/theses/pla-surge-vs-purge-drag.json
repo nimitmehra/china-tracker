@@ -5,7 +5,7 @@
   "camp_b": "Hollowing the 7-seat CMC down to just Xi and anti-graft commissar Zhang Shengmin paralyzes joint-command trust and raises caution against high-risk kinetic war",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "summary": "The PLA exhibits a stark hardware-vs-command split: platforms like the Sichuan (first GJ-21 stealth-drone EMALS launch Oct 30) and PLARF (~620 warheads) advance rapidly, yet the CMC has zero combat-experienced uniformed deputies left after the Zhang Youxia and Liu Zhenli purges—tilting Beijing toward persistent gray-zone coercion over major kinetic gambles.",
   "evidence_for_a": [
     {
@@ -14,6 +14,14 @@
       "evidence": "Type 076 Sichuan completed maiden GJ-21 stealth drone EMALS catapult launches; PLARF reached ~620 warheads; CMM sustains 240+ daily hulls in SCS.",
       "sources": [
         "Desk 05 Baseline"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Despite 5 vacant CMC seats, PLA ran 8-vessel civilian floating-bridge drills at Dacheng Bay (~280 km from Taiwan), flew 33 sorties on Taiwan's election day, launched Yaogan-49 + Tianju sea-recovery vessel, and confronted a Japanese fishing boat near Senkaku.",
+      "sources": [
+        "ingeniSPACE / Taiwan MND / China Daily / Desk 04 & 05"
       ]
     }
   ],

@@ -5,7 +5,7 @@
   "camp_b": "17.2% youth unemployment across 12.7M graduates, sub-8M births, wage compression, and cascading elite purges erode quiet legitimacy and cadre initiative",
   "current_lean": "leaning_b",
   "confidence": "medium",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "summary": "Beijing faces no organized political challenge, but elite paralysis and household pessimism are compounding: Chen Jining's Nov 24 purge makes four ousted 20th Politburo members ahead of 2027, while 12.7M graduates hit 17.2% youth unemployment and CF40 warns high-tech gains are failing to lift household incomes.",
   "evidence_for_a": [
     {
@@ -24,6 +24,14 @@
       "evidence": "CCDI probe of Shanghai boss Chen Jining deepens cadre risk-aversion after 33 Fifth Plenum expulsions; Oct youth unemployment stands at 17.2% with sub-8M annual births.",
       "sources": [
         "Xinhua / Desk 01"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "UK Home Office data confirmed 57,040 Hong Kongers received permanent UK residence via BN(O) in the year to Sept 2026, while Shanghai's Party Secretary post remains vacant 4 days post-Chen Jining purge.",
+      "sources": [
+        "UK Home Office / SCMP / ThinkChina / Desk 01"
       ]
     }
   ],

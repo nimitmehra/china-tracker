@@ -4,7 +4,7 @@
   "type": "person",
   "cluster": "wider_world",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "plain_english_explainer": "The Prime Minister of Japan, a conservative leader whose prior remarks on Taiwan and regional security triggered sharp pushback from Beijing. Her diplomatic deep freeze with Xi Jinping illustrates China's willingness to weaponize leader-level access against Tokyo while courting Seoul.",
   "summary": "Nov 2026 baseline (06-china-wider-world): Faced a frosty reception and zero formal bilateral talks with Xi Jinping at APEC Shenzhen in November 2026, while deepening energy and supply-chain shuttle diplomacy with South Korea's Lee Jae Myung.",
   "current": {
@@ -13,6 +13,16 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-11-28",
+      "headline": "Despite Beijing's APEC Shenzhen freeze-out of PM Takaichi, China joined Japan, South Korea, and ASEAN in Kyoto (Nov 26–28) to launch an AMRO-backed ASEAN+3 digital payments & stablecoin working group.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "The Block (2026-11-27)",
+        "Crypto Briefing (2026-11-28)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-26",
       "headline": "Faced a frosty reception and zero formal bilateral talks with Xi Jinping at APEC Shenzhen in November 2026, while deepening energy and supply-chain shuttle diplomacy with South Korea's Lee Jae Myung.",

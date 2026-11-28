@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "plain_english_explainer": "China's central government agency responsible for collecting and publishing official macroeconomic statistics including GDP, inflation, retail sales, investment, and industrial output. Its monthly releases set the official baseline for Beijing's economic narrative and are cross-checked by analysts against corporate earnings and private surveys for real-economy truth.",
   "summary": "Nov 2026 baseline (02-domestic-economy-sectors): Released October 2026 macro prints in November showing a stark split between +17.6% high-tech industrial growth and +5.7% PPI versus +0.4% retail sales, -8.1% FAI, and a contracting 49.3 Manufacturing PMI.",
   "current": {
@@ -17,14 +17,14 @@
       "type": "macro_deflation_signal",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-11-26",
-      "activation_count": 4,
-      "context": "Oct 2026 retail +0.4%, FAI -8.1%, property -21.6% reinforce duration bid pinning 10Y CGB near 1.62%."
+      "last_activated": "2026-11-28",
+      "activation_count": 5,
+      "context": "Oct industrial profits +20.1% on AI electronics vs 10Y CGB pinned at 1.60%–1.61%."
     },
     {
       "to": "kweichow-moutai",
       "type": "defensive_rotation",
-      "weight": 4.5,
+      "weight": 4.35,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -32,6 +32,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-28",
+      "headline": "NBS reported Oct industrial profits jumped +20.1% YoY (Jan–Oct +16.0%, RMB 6.74T) on AI electronics (+100%) and high-tech (+50.9%), while autos/furniture lagged and CFLP Jan–Oct import logistics fell -0.6% YoY (crude -15.1%).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "NBS / Xinhua (2026-11-27)",
+        "CNBC (2026-11-27)",
+        "CFLP / Xinhua (2026-11-28)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-26",
       "headline": "Released October 2026 macro prints in November showing a stark split between +17.6% high-tech industrial growth and +5.7% PPI versus +0.4% retail sales, -8.1% FAI, and a contracting 49.3 Manufacturing PMI.",
