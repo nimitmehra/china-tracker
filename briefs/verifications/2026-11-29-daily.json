@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-29",
+  "edition": "daily",
+  "status": "FLAG",
+  "claims_checked": 31,
+  "critical_issues": [],
+  "minor_issues": [
+    "Removed unverified 'Swedish' descriptor before Tetra Pak (Tetra Pak is not labeled Swedish in staged ground truth and is headquartered in Switzerland).",
+    "Clarified Hormuz oil causality ('as Middle East transits resumed') so October's 9.88M bpd import print is not misread as directly causing November's -21.23% 1M Brent drop.",
+    "Aligned Treasury Secretary Scott Bessent's quote strictly with ground truth ('said no further H200 curbs are needed' instead of 'opposed further H200 curbs').",
+    "Clarified '5\u201310x quota fines' to '5\u201310x fines on unmet clean-energy quotas' and added 'public complaint hotline' to '12345' in Section IV for smart-outsider clarity.",
+    "Labeled 'PBOC O/N 1.25%, 1Y/5Y LPR 3.00%/3.50%' explicitly in the Section III rate-stack cell."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9,
+  "word_count": 1663,
+  "elapsed_s": 337.0
+}

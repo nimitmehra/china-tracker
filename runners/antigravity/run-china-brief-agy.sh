@@ -49,14 +49,8 @@ AGY="${AGY:-/Users/nimitmehra/.local/bin/agy}"
 PYTHON="${PYTHON:-$(command -v python3)}"
 
 DATE="${AGY_DATE:-$(TZ=Asia/Kolkata date +%Y-%m-%d)}"
-DOW_IST="$(TZ=Asia/Kolkata date +%u)" # 7 = Sunday
-if [ -n "${AGY_EDITION:-}" ]; then
-  EDITION="$AGY_EDITION"
-elif [ "$DOW_IST" = "7" ]; then
-  EDITION="sunday"
-else
-  EDITION="daily"
-fi
+# Daily runs every day Mon-Sun; Weekly is a separate brief invoked explicitly via --edition weekly (Sat 19:00 IST)
+EDITION="${AGY_EDITION:-daily}"
 
 # Empirically-verified Pareto defaults (evals/2026-11-26-pareto-eval/EVAL_REPORT.md)
 DESK_MODEL="${AGY_DESK_MODEL:-gemini-4-neon-low}"
@@ -112,13 +106,13 @@ case "$DATE" in
   *) echo "FATAL: --date must be YYYY-MM-DD (got '$DATE')" >&2; exit 2 ;;
 esac
 case "$EDITION" in
-  daily|sunday) ;;
-  *) echo "FATAL: --edition must be daily or sunday (got '$EDITION')" >&2; exit 2 ;;
+  daily|weekly|sunday) ;;
+  *) echo "FATAL: --edition must be daily, weekly, or sunday (got '$EDITION')" >&2; exit 2 ;;
 esac
 
 HOURS="36"
 DESK_WORD_CAP="1,400"
-if [ "$EDITION" = "sunday" ]; then
+if [ "$EDITION" = "weekly" ] || [ "$EDITION" = "sunday" ]; then
   HOURS="168"
   DESK_WORD_CAP="2,200"
 fi
@@ -203,7 +197,31 @@ fi
 
 # ============================================================================
 # Step 1: 9 Parallel Blind Intel Desks (7-of-9 tolerance)
+# Smart Weekly Mode: if EDITION=weekly and >=3 daily briefs exist in last 7d,
+# synthesize from those daily briefs + today's daily desks without re-running
+# 9 full desks. If <3 daily briefs exist, run full independent 168h sweep!
 # ============================================================================
+if [ "$EDITION" = "weekly" ] && [ "$SKIP_INTEL" != "1" ]; then
+  WEEK_DAILY_COUNT=$("$PYTHON" -c "
+from datetime import date, timedelta
+from pathlib import Path
+import sys
+ref = date.fromisoformat(sys.argv[1])
+root = Path(sys.argv[2])
+cnt = sum(1 for i in range(7) if (root / 'briefs' / f'{(ref - timedelta(days=i)).isoformat()}-daily.md').exists())
+print(cnt)
+" "$DATE" "$DIR")
+  if [ "$WEEK_DAILY_COUNT" -ge 3 ]; then
+    log "--- Step 1 (Smart Weekly): Found $WEEK_DAILY_COUNT daily briefs in past 7 days — synthesizing from daily briefs + graph (skipping redundant 9-desk sweep) ---"
+    SKIP_INTEL=1
+    if [ -d "$DIR/staging/$DATE-daily/desks" ] && [ -n "$(ls -A "$DIR/staging/$DATE-daily/desks" 2>/dev/null)" ]; then
+      cp -f "$DIR/staging/$DATE-daily/desks/"*.md "$DESKS_DIR/" 2>/dev/null || true
+    fi
+  else
+    log "--- Step 1 (Weekly Fallback): Only $WEEK_DAILY_COUNT daily brief(s) found in past 7 days (<3) — running FULL independent 168h 9-desk check ---"
+  fi
+fi
+
 if [ "$SKIP_INTEL" != "1" ]; then
   log "--- Step 1: Launching 9 parallel blind intelligence desks (model=$DESK_MODEL) ---"
 

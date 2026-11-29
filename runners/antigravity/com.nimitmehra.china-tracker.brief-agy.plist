@@ -9,6 +9,8 @@
     <array>
         <string>/bin/bash</string>
         <string>/Users/nimitmehra/manus/china-tracker/runners/antigravity/run-china-brief-agy.sh</string>
+        <string>--edition</string>
+        <string>daily</string>
         <string>--publish</string>
         <string>--notify</string>
     </array>
@@ -17,10 +19,12 @@
     <string>/Users/nimitmehra/manus/china-tracker</string>
 
     <!-- ============================================================
-         CHINA-TRACKER STRATEGIC OBSERVATORY — ANTIGRAVITY AUTOMATED RUNNER
+         CHINA-TRACKER STRATEGIC OBSERVATORY — DAILY BRIEF RUNNER
          ============================================================
-         Scheduled daily (Mon-Sun) at 14:30 IST (post-Shanghai/HK close).
-         Mon-Sat runs Daily edition (36h lookback); Sun runs Sunday Synthesis (168h).
+         Scheduled EVERY DAY (Mon-Sun) at 14:30 IST (post-Shanghai/HK close).
+         Always runs Daily edition (36h lookback only — short, crisp, zero weekly bloat).
+         Weekly Synthesis runs separately on Saturday 19:00 IST via
+         com.nimitmehra.china-tracker.weekly-agy.plist (ready for Sunday briefing).
          Runs end-to-end:
            Step 0:   Python pre-sweep (backup, RSS/CDT/press, China bonds/FX/commodities, open triggers)
            Step 1:   9 parallel blind intel desks (gemini-4-neon-low, 7-of-9 tolerance)

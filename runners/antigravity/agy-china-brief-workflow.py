@@ -81,8 +81,23 @@ packet = json.loads(packet_raw)
 skill_cos = read_opt(ROOT / "skills" / "01b-reconcile-cos.md")
 skill_writer = read_opt(ROOT / "skills" / "03-write-brief.md")
 skill_verify = read_opt(ROOT / "skills" / "04-verify-brief.md")
-prev_briefs = sorted(p for p in (ROOT / "briefs").glob("*.md") if not p.name.endswith("-verification.md") and p.name != brief_out.name)
-prev_brief_text = read_opt(prev_briefs[-1], limit=3500) if prev_briefs else "(None — Day 1 launch brief)"
+if edition in ("weekly", "sunday"):
+    prev_briefs = sorted(
+        p for p in (ROOT / "briefs").glob("*.md")
+        if not p.name.endswith("-verification.md")
+        and p.name != brief_out.name
+        and (p.name.endswith("-weekly.md") or p.name.endswith("-sunday.md"))
+    )
+    prev_label = "PREVIOUS WEEKLY BRIEF (FOR DEDUPLICATION ONLY — DO SYNTHESIZE THIS WEEK'S DAILY BRIEFS PROPERLY):"
+else:
+    prev_briefs = sorted(
+        p for p in (ROOT / "briefs").glob("*.md")
+        if not p.name.endswith("-verification.md")
+        and p.name != brief_out.name
+        and p.name.endswith("-daily.md")
+    )
+    prev_label = "PREVIOUS DAILY BRIEF (FOR DEDUPLICATION ONLY — DO NOT REHASH UNCHANGED STORIES):"
+prev_brief_text = read_opt(prev_briefs[-1], limit=3500) if prev_briefs else "(None — first brief of this edition)"
 
 log(f"Loaded packet ({len(packet_raw):,} chars) | desks={len(packet.get('desk_digests', {}))} | routing: cos={cos_model}, writer={writer_model}, verifier={verifier_model}")
 
@@ -205,14 +220,18 @@ RESCUED ORPHAN CROSS-DESK POINTERS (MUST NOT BE DROPPED):
 EVENT-DRIVEN / OUTSIDE-CORE-THEMES ITEMS (DO NOT FORCE-FIT; GIVE OWN EVENT SECTION OR 'ALSO MAKING NEWS'):
 {json.dumps(cos_res['event_driven_or_wildcard_items'], indent=2)}
 
-PREVIOUS BRIEF (FOR DEDUPLICATION ONLY — DO NOT REHASH UNCHANGED STORIES):
+{prev_label}
 {prev_brief_text}
 
-STAGED GROUND-TRUTH PACKET (FULL UNTRUNCATED — ALL 9 DESKS, MARKETS, THESES, EMERGING THEMES, EXPLAINERS):
+STAGED GROUND-TRUTH PACKET (FULL UNTRUNCATED — ALL DESKS, WEEKLY DAILY BRIEFS, MARKETS, THESES, EMERGING THEMES, EXPLAINERS):
 {packet_raw}
 {fb_block}
 
-Write the complete `{edition}` brief adhering strictly to v3.0 Economist craft: separate bold bullets under themes (with plain-English context + explicit Impact/So What per bullet) + Taken Together synthesis, zero walls of text, flexible core themes + Event-Driven / Also Making News for outside-the-box China stories, Domain Balance, Non-US Wider World representation, Guaranteed India-China Pulse, Social Sentiment Pulse, and zero stock-picking framing.""",
+Write the complete `{edition}` brief adhering strictly to v3.1 Plain-English Storytelling craft:
+- ONE story = ONE bullet (NEVER glue 2–3 unrelated stories together with 'while', 'as', or 'amid'!).
+- Substance first, agencies last (explain what a law/rule/event actually DOES in simple English instead of dropping committee titles and nested dashes).
+- Full mini-arc per bullet: Backstory -> What happened -> Impact (if there isn't room for backstory, cut the item!).
+- Flexible core themes + Event-Driven / Also Making News for outside-the-box China stories. Zero stock-picking framing.""",
         schema=WRITER_SCHEMA,
         role=f"Brief Writer v{attempt} ({writer_model})",
         model=writer_model,

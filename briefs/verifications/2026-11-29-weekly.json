@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-29",
+  "edition": "weekly",
+  "status": "FLAG",
+  "claims_checked": 142,
+  "critical_issues": [],
+  "minor_issues": [
+    "Section I (Iran\u2013US Bullet 1): Fixed backwards causal phrasing where China's crude import rebound appeared to pull Brent crude down; updated to reflect resumed Middle Eastern tanker transits pulling Brent down alongside China's import rebound (and aligned Brent driver row in Section V).",
+    "Section II (Economy & AI/Tech): Split two over-packed multi-story bullets\u2014un-gluing GFEX lithium hydroxide futures from steel-mill losses ('as steel mills bleed') and separating the Megaspeed/Blackwell leak + AI model delays from the Xinde IPO + Dutch ASML pushback.",
+    "Section II (Politics Bullet 2): Smoothed the 'As Hong Kong marked...' lead linking the November 26 Tai Po fire anniversary and the >1.8M-record cyberattacks, and clarified 'average green-certificate prices' in Economy Bullet 2.",
+    "Section II (Military Bullet 1) & Section IV: Broke up the 92-word single-sentence Philippines friction bullet for readability and changed 'Weibo, WeChat & Reddit Pulse' to 'Weibo & Reddit Pulse' because WeChat examples were not cited in that bullet.",
+    "Section V (Markets Table): Clarified '-0.15% / -0.10% (CNY)' in the USD/CNY/CNH row so the 1D/1M moves are explicitly attributed to onshore CNY, and expanded 'PBOC o/n' and 'LPRs' to 'PBOC overnight 1.25%; 1Y/5Y LPR 3.00%/3.50%'.",
+    "V4/V6/V10 Budget Note: Original draft ran ~3,240 words (slightly above the 3,100-word weekly hard cap, within the 15% tolerance); trimmed redundant phrasing inline and noted that secondary neighborhood items (Nepal PM Shah's $1.6B Indian aid / pre-LNY China visit and Japan\u2013China Shanghai Track-2 talks) were omitted to stay within the weekly word budget."
+  ],
+  "unexplained_china_jargon": [
+    "average certificate prices (clarified inline as 'average green-certificate prices' for Green Electricity Certificates)",
+    "PBOC o/n & LPRs abbreviations in Section V Markets table (expanded inline to 'PBOC overnight' and '1Y/5Y LPR')"
+  ],
+  "tone_score": 7.5,
+  "word_count": 3978,
+  "elapsed_s": 681.2
+}

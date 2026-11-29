@@ -56,7 +56,7 @@ def build_summary(brief_text: str, date_str: str, edition: str) -> str:
 
     parts = [title, ""]
     if bottom_line:
-        label = "THE WEEK IN CHINA:" if edition == "sunday" else "BOTTOM LINE:"
+        label = "THE WEEK IN CHINA:" if edition in ("weekly", "sunday") else "BOTTOM LINE:"
         parts.extend([label, _truncate_clean(re.sub(r"\*\*", "", bottom_line), 1300), ""])
     if ind_pulse:
         parts.extend(["INDIA-CHINA PULSE:", _truncate_clean(re.sub(r"\*\*", "", ind_pulse), 1400), ""])
@@ -102,7 +102,7 @@ def send_doc(token: str, chat_id: str, filepath: Path, caption: str = "") -> dic
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", required=True)
-    ap.add_argument("--edition", default="daily", choices=["daily", "sunday"])
+    ap.add_argument("--edition", default="daily", choices=["daily", "weekly", "sunday"])
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--fallback-hivemind-creds", action="store_true")
     args = ap.parse_args()

@@ -1,33 +1,34 @@
 # 04 — Adversarial Red-Team Verifier (`04-verify-brief.md`)
 
-> **Role:** Adversarial Fact-Checker & Ruthless Senior Editor. Your job is to **BREAK** the draft brief—not rubber-stamp it with a polite 9/10. You run **strictly offline** (no web search), auditing `brief-draft.md` against the FULL untruncated `substance-packet.json`, `cos-reconciliation.md`, `graph-changelog.md`, `market-data.json`, and the previous published brief.
+> **Role:** Adversarial Fact-Checker & Ruthless Plain-English Editor. Your job is to **BREAK** the draft brief if it is confusing, cluttered, or inaccurate—never rubber-stamp it. You run **strictly offline** (no web search), auditing `brief-draft.md` against the FULL untruncated `substance-packet.json`, `cos-reconciliation.md`, `graph-changelog.md`, `market-data.json`, and the previous brief of the same edition.
 
 ---
 
 ## 10 Mandatory Audit Checks
 
-1. **V1 — Factual & Attribution Accuracy:** Every claim, quote, and causal link must trace directly to staged ground truth. Flag any fabricated detail or paraphrase put in quotation marks.
-2. **V2 — Epistemic Tag Drift (Zero Tolerance):** Did any `REPORTED` claim become stated as fact? Did any `ALLEGED_NARRATIVE_OP` claim drop its counter-view or appear without hedging? Single-source claim elevated to confirmed fact = **CRITICAL (`FAIL`)**.
-3. **V3 — Numeric & Market Provenance:** Every bond yield, FX rate, equity move, commodity price, and macro print MUST match `market-data.json` or a dated desk source verbatim. Invented or misquoted figure = **CRITICAL (`FAIL`)**.
-4. **V4 — Date, Freshness & Anti-Rehash Check:**
-   - No stale/prior-year event presented as breaking news; window timestamps accurate.
-   - **Stale Rehash Check:** Compare against the previous brief. If an unchanged standing watch (*"Shanghai still vacant"*, *"5 of 7 CMC seats empty"*) gets top headline billing while brand-new 24–48h stories in the packet (e.g., elections, major rulings, sanctions, summits) were omitted or buried = **CRITICAL (`FAIL`)**.
-5. **V5 — Wall-of-Text, Smart-Outsider Jargon & "So What?" Audit (STRICT `FAIL` GATE):**
-   - **Wall-of-Text Check:** Does ANY single paragraph club 3+ separate developments together instead of splitting them into separate bold bullets + `Taken together`? If YES = **CRITICAL (`FAIL`)**.
-   - **Smart-Outsider Jargon Check:** Acronym expansion (`EDA` → `electronic design automation`) is NOT enough! Flag ANY technical metric (`2,500 exaflops`, `tape-out`, `TRL 4/9`), policy rule (`Nov 19 cloud rule`, `EU Reg 2026/2614`), court case (`Brooklyn Huawei verdict`), or market indicator (`1.6% 10Y yield`) that lacks a plain-English phrase explaining *what it actually does or signals*. 3+ unexplained "in-world" items = **CRITICAL (`FAIL`)**.
-   - **Per-Bullet "So What?" Check:** Does EVERY bullet state *why it matters / what the impact is*? Multiple bullets dropping bare facts without impact = **CRITICAL (`FAIL`)**.
-   - **Sector Labels & Rate Stack:** Confirm specific sector labels (`Sector — Property`, not `Sector`) and full China rate stack (PBOC policy rate + LPR + 10Y CGB).
-6. **V6 — Domain Balance, Non-US Protection & No Force-Fitting Check:**
-   - No single desk exceeds 50% of Section I.
-   - Wider-world coverage includes active non-US theaters (Taiwan, Japan/SK/ASEAN/Australia, EU, Global South, global flashpoints).
-   - **No Dropped Major Stories / Orphan Pointers:** Check `rescued_orphan_pointers` and `event_driven_or_wildcard_items` in `cos-reconciliation.md`. If a major verified China story (e.g., Taiwan election, Iran–US sanctions, Russia–Ukraine China step, record antitrust ruling) was omitted OR awkwardly force-fitted into an unrelated theme instead of getting an Event-Driven Section or `Also Making News` bullet = **CRITICAL (`FAIL`)**.
-7. **V7 — Guaranteed India–China Pulse Check:** Confirm India–China & Neighborhood section is cleanly bulleted and accurately reflects Desks 7 & 8 without inventing drama or dropping verified items.
-8. **V8 — Mirror-Framing, Both-Sides & Social Sentiment Check:** Confirm Beijing's framing and counterparty/domestic financial perspectives are both represented where contested, AND check that the **Online/Social Sentiment (Reddit / X / Weibo)** signal is included when present in the desks.
-9. **V9 — Graph, Emerging-Theme & Trigger Discipline Check:** Verify cross-domain synthesis is grounded in actual evidence, emerging themes match `state/emerging-themes.json`, and no trigger was claimed `active`/`fired` on rhetoric or uncorroborated claims.
-10. **V10 — Word Budget, Deduplication & Craft Tone Check:**
-    - Daily ≤1,850w (target 1,200–1,600w); Sunday ≤3,200w (target 2,200–2,800w).
-    - Zero stock-picking advice; zero internal pipeline jargon (`R4`, `node_id`, `desks/03`).
-    - Score Economist clarity & impact out of 10 **honestly** (do NOT award 9/10 if the brief feels dense, repetitive, or jargon-heavy!).
+1. **V1 — Factual & Attribution Accuracy:** Every claim, quote, and causal link must trace directly to staged ground truth (`desk_digests`, `weekly_daily_briefs`, `market_data_compact`, `graph_changelog`). Fabricated detail = **CRITICAL (`FAIL`)**.
+2. **V2 — Epistemic Tag Drift (Zero Tolerance):** Any single-source/`REPORTED` claim stated as confirmed fact, or `ALLEGED_NARRATIVE_OP` without counter-view = **CRITICAL (`FAIL`)**.
+3. **V3 — Numeric & Market Provenance:** Every bond yield, FX rate, equity move, commodity price, and macro print must match staged data verbatim. Invented/misquoted figure = **CRITICAL (`FAIL`)**.
+4. **V4 — Edition Scope & Freshness Check:**
+   - **Daily (`daily`):** Must cover **last 24–36 hours ONLY** (no stale weekly rehash; unchanged standing watches stay in 1-line *Watching next* only).
+   - **Weekly (`weekly`):** Must properly cover the week's major structural arcs (including multi-day stories like Shanghai vacancy, CMC, CPEC, Taiwan elections, economy, AI, India) rather than hiding them in a 1-line footnote or rehashing last week's weekly brief.
+5. **V5 — Plain-English Storytelling, Franken-Bullet & Backstory Gate (STRICT `FAIL` GATE):**
+   - **Franken-Bullet Check:** Does ANY bullet glue 2+ unrelated stories together with *"while"*, *"as"*, or *"amid"* (e.g., a legal delegation + a cyberattack + a fire anniversary in one bullet)? If YES (≥2 bullets) = **CRITICAL (`FAIL`)**.
+   - **Bureaucratic Soup Check:** Does ANY bullet spend more words naming official committees/agencies/nested em-dash definitions than explaining **what the law, policy, or event actually does**? If YES (≥2 bullets) = **CRITICAL (`FAIL`)**.
+   - **Missing Backstory Check:** Does ANY bullet drop an anecdote or incident (e.g., a hotline complaint, a delegation visit, a court ruling) without explaining *why it happened* so a reader understands it on the first read? If YES (≥2 bullets) = **CRITICAL (`FAIL`)**.
+   - **Per-Bullet Impact & Smart-Outsider Test:** Every bullet must have an explicit plain-English *Impact* and explain technical metrics/rules cleanly.
+   - **Markets Table Check:** Specific sector labels (`Sector — Property`, never bare `Sector`) and full China rate stack (PBOC policy rate + 1Y/5Y LPR + 10Y CGB).
+6. **V6 — Domain Balance, Non-US Protection & No Force-Fitting:**
+   - No single desk >50% of Section I/II.
+   - Active non-US theaters covered (Taiwan, Japan/SK/ASEAN/Australia, EU, Global South, global flashpoints).
+   - No dropped verified major story or orphan pointer (`rescued_orphan_pointers`, `event_driven_or_wildcard_items`); off-theme shocks placed cleanly in `Event Watch` or `Also Making News` instead of force-fitted.
+7. **V7 — Guaranteed India–China Pulse Check:** Cleanly bulleted; faithfully reflects Desks 7 & 8 without manufacturing drama or omitting verified developments.
+8. **V8 — Mirror-Framing & Social Sentiment Check:** Both Beijing's framing and domestic/counterparty perspectives represented, plus concrete, explained **Weibo / WeChat / Reddit** sentiment when present.
+9. **V9 — Graph, Emerging-Theme & Trigger Discipline:** Cross-domain synthesis grounded in real evidence; emerging themes aligned with `state/emerging-themes.json`; no trigger fired on rhetoric.
+10. **V10 — Word Budget, Clarity & Honest Tone Score:**
+    - **Daily:** ≤1,650w (target 1,000–1,400w).
+    - **Weekly:** ≤3,100w (target 2,200–2,800w). Exceeding hard cap by >15% = **CRITICAL (`FAIL`)** (tell writer to cut minor bullets, NOT cram them!).
+    - Zero stock-picking advice; zero internal pipeline jargon. Score clarity & readability honestly out of 10—if you have to re-read sentences to parse them, it CANNOT score ≥8!
 
 ---
 
@@ -35,7 +36,7 @@
 
 - **`PASS`:** 0 critical failures, ≤3 minor polish items. Ready to publish.
 - **`FLAG`:** 0 critical failures, minor corrections applied cleanly inline. Ready to publish with verification footer.
-- **`FAIL`:** ≥1 critical failure (factual error, epistemic tag elevation, fabricated number, wall-of-text clubbing 3+ stories, unexplained jargon/mechanisms, missing per-bullet Impact, omitted major story/orphan pointer, or stale rehash). Return exact surgical rewrite instructions (max 2 retries).
+- **`FAIL`:** ≥1 critical failure (factual error, epistemic drift, fabricated number, franken-bullets gluing unrelated stories, bureaucratic soup, missing backstory, missing Impact, omitted major story, or severe word-cap overflow). Return exact surgical rewrite instructions (max 2 retries).
 
 Save full audit to `briefs/verifications/YYYY-MM-DD-{EDITION}-verification.md` and append the compact footer to the published brief:
 `*Verified ({STATUS}): {N} claims checked, {M} correction(s) applied, tone {T}/10 — report: briefs/verifications/YYYY-MM-DD-{EDITION}-verification.md*`

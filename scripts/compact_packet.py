@@ -12,6 +12,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+from datetime import date, timedelta
 import json
 from pathlib import Path
 import re
@@ -41,14 +42,21 @@ def compact_desk(path: Path, max_chars: int = 4000) -> str:
 def main() -> int:
     ap = argparse.ArgumentParser(description="Build compact ground-truth substance packet")
     ap.add_argument("--date", required=True)
-    ap.add_argument("--edition", default="daily", choices=["daily", "sunday"])
+    ap.add_argument("--edition", default="daily", choices=["daily", "weekly", "sunday"])
     args = ap.parse_args()
 
     staging = ROOT / "staging" / f"{args.date}-{args.edition}"
     staging.mkdir(parents=True, exist_ok=True)
 
     meta = json.loads(read_opt(ROOT / "graph" / "meta.json") or "{}")
-    mkt_raw = read_opt(staging / "market-data.json")
+    mkt_path = staging / "market-data.json"
+    if not mkt_path.exists() and args.edition == "weekly":
+        for alt in (f"{args.date}-daily", f"{args.date}-sunday"):
+            cand = ROOT / "staging" / alt / "market-data.json"
+            if cand.exists():
+                mkt_path = cand
+                break
+    mkt_raw = read_opt(mkt_path)
     mkt_compact = {}
     if mkt_raw:
         md = json.loads(mkt_raw)
@@ -71,17 +79,48 @@ def main() -> int:
         }
 
     desks_dir = staging / "desks"
+    if (not desks_dir.exists() or not list(desks_dir.glob("*.md"))) and args.edition in ("weekly", "daily"):
+        for alt in (f"{args.date}-daily", f"{args.date}-sunday", f"{args.date}-weekly"):
+            cand = ROOT / "staging" / alt / "desks"
+            if cand.exists() and list(cand.glob("*.md")):
+                desks_dir = cand
+                break
     desk_digests = {}
     raw_bytes = 0
     if desks_dir.exists():
-        cap = 4000 if args.edition == "daily" else 5600
+        cap = 4000 if args.edition == "daily" else 5200
         for fp in sorted(desks_dir.glob("*.md")):
             raw_bytes += fp.stat().st_size
             desk_digests[fp.stem] = compact_desk(fp, max_chars=cap)
 
+    # For weekly edition, also collect the past 7 days' published daily briefs as primary weekly source
+    weekly_daily_briefs = {}
+    if args.edition == "weekly":
+        ref_dt = date.fromisoformat(args.date)
+        for offset in range(6, -1, -1):
+            d_str = (ref_dt - timedelta(days=offset)).isoformat()
+            bf = ROOT / "briefs" / f"{d_str}-daily.md"
+            if bf.exists():
+                weekly_daily_briefs[d_str] = read_opt(bf, max_chars=9000)
+
     cos_text = read_opt(staging / "cos-reconciliation.md", max_chars=14000)
-    changelog_text = read_opt(staging / "graph-changelog.md", max_chars=12000)
-    active_corpus = ("\n".join(desk_digests.values()) + "\n" + changelog_text + "\n" + cos_text).lower()
+    changelog_path = staging / "graph-changelog.md"
+    if not changelog_path.exists() and args.edition in ("weekly", "daily"):
+        for alt in (f"{args.date}-daily", f"{args.date}-sunday"):
+            cand = ROOT / "staging" / alt / "graph-changelog.md"
+            if cand.exists():
+                changelog_path = cand
+                break
+    changelog_text = read_opt(changelog_path, max_chars=12000)
+    active_corpus = (
+        "\n".join(desk_digests.values())
+        + "\n"
+        + "\n".join(weekly_daily_briefs.values())
+        + "\n"
+        + changelog_text
+        + "\n"
+        + cos_text
+    ).lower()
 
     # Collect compact node plain_english_explainers ONLY for nodes referenced in this run
     # (keeps packet compact and guarantees zero truncation while preserving 100% relevant explainers)
@@ -127,13 +166,15 @@ def main() -> int:
         "deep_dive_queue": dd_queue.get("queue", []),
         "node_explainers": explainers,
     }
+    if weekly_daily_briefs:
+        packet["weekly_daily_briefs"] = weekly_daily_briefs
     if cos_text:
         packet["cos_reconciliation"] = cos_text
 
     out = staging / "substance-packet.json"
     out.write_text(json.dumps(packet, indent=2, ensure_ascii=False), encoding="utf-8")
     out_bytes = out.stat().st_size
-    print(f"Built {out} ({out_bytes/1024:.1f} KB from {raw_bytes/1024:.1f} KB raw desks | desks={len(desk_digests)}, explainers={len(explainers)}, emerging={len(packet['emerging_themes'])})")
+    print(f"Built {out} ({out_bytes/1024:.1f} KB from {raw_bytes/1024:.1f} KB raw desks | desks={len(desk_digests)}, daily_briefs={len(weekly_daily_briefs)}, explainers={len(explainers)}, emerging={len(packet['emerging_themes'])})")
     return 0
 
 

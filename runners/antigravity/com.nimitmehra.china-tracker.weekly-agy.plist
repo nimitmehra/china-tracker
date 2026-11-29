@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.nimitmehra.china-tracker.weekly-agy</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/nimitmehra/manus/china-tracker/runners/antigravity/run-china-brief-agy.sh</string>
+        <string>--edition</string>
+        <string>weekly</string>
+        <string>--publish</string>
+        <string>--notify</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/nimitmehra/manus/china-tracker</string>
+
+    <!-- ============================================================
+         CHINA-TRACKER STRATEGIC OBSERVATORY — WEEKLY SYNTHESIS RUNNER
+         ============================================================
+         Scheduled every SATURDAY at 19:00 IST (7:00 PM IST) so the Weekly
+         Synthesis Brief is ready for Sunday morning reading / recording.
+         Smart Weekly Mode:
+           - Synthesizes the past 7 days' published Daily Briefs + Saturday's
+             fresh desks/markets + graph & all 7 Competing Theses.
+           - Automatically falls back to a full independent 168h 9-desk sweep
+             whenever fewer than 3 Daily Briefs exist in the past 7 days.
+
+         TO RELOAD:
+           cp runners/antigravity/com.nimitmehra.china-tracker.weekly-agy.plist ~/Library/LaunchAgents/
+           launchctl bootout gui/$(id -u) ~/Library/LaunchAgents/com.nimitmehra.china-tracker.weekly-agy.plist 2>/dev/null || true
+           launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.nimitmehra.china-tracker.weekly-agy.plist
+         ============================================================ -->
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Weekday</key>
+        <integer>6</integer>
+        <key>Hour</key>
+        <integer>19</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+
+    <key>StandardOutPath</key>
+    <string>/Users/nimitmehra/manus/china-tracker/logs/launchd-weekly-stdout.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/Users/nimitmehra/manus/china-tracker/logs/launchd-weekly-stderr.log</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/Users/nimitmehra/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <key>HOME</key>
+        <string>/Users/nimitmehra</string>
+        <key>TZ</key>
+        <string>Asia/Kolkata</string>
+    </dict>
+
+    <key>SoftResourceLimits</key>
+    <dict>
+        <key>NumberOfFiles</key>
+        <integer>65536</integer>
+    </dict>
+
+    <key>LowPriorityIO</key>
+    <true/>
+
+    <key>Nice</key>
+    <integer>5</integer>
+
+    <key>RunAtLoad</key>
+    <false/>
+
+    <key>WakeSystem</key>
+    <true/>
+
+    <key>ProcessType</key>
+    <string>Background</string>
+
+    <key>ExitTimeOut</key>
+    <integer>7200</integer>
+</dict>
+</plist>
