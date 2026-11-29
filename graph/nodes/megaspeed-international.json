@@ -25,6 +25,17 @@
   "recent_signals": [
     {
       "date": "2026-11-29",
+      "headline": "Open-text corroboration of Shanghai bank-loan filings confirmed banned Nvidia Blackwell GB300 NVL72 (Shanghai Shuoyao) and GB200 (Shanghai Kezhan) racks inside Shanghai's Yangtze River Delta data center linked to Megaspeed, sparking a Nov 29 Capitol Hill clash.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Tom's Hardware (2026-11-28)",
+        "Anadolu Agency (2026-11-29)",
+        "PBS (2026-11-29)"
+      ],
+      "significance": "high"
+    },
+    {
+      "date": "2026-11-29",
       "headline": "Chinese bank-loan filings documented restricted Nvidia Blackwell GB200/GB300 NVL72 racks pledged as collateral in a Shanghai data center tied to blacklisted Megaspeed International.",
       "epistemic": "CORROBORATED_PATTERN",
       "sources": [

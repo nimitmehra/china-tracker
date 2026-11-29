@@ -38,9 +38,29 @@
       "last_activated": "2026-11-26",
       "activation_count": 4,
       "context": "Anchors 2026–2030 pivot from real estate to high-tech 'new quality productive forces'."
+    },
+    {
+      "to": "taiwan-cross-strait-politics",
+      "type": "cross_strait_coercion",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-11-29",
+      "activation_count": 2,
+      "context": "Beijing's TAO rejected Taiwan's Nov 28 DPP local seat doubling (5->10) and Taichung flip, insisting reunification remains unstoppable."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-29",
+      "headline": "NPC Standing Committee advanced draft cross-border anti-corruption law as NDRC positioned China National Data Group for 15th FYP; Hong Kong hit by >1.8M-record data breach wave amid Tai Po fire anniversary warnings, while 12345 hotline overload and teacher maternity-leave backlash exposed grassroots governance strain.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-11-29)",
+        "Caixin (2026-11-26)",
+        "CGTN (2026-11)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-29",
       "headline": "Hong Kong 'patriots-only' Election Committee posted ~99% turnout (Nov 22) and HKMAO warned against exploiting the Tai Po fire anniversary (Nov 24), even as UK Home Office confirmed 57,040 Hong Kongers gained UK permanent residence via BN(O) in the year to Sept 2026; domestic WeChat readers rebutted Zhejiang Xuanchuan on 'consumption downgrade'.",

@@ -15,6 +15,16 @@
   "recent_signals": [
     {
       "date": "2026-11-29",
+      "headline": "Alibaba stood as the sole major global tech signatory to COP31's voluntary Antalya AI Pledge (pairing compute loads with renewable grids) while US hyperscalers abstained; 9988.HK rose +7.03% 1D to HK$88.30.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-11-29)",
+        "Dialogue Earth (2026-11-28)"
+      ],
+      "significance": "medium"
+    },
+    {
+      "date": "2026-11-29",
       "headline": "Jack Ma visited Alibaba chip unit T-Head (Pingtouge) ahead of its confidentially filed $2B-$3B Hong Kong IPO (Zhenwu V900 accelerator slated for early 2027); Alibaba HK (9988.HK) rose +7.03% 1D (-8.12% 1M).",
       "epistemic": "CONFIRMED_ACTION",
       "sources": [

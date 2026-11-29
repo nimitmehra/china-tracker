@@ -40,6 +40,17 @@
   "recent_signals": [
     {
       "date": "2026-11-29",
+      "headline": "PLA Southern Theater Command and CCG conducted joint Scarborough Shoal combat-readiness patrols (Nov 29) releasing JL-10 intercept footage, a day after PCG challenged unauthorized CAS submersible mothership Tan Suo Er Hao 49 nm off northern Luzon.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "PRC MND (2026-11-29)",
+        "Global Times (2026-11-29)",
+        "ABS-CBN (2026-11-28)"
+      ],
+      "significance": "high"
+    },
+    {
+      "date": "2026-11-29",
       "headline": "Gray-zone pressure elevated without crossing kinetic red-line: PCG challenged CAS deep-sea mothership Tan Suo Er Hao 49 nm off Burgos, Ilocos Norte (Nov 28); 240+ CMM vessels across SCS; 5th 2026 CCG confrontation with Japanese fishing boat near Senkaku (Nov 26).",
       "epistemic": "CONFIRMED_ACTION",
       "sources": [

@@ -40,6 +40,15 @@
       "context": "Beijing backs embodied AI & humanoids to offset sub-8M annual births and a shrinking labor force."
     },
     {
+      "to": "china-unified-green-power-market",
+      "type": "energy_market_reform",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-11-29",
+      "activation_count": 2,
+      "context": "Nov 26 6.2B kWh unified green-power trade and draft NPC Renewable Energy Law shift renewables from fixed tariffs to market dispatch."
+    },
+    {
       "to": "ehang-caac-low-altitude",
       "type": "pillar_industry",
       "weight": 4.28,

@@ -1,0 +1,29 @@
+{
+  "id": "tianwan-nuclear-unit-8",
+  "name": "Tianwan Nuclear Power Plant (Unit 8 / Rosatom VVER-1200)",
+  "type": "infrastructure",
+  "cluster": "hardtech",
+  "created": "2026-11-29",
+  "last_updated": "2026-11-29",
+  "plain_english_explainer": "Tianwan in Jiangsu province is China's flagship Sino-Russian civil nuclear complex, built jointly by state-owned CNNC and Russia's Rosatom using Generation III+ VVER-1200 reactors. Once Unit 8 enters commercial operation in 2027, Tianwan will reach ~9.1 GW—surpassing Japan's Kashiwazaki-Kariwa to become the world's largest nuclear power plant and proving Sino-Russian baseload energy cooperation is insulated from Western sanctions.",
+  "summary": "Russia's Rosatom (TVEL) delivered the initial nuclear fuel load to Tianwan Unit 8 as CNNC/CNNP completed hot functional testing (Nov 27), putting the Jiangsu complex on track for ~9.1 GW commercial capacity in 2027.",
+  "current": {
+    "status": "Initial fuel load delivered and hot functional tests completed Nov 27; targeting 2027 commercial operation (~9.1 GW total site capacity)."
+  },
+  "active_triggers": [],
+  "top_edges": [],
+  "recent_signals": [
+    {
+      "date": "2026-11-29",
+      "headline": "Rosatom TVEL delivered initial fuel assemblies to Jiangsu's Tianwan Unit 8 as CNNP completed hot functional testing, putting the complex on track to become the world's largest nuclear plant (~9.1 GW) in 2027.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "NucNet (2026-11-27)",
+        "World Nuclear News (2026-11-27)",
+        "Interfax (2026-11-27)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

@@ -25,6 +25,16 @@
   "recent_signals": [
     {
       "date": "2026-11-29",
+      "headline": "Onshore USD/CNY traded at 6.6541 (-0.15% 1D) and offshore USD/CNH at 6.6480 (-0.16% 1D) vs PBOC's Nov 27 midpoint fix of 6.7075 (~534 pips weaker than spot), signaling PBOC leaning against yuan appreciation ahead of the EU's Dec 1 hybrid cap.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Market Data (2026-11-29)",
+        "Desk 09 (2026-11-29)"
+      ],
+      "significance": "medium"
+    },
+    {
+      "date": "2026-11-29",
       "headline": "PBOC set Nov 27 USD/CNY midpoint fix at 6.7075 (~534 pips weaker than onshore spot 6.6541 and offshore CNH 6.6480), actively leaning against yuan appreciation ahead of Dec 1 EU hybrid-car quotas.",
       "epistemic": "CONFIRMED_ACTION",
       "sources": [

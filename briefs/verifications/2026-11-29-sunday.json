@@ -2,21 +2,22 @@
   "date": "2026-11-29",
   "edition": "sunday",
   "status": "FLAG",
-  "claims_checked": 78,
+  "claims_checked": 64,
   "critical_issues": [],
   "minor_issues": [
-    "The Week in China bullet 3 states winter \"closed\" Nathu La border trade, whereas Section I.7 and graph_changelog confirm it closes on November 30 (fixed inline to \"is closing Nathu La border trade on November 30\").",
-    "Unexplained acronym \"EDA\" in Sections II and III (\"Tau EDA\"); added \"electronic design automation (EDA)\" in Section I.3.",
-    "Unexplained acronym \"CIE\" in Sections II and IV (\"CIE scheme\", \"NVDA / CIE\"); added \"(CIE)\" after \"critical industrial equipment\" in Section I.7.",
-    "Unexplained acronym \"TCO\" in Section II row 3; expanded to \"total-cost-of-ownership (TCO)\" on first use.",
-    "Unexplained China-economics shorthand \"CF40\" and \"10Y CGB\" in Section II row 1; expanded to \"China Finance 40 Forum (CF40)\" and \"10Y Chinese government bond (CGB)\".",
-    "Unexplained chemical-symbol shorthand \"Ga/Ge/Sb\" in Section IV row 8 (expanded to \"gallium, germanium, antimony, and graphite\") and brief \"Siang buffer project\" in Section I.7 (clarified as \"Siang river-buffer dam project\")."
+    "V2 Epistemic tightening: Section II (AI, Chips & Hard Tech) stated i-Space's Hyperbola-3 slip to 2027 as flat fact despite `REPORTED` tagging in `graph_changelog`; hedged inline with 'reportedly'.",
+    "V3 Table provenance clarity: Section V's combined Copper & Gold row placed two 1D moves ('+5.03% / +3.75%') under a 'Move (1D / 1M)' column, omitting their 1M moves (-15.67% / -9.46%); fixed inline to show both 1D and 1M cleanly.",
+    "V5 Smart-outsider jargon polish: Added plain-English glosses inline for CXMT's High-Bandwidth Memory (HBM) and 20\u201330% usable yield (vs. ~70% at SK Hynix), Eastern Line of Actual Control (LAC), Nepal's Rastriya Swatantra Party (RSP), CPEC Main Line-1 (ML-1) railway, and Section 301 tariffs, and expanded Scorecard shorthand ('IDCPC', 'pre-LNY', 'CDS', 'TBM').",
+    "V5 Readability: Split Section I's dense 68-word Scarborough Shoal bullet into two crisp sentences and clarified JL-10 as light-attack trainer jets."
   ],
   "unexplained_china_jargon": [
-    "CF40",
-    "10Y CGB"
+    "High-Bandwidth Memory (HBM) 20\u201330% yield (missing plain-English explanation of what HBM does and what 20\u201330% yield means vs. SK Hynix ~70%)",
+    "Eastern LAC (acronym not expanded to Line of Actual Control)",
+    "Nepal's RSP delegation (party name not expanded)",
+    "Scorecard shorthand acronyms: IDCPC, pre-LNY, CDS, TBM, ML-1",
+    "Section 301 tariffs (missing brief plain-English gloss)"
   ],
-  "tone_score": 9,
-  "word_count": 3447,
-  "elapsed_s": 209.4
+  "tone_score": 8.5,
+  "word_count": 4082,
+  "elapsed_s": 741.0
 }

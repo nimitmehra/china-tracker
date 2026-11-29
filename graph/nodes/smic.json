@@ -25,6 +25,17 @@
   "recent_signals": [
     {
       "date": "2026-11-29",
+      "headline": "Mainland advanced packaging/substrate IPO wave (Xinde Semiconductor +28% HKEX debut; AaltoSemi IPO kickoff) channels equity capital into 2.5D/3D chiplet workarounds; SMIC (0981.HK) surged +16.39% 1D / +18.77% 1M to HK$53.40.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-11-29)",
+        "DigiTimes (2026-11-28)",
+        "Market Data (2026-11-27)"
+      ],
+      "significance": "high"
+    },
+    {
+      "date": "2026-11-29",
       "headline": "SMIC (0981.HK) surged +16.39% 1D (+18.77% 1M) to HK$53.40 on Guangdong's 2,500-EFlops domestic-chip plan, +100.9% electronics industrial profit surge, and Dutch resistance to US ASML servicing curbs.",
       "epistemic": "CONFIRMED_ACTION",
       "sources": [

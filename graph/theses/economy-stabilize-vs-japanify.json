@@ -31,6 +31,14 @@
       "sources": [
         "SCIO / State Council / CF40 / Desk 02 & 09 (2026-11-29)"
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "State Grid cleared China's first unified 6.2B kWh cross-regional green-electricity trade alongside draft NPC Renewable Energy Law reforms; domestic winter-sports flight bookings surged 270%.",
+      "sources": [
+        "Desk 02 (2026-11-29)"
+      ]
     }
   ],
   "evidence_for_b": [
@@ -56,6 +64,14 @@
       "evidence": "10Y CGB stayed pinned at 1.59%-1.61% despite the equity rally; Vanke tabled a 5%-upfront/95% 3-year bond deferral; auto profits plunged -26.0% YoY; Stoxx Europe 600 China sentiment hit 0.27; Copper (-15.7% 1M) and Brent (-21.2% 1M) confirmed weak physical demand.",
       "sources": [
         "TradingEconomics / Bloomberg / market-data.json / Desk 02 & 09 (2026-11-29)"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "GFEX lithium hydroxide futures plunged 7.2% on debut; <12% of Chinese steel mills profitable amid -24.4% YoY housing starts; 10Y CGB stayed pinned at 1.6038% and ICBC fell -2.74% despite national-team equity surge; consumer trade-down hit luxury & winter apparel.",
+      "sources": [
+        "Desk 02 & 09 (2026-11-29)"
       ]
     }
   ],

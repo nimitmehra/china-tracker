@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-29",
   "plain_english_explainer": "The PLA Rocket Force is the independent military branch commanding China's land-based nuclear and conventional ballistic and cruise missiles, including anti-ship 'carrier-killer' missiles. Its rapid nuclear warhead and silo expansion underpins Beijing's effort to deter U.S. intervention in a Western Pacific conflict.",
   "summary": "Nov 2026 baseline (05-pla-cmc-maritime): Despite losing senior commanders to the 2023–2026 anti-graft purges, international trackers estimate the PLARF expanded to roughly 620 nuclear warheads in 2026 alongside continued ICBM silo construction and higher readiness drills.",
   "current": {
@@ -13,6 +13,16 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-11-29",
+      "headline": "PLA Rocket Force broadcast field training with the 16-wheel road-mobile, solid-fueled DF-61 ICBM (12,000-18,000 km range) roughly a year after its parade debut.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "Asia Times (2026-11)",
+        "Army Recognition (2026-11)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-26",
       "headline": "Despite losing senior commanders to the 2023–2026 anti-graft purges, international trackers estimate the PLARF expanded to roughly 620 nuclear warheads in 2026 alongside continued ICBM silo construction and higher readiness drills.",

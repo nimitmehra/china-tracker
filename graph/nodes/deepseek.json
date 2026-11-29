@@ -50,6 +50,16 @@
   "recent_signals": [
     {
       "date": "2026-11-29",
+      "headline": "Zhihu paired its RMB 1.5B indirect equity stake (~0.25%) in DeepSeek with a Nov 27 live Q&A content-API integration, locking in human-written Chinese-language retrieval data as US labs tighten anti-distillation walls.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "36Kr (2026-11-28)",
+        "HKEX Filing (2026-11-27)"
+      ],
+      "significance": "medium"
+    },
+    {
+      "date": "2026-11-29",
       "headline": "DeepSeek released Ascend-native FlashMLA and DeepEP-Ascend v1.1 kernels (vendor-reported 425 TFlops prefill / 372 TFlops decode on Ascend 950DT) and V4 Pro API pricing ($0.66/$1.32 per 1M input), but no independent Ascend TCO parity audit exists yet.",
       "epistemic": "CONFIRMED_ACTION",
       "sources": [

@@ -31,6 +31,14 @@
       "sources": [
         "Taiwan MND / Global Times / ABS-CBN / Desk 04 & 05 (2026-11-29)"
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "PLA Southern Theater Command & CCG ran joint Scarborough Shoal patrols with JL-10 intercepts (Nov 29); CAS submersible mothership Tan Suo Er Hao mapped Luzon Strait seabed (Nov 28); PLARF broadcast DF-61 ICBM field training (REPORTED).",
+      "sources": [
+        "Desk 05 (2026-11-29)"
+      ]
     }
   ],
   "evidence_for_b": [
@@ -48,6 +56,14 @@
       "evidence": "No new uniformed appointments were made to the CMC, leaving 5 of 7 seats vacant with zero combat-experienced deputies alongside Xi and anti-graft chief Zhang Shengmin.",
       "sources": [
         "CSIS / MERICS / Desk 05 (2026-11-29)"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "5 of 7 CMC seats remain vacant with zero new uniformed appointments; CSIS/ISW analysts note lack of post-1979 peer combat experience still constrains Beijing's appetite for high-intensity amphibious escalation.",
+      "sources": [
+        "Desk 05 (2026-11-29)"
       ]
     }
   ],

@@ -1,0 +1,48 @@
+{
+  "id": "gfex-lithium-hydroxide-futures",
+  "name": "GFEX Lithium Hydroxide Futures Benchmark",
+  "type": "market_benchmark",
+  "cluster": "markets_commodities",
+  "created": "2026-11-29",
+  "last_updated": "2026-11-29",
+  "plain_english_explainer": "The Guangzhou Futures Exchange (GFEX) is China's state-backed green-transition commodities exchange, and its new lithium hydroxide futures contract pairs with its existing lithium carbonate contract to give Beijing live onshore price-setting power over both major EV battery chemistries (LFP and high-nickel NCM). It matters because the contract's sharp debut drop provides a transparent real-time gauge of China's EV battery-chain overcapacity.",
+  "summary": "GFEX launched lithium hydroxide futures on Nov 26 (and options Nov 27); benchmark LI2706 tumbled 7.2% on debut to CNY 69,600/t ($10,400/t) as Brazilian spodumene fell to $1,105/t, confirming severe battery-chain oversupply.",
+  "current": {
+    "status": "LI2706 debut close CNY 69,600/t (-7.2% vs CNY 75,000/t reference) on 75,500 lots; Brazilian spodumene at $1,105/t."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "catl",
+      "type": "battery_price_benchmark",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-11-29",
+      "activation_count": 2,
+      "context": "GFEX lithium hydroxide futures debuted -7.2% to CNY 69,600/t (Nov 26), pricing severe EV battery-chain oversupply."
+    },
+    {
+      "to": "anti-involution-campaign",
+      "type": "overcapacity_signal",
+      "weight": 3.0,
+      "directness": 2,
+      "last_activated": "2026-11-29",
+      "activation_count": 2,
+      "context": "Live onshore pricing for both LFP and NCM battery routes confirms persistent EV supply-chain margin compression."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-29",
+      "headline": "GFEX launched lithium hydroxide futures (Nov 26) and options (Nov 27); benchmark LI2706 plunged 7.2% on debut to CNY 69,600/t ($10,400/t) as Brazilian spodumene slid to $1,105/t.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "BigGo Finance (2026-11-27)",
+        "Mining.com (2026-11-27)",
+        "Shanghai Metals Market (2026-11-28)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

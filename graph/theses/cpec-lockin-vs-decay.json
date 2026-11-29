@@ -31,6 +31,14 @@
       "sources": [
         "Al Jazeera / The Hindu / Desk 08 (2026-11-29)"
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "PM Shehbaz Sharif and Army Chief Asim Munir held live orbital call with PAF astronaut Wing Cdr. Muhammad Zeeshan Ali aboard Tiangong (Nov 29), prompting India's CDS to warn of a China-Pakistan space-security threat.",
+      "sources": [
+        "Desk 08 (2026-11-29)"
+      ]
     }
   ],
   "evidence_for_b": [
@@ -56,6 +64,14 @@
       "evidence": "State Bank of Pakistan data (Nov 29) showed Pakistan's bilateral trade deficit with China hit $6.717B in Q1 FY26-27 (+26% YoY regional deficit jump), while neither NDRC nor ADB signed main ML-1 construction loans.",
       "sources": [
         "Dawn / APP / Desk 08 (2026-11-29)"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "PM Sharif simultaneously warned Islamabad must take 'bitter decisions' to escape external loans (Nov 29), while unsigned Chinese ML-1 loans keep Pakistan pivoting Karachi-Rohri toward ADB/multilateral co-financing.",
+      "sources": [
+        "Desk 08 (2026-11-29)"
       ]
     }
   ],

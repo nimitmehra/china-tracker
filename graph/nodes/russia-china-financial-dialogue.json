@@ -13,6 +13,15 @@
   "active_triggers": [],
   "top_edges": [
     {
+      "to": "tianwan-nuclear-unit-8",
+      "type": "sanctions_insulated_energy",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-11-29",
+      "activation_count": 2,
+      "context": "Rosatom TVEL delivered initial fuel load to Jiangsu's Tianwan-8 (Nov 27), putting the Sino-Russian plant on track for 9.1 GW in 2027."
+    },
+    {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "sanctions_friction",
       "weight": 4.28,

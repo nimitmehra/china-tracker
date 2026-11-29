@@ -552,6 +552,56 @@
       "context": "CMC leadership caution favors persistent below-threshold maritime militia coercion over kinetic war."
     },
     {
+      "from": "colombo-security-conclave-2026",
+      "to": "china-merchants-port-holdings",
+      "type": "ior_counterweight",
+      "directness": 1,
+      "activation_count": 2,
+      "last_activated": "2026-11-29",
+      "context": "CSC 2026-2027 Male maritime & cyber roadmap aligns India, Maldives, Sri Lanka, and Bangladesh against China's dual-use IOR footprint.",
+      "weight": 5.0
+    },
+    {
+      "from": "fifteenth-five-year-plan",
+      "to": "china-unified-green-power-market",
+      "type": "energy_market_reform",
+      "directness": 1,
+      "activation_count": 2,
+      "last_activated": "2026-11-29",
+      "context": "Nov 26 6.2B kWh unified green-power trade and draft NPC Renewable Energy Law shift renewables from fixed tariffs to market dispatch.",
+      "weight": 5.0
+    },
+    {
+      "from": "gfex-lithium-hydroxide-futures",
+      "to": "catl",
+      "type": "battery_price_benchmark",
+      "directness": 1,
+      "activation_count": 2,
+      "last_activated": "2026-11-29",
+      "context": "GFEX lithium hydroxide futures debuted -7.2% to CNY 69,600/t (Nov 26), pricing severe EV battery-chain oversupply.",
+      "weight": 5.0
+    },
+    {
+      "from": "russia-china-financial-dialogue",
+      "to": "tianwan-nuclear-unit-8",
+      "type": "sanctions_insulated_energy",
+      "directness": 1,
+      "activation_count": 2,
+      "last_activated": "2026-11-29",
+      "context": "Rosatom TVEL delivered initial fuel load to Jiangsu's Tianwan-8 (Nov 27), putting the Sino-Russian plant on track for 9.1 GW in 2027.",
+      "weight": 5.0
+    },
+    {
+      "from": "xi-jinping",
+      "to": "taiwan-cross-strait-politics",
+      "type": "cross_strait_coercion",
+      "directness": 1,
+      "activation_count": 2,
+      "last_activated": "2026-11-29",
+      "context": "Beijing's TAO rejected Taiwan's Nov 28 DPP local seat doubling (5->10) and Taichung flip, insisting reunification remains unstoppable.",
+      "weight": 5.0
+    },
+    {
       "from": "china-mofcom-rare-earth-controls",
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "export_control_escalation",
@@ -650,6 +700,46 @@
       "last_activated": "2026-11-26",
       "weight": 4.28,
       "context": "AI-augmented Spamouflage campaigns target Tibetan exile elections and Indian domestic fault lines alongside Global South messaging."
+    },
+    {
+      "from": "china-unified-green-power-market",
+      "to": "anti-involution-campaign",
+      "type": "subsidy_discipline",
+      "directness": 2,
+      "activation_count": 2,
+      "last_activated": "2026-11-29",
+      "context": "Ending guaranteed renewable tariffs exposes overbuilt solar/wind developers to spot-price competition while cutting industrial power costs.",
+      "weight": 3.0
+    },
+    {
+      "from": "colombo-security-conclave-2026",
+      "to": "chinese-ior-dual-use-survey-fleet",
+      "type": "maritime_domain_awareness",
+      "directness": 2,
+      "activation_count": 2,
+      "last_activated": "2026-11-29",
+      "context": "Regional IOR maritime-security roadmap gains urgency after Indonesia seized China-origin MV Star Line carrying 405t rocket-fuel oxidizer for Bangladesh.",
+      "weight": 3.0
+    },
+    {
+      "from": "gfex-lithium-hydroxide-futures",
+      "to": "anti-involution-campaign",
+      "type": "overcapacity_signal",
+      "directness": 2,
+      "activation_count": 2,
+      "last_activated": "2026-11-29",
+      "context": "Live onshore pricing for both LFP and NCM battery routes confirms persistent EV supply-chain margin compression.",
+      "weight": 3.0
+    },
+    {
+      "from": "taiwan-cross-strait-politics",
+      "to": "luzon-strait-bashi-channel",
+      "type": "blockade_resilience",
+      "directness": 2,
+      "activation_count": 2,
+      "last_activated": "2026-11-29",
+      "context": "Taiwan's Nov 28 nuclear referendum (~7.4M 'yes') overturns Nuclear-Free Homeland policy, bolstering fab and blockade energy resilience.",
+      "weight": 3.0
     },
     {
       "from": "spamouflage-dragonbridge",

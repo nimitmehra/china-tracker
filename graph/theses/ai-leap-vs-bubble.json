@@ -39,6 +39,14 @@
       "sources": [
         "Desk 03 & 04 (2026-11-29)"
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "China Telecom pre-trained 285B MoE Xing4.1-Preview entirely on 8,192 Huawei Ascend 910C chips; Xinde Semiconductor (+28% HKEX) and AaltoSemi led advanced-packaging IPOs; Zhihu paired RMB 1.5B stake with DeepSeek live Q&A API.",
+      "sources": [
+        "Desk 03 (2026-11-29)"
+      ]
     }
   ],
   "evidence_for_b": [
@@ -70,6 +78,14 @@
       "date": "2026-11-29",
       "epistemic": "CONFIRMED_ACTION",
       "evidence": "Brooklyn jury convicted Huawei on 10 of 12 felony counts (Nov 24); Nvidia halted AI server shipments to 4 ASEAN nations after Shanghai Blackwell loan-filing leaks; Epoch AI/SemiAnalysis flagged SMIC 7nm/HBM yield limits.",
+      "sources": [
+        "Desk 03 (2026-11-29)"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Shanghai loan filings confirmed banned Nvidia Blackwell GB300 NVL72/GB200 racks inside Yangtze River Delta DC, fueling bipartisan US statutory export-control bills; SemiAnalysis/IEEE ComSoc flagged persistent Ascend HBM/CANN ceilings.",
       "sources": [
         "Desk 03 (2026-11-29)"
       ]

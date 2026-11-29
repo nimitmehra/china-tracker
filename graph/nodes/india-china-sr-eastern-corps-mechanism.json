@@ -15,6 +15,17 @@
   "recent_signals": [
     {
       "date": "2026-11-29",
+      "headline": "India and China concluded a nearly 10-day 2nd Eastern Sector Corps Commander round (Nov 8-24, Lt. Gen. Girish Kalia) setting winter protocols for Upper Subansiri/Taksing (MEA Nov 25), while China's MND (Nov 26) reiterated its 'Zangnan' claim.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "The Hindu (2026-11-26)",
+        "Indian Express (2026-11-25)",
+        "Global Times (2026-11-26)"
+      ],
+      "significance": "high"
+    },
+    {
+      "date": "2026-11-29",
       "headline": "Nathu La border trade closes for winter Nov 30 after uneventful 4-month resumption; China's MND (Nov 26) called LAC 'generally stable' while reiterating 'Zangnan' (Arunachal) claim; MFA offered business-visa facilitation after consular centralization delays.",
       "epistemic": "CONFIRMED_ACTION",
       "sources": [

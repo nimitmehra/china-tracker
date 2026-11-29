@@ -1,0 +1,46 @@
+{
+  "id": "taiwan-cross-strait-politics",
+  "name": "Taiwan Cross-Strait Politics & 2026 Local Elections",
+  "type": "arena",
+  "cluster": "wider_world",
+  "created": "2026-11-29",
+  "last_updated": "2026-11-29",
+  "plain_english_explainer": "Taiwan's domestic electoral balance between the independence-leaning Democratic Progressive Party (DPP) and the Beijing-friendly Kuomintang (KMT) directly shapes Beijing's cross-strait coercion versus United Front outreach. It matters because local mayoral races serve as a mid-term referendum ahead of the 2028 presidential election, while energy votes determine Taiwan's resilience against a potential PLA blockade.",
+  "summary": "In Taiwan's Nov 28 nine-in-one local elections, the ruling DPP doubled its city/county seats from 5 to 10 by flipping bellwether Taichung, while the KMT fell to 11 despite holding Taipei; voters also passed a nuclear referendum (~7.4M 'yes') overturning the Nuclear-Free Homeland policy, prompting Beijing's TAO to insist reunification remains an unstoppable trend.",
+  "current": {
+    "status": "Post-election cross-strait standoff: DPP doubled local seats (10) and voters revived nuclear power; Beijing's TAO rejected political shift while Taipei's MAC demanded precondition-free dialogue."
+  },
+  "active_triggers": [
+    {
+      "condition": "Beijing announces new cross-strait trade/ECFA tariff suspensions or large-scale Joint Sword encirclement drills explicitly tied to Taiwan's post-election political trajectory",
+      "status": "watching",
+      "last_checked": "2026-11-29",
+      "note": "TAO issued rhetorical pushback on Nov 29; no new ECFA tariff cuts or Joint Sword exercise announced yet."
+    }
+  ],
+  "top_edges": [
+    {
+      "to": "luzon-strait-bashi-channel",
+      "type": "blockade_resilience",
+      "weight": 3.0,
+      "directness": 2,
+      "last_activated": "2026-11-29",
+      "activation_count": 2,
+      "context": "Taiwan's Nov 28 nuclear referendum (~7.4M 'yes') overturns Nuclear-Free Homeland policy, bolstering fab and blockade energy resilience."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-29",
+      "headline": "Taiwan's DPP doubled local seats (5->10) by flipping Taichung while KMT fell to 11 (holding Taipei) and voters passed a nuclear referendum (~7.4M 'yes'); Beijing's TAO insisted reunification is unstoppable as Taipei's MAC urged precondition-free talks.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Focus Taiwan (2026-11-29)",
+        "SCMP (2026-11-29)",
+        "Al Jazeera (2026-11-29)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

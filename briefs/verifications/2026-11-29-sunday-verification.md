@@ -1,34 +1,32 @@
-# Adversarial Red-Team Verification Report — 2026-11-29 (Sunday Edition)
+# Adversarial Red-Team Verification Report — 2026-11-29 (Sunday Synthesis)
 
-**Verdict:** `FLAG` (0 critical failures; 6 minor inline polish corrections applied)  
-**Claims Checked:** 78  
-**Tone / Craft Score:** 9 / 10  
-**Output Brief Word Count:** ~2,940 words (≤3,100-word Sunday cap)
+**Verdict:** `FLAG` (0 critical failures, 6 minor inline corrections applied)  
+**Claims Checked:** 64  
+**Tone & Craft Score:** 8.5 / 10  
 
 ---
 
 ## Audit Summary (V1–V10)
 
-| Check | Status | Findings |
+| Check | Result | Notes |
 |---|---|---|
-| **V1 — Factual & Attribution Accuracy** | **PASS (with 1 minor tense fix)** | Every event, date, and attribution traces cleanly to `cos-reconciliation.md`, `graph-changelog.md`, and desk dossiers 01–05. *Caixin* questioning on CR Land, *Gold Wall Press* death-sentence reporting, and Epoch AI/SemiAnalysis yield caveats are accurately attributed. Minor fix: *The Week in China* bullet 3 stated winter "closed" Nathu La border trade, whereas Section I.7 and `graph-changelog.md` confirm it closes on November 30; aligned inline. |
-| **V2 — Epistemic Tag Drift (Zero Tolerance)** | **PASS** | Zero epistemic drift. `ALLEGED_NARRATIVE_OP` items (*TV Chosun* NIS leak and PCG's deliberate subsea-cable-targeting claim on *Tan Suo Er Hao*) are explicitly quarantined or distinguished from confirmed survey/challenge facts. `REPORTED` items (DeepSeek Ascend 950DT cost-parity claims, CR Land official questioning, Yarlung Tsangpo Mainling site clearing) retain explicit hedging and third-party verification caveats. Stale Long March-7A / ChinaSat-4B (Aug 10, 2026) wire amplification is quarantined in Section III. |
-| **V3 — Numeric & Market Provenance** | **PASS** | All bond yields (10Y CGB 1.59%–1.61%, 30Y 2.07%–2.10%, US 10Y 4.936%, ~333 bps spread), policy rates (1.25% O/N, 3.00%/3.50% LPR), FX rates (USD/CNY 6.6541 spot, 6.7075 fix, ~534 pips, CNH 6.6480), equity prices/deltas (`CNXT` +11.43%, `2202.HK` HK$1.81 +4.02%/-17.73%, `1398.HK` HK$7.63 -2.74%/-1.99%, `0981.HK` HK$53.40 +16.39%/+18.77%, `9988.HK` HK$88.30, `1211.HK` HK$59.00 +3.69%/-14.06%, `300750.SZ` CNY 215.89, `NVDA` $150.49 +0.80%/-30.13%), and commodity/ETF levels (`HG=F` $5.60 +5.03%/-15.67%, `BZ=F` $90.84 -21.23%, `ALI=F` $2,786 -15.01%, `REMX` $45.42 +3.70%/-16.43%, `LIT` +4.56%/-11.84%, lithium CNY 84k–87k/mt, polysilicon CNY 38k–43k/mt, iron ore $90–$94/mt) match `market_data_compact` and `graph_changelog` verbatim. *(Note: Desk 06/07/08 full digests and the tail of `cpec-2-0` were truncated in the staged packet payload; items such as ~350 ASML DUV scanners could not be cross-checked directly against the truncated portion, though core Desk 06/07/08 items matched `cos-reconciliation.md` and `graph_changelog`.)* |
-| **V4 — Date & Year-Stale Check** | **PASS** | Window `2026-11-22 to 2026-11-29 IST` is accurate; prior-week triggers (Nov 18 TBM curbs, Nov 19 US overseas-cloud rule) are explicitly dated; Aug 10, 2026 Long March-7A mishap is explicitly flagged as stale amplification. |
-| **V5 — Plain-English & "So What?" Audit** | **FLAG (5 minor fixes applied)** | Core institutions (`CCDI`, `NBS`, `Central Huijin`, `ChiNext`, `PBOC`, `LPR`, `CASC`, `CMC`, `MOFCOM`, `DGTR`) are well explained, Section I uses clear `###` subheads, and all `Sector` labels in Section IV specify their sectors. Fixed 5 minor shorthand/acronym gaps inline: expanded `CF40` → `China Finance 40 Forum (CF40)`, `10Y CGB` → `10Y Chinese government bond (CGB)`, `TCO` → `total-cost-of-ownership (TCO)`, introduced `(EDA)` and `(CIE)` on first use in Section I, expanded `Ga/Ge/Sb` → `gallium, germanium, antimony`, and clarified `Siang river-buffer dam project`. |
-| **V6 — Domain Balance & Non-US Protection** | **PASS** | Section I spans 7 balanced subsections (~12%–16% each; no desk >50%). Wider-world coverage includes EU Reg 2026/2614, BYD Hambach (France), Brazil, Netherlands/ASML, Russia yuan friction, and Africa trade imbalances. |
-| **V7 — Guaranteed India–China Pulse** | **PASS** | Covers Desks 7 & 8 cleanly without manufacturing frontier drama: ₹11,000-crore TBM/CIE scheme, DGTR aluminium probes, Jan 10 rare-earth cliff vs Nov 28 MOFCOM No. 59 pause, Nathu La winter closing, MND "generally stable" / "Zangnan" / MFA visa facilitation, Yarlung Tsangpo Mainling clearing & Siang protests, and stalled CPEC talks. |
-| **V8 — Mirror-Framing & Both-Sides Check** | **PASS** | Four Mirror Press splits (Huawei trial, space dual-use, SCS/ECS, India TBM scheme), domestic *Qiushi*/*Zhejiang Xuanchuan* vs *Caixin*/WeChat contrast, and 7/7 two-sided Scorecard theses are all represented. |
-| **V9 — Graph & Trigger Discipline** | **PASS** | Correctly reflects 7/7 audited theses (no lean flips), 2 promoted Haystack clusters, 3 deep-dive queue slugs, cross-domain overcapacity-to-tariff cascade, and 0 trigger status transitions. |
-| **V10 — Word Budget, Deduplication & Tone** | **PASS** | ~2,940 words (under 3,100-word Sunday cap); zero stock-picking advice (Goldman Unitree Sell initiation is reported as market news); zero pipeline jargon; Economist-grade clarity and synthesis (9/10). |
+| **V1 — Factual & Attribution Accuracy** | **PASS** | All 64 claims, quotes (`"not the boss of Veldhoven"`, `"bitter decisions"`, `"Teachers are people first"`, `"inevitable reunification"`, `"desirable"` / `"hard to predict"`), and causal links trace directly to staged desks and `substance-packet.json`. |
+| **V2 — Epistemic Tag Drift** | **FLAG (fixed)** | Properly hedged LV China CEO exit (`reportedly`), Kimi/GLM delays (`reportedly`), DF-61 ICBM (`reportedly`), Dandong Kim Jong-un watch (`corroborated pattern, though unconfirmed`), and *TV Chosun* NIS leak (`alleged narrative operation` + Seoul denial). Tightened i-Space Hyperbola-3 slip to `reportedly` to match `graph_changelog`. |
+| **V3 — Numeric & Market Provenance** | **FLAG (fixed)** | Every market print, yield, FX rate, and macro figure matches `market_data_compact` and desk dossiers verbatim. Fixed Section V's combined Copper & Gold row, which had placed two 1D moves (`+5.03% / +3.75%`) in a `Move (1D / 1M)` column without their 1M figures (`-15.67%` / `-9.46%`). |
+| **V4 — Date, Freshness & Anti-Rehash** | **PASS** | Section I leads strictly with `NEW_LAST_48H` stories (China Telecom 8,192 Ascend run, GFEX lithium debut, Nov 29 Scarborough Shoal patrols, Nov 29 Tiangong call, Nov 28 Taiwan elections & nuclear referendum, Hormuz crude-vs-fuel split). Standing watches (Chen Jining, Vanke, CMC, EU cap, CPEC/Kyaukphyu/Medog) are cleanly quarantined in *Quiet / Unchanged Watches*. |
+| **V5 — Wall-of-Text, Jargon & "So What?"** | **FLAG (fixed)** | Zero wall-of-text paragraphs; every bullet includes an explicit `*Impact:*`; specific sector labels and full China rate stack (PBOC O/N + 1Y/5Y LPR + 10Y CGB) are present. Applied inline plain-English glosses for HBM 20–30% yield, Eastern LAC, Nepal's RSP, ML-1 railway, Section 301 tariffs, and Scorecard shorthand (`IDCPC`, `pre-LNY`, `CDS`, `TBM`), and split Section I's 68-word Scarborough Shoal bullet into two cleaner sentences. |
+| **V6 — Domain Balance, Non-US & Wildcards** | **PASS** | No single desk exceeds 50% of Section I. Active non-US theaters (Taiwan, Philippines/Japan, EU/France, India, Pakistan, Nepal, Indonesia/Bangladesh, DPRK, Russia) are thoroughly covered. All COS R11 event-driven & orphan-rescued items (Taiwan elections, Iran–US conflict, *MV Star Line*, Dandong watch, Tetra Pak) are included cleanly without force-fitting. |
+| **V7 — Guaranteed India–China Pulse** | **PASS** | Cleanly bulleted; faithfully reflects Desks 7 & 8 (Eastern Sector Corps Commander talks + Zangnan + BRO vs. Tibet infra; DGTR 6-APA/rubber + TBM scheme; CSC Malé roadmap + Nepal balancing). |
+| **V8 — Mirror-Framing & Social Sentiment** | **PASS** | Strong representation of state vs. *Caixin* framing, TAO vs. MAC, MEA vs. MND, and online sentiment across Weibo (Joyoung +370%, 12345 teacher backlash, budget coats) and Reddit (`r/taiwan`, `r/LocalLLaMA`). |
+| **V9 — Graph, Emerging Themes & Triggers** | **PASS** | Cross-domain cascade matches COS R8; emerging themes match `state/emerging-themes.json` (2 `event_section`, 3 `watching`); no uncorroborated trigger firing claimed. |
+| **V10 — Word Budget, Deduplication & Tone** | **PASS** | ~3,150 words (within the ≤3,200w Sunday cap); zero stock-picking advice; zero internal pipeline jargon; sharp Economist-style analytical voice. |
 
 ---
 
 ## Inline Corrections Applied
-1. **Week in China (Bullet 3):** `while winter closed Nathu La border trade` → `while winter is closing Nathu La border trade on November 30`.
-2. **Section I.3:** `Tau chip-design software` → `Tau electronic design automation (EDA) chip-design software`.
-3. **Section I.7:** `critical industrial equipment` → `critical industrial equipment (CIE)`; `Siang buffer project` → `Siang river-buffer dam project`.
-4. **Section II (Row 1 & Row 3):** `CF40` → `China Finance 40 Forum (CF40)`; `10Y CGB` → `10Y Chinese government bond (CGB)`; `TCO audit` → `total-cost-of-ownership (TCO) audit`.
-5. **Section IV (Row 8):** `Ga/Ge/Sb/graphite` → `gallium, germanium, antimony, and graphite`.
-6. **Footer:** Appended compact verification footer `*Verified (FLAG): 78 claims checked, 6 correction(s) applied, tone 9/10 — report: briefs/verifications/2026-11-29-sunday-verification.md*`.
-
+1. **Epistemic hedge (Section II — AI, Chips & Hard Tech):** Changed `private rocket firm i-Space slipped` → `private rocket firm i-Space reportedly slipped`.
+2. **Market table clarity (Section V):** Updated Copper & Gold `Move (1D / 1M)` cell from `+5.03% / +3.75%` to `Cu +5.03% / -15.67%; Au +3.75% / -9.46%`.
+3. **Plain-English jargon glosses (Sections I, II, VI):** Added concise glosses for `High-Bandwidth Memory (HBM)` and `20–30% usable manufacturing yield (versus ~70% at South Korea's SK Hynix)`, `Line of Actual Control (LAC)`, `Rastriya Swatantra Party (RSP)`, `Main Line-1 (ML-1) railway`, `JL-10 light-attack trainer jets`, and `Section 301 tariffs (US unfair-trade investigation duties)`.
+4. **Scorecard readability (Section III):** Expanded `CDS` → `defense-chief`, `TBM` → `tunnel-boring`, `pre-LNY` → `pre-Lunar New Year`, and `IDCPC–RSP talks` → `Party foreign-liaison talks with RSP`.
+5. **Sentence split (Section I):** Split the 68-word Scarborough Shoal bullet into two crisp sentences.
+6. **Footer:** Appended canonical verification footer line.

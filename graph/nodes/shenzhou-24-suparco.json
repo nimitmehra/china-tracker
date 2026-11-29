@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "plain_english_explainer": "Shenzhou-24 is a Chinese crewed spacecraft mission to the Tiangong space station developed in partnership with SUPARCO, Pakistan's national space agency. Beyond scientific prestige, it signals deepening China-Pakistan aerospace and dual-use space diplomacy aimed at projecting \"iron-brother\" alignment across South Asia.",
   "summary": "Nov 2026 baseline (08-pakistan-sasia-influence): On 2026-11-25, payload specialist Muhammad Zeeshan Ali docked at Tiangong aboard Shenzhou-24 for a 5–10 day scientific mission, marking China's first foreign astronaut on a crewed flight.",
   "current": {
@@ -13,6 +13,17 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-11-29",
+      "headline": "Pakistan PM Shehbaz Sharif and Army Chief Asim Munir held a live orbital call with PAF Wing Cdr. Muhammad Zeeshan Ali aboard Tiangong (Nov 29) a day after India's CDS warned of China-Pakistan space-security risks, while Sharif warned of 'bitter decisions' on external debt.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "People's Daily (2026-11-29)",
+        "Dawn (2026-11-29)",
+        "The Avenue Mail (2026-11-28)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-28",
       "headline": "On Nov 28, PM Shehbaz Sharif and Army Chief Field Marshal Asim Munir held a live video call from SUPARCO HQ with Pakistani astronaut Muhammad Zeeshan Ali aboard China's Tiangong station.",

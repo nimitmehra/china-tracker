@@ -30,6 +30,17 @@
   "recent_signals": [
     {
       "date": "2026-11-29",
+      "headline": "10Y CGB stayed pinned at 1.6038% (-333 bps vs US 10Y 4.936%) and ICBC (1398.HK) fell -2.74% 1D despite Nov 27 national-team equity rally (CNXT +11.43%, ASHR +4.24%); Chinese household physical gold bargain-buying ($9/oz premium) cushioned global sell-off (GC=F +3.75% 1D to $3,668.50).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Market Data (2026-11-27)",
+        "Mining.com (2026-11-28)",
+        "Livemint (2026-11-28)"
+      ],
+      "significance": "high"
+    },
+    {
+      "date": "2026-11-29",
       "headline": "10Y CGB yield stayed pinned at 1.59%-1.61% (30Y 2.07%-2.10%, ~333 bps below US 10Y 4.936%) despite Premier Li Qiang's Nov 27 State Council 'national team' (Central Huijin) pledge lifting ASHR +4.24% / CNXT +11.43%; ICBC fell -2.74% 1D and buyer commodities (Copper -15.67% 1M, Brent -21.23% 1M, iron ore $90-$94/mt) confirmed weak physical demand.",
       "epistemic": "CONFIRMED_ACTION",
       "sources": [

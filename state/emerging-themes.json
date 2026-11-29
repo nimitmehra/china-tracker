@@ -14,20 +14,20 @@
       "status": "event_section",
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-29",
-      "brief_appearances_14d": 1,
+      "brief_appearances_14d": 2,
       "urgency": "high",
-      "summary": "Taiwan's Nov 28 nine-in-one local elections saw KMT hold Taipei (Chiang Wan-an) and northern strongholds (11 seats) while ruling DPP doubled its tally to 10 (flipping Taichung), prompting a sharp Nov 29 Beijing Taiwan Affairs Office response.",
+      "summary": "Taiwan's Nov 28 nine-in-one local elections saw DPP double its seats (5->10, flipping Taichung) while KMT fell to 11 (holding Taipei), and voters passed a nuclear referendum (~7.4M 'yes') overturning the Nuclear-Free Homeland policy; Beijing's TAO insisted reunification is unstoppable as Taipei's MAC urged precondition-free dialogue.",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race."
     },
     {
       "id": "iran-us-conflict-china-oil-sanctions",
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
-      "status": "watching",
+      "status": "event_section",
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-29",
-      "brief_appearances_14d": 1,
+      "brief_appearances_14d": 2,
       "urgency": "high",
-      "summary": "US Treasury Secretary Scott Bessent rolled out fresh sanctions targeting Hong Kong/UAE shadow-banking networks sustaining Iran's oil lifeline to China, alongside post-Hormuz Asian energy strain.",
+      "summary": "US naval blockade of Iranian ports in the Strait of Hormuz and Treasury sanctions on HK/UAE shadow networks test Beijing's energy shield: China's crude imports rebounded to 9.88M bpd in Oct (pulling Brent -21.23% 1M to $90.84) while Beijing curtailed refined-fuel exports to stockpile crude.",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions."
     },
     {
@@ -40,6 +40,28 @@
       "urgency": "medium",
       "summary": "China's Supreme People's Court ordered Tetra Pak to pay a record ¥492M (~$74M) in civil antitrust damages to domestic rivals.",
       "china_angle": "Signals escalating judicial leverage protecting domestic champions against foreign incumbents."
+    },
+    {
+      "id": "dprk-china-summit-watch",
+      "title": "DPRK–China Early-December Summit Watch (Dandong Border Anomalies)",
+      "status": "watching",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Dandong Zhonglian Hotel booking freeze through Dec 4 and Yalu River rail-screen shifts point to a possible early-December Kim Jong-un visit to China (CORROBORATED_PATTERN), which ROK President Lee Jae-myung called 'desirable' yet 'hard to predict.'",
+      "china_angle": "Tests Beijing's effort to reassert diplomatic leverage over Pyongyang amid deepening DPRK-Russia alignment ahead of 2027 US-China talks."
+    },
+    {
+      "id": "mv-star-line-bay-of-bengal-proliferation",
+      "title": "MV Star Line China-to-Bangladesh Rocket-Fuel Oxidizer Seizure",
+      "status": "watching",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Indonesia's Navy revealed seizing Comoros-flagged MV Star Line (departed Lianyungang, China) carrying 405 tonnes of undeclared sodium perchlorate (~100 missiles' worth) and millions of blank 4G SIM cards listed for Mongla, Bangladesh—cargo Dhaka disavowed.",
+      "china_angle": "Exposes a live dual-use chemical and illicit-telecoms maritime corridor originating from a major Chinese port into the Bay of Bengal."
     }
   ]
 }

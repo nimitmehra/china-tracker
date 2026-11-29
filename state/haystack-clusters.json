@@ -45,6 +45,13 @@
           "epistemic": "CORROBORATED_PATTERN",
           "detail": "BBC Verify exposed a China-linked network tied to media firm 'Borderless' deploying 500+ AI-generated deepfake videos ahead of Taiwan's Nov 28 local elections—reusable synthetic-video tradecraft previously observed in South Asian defense narratives.",
           "source": "BBC Verify / Time / Desk 08 (2026-11-25)"
+        },
+        {
+          "date": "2026-11-29",
+          "channel": "Defense / Information Environment (Security Risks Asia)",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "detail": "Security Risks Asia (Nov 28) noted persistent gray-zone cognitive pressure around Arunachal Pradesh coinciding with Nov Eastern Sector Corps Commander talks (following an Oct AI deepfake impersonating negotiator Lt. Gen. Girish Kalia).",
+          "source": "Security Risks Asia / Desk 07 (2026-11-28)"
         }
       ],
       "falsifier": "Independent attribution showing campaigns are purely commercial click-farms unrelated to CCP United Front / MPS networks."
@@ -150,6 +157,40 @@
         }
       ],
       "falsifier": "Independent vessel inspections confirm purely commercial squid/fishery gear without hydrographic sensors."
+    },
+    {
+      "id": "transnational-influence-and-export-evasion",
+      "title": "Transnational Censorship, Intelligence-Swap & Concealed-GPU-Buyer Allegations",
+      "status": "collecting",
+      "linked_nodes": [
+        "nvidia-china-corridor",
+        "xi-jinping"
+      ],
+      "promotion_threshold": "3+ independent corroborated needles across distinct channels/geographies (ALLEGED_NARRATIVE_OP never promotes alone)",
+      "needles": [
+        {
+          "date": "2026-11-29",
+          "channel": "US Tech / Corporate Registry Rumor",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "detail": "Unverified report alleging certain California-based Nvidia GPU buyers operate under concealed Chinese control to bypass the Nov 19 remote-cloud ban.",
+          "source": "Newser / Desk 03 (2026-11-29)"
+        },
+        {
+          "date": "2026-11-27",
+          "channel": "Cross-Border Censorship Monitor",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "detail": "NK News reported Chinese platforms cracked down on another term disapproved by Pyongyang amid Dandong summit-watch anomalies.",
+          "source": "NK News / Desk 01 (2026-11-27)"
+        },
+        {
+          "date": "2026-11-29",
+          "channel": "South Korean Press / Official Denial",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "detail": "South Korea's NIS formally denied a TV Chosun report alleging it offered China Taiwan intelligence in exchange for a detained South Korean semiconductor engineer.",
+          "source": "TV Chosun / NIS Denial / Desk 06 (2026-11-29)"
+        }
+      ],
+      "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."
     }
   ]
 }

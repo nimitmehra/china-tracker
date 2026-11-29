@@ -34,6 +34,17 @@
   "recent_signals": [
     {
       "date": "2026-11-29",
+      "headline": "Treasury Sec. Scott Bessent criticized Commerce's Megaspeed blacklisting stall yet stated no further H200 curbs are needed after the Nov 19 remote-cloud ban, as bipartisan lawmakers pushed statutory bills (AI OVERWATCH, MATCH, Chip Security Acts).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "PBS (2026-11-29)",
+        "Newsweek (2026-11-29)",
+        "Tom's Hardware (2026-11-28)"
+      ],
+      "significance": "high"
+    },
+    {
+      "date": "2026-11-29",
       "headline": "Following Washington's Nov 19 overseas-cloud rule, Nvidia instructed OEMs (Dell, Supermicro) to halt AI server shipments to Malaysia, Singapore, Thailand, and Indonesia for a 90-day compliance review; NVDA closed $150.49 (-30.13% 1M).",
       "epistemic": "CONFIRMED_ACTION",
       "sources": [

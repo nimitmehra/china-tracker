@@ -15,6 +15,17 @@
   "recent_signals": [
     {
       "date": "2026-11-29",
+      "headline": "Philippine DND (Nov 29) rejected China's Nov 26 rebuke of Japan's JPY 4.3B OSA radar/drone transfer as PCG challenged Tan Suo Er Hao 49 nm off Ilocos Norte near subsea cables and Taiwan commissioned its 12th/final Tuo Chiang missile corvette.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "GMA Network (2026-11-29)",
+        "USNI News (2026-11-26)",
+        "Philstar (2026-11-29)"
+      ],
+      "significance": "high"
+    },
+    {
+      "date": "2026-11-29",
       "headline": "PCG scrambled aircraft and dispatched a patrol vessel to challenge unauthorized CAS deep-sea submersible mothership Tan Suo Er Hao conducting slow-speed seabed surveys 49 nm off Burgos, Ilocos Norte near Luzon Strait subsea cables days after Philippine BrahMos drills.",
       "epistemic": "CONFIRMED_ACTION",
       "sources": [

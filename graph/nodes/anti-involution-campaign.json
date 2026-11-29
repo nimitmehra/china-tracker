@@ -4,7 +4,7 @@
   "type": "macro_pillar",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "plain_english_explainer": "Beijing's cross-ministerial policy campaign aimed at halting destructive, zero-sum price wars ('involution' or neijuan) driven by chronic overcapacity across Chinese manufacturing and internet platforms. Its success or failure determines whether Chinese firms restore domestic profitability and reduce the export dumping fueling U.S. and European tariff retaliation.",
   "summary": "Nov 2026 baseline (02-domestic-economy-sectors): Active across solar, EVs, steel, and digital delivery platforms in November 2026 via SAMR/MIIT cost-accounting standards and subsidy curbs, yet major solar manufacturers still booked heavy Q3 2026 losses and auto margins remain compressed.",
   "current": {
@@ -59,6 +59,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-29",
+      "headline": "S&P Global/Mysteel confirm 'new infrastructure' steel demand cannot offset -24.4% YoY Jan-Oct housing starts (<12% Chinese steel mills profitable, ~156Mt port iron ore); consumer trade-down deepens (Reuters Nov 28 puffer-jacket resistance; LV China CEO exit REPORTED Nov 29).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "S&P Global (2026-11-28)",
+        "Mysteel (2026-11)",
+        "Reuters (2026-11-28)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-28",
       "headline": "DIHK survey (Nov 27) showed ~83% of German industrial firms in China face intense local price/tech pressure; Meituan Q3 adjusted profit (RMB 1.9B) missed RMB 2.2B consensus on instant-retail price war; lithium carbonate (CNY 84k–88k/mt) and polysilicon (CNY 39.5/kg) stayed in glut with 10M steel exports at 95.5 Mt.",
