@@ -5,8 +5,8 @@
   "camp_b": "Local sovereignty politics, IMF debt guardrails, active civil war in Myanmar, and Indian counter-diplomacy sharply cap Beijing's durable control",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-11-28",
-  "summary": "Beijing is winning selective maritime and hydrological wedges—locking in a $335.8M Mongla Port loan and Teesta talks in Bangladesh plus Maldives survey-ship replenishment—but suffered three major 2026 setbacks: Nepal's PM Balendra Shah pivoted to a $1.6B Indian package (Nov 22–23), China Merchants exited its $392M Colombo hub, and the Arakan Army encircled Kyaukphyu.",
+  "last_updated": "2026-11-29",
+  "summary": "Beijing is advancing selective diplomatic and maritime wedges—CMBEC talks in Dhaka and Beibu Gulf patrols with Hanoi—but faces hard structural friction from Arakan Army encirclement at Kyaukphyu, Nepal's New Delhi-first pivot, and >16:1 Sri Lanka trade asymmetry.",
   "evidence_for_a": [
     {
       "date": "2026-11-26",
@@ -14,6 +14,14 @@
       "evidence": "Bangladesh signed $335.78M China Exim Mongla Port loan & Teesta talks; Chinese dual-use IOR survey vessels shifted replenishment calls to Maldives.",
       "sources": [
         "Desk 07 & Desk 08"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Dhaka formally explored a China-Myanmar-Bangladesh Economic Corridor (CMBEC) via Kyaukphyu; Beijing highlighted the 31st China-Vietnam Beibu Gulf patrol and staged a CMG governance dialogue in Colombo.",
+      "sources": [
+        "The Daily Star / Vietnam.vn / CGTN / Desk 05 & 08 (2026-11-29)"
       ]
     }
   ],
@@ -32,6 +40,14 @@
       "evidence": "Bangladesh PM's adviser conditioned CMBEC on Rakhine stabilization while Beijing shielded Myanmar's junta post-ICJ ruling; Sri Lanka's Daily FT exposed a Chinese Embassy 'visa wall' clashing with CMG's Colombo media blitz.",
       "sources": [
         "The Daily Star / The Irrawaddy / Daily FT / Desk 08"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "epistemic": "CORROBORATED_PATTERN",
+      "evidence": "Arakan Army escalated assaults in Kyaukphyu Township—forcing Dhaka to condition CMBEC on Rakhine stability; Nepal's PM Balendra Shah left a Beijing visit unscheduled after his $1.6B New Delhi deal; Sri Lanka's trade deficit with China exceeded 16:1.",
+      "sources": [
+        "Narinjara / Kathmandu Post / CGSP / Desk 08 (2026-11-29)"
       ]
     }
   ],

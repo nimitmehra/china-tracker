@@ -4,15 +4,26 @@
   "type": "corridor_zone",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-29",
   "plain_english_explainer": "The Luzon Strait and its northern Bashi Channel form the critical deep-water maritime chokepoint separating Taiwan from the northern Philippines. It is the primary transit route for Chinese naval task forces and submarines breaking out into the Philippine Sea, as well as a vital hub for trans-Pacific undersea telecom cables.",
   "summary": "Nov 2026 baseline (05-pla-cmc-maritime): In late November 2026, Philippine forces deployed warships and a BrahMos missile battery to the Luzon Strait (Nov 24–27 drills) to deter Taiwan-contingency spillover just as Chinese academic circles floated provocative claims regarding nearby Batanes Islands.",
   "current": {
-    "status": "In late November 2026, Philippine forces deployed warships and a BrahMos missile battery to the Luzon Strait (Nov 24–27 drills) to deter Taiwan-contingency spillover just as Chinese academic circles floated provocative claims regarding nearby Batanes Islands."
+    "status": "Elevated seabed-mapping friction: CAS mothership Tan Suo Er Hao challenged 49 nm off northern Luzon (Nov 28) near subsea cable corridors."
   },
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-11-29",
+      "headline": "PCG scrambled aircraft and dispatched a patrol vessel to challenge unauthorized CAS deep-sea submersible mothership Tan Suo Er Hao conducting slow-speed seabed surveys 49 nm off Burgos, Ilocos Norte near Luzon Strait subsea cables days after Philippine BrahMos drills.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "ABS-CBN News (2026-11-28)",
+        "Philippine Daily Inquirer (2026-11-28)",
+        "The Hindu (2026-11-29)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-26",
       "headline": "In late November 2026, Philippine forces deployed warships and a BrahMos missile battery to the Luzon Strait (Nov 24–27 drills) to deter Taiwan-contingency spillover just as Chinese academic circles floated provocative claims regarding nearby Batanes Islands.",

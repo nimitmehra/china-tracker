@@ -5,8 +5,8 @@
   "camp_b": "17.2% youth unemployment across 12.7M graduates, sub-8M births, wage compression, and cascading elite purges erode quiet legitimacy and cadre initiative",
   "current_lean": "leaning_b",
   "confidence": "medium",
-  "last_updated": "2026-11-28",
-  "summary": "Beijing faces no organized political challenge, but elite paralysis and household pessimism are compounding: Chen Jining's Nov 24 purge makes four ousted 20th Politburo members ahead of 2027, while 12.7M graduates hit 17.2% youth unemployment and CF40 warns high-tech gains are failing to lift household incomes.",
+  "last_updated": "2026-11-29",
+  "summary": "Beijing faces no organized political challenge and municipal administration in Shanghai remains functional, yet elite fear (Chen Jining vacancy, espionage execution, CR Land exit), Hong Kong talent exit (57,040 UK BN(O)), and grassroots pushback on spending spin continue to erode social-contract optimism.",
   "evidence_for_a": [
     {
       "date": "2026-11-25",
@@ -14,6 +14,14 @@
       "evidence": "Chinese EV/robotics leaders (XPeng IRON, Unitree) are rapidly scaling automation to counter demographic contraction, while overall urban unemployment sits at 5.1%.",
       "sources": [
         "Desk 02 & Desk 04"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Shanghai's municipal bureaucracy maintained administrative continuity under Acting Mayor Zhu Zhongming despite Chen Jining's CCDI probe.",
+      "sources": [
+        "SCMP / ThinkChina / Desk 01 (2026-11-29)"
       ]
     }
   ],
@@ -32,6 +40,14 @@
       "evidence": "UK Home Office data confirmed 57,040 Hong Kongers received permanent UK residence via BN(O) in the year to Sept 2026, while Shanghai's Party Secretary post remains vacant 4 days post-Chen Jining purge.",
       "sources": [
         "UK Home Office / SCMP / ThinkChina / Desk 01"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Shanghai Party Secretary seat remained vacant on Day 5; Gold Wall Press publicized an espionage death sentence for official 'Ma'; CR Land President Xu Rong resigned amid reported scrutiny; 57,040 Hong Kongers gained UK BN(O) settlement; WeChat readers rebutted Zhejiang Xuanchuan on 'consumption downgrade'.",
+      "sources": [
+        "The Guardian / SCMP / Caixin / Desk 01 (2026-11-29)"
       ]
     }
   ],

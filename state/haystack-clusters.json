@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -38,6 +38,13 @@
           "epistemic": "ALLEGED_NARRATIVE_OP",
           "detail": "OSINT monitors (Global Influence Ops, ASPI) flag GoLaxy-style synthetic-persona tooling and cross-border vlogger framing targeting Indian infrastructure narratives (no new takedown in window).",
           "source": "Global Influence Ops / ASPI / Desk 08 (2026-11-28)"
+        },
+        {
+          "date": "2026-11-29",
+          "channel": "OSINT Investigation (BBC Verify)",
+          "epistemic": "CORROBORATED_PATTERN",
+          "detail": "BBC Verify exposed a China-linked network tied to media firm 'Borderless' deploying 500+ AI-generated deepfake videos ahead of Taiwan's Nov 28 local elections—reusable synthetic-video tradecraft previously observed in South Asian defense narratives.",
+          "source": "BBC Verify / Time / Desk 08 (2026-11-25)"
         }
       ],
       "falsifier": "Independent attribution showing campaigns are purely commercial click-farms unrelated to CCP United Front / MPS networks."
@@ -45,7 +52,7 @@
     {
       "id": "batanes-luzon-cognitive-cable-probe",
       "title": "Batanes Islands Sovereignty Narrative & Luzon Subsea-Cable Gray-Zone",
-      "status": "collecting",
+      "status": "corroborated_pattern",
       "linked_nodes": [
         "china-maritime-militia",
         "luzon-strait-bashi-channel"
@@ -65,6 +72,13 @@
           "epistemic": "CORROBORATED_PATTERN",
           "detail": "Taiwan security officials flagged CMM trawlers operating alongside CCG cutters off eastern/southwestern Taiwan near trans-Pacific subsea cables.",
           "source": "The Hindu / Asia Times (Nov 2026)"
+        },
+        {
+          "date": "2026-11-29",
+          "channel": "Philippine Coast Guard / Maritime Domain Awareness",
+          "epistemic": "CONFIRMED_ACTION",
+          "detail": "PCG challenged unauthorized CAS deep-sea submersible mothership Tan Suo Er Hao conducting slow-speed seabed surveys 49 nm off Burgos, Ilocos Norte near Luzon Strait subsea cables (Nov 28); cable-sabotage intent remains unverified.",
+          "source": "ABS-CBN / Philippine Daily Inquirer / Desk 05 (2026-11-28)"
         }
       ],
       "falsifier": "No official MFA/CCG echo and absence of CMM/CCG patrol expansion north of Luzon over next 90 days."
@@ -72,7 +86,7 @@
     {
       "id": "india-visa-centralization-and-rerouting",
       "title": "Consular Visa Control & Third-Country Chinese Rerouting Into India",
-      "status": "collecting",
+      "status": "corroborated_pattern",
       "linked_nodes": [
         "india-dgtr-igcr-trade-remedies",
         "china-mofcom-rare-earth-controls"
@@ -92,6 +106,13 @@
           "epistemic": "CONFIRMED_ACTION",
           "detail": "India's Customs Notification No. 28/2026 tightened IGCR and Rules-of-Origin checks to block third-country rerouting of Chinese intermediates.",
           "source": "TaxGuru / Desk 07 (2026)"
+        },
+        {
+          "date": "2026-11-29",
+          "channel": "Trade Remedies (DGTR) & State-Media Wedge",
+          "epistemic": "CONFIRMED_ACTION",
+          "detail": "India's DGTR pursued suo motu anti-dumping probes on aluminium extrusions routed from China and ASEAN (Malaysia, Vietnam, Thailand) while Beijing's MFA offered business-visa facilitation after consular centralization delayed Shanghai expo delegations; CGTN/Global Times paired wedge messaging (ALLEGED_NARRATIVE_OP).",
+          "source": "DGTR / The Hindu / CGTN / Desk 07 (2026-11-29)"
         }
       ],
       "falsifier": "Streamlined visa processing times (<7 days) and decline in DGTR circumvention findings."
@@ -119,6 +140,13 @@
           "epistemic": "ALLEGED_NARRATIVE_OP",
           "detail": "US congressional pressure to sanction 29 Chinese DWF support ships and Beijing's refusal to sign the Mombasa Declaration on fisheries transparency (background; no new kinetic IOR incident).",
           "source": "Desk 05 (2026-11-28)"
+        },
+        {
+          "date": "2026-11-29",
+          "channel": "OSINT Maritime Monitoring (ORF/AMTI)",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "detail": "ORF/AMTI monitors continue flagging China's 57,000-vessel distant-water fishing fleet disabling AIS transponders near South Atlantic, Africa, and Oceania EEZs.",
+          "source": "ORF / AMTI / Desk 05 (2026-11-29)"
         }
       ],
       "falsifier": "Independent vessel inspections confirm purely commercial squid/fishery gear without hydrographic sensors."

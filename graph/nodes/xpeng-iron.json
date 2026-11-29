@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "hardtech_space",
   "created": "2026-11-26",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "plain_english_explainer": "IRON is the flagship general-purpose humanoid robot built by Chinese electric-vehicle maker XPeng, combining 1,500+ tactile sensors with the same in-house Turing AI chips that power XPeng's self-driving cars. It matters because Chinese EV manufacturers are aggressively cross-subsidizing robotics with automotive silicon and supply chains to capture physical AI leadership.",
   "summary": "Nov 2026 baseline (04-hardtech-robotics-space): Unveiled at XPeng AI Day on 2026-11-25 with January 2027 hardware production slated for Q1 showroom trials and Q2 external release, though no retail price has been announced.",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "unitree-robotics",
       "type": "humanoid_ecosystem",
-      "weight": 7.25,
+      "weight": 7.13,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-29",
+      "headline": "XPeng debuted IRON humanoid (76 DoF, 2,250 TOPS on 3 Turing chips, VLA 3.0 stack, ~$18k / Jan 2027 pitch), though omitted walking speed/battery specs and CATL CEO Robin Zeng rated true sulfide solid-state batteries at TRL 4/9.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "XPeng / GlobeNewswire (2026-11-25)",
+        "TechRadar (2026-11-26)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-28",
       "headline": "XPeng co-president pitched (Nov 27) a 1–2 year home-deployment timeline for its IRON humanoid as a 'coworker,' contrasting with Goldman's institutional caution on robotics ROI.",

@@ -4,7 +4,7 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "plain_english_explainer": "DeepSeek is a Hangzhou frontier AI laboratory spun out of a quantitative hedge fund that specializes in ultra-low-cost, open-weight Mixture-of-Experts and reasoning models. It matters because its aggressive open releases and low API pricing repeatedly compress global AI monetization margins while demonstrating China's ability to train near-frontier models despite US GPU export controls.",
   "summary": "Nov 2026 baseline (03-ai-compute-semis): DeepSeek's V4 preview (up to 1.6T parameters, 1M-token context) narrowed the Western benchmark gap to ~3% on LiveBench while running natively on Huawei Ascend chips, triggering a domestic hyperscaler procurement rush for Huawei silicon.",
   "current": {
@@ -23,30 +23,41 @@
       ],
       "added": "2026-11-26",
       "note_2026-11-26": "Preview narrowed LiveBench gap to ~3%; Ascend deployment driving domestic procurement.",
-      "note_2026-11-28": "V4 Pro MIT weights on HuggingFace + Concordia AI safety audit published (Nov 25/28), but no independent Ascend cost-parity benchmark yet."
+      "note_2026-11-28": "V4 Pro MIT weights on HuggingFace + Concordia AI safety audit published (Nov 25/28), but no independent Ascend cost-parity benchmark yet.",
+      "note_2026-11-29": "Ascend-native FlashMLA/DeepEP-Ascend v1.1 kernels and V4 Pro API pricing published, but independent third-party Ascend cost-parity audit remains absent."
     }
   ],
   "top_edges": [
     {
+      "to": "nvidia-china-corridor",
+      "type": "efficiency_shock",
+      "weight": 10.0,
+      "directness": 1,
+      "last_activated": "2026-11-29",
+      "activation_count": 5,
+      "context": "Near-frontier Chinese MoE efficiency (~3% LiveBench gap) pressures Western AI capex & Nvidia (-34.5% 3M)."
+    },
+    {
       "to": "alibaba-qwen-cloud",
       "type": "open_weight_competition",
-      "weight": 9.67,
+      "weight": 9.51,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
       "context": "DeepSeek V4's ultra-low pricing intensifies China's AI token price war, forcing Alibaba asset sales ($482M ZTO) to fund Qwen3.8."
-    },
-    {
-      "to": "nvidia-china-corridor",
-      "type": "efficiency_shock",
-      "weight": 9.67,
-      "directness": 1,
-      "last_activated": "2026-11-26",
-      "activation_count": 4,
-      "context": "Near-frontier Chinese MoE efficiency (~3% LiveBench gap) pressures Western AI capex & Nvidia (-34.5% 3M)."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-29",
+      "headline": "DeepSeek released Ascend-native FlashMLA and DeepEP-Ascend v1.1 kernels (vendor-reported 425 TFlops prefill / 372 TFlops decode on Ascend 950DT) and V4 Pro API pricing ($0.66/$1.32 per 1M input), but no independent Ascend TCO parity audit exists yet.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "DeepSeek API Docs (2026-11-26)",
+        "MLQ.ai / Pandaily (2026-11-26)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-28",
       "headline": "DeepSeek commissioned Concordia AI safety audit on V4 Pro (1.6T total / 49B active, MIT weights on HuggingFace), finding low deception/self-replication risk but 40% unguarded / 12% guarded shutdown-script bypass; no independent Ascend cost-parity benchmark yet.",

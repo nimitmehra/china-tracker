@@ -4,11 +4,11 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "plain_english_explainer": "SMIC is China's largest state-backed contract semiconductor foundry, responsible for fabricating advanced logic chips for domestic designers cut off from Taiwan's TSMC. It matters because SMIC's ability to squeeze 5nm-class output out of older Deep Ultraviolet (DUV) lithography machines sets the physical volume ceiling for China's domestic AI accelerators.",
   "summary": "Nov 2026 baseline (03-ai-compute-semis): SMIC has pushed into pilot and early production on 5nm-class (N+3) processors for domestic clients like Huawei via DUV multi-patterning, trading high fabrication costs and lower yields for strategic self-reliance.",
   "current": {
-    "status": "HK$53.40 (+16.39% 1D, +18.77% 1M) on Nov 27 state-liquidity & electronics-profit surge."
+    "status": "0981.HK surged +16.39% 1D (+18.77% 1M) to HK$53.40 on domestic-chip policy tailwinds and Dutch ASML servicing pushback."
   },
   "active_triggers": [],
   "top_edges": [
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-29",
+      "headline": "SMIC (0981.HK) surged +16.39% 1D (+18.77% 1M) to HK$53.40 on Guangdong's 2,500-EFlops domestic-chip plan, +100.9% electronics industrial profit surge, and Dutch resistance to US ASML servicing curbs.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "market-data.json (2026-11-29)",
+        "BigGo Finance (2026-11-27)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-28",
       "headline": "SMIC (0981.HK) surged +16.39% 1D (+18.77% 1M) to HK$53.40 on Nov 27 amid State Council 'national team' pledge, +100% electronics profit print, and Dutch pushback against US MATCH Act DUV servicing cutoffs.",

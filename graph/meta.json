@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "total_nodes": 63,
   "total_edges": 66,
   "total_theses": 7,
   "haystack_clusters": 4,
   "open_triggers": 12,
-  "briefs_generated": 1,
+  "briefs_generated": 2,
   "node_types": {
     "capability": 13,
     "commodity_chokepoint": 3,

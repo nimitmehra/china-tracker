@@ -4,18 +4,18 @@
   "type": "institution",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "plain_english_explainer": "The PBOC is China's central bank, which manages the onshore yuan through the China Foreign Exchange Trade System (CFETS) by setting a daily midpoint fixing with a strict plus-or-minus 2% trading band. Monitoring the gap between the daily fix, onshore CNY, and freely traded offshore CNH reveals whether Beijing is absorbing capital-flight pressure or actively steering currency expectations.",
   "summary": "Nov 2026 baseline (09-quant-markets-commodities): As of late November 2026, the PBOC fixed USD/CNY at 6.7096 on Nov 26 (spot ~6.659) after raising the FX RRR from 4% to 6% effective Nov 15 to curb volatility and one-sided FX momentum.",
   "current": {
-    "status": "PBOC fix 6.7075 (~534 pips weaker than 6.6541 spot / 6.6480 CNH) capping yuan strength."
+    "status": "USD/CNY spot 6.6541 / CNH 6.6480 vs PBOC fix 6.7075 (~534 pips weak-fix gap leaning against yuan appreciation)."
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "tariff_fx_tension",
-      "weight": 4.35,
+      "weight": 4.28,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-29",
+      "headline": "PBOC set Nov 27 USD/CNY midpoint fix at 6.7075 (~534 pips weaker than onshore spot 6.6541 and offshore CNH 6.6480), actively leaning against yuan appreciation ahead of Dec 1 EU hybrid-car quotas.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "PBOC / OctaBroker (2026-11-27)",
+        "market-data.json (2026-11-29)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-28",
       "headline": "PBOC fixed USD/CNY at 6.7075 on Nov 27—~534 pips weaker than onshore spot (6.6541, -0.15% 1D) and offshore USD/CNH (6.6480, -0.16% 1D)—leaning against yuan appreciation ahead of Dec 1 EU quotas.",

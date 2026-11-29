@@ -15,7 +15,7 @@
     {
       "to": "huawei-ascend-ecosystem",
       "type": "hbm_bottleneck",
-      "weight": 9.67,
+      "weight": 9.51,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,

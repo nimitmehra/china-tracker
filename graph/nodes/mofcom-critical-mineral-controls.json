@@ -4,7 +4,7 @@
   "type": "commodity_chokepoint",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "plain_english_explainer": "China's Ministry of Commerce (MOFCOM) administers dual-use export licensing and bans over critical minerals—including rare earths, gallium, germanium, antimony, and graphite—where China dominates global refining and processing. By alternating between tight restrictions and short tactical pauses, MOFCOM uses supply-chain chokepoints as bilateral bargaining leverage while destabilizing the financing economics of rival Western mining projects.",
   "summary": "Nov 2026 baseline (09-quant-markets-commodities): On Nov 24–25, 2026, MOFCOM extended its pause on US-targeted gallium, germanium, antimony, superhard-material, and graphite curbs until January 27, 2027, aligning with a January 10, 2027 rare-earth cliff and triggering a sell-off in Western critical-mineral equities.",
   "current": {
@@ -22,7 +22,8 @@
       ],
       "added": "2026-11-26",
       "note_2026-11-26": "Pause extended Nov 24–25 to Jan 27, 2027, hitting REMX -19.19% 1M.",
-      "note_2026-11-28": "Two-month pause entered force Nov 28 (expires 2027-01-27); military end-user ban intact; REMX $45.42 (+3.70% 1D, -16.43% 1M)."
+      "note_2026-11-28": "Two-month pause entered force Nov 28 (expires 2027-01-27); military end-user ban intact; REMX $45.42 (+3.70% 1D, -16.43% 1M).",
+      "note_2026-11-29": "60-day pause (Announcement No. 59) active Nov 28, 2026-Jan 27, 2027; military end-user ban & general licensing intact; REMX $45.42 (-16.43% 1M)."
     }
   ],
   "top_edges": [
@@ -46,6 +47,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-29",
+      "headline": "MOFCOM Announcement No. 59 of 2026 entered force Nov 28, extending US-targeted Ga/Ge/Sb/superhard/graphite pause for 60 days to Jan 27, 2027 while keeping military end-user bans and general licensing intact; REMX $45.42 (+3.70% 1D, -16.43% 1M); lithium carbonate CNY 84k-87k/mt, polysilicon CNY 38k-43k/mt.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "MOFCOM / Global Times (2026-11-28)",
+        "VOA / Benchmark Mineral Intelligence (2026-11-28)",
+        "market-data.json (2026-11-29)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-28",
       "headline": "Two-month pause (Nov 28, 2026 – Jan 27, 2027) on US-targeted Ga/Ge/Sb/graphite curbs entered into force while US military end-user ban remains intact; REMX bounced +3.70% 1D to $45.42 (-16.43% 1M, -41.33% 3M).",

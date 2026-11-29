@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "plain_english_explainer": "CPEC is China's flagship Belt and Road overland corridor connecting Xinjiang to Pakistan's Arabian Sea port of Gwadar via highways, energy grids, and planned railways. Its \"CPEC 2.0\" rebrand shifts focus from debt-heavy infrastructure toward agriculture, IT, and Balochistan minerals, but it remains critical as a strategic bypass of the Malacca Strait and a barometer of Beijing's debt exposure in Islamabad.",
   "summary": "Nov 2026 baseline (08-pakistan-sasia-influence): In Nov 2026, Beijing rolled over $4 billion in Pakistani loans to maintain liquidity while Gwadar underutilization, ML-1 financing delays, and Balochistan insurgent threats keep physical expansion stalled.",
   "current": {
@@ -22,14 +22,15 @@
       ],
       "added": "2026-11-26",
       "note_2026-11-26": "$4B Chinese debt rollover kept liquidity afloat Nov 2026; Gwadar/ML-1 still stalled.",
-      "note_2026-11-28": "Nov 27 NDRC talks confirmed Gwadar still lacks regular COSCO shipping and ML-1 has no financing close; no major insurgent halt."
+      "note_2026-11-28": "Nov 27 NDRC talks confirmed Gwadar still lacks regular COSCO shipping and ML-1 has no financing close; no major insurgent halt.",
+      "note_2026-11-29": "No insurgent halt or ML-1 financing close (NDRC & ADB main loans unsigned); Pakistan's Q1 FY26-27 bilateral trade deficit with China hit $6.717B."
     }
   ],
   "top_edges": [
     {
       "to": "hangor-class-submarines",
       "type": "iron_brother_security",
-      "weight": 9.67,
+      "weight": 9.51,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -38,7 +39,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "space_diplomacy",
-      "weight": 9.67,
+      "weight": 9.51,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -46,6 +47,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-29",
+      "headline": "No insurgent halt or ML-1 financing close (neither NDRC nor ADB signed main ML-1 construction loan); State Bank of Pakistan data (Nov 29) showed Pakistan's bilateral trade deficit with China hit $6.717B in Q1 FY26-27 (+26% YoY regional deficit jump).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Dawn / State Bank of Pakistan (2026-11-29)",
+        "APP / PID (2026-11-27)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-28",
       "headline": "Nov 27 Beijing talks between Pakistani Planning Minister Ahsan Iqbal and NDRC Vice Chairman Zhou Haibing confirmed no ML-1 financing close and Gwadar still lacks regular COSCO shipping; no major insurgent work-stoppage in window.",

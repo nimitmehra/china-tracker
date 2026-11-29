@@ -4,11 +4,11 @@
   "type": "institution",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "plain_english_explainer": "The Chinese Communist Party's powerful internal anti-corruption and political-loyalty watchdog, operating outside the regular court system to detain and investigate Party officials. Its standard phrase—\"suspected serious violations of discipline and law\"—serves as the definitive public signal that a senior official's political career is over.",
   "summary": "Nov 2026 baseline (01-ccp-politics-society): Spearheading the November 2026 probe into Chen Jining after driving the expulsion of 33 senior officials ratified at October's Fifth Plenum.",
   "current": {
-    "status": "Spearheading the November 2026 probe into Chen Jining after driving the expulsion of 33 senior officials ratified at October's Fifth Plenum."
+    "status": "Post-Fifth Plenum anti-graft and counter-espionage deterrence actively targeting Politburo technocrats (Chen Jining), central-ministry officials, and Tier-1 central SOE executives (CR Land)."
   },
   "active_triggers": [],
   "top_edges": [
@@ -23,6 +23,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-29",
+      "headline": "Anti-graft and counter-espionage deterrence widened: Gold Wall Press publicized a rare espionage death sentence for former central-ministry official 'Ma' (Nov 23), while CR Land President Xu Rong resigned (Nov 25) amid Caixin-reported official questioning.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Gold Wall Press / Global Times (2026-11-23)",
+        "The Guardian (2026-11-24)",
+        "Caixin Global (2026-11-28)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-28",
       "headline": "China Resources Land President Xu Rong resigned (Nov 25 HKEX filing, 'personal affairs') amid Caixin reporting (Nov 28) he was taken away for official investigation, extending anti-graft scrutiny to central SOE property executives.",

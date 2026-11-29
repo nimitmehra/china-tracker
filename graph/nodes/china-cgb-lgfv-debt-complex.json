@@ -4,11 +4,11 @@
   "type": "macro_pillar",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "plain_english_explainer": "Chinese Government Bonds are Beijing's sovereign debt benchmarks and serve as the cleanest real-time gauge of domestic deflation expectations, while Local Government Financing Vehicles (LGFVs) are off-balance-sheet municipal borrowing arms used to fund infrastructure. Beijing's multi-year program swapping opaque LGFV debt into official municipal bonds lowers systemic default risk but channels cautious banks and insurers heavily into long-dated sovereign bonds.",
   "summary": "Nov 2026 baseline (09-quant-markets-commodities): In late November 2026, 10Y CGB yields hover near 1.62% (roughly 323 bps below US 10Y Treasuries) and 30Y CGBs near 2.04%–2.08% as ongoing LGFV refinancing bond swaps compress institutional yield alternatives.",
   "current": {
-    "status": "10Y CGB pinned at 1.60%–1.61% (30Y 2.10%, ~333 bps below US 10Y) despite Nov 27 State Council 'national team' equity surge."
+    "status": "10Y CGB pinned at 1.59%-1.61% (30Y 2.07%-2.10%, ~333 bps below US 10Y) despite Nov 27 State Council Central Huijin equity rally; ICBC -2.74% 1D."
   },
   "active_triggers": [
     {
@@ -22,11 +22,23 @@
       ],
       "added": "2026-11-26",
       "note_2026-11-26": "Trading near 1.62% (30Y 2.04–2.08%), ~323 bps below US 10Y.",
-      "note_2026-11-28": "10Y CGB held 1.60%–1.61% (spread ~333 bps vs US 10Y 4.936%) even as State Council 'national team' pledge lifted ASHR +4.24% / CNXT +11.43%."
+      "note_2026-11-28": "10Y CGB held 1.60%–1.61% (spread ~333 bps vs US 10Y 4.936%) even as State Council 'national team' pledge lifted ASHR +4.24% / CNXT +11.43%.",
+      "note_2026-11-29": "10Y CGB held 1.59%-1.61% (threshold <1.50% not breached) despite Nov 27 State Council 'national team' equity surge; US-China 10Y spread ~-333 bps."
     }
   ],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-11-29",
+      "headline": "10Y CGB yield stayed pinned at 1.59%-1.61% (30Y 2.07%-2.10%, ~333 bps below US 10Y 4.936%) despite Premier Li Qiang's Nov 27 State Council 'national team' (Central Huijin) pledge lifting ASHR +4.24% / CNXT +11.43%; ICBC fell -2.74% 1D and buyer commodities (Copper -15.67% 1M, Brent -21.23% 1M, iron ore $90-$94/mt) confirmed weak physical demand.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "State Council gov.cn (2026-11-27)",
+        "TradingEconomics / ChinaMoney (2026-11-27)",
+        "market-data.json (2026-11-29)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-28",
       "headline": "10Y CGB yield stayed pinned at 1.60%–1.61% (30Y 2.10%, ~333 bps below US 10Y at 4.936%) despite Premier Li Qiang's rare midday State Council readout mobilizing the 'national team' (Central Huijin), which sparked China's biggest equity rally in 2 years (ASHR +4.24%, CNXT +11.43%, SMIC +16.39%, ICBC -2.74%).",

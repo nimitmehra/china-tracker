@@ -5,8 +5,8 @@
   "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-11-28",
-  "summary": "Frontier capability is unambiguously surging—DeepSeek V4 narrowed the LiveBench gap to ~3% running natively on Huawei Ascend, and Huawei/Phlexing unveiled domestic EDA breakthroughs—yet Alibaba's asset sales ($482M ZTO) and Baidu's -37.6% 3M slump expose brutal domestic monetization strain and CXMT's 20–30% HBM yield ceiling.",
+  "last_updated": "2026-11-29",
+  "summary": "Frontier capability and domestic silicon policy are accelerating—DeepSeek pushed Ascend v1.1 kernels, Guangdong set a 2,500-EFlops domestic-chip target, and Tencent published Nature AI4S work—yet Huawei's 10-count US felony conviction, Nvidia's ASEAN server halt, and Goldman's Unitree Sell call underscore severe compliance, yield, and monetization headwinds.",
   "evidence_for_a": [
     {
       "date": "2026-11-24",
@@ -30,6 +30,14 @@
       "evidence": "DeepSeek V4 Pro open weights underwent Concordia AI safety audit; Huawei's Ren Zhengfei touted $27B+/yr R&D and 'Tao EDA'; Dutch Trade Minister vowed to block the US MATCH Act over ASML's ~350 China DUV scanners.",
       "sources": [
         "SCMP / Chosun Ilbo / Desk 03 & 06"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "DeepSeek released Ascend-native FlashMLA/DeepEP-Ascend v1.1 kernels; Guangdong unveiled 2,500-EFlops (2030) domestic-chip plan; Jack Ma visited T-Head ahead of $2B-$3B HK IPO; Tencent published open-source Nature peptide-AI paper (ORIDTP).",
+      "sources": [
+        "Desk 03 & 04 (2026-11-29)"
       ]
     }
   ],
@@ -56,6 +64,14 @@
       "evidence": "Apple pulled MiniMax's Talkie globally over child safety; Goldman Sachs initiated Unitree Robotics at Sell (-48% downside); CATL rated sulfide solid-state batteries at TRL 4/9.",
       "sources": [
         "Caixin / SCMP / InsideEVs / Desk 03 & 04"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Brooklyn jury convicted Huawei on 10 of 12 felony counts (Nov 24); Nvidia halted AI server shipments to 4 ASEAN nations after Shanghai Blackwell loan-filing leaks; Epoch AI/SemiAnalysis flagged SMIC 7nm/HBM yield limits.",
+      "sources": [
+        "Desk 03 (2026-11-29)"
       ]
     }
   ],

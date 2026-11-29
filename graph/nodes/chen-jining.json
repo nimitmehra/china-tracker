@@ -4,11 +4,11 @@
   "type": "person",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "plain_english_explainer": "A 62-year-old UK-trained environmental scientist who rose from Tsinghua University President and Beijing Mayor to become Shanghai Communist Party Secretary and a sitting member of China's 24-seat Politburo. Because the Shanghai Party chief post is a traditional launching pad to China's supreme Politburo Standing Committee, his sudden purge jolts both 2027 succession math and foreign business confidence.",
   "summary": "Nov 2026 baseline (01-ccp-politics-society): Placed under formal CCDI investigation on 2026-11-24 for suspected serious violations of discipline and law, five days after his last public appearance in Shanghai, with no permanent successor yet named.",
   "current": {
-    "status": "Placed under formal CCDI investigation on 2026-11-24 for suspected serious violations of discipline and law, five days after his last public appearance in Shanghai, with no permanent successor yet named."
+    "status": "Under CCDI investigation (Nov 24); Shanghai Party Secretary seat still vacant on Day 5 (Nov 29) with Acting Mayor Zhu Zhongming maintaining continuity."
   },
   "active_triggers": [
     {
@@ -22,7 +22,8 @@
       ],
       "added": "2026-11-26",
       "note_2026-11-26": "CCDI probe announced Nov 24; dual leadership vacuum active in Shanghai.",
-      "note_2026-11-28": "Permanent Party Secretary still unnamed 4 days post-probe; Acting Mayor Zhu Zhongming maintaining administrative continuity."
+      "note_2026-11-28": "Permanent Party Secretary still unnamed 4 days post-probe; Acting Mayor Zhu Zhongming maintaining administrative continuity.",
+      "note_2026-11-29": "Day 5 of vacancy; permanent Shanghai Party Secretary still unnamed; Acting Mayor Zhu Zhongming maintaining municipal continuity; no confirmed secondary Tsinghua/environment purges yet."
     }
   ],
   "top_edges": [
@@ -38,7 +39,7 @@
     {
       "to": "twentieth-politburo",
       "type": "elite_attrition",
-      "weight": 9.67,
+      "weight": 9.51,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -46,6 +47,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-29",
+      "headline": "Shanghai Party Secretary vacancy entered Day 5 post-CCDI probe with no permanent successor named; Acting Mayor Zhu Zhongming maintained administrative continuity as active 20th Politburo dropped to 20 seats.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-11-26)",
+        "The Diplomat / ThinkChina (2026-11-27)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-28",
       "headline": "Four days after CCDI's Nov 24 probe, Beijing has still not named a permanent Shanghai Party Secretary; Acting Mayor Zhu Zhongming chaired a municipal party-group meeting pledging 'no forbidden zones.'",

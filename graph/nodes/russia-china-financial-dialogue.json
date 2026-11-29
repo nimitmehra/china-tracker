@@ -15,7 +15,7 @@
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "sanctions_friction",
-      "weight": 4.35,
+      "weight": 4.28,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,

@@ -5,8 +5,8 @@
   "camp_b": "Balochistan insurgent attacks, circular power debt, and stalled Gwadar/ML-1 projects turn CPEC into an unviable financial sinkhole",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-11-28",
-  "summary": "Both halves of the thesis are simultaneously true in late 2026: military-space integration hit a historic high on Nov 25 with Pakistan's first astronaut aboard Shenzhou-24 and PNS Hangor's commissioning, while CPEC's commercial rail/port backbone remains trapped by debt rollovers ($4B in Nov) and security decay.",
+  "last_updated": "2026-11-29",
+  "summary": "Both halves remain simultaneously true: military-space integration peaked with Pakistan's first astronaut aboard Shenzhou-24, while CPEC's commercial backbone remains trapped by unsigned ML-1 loans, idle Gwadar shipping, and a $6.717B Q1 bilateral trade deficit.",
   "evidence_for_a": [
     {
       "date": "2026-11-25",
@@ -22,6 +22,14 @@
       "evidence": "PM Shehbaz Sharif and Army Chief Field Marshal Asim Munir held a live Nov 28 video call from SUPARCO HQ with Pakistani astronaut Muhammad Zeeshan Ali aboard China's Tiangong station.",
       "sources": [
         "Dawn / Express Tribune / Desk 08"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Shenzhou-24 delivered Pakistan's first astronaut (Muhammad Zeeshan Ali) to Tiangong (Nov 25), projecting peak bilateral military-space solidarity.",
+      "sources": [
+        "Al Jazeera / The Hindu / Desk 08 (2026-11-29)"
       ]
     }
   ],
@@ -40,6 +48,14 @@
       "evidence": "Nov 27 Beijing talks with NDRC confirmed Gwadar still lacks regular COSCO shipping and ML-1 still has no financing close.",
       "sources": [
         "PID Pakistan / Daily CPEC / Desk 08"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "State Bank of Pakistan data (Nov 29) showed Pakistan's bilateral trade deficit with China hit $6.717B in Q1 FY26-27 (+26% YoY regional deficit jump), while neither NDRC nor ADB signed main ML-1 construction loans.",
+      "sources": [
+        "Dawn / APP / Desk 08 (2026-11-29)"
       ]
     }
   ],

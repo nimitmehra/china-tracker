@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
   "summary": "Nov 2026 baseline (05-pla-cmc-maritime): In November 2026, the CMM sustained 240+ daily average hulls in the South China Sea—contributing to a post-ASEAN rebound to 48 Chinese maritime/naval vessels in the West Philippine Sea—while expanding gray-zone patrols near Taiwan's eastern and southwestern coasts.",
   "current": {
@@ -22,7 +22,8 @@
       ],
       "added": "2026-11-26",
       "note_2026-11-26": "240+ daily CMM hulls in SCS; 48 vessels back in West Philippine Sea post-ASEAN.",
-      "note_2026-11-28": "No fatal collision/blockade/cable cut; 48 CCG/PLAN hulls in WPS, CCG confronted Japanese boat near Senkaku, China–Vietnam 31st Beibu Gulf patrol."
+      "note_2026-11-28": "No fatal collision/blockade/cable cut; 48 CCG/PLAN hulls in WPS, CCG confronted Japanese boat near Senkaku, China–Vietnam 31st Beibu Gulf patrol.",
+      "note_2026-11-29": "Watch elevated (no fatal collision/blockade/cable cut): Tan Suo Er Hao challenged 49 nm off Burgos, Ilocos Norte (Nov 28); 240+ CMM hulls in SCS; 5th 2026 Senkaku confrontation."
     }
   ],
   "top_edges": [
@@ -31,12 +32,23 @@
       "type": "gray_zone_coercion",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-11-26",
-      "activation_count": 5,
+      "last_activated": "2026-11-29",
+      "activation_count": 6,
       "context": "240+ daily CMM hulls in SCS & 48 vessels in West Philippine Sea drive Manila's Nov 24–27 BrahMos Luzon drills."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-29",
+      "headline": "Gray-zone pressure elevated without crossing kinetic red-line: PCG challenged CAS deep-sea mothership Tan Suo Er Hao 49 nm off Burgos, Ilocos Norte (Nov 28); 240+ CMM vessels across SCS; 5th 2026 CCG confrontation with Japanese fishing boat near Senkaku (Nov 26).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "ABS-CBN News (2026-11-28)",
+        "Philippine Daily Inquirer (2026-11-28)",
+        "Free Malaysia Today / JCG (2026-11-26)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-28",
       "headline": "No fatal collision/blockade; China MND denounced Australia–Philippines DCA (rejected by Manila DND); two CCG ships confronted Japanese fishing boat Shoyamaru No. 3 near Senkaku/Diaoyu (5th in 2026); China–Vietnam completed 31st Beibu Gulf joint coast guard patrol.",

@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "hardtech_space",
   "created": "2026-11-26",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "plain_english_explainer": "BYD, China's largest electric-vehicle and plug-in hybrid manufacturer, is constructing localized passenger-car complexes in Szeged (Hungary) and Camaçari (Brazil) to serve Europe and Latin America directly. These plants test whether Chinese EV champions can sustain their domestic cost advantage while navigating foreign labor rules, local-content laws, and tariff scrutiny.",
   "summary": "Nov 2026 baseline (04-hardtech-robotics-space): Mass production at BYD's Szeged, Hungary EV plant is targeted for Q4 2026 after phased ramp adjustments, while its Camaçari, Brazil complex is scaling output following early-2026 subcontractor labor reviews.",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "brazil-cimce-mineral-list",
       "type": "global_south_pushback",
-      "weight": 9.67,
+      "weight": 9.51,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-29",
+      "headline": "BYD entered exclusive talks to acquire INEOS Automotive's 900-worker assembly plant in Hambach, France ahead of Dec 1 EU hybrid safeguard; BYD HK (1211.HK) closed HK$59.0 (+3.69% 1D, -14.06% 1M).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Caixin Global (2026-11-25)",
+        "market-data.json (2026-11-29)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-28",
       "headline": "Ahead of Dec 1 EU hybrid cap, BYD entered exclusive talks to buy INEOS Automotive's 900-worker Hambach, France plant (awaiting works-council & regulatory clearance) to complement Hungary and hedge 'Made in Europe' rules.",

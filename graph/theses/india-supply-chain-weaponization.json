@@ -5,8 +5,8 @@
   "camp_b": "Commercial interdependence keeps trade flowing ($105.93B 9M-2026 deficit) while tactical border/flight normalization stabilizes bilateral business",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-11-28",
-  "summary": "Even amid tactical LAC winter patrol talks, structural leverage is sharpening: MOFCOM extended its secondary rare-earth pause only to Jan 10, 2027 (keeping heavy rare-earth magnets licensed), Beijing centralized Indian visa vetting directly into its embassy/consulates, and New Delhi responded with a ₹7,280-crore REPM magnet scheme and IGCR anti-circumvention customs rules.",
+  "last_updated": "2026-11-29",
+  "summary": "Tactical LAC calm and selective magnet licensing coexist with sharpening structural leverage: Beijing widened dual-use controls to TBMs ahead of the Jan 10 rare-earth cliff, prompting India's Rs 11,000-cr CIE scheme and DGTR anti-circumvention probes.",
   "evidence_for_a": [
     {
       "date": "2026-11-26",
@@ -22,6 +22,14 @@
       "evidence": "Export-control friction widened from rare earths to heavy machinery: Global Times (Nov 27) pushed back on 'anti-China' framing of India's ₹11,000-cr TBM localization scheme launched after Nov 18 MOFCOM/GAC TBM controls.",
       "sources": [
         "The Indian Express / Global Times / Desk 07"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "MOFCOM's Nov 18 TBM export controls prompted India's Rs 11,000-cr CIE localization scheme (Nov 25) and Global Times pushback (Nov 27); DGTR pursued suo motu aluminium anti-dumping probes on China+ASEAN rerouting; Jan 10 rare-earth cliff unchanged.",
+      "sources": [
+        "PIB India / Indian Express / DGTR / Desk 07 (2026-11-29)"
       ]
     }
   ],
@@ -40,6 +48,14 @@
       "evidence": "Sikkim's Nathu La border trade closes Nov 30 after completing its first uneventful post-2020 season since Aug 1 reopening.",
       "sources": [
         "Sikkim Commerce Dept / ThePrint / Desk 07"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Nathu La completed an uneventful 4-month trade season ahead of Nov 30 winter closure; China's MND called the LAC 'generally stable' (Nov 26) and MFA offered business-visa facilitation; select Indian OEMs secured conditional magnet licenses.",
+      "sources": [
+        "CNBC TV18 / The Hindu / Desk 07 (2026-11-29)"
       ]
     }
   ],

@@ -5,8 +5,8 @@
   "camp_b": "Hollowing the 7-seat CMC down to just Xi and anti-graft commissar Zhang Shengmin paralyzes joint-command trust and raises caution against high-risk kinetic war",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-11-28",
-  "summary": "The PLA exhibits a stark hardware-vs-command split: platforms like the Sichuan (first GJ-21 stealth-drone EMALS launch Oct 30) and PLARF (~620 warheads) advance rapidly, yet the CMC has zero combat-experienced uniformed deputies left after the Zhang Youxia and Liu Zhenli purges—tilting Beijing toward persistent gray-zone coercion over major kinetic gambles.",
+  "last_updated": "2026-11-29",
+  "summary": "The hardware/tactical-vs-command split sharpened: theater-level PLA tempo, Military-Civil Fusion barge drills, and dual-use SAR launches ran unimpaired despite 5 of 7 CMC seats remaining vacant—tilting Beijing toward persistent gray-zone coercion over major kinetic gambles.",
   "evidence_for_a": [
     {
       "date": "2026-10-30",
@@ -23,6 +23,14 @@
       "sources": [
         "ingeniSPACE / Taiwan MND / China Daily / Desk 04 & 05"
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "PLA flew 33 aircraft + 8 warships around Taiwan on election day (Nov 28), rehearsed an 8-barge 800m floating bridge in Fujian, launched 2 X-band SAR satellites on Long March-6C (Nov 29), and ran Tan Suo Er Hao seabed surveys off northern Luzon.",
+      "sources": [
+        "Taiwan MND / Global Times / ABS-CBN / Desk 04 & 05 (2026-11-29)"
+      ]
     }
   ],
   "evidence_for_b": [
@@ -32,6 +40,14 @@
       "evidence": "Fifth Plenum left 5 of 7 CMC seats empty, leaving only Xi and political commissar Zhang Shengmin atop the military.",
       "sources": [
         "Desk 01 & Desk 05"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "No new uniformed appointments were made to the CMC, leaving 5 of 7 seats vacant with zero combat-experienced deputies alongside Xi and anti-graft chief Zhang Shengmin.",
+      "sources": [
+        "CSIS / MERICS / Desk 05 (2026-11-29)"
       ]
     }
   ],
