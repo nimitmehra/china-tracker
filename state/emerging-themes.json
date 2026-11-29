@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "last_updated": "2026-11-29",
+  "lifecycle_rules": {
+    "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
+    "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
+    "permanent_candidate": "Persisted across 2+ Sunday cycles with sustained China impact; proposed to principal for permanent theme/graph-node promotion.",
+    "retired": "No material China developments for 14+ days; archived out of active sections."
+  },
+  "themes": [
+    {
+      "id": "taiwan-post-election-cross-strait",
+      "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
+      "status": "event_section",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
+      "brief_appearances_14d": 1,
+      "urgency": "high",
+      "summary": "Taiwan's Nov 28 nine-in-one local elections saw KMT hold Taipei (Chiang Wan-an) and northern strongholds (11 seats) while ruling DPP doubled its tally to 10 (flipping Taichung), prompting a sharp Nov 29 Beijing Taiwan Affairs Office response.",
+      "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race."
+    },
+    {
+      "id": "iran-us-conflict-china-oil-sanctions",
+      "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
+      "status": "watching",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
+      "brief_appearances_14d": 1,
+      "urgency": "high",
+      "summary": "US Treasury Secretary Scott Bessent rolled out fresh sanctions targeting Hong Kong/UAE shadow-banking networks sustaining Iran's oil lifeline to China, alongside post-Hormuz Asian energy strain.",
+      "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions."
+    },
+    {
+      "id": "china-antitrust-foreign-mncs",
+      "title": "China Legal & Antitrust Enforcement Against Foreign Multinationals",
+      "status": "watching",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "China's Supreme People's Court ordered Tetra Pak to pay a record ¥492M (~$74M) in civil antitrust damages to domestic rivals.",
+      "china_angle": "Signals escalating judicial leverage protecting domestic champions against foreign incumbents."
+    }
+  ]
+}

@@ -52,7 +52,6 @@
   },
   "fred_series": [
     {"id": "DEXCHUS", "name": "China/US FX Rate (FRED)"},
-    {"id": "IRLTLT01CNM156N", "name": "China Long-Term 10Y Bond Yield (Monthly FRED)"},
     {"id": "DGS10", "name": "US 10Y Constant Maturity (%)"}
   ],
   "web_searched_physical_indicators": [

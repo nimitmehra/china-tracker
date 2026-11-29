@@ -100,6 +100,8 @@ COS_SCHEMA = {
         "plain_english_glossary": {"type": "array", "items": {"type": "string"}},
         "top_cross_domain_signal": {"type": "string"},
         "tag_downgrades": {"type": "array", "items": {"type": "string"}},
+        "rescued_orphan_pointers": {"type": "array", "items": {"type": "string"}},
+        "event_driven_or_wildcard_items": {"type": "array", "items": {"type": "string"}},
     },
     "required": [
         "reconciliation_markdown",
@@ -108,6 +110,8 @@ COS_SCHEMA = {
         "plain_english_glossary",
         "top_cross_domain_signal",
         "tag_downgrades",
+        "rescued_orphan_pointers",
+        "event_driven_or_wildcard_items",
     ],
 }
 
@@ -119,17 +123,17 @@ Follow this canonical skill strictly:
 
 DATE: {run_date} | EDITION: {edition}
 
-STAGED GROUND-TRUTH PACKET (9 desks + markets + graph explainers + theses + haystack):
-{packet_raw[:55000]}
+STAGED GROUND-TRUTH PACKET (ALL 9 desks + markets + graph explainers + theses + haystack + emerging themes — FULL UNTRUNCATED):
+{packet_raw}
 
-Produce your R1–R10 Chief-of-Station reconciliation memo, guaranteed India–China Pulse summary, plain-English glossary for any Chinese officials/organs/terms in today's top items, and the strongest cross-domain cascade candidate.""",
+Produce your R1–R12 Chief-of-Station reconciliation memo, guaranteed India–China Pulse summary, plain-English glossary (mechanisms & metrics, not just acronyms), rescued orphan cross-desk pointers (never let a story die between desks), event-driven/wildcard China stories outside the core 6 themes (e.g., Iran-US war China angle, Russia-Ukraine China angle, Taiwan elections, major legal/antitrust rulings), and the strongest cross-domain cascade candidate.""",
     schema=COS_SCHEMA,
     role=f"CoS Reconcile ({cos_model})",
     model=cos_model,
 )
 
 (staging_dir / "cos-reconciliation.md").write_text(cos_res["reconciliation_markdown"] + "\n", encoding="utf-8")
-log(f"CoS done: non_us_ok={cos_res['non_us_world_check_passed']} | downgrades={len(cos_res['tag_downgrades'])} | glossary={len(cos_res['plain_english_glossary'])}")
+log(f"CoS done: non_us_ok={cos_res['non_us_world_check_passed']} | downgrades={len(cos_res['tag_downgrades'])} | glossary={len(cos_res['plain_english_glossary'])} | rescued={len(cos_res['rescued_orphan_pointers'])} | wildcards={len(cos_res['event_driven_or_wildcard_items'])}")
 
 # ---------------------------------------------------------------------------
 # Phase 2 & 3: Economist Brief Composer + Adversarial Red-Team Verifier Loop
@@ -195,14 +199,20 @@ PLAIN-ENGLISH GLOSSARY TO WEAVE IN NATURALLY:
 TOP CROSS-DOMAIN GRAPH SIGNAL:
 {cos_res['top_cross_domain_signal']}
 
-PREVIOUS BRIEF (FOR DEDUPLICATION ONLY):
+RESCUED ORPHAN CROSS-DESK POINTERS (MUST NOT BE DROPPED):
+{json.dumps(cos_res['rescued_orphan_pointers'], indent=2)}
+
+EVENT-DRIVEN / OUTSIDE-CORE-THEMES ITEMS (DO NOT FORCE-FIT; GIVE OWN EVENT SECTION OR 'ALSO MAKING NEWS'):
+{json.dumps(cos_res['event_driven_or_wildcard_items'], indent=2)}
+
+PREVIOUS BRIEF (FOR DEDUPLICATION ONLY — DO NOT REHASH UNCHANGED STORIES):
 {prev_brief_text}
 
-STAGED GROUND-TRUTH PACKET (MARKETS, DESK DIGESTS, THESES, EXPLAINERS):
-{packet_raw[:50000]}
+STAGED GROUND-TRUTH PACKET (FULL UNTRUNCATED — ALL 9 DESKS, MARKETS, THESES, EMERGING THEMES, EXPLAINERS):
+{packet_raw}
 {fb_block}
 
-Write the complete `{edition}` brief adhering strictly to word caps, Domain Balance, Non-US Wider World representation, Guaranteed India-China Pulse, Plain-English Context Rule, and zero stock-picking framing.""",
+Write the complete `{edition}` brief adhering strictly to v3.0 Economist craft: separate bold bullets under themes (with plain-English context + explicit Impact/So What per bullet) + Taken Together synthesis, zero walls of text, flexible core themes + Event-Driven / Also Making News for outside-the-box China stories, Domain Balance, Non-US Wider World representation, Guaranteed India-China Pulse, Social Sentiment Pulse, and zero stock-picking framing.""",
         schema=WRITER_SCHEMA,
         role=f"Brief Writer v{attempt} ({writer_model})",
         model=writer_model,
@@ -228,10 +238,13 @@ DRAFT BRIEF TO ATTACK:
 AUTHORITATIVE COS RECONCILIATION:
 {cos_res['reconciliation_markdown']}
 
-GROUND-TRUTH SUBSTANCE PACKET (NUMBERS, DESKS, THESES, EXPLAINERS):
-{packet_raw[:50000]}
+PREVIOUS BRIEF (CHECK FOR STALE REHASH):
+{prev_brief_text}
 
-Execute all 10 checks (V1–V10). If PASS or FLAG, apply any minor inline polish cleanly into `corrected_brief_markdown` and append the verification footer line. If FAIL, list exact surgical fixes in `critical_issues`.""",
+GROUND-TRUTH SUBSTANCE PACKET (FULL UNTRUNCATED — NUMBERS, ALL 9 DESKS, THESES, EMERGING THEMES, EXPLAINERS):
+{packet_raw}
+
+Execute all 10 checks (V1–V10). Be ruthless on clubbed multi-story walls of text, insider jargon / unexplained mechanisms or metrics, missing per-bullet Impact/So What, dropped high-impact stories, and stale rehash. If PASS or FLAG, apply any minor inline polish cleanly into `corrected_brief_markdown` and append the verification footer line. If FAIL, list exact surgical fixes in `critical_issues`.""",
         schema=VERIFY_SCHEMA,
         role=f"Red-Team Verifier v{attempt} ({v_model})",
         model=v_model,

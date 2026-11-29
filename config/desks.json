@@ -1,26 +1,53 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "3.0",
   "daily_word_cap_per_desk": 1400,
   "sunday_word_cap_per_desk": 2200,
+  "open_horizon_and_social_feeds": [
+    {
+      "name": "Open Horizon: China Top Breaking News (No Entity Lock)",
+      "url": "https://news.google.com/rss/search?q=China+when:2d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "SCMP China Top News",
+      "url": "https://www.scmp.com/rss/4/feed"
+    },
+    {
+      "name": "Global Flashpoints — China Angle (Iran/Ukraine/Taiwan/DPRK/Energy)",
+      "url": "https://news.google.com/rss/search?q=China+(Iran+OR+Ukraine+OR+Russia+OR+Taiwan+election+OR+Kim+Jong+Un+OR+Hormuz+OR+Middle+East+OR+antitrust+OR+climate)+when:3d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "Chinese Social & Weibo/WeChat Trending Pulse",
+      "url": "https://news.google.com/rss/search?q=China+(Weibo+OR+WeChat+OR+%22Chinese+netizens%22+OR+%22Chinese+social+media%22+OR+viral)+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "Reddit China / Taiwan / Geopolitics Buzz (via Google News)",
+      "url": "https://news.google.com/rss/search?q=(site:reddit.com/r/China+OR+site:reddit.com/r/taiwan+OR+site:reddit.com/r/geopolitics)+China+OR+Taiwan+when:7d&hl=en-US&gl=US&ceid=US:en",
+      "max_items": 10
+    },
+    {
+      "name": "Reddit AI & Hardware China Buzz (DeepSeek/Huawei/Qwen)",
+      "url": "https://news.google.com/rss/search?q=(site:reddit.com/r/LocalLLaMA+OR+site:reddit.com/r/DeepSeek+OR+site:reddit.com/r/hardware)+(DeepSeek+OR+Qwen+OR+Huawei+OR+Ascend+OR+China)+when:7d&hl=en-US&gl=US&ceid=US:en",
+      "max_items": 10
+    }
+  ],
   "desks": [
     {
       "id": "01-ccp-politics-society",
-      "name": "CCP, Elite Politics & Social Contract",
+      "name": "CCP, Greater China Politics, Legal/State Policy & Social Contract",
       "cluster": "ccp",
       "owns": [
-        "Xi Jinping & Politburo Standing Committee signals",
-        "CCDI anti-corruption purges, removals & protocol absence clocks",
+        "Xi Jinping & Politburo Standing Committee signals, provincial reshuffles & governance shifts",
+        "CCDI anti-corruption purges, removals & protocol absence clocks (report ONLY genuine new moves, not unchanged status)",
         "Party ideology & policy slogans (People's Daily, Qiushi, Study Times)",
-        "Provincial leadership reshuffles & governance stress",
-        "Domestic social contract, aging demographics, youth unemployment, labor/protest mood",
-        "Censorship directives & deleted WeChat/Caixin essays (via CDT, What's on Weibo, Pekingnology)"
+        "Hong Kong & Macau political shifts + Beijing's Taiwan Affairs Office (TAO) political stance",
+        "Major Chinese legal, judicial & state-institution moves (Supreme People's Court rulings, National Data Group, major regulatory decrees)",
+        "Domestic social contract, aging demographics, youth unemployment, labor/protest mood, Weibo/WeChat trending debates & CDT censorship alerts"
       ],
       "feeds": [
         {"name": "China Digital Times (CDT)", "url": "https://chinadigitaltimes.net/feed/"},
-        {"name": "NPC Observer", "url": "https://npcobserver.com/feed/"},
-        {"name": "What's on Weibo", "url": "https://www.whatsonweibo.com/feed/"},
         {"name": "Pekingnology (Substack)", "url": "https://www.pekingnology.com/feed"},
-        {"name": "Google News: CCP / Xi / Politburo / Purge", "url": "https://news.google.com/rss/search?q=Xi+Jinping+OR+Politburo+OR+CCDI+OR+CCP+purge+China+when:3d&hl=en-US&gl=US&ceid=US:en"}
+        {"name": "Caixin Global General", "url": "https://news.google.com/rss/search?q=site:caixinglobal.com+when:4d&hl=en-US&gl=US&ceid=US:en"},
+        {"name": "Google News: China Politics / Hong Kong / Legal / State Policy", "url": "https://news.google.com/rss/search?q=China+(Xi+Jinping+OR+Politburo+OR+Hong+Kong+OR+%22Supreme+People%27s+Court%22+OR+%22Taiwan+Affairs+Office%22+OR+antitrust+OR+censorship)+when:3d&hl=en-US&gl=US&ceid=US:en"}
       ]
     },
     {
@@ -31,14 +58,14 @@
         "NBS macro prints (GDP, CPI/PPI, PMI, retail, FAI, industrial output, trade)",
         "PBOC monetary moves & Ministry of Finance fiscal stimulus/bond issuance",
         "Property sector aftermath & Local Government Financing Vehicles (LGFVs)",
-        "Manufacturing overcapacity & price wars (autos, solar, steel, chemicals, retail)",
-        "Domestic consumption, deflation dynamics, banking/credit & platform economy regulation",
+        "Manufacturing overcapacity & price wars (autos, solar, steel, chemicals, retail) + major antitrust/corporate rulings (e.g., SAMR/SPC)",
+        "Domestic consumption, local leisure/stimulus experiments, deflation dynamics, energy/green-electricity market reform & platform regulation",
         "Ground-truth China demand read-throughs from foreign MNC earnings & Caixin/Yicai reporting"
       ],
       "feeds": [
         {"name": "SCMP China Economy", "url": "https://www.scmp.com/rss/318206/feed"},
-        {"name": "Caixin Global (via Google News)", "url": "https://news.google.com/rss/search?q=site:caixinglobal.com+China+economy+OR+property+OR+PBOC+when:4d&hl=en-US&gl=US&ceid=US:en"},
-        {"name": "Google News: China Economy/PBOC/Property/LGFV", "url": "https://news.google.com/rss/search?q=China+economy+OR+PBOC+OR+deflation+OR+LGFV+OR+property+when:3d&hl=en-US&gl=US&ceid=US:en"}
+        {"name": "Caixin Global Economy & Business", "url": "https://news.google.com/rss/search?q=site:caixinglobal.com+(economy+OR+property+OR+PBOC+OR+antitrust+OR+consumption+OR+energy)+when:4d&hl=en-US&gl=US&ceid=US:en"},
+        {"name": "Google News: China Economy / Business / Antitrust / Energy", "url": "https://news.google.com/rss/search?q=China+(economy+OR+PBOC+OR+property+OR+antitrust+OR+consumers+OR+electricity+OR+stimulus)+when:3d&hl=en-US&gl=US&ceid=US:en"}
       ]
     },
     {
@@ -47,30 +74,30 @@
       "cluster": "ai_semis",
       "owns": [
         "Frontier Chinese AI labs: DeepSeek, Qwen (Alibaba), Kimi (Moonshot), ByteDance Seed/Doubao, Zhipu, MiniMax, Baidu, Tencent Hunyuan",
-        "Open-weight model releases, architectures, benchmarks, API inference pricing & enterprise adoption vs. AI bubble signals",
-        "Domestic AI compute stack: Huawei Ascend, Cambricon, Biren, Kunlunxin, data-center power buildout",
-        "Semiconductor fabrication & equipment: SMIC, CXMT (DRAM/HBM), YMTC (NAND), DUV/EUV lithography workarounds",
-        "US/Dutch/Japanese chip export controls & global Nvidia/ASML/TSMC/SK Hynix/Micron spillovers"
+        "Open-weight model releases, architectures, benchmarks, API inference pricing, enterprise adoption ('digital employees') & AI regulation",
+        "Domestic AI compute stack: Huawei Ascend, Cambricon, Biren, Kunlunxin, Alibaba T-Head, National Data Group & data-center power buildout",
+        "Semiconductor fabrication, EDA & memory: SMIC, CXMT (DRAM/HBM), YMTC (NAND), DUV/EUV lithography workarounds",
+        "US/Dutch/Japanese chip export controls, cloud loopholes & global Nvidia/ASML/TSMC/SK Hynix/Micron spillovers"
       ],
       "feeds": [
         {"name": "SCMP China Tech", "url": "https://www.scmp.com/rss/36/feed"},
-        {"name": "Google News: DeepSeek / Qwen / Kimi / China AI", "url": "https://news.google.com/rss/search?q=DeepSeek+OR+Qwen+OR+Moonshot+Kimi+OR+ByteDance+AI+China+when:3d&hl=en-US&gl=US&ceid=US:en"},
-        {"name": "Google News: Huawei Ascend / SMIC / China Chips / Nvidia", "url": "https://news.google.com/rss/search?q=Huawei+Ascend+OR+SMIC+OR+CXMT+OR+Nvidia+China+chip+export+when:3d&hl=en-US&gl=US&ceid=US:en"}
+        {"name": "Google News: DeepSeek / Qwen / Kimi / China AI", "url": "https://news.google.com/rss/search?q=(DeepSeek+OR+Qwen+OR+Moonshot+OR+ByteDance+AI+OR+Tencent+AI+OR+%22National+Data+Group%22)+China+when:3d&hl=en-US&gl=US&ceid=US:en"},
+        {"name": "Google News: Huawei / SMIC / China Chips / Nvidia / ASML", "url": "https://news.google.com/rss/search?q=(Huawei+OR+SMIC+OR+CXMT+OR+ASML+OR+Nvidia)+China+chip+OR+AI+when:3d&hl=en-US&gl=US&ceid=US:en"}
       ]
     },
     {
       "id": "04-hardtech-robotics-space",
-      "name": "Physical Hard Tech, Robotics, EVs & Space",
+      "name": "Physical Hard Tech, Robotics, EVs, Space & Biotech",
       "cluster": "hardtech_space",
       "owns": [
-        "Humanoid & industrial robotics (Unitree, UBTECH, AgiBot, industrial automation linked to China's aging demographics)",
+        "Humanoid & industrial robotics, heavy automated machinery (Unitree, UBTECH, AgiBot, XPeng, automation linked to aging demographics)",
         "EVs, autonomous driving & next-gen batteries (BYD, CATL, solid-state, sodium-ion, global factory expansion)",
-        "Commercial & military space (Long March, reusable rockets, Qianfan/Guowang satellite constellations, lunar/orbital milestones)",
-        "Drones/low-altitude economy, quantum computing/comms, Chinese biotech/pharma R&D leaps & hidden industrial champions"
+        "Commercial & military space (Long March, reusable rockets, Qianfan/Guowang satellite constellations, lunar/Mars/orbital milestones)",
+        "Drones/low-altitude economy, quantum computing/comms, nuclear/fusion energy, Chinese biotech/pharma R&D leaps & hidden industrial champions"
       ],
       "feeds": [
-        {"name": "SpaceNews China (via Google News)", "url": "https://news.google.com/rss/search?q=China+space+OR+Long+March+OR+Qianfan+OR+Guowang+OR+CNSA+when:4d&hl=en-US&gl=US&ceid=US:en"},
-        {"name": "Google News: China Robotics / Humanoid / EV Battery", "url": "https://news.google.com/rss/search?q=China+humanoid+robot+OR+Unitree+OR+CATL+solid+state+OR+BYD+when:3d&hl=en-US&gl=US&ceid=US:en"}
+        {"name": "SpaceNews & China Space (via Google News)", "url": "https://news.google.com/rss/search?q=China+(space+OR+Long+March+OR+satellite+OR+Mars+OR+Tiangong+OR+CNSA)+when:4d&hl=en-US&gl=US&ceid=US:en"},
+        {"name": "Google News: China Robotics / EV Battery / Biotech / Quantum", "url": "https://news.google.com/rss/search?q=China+(robot+OR+Unitree+OR+CATL+OR+BYD+OR+biotech+OR+quantum+OR+nuclear+fusion)+when:3d&hl=en-US&gl=US&ceid=US:en"}
       ]
     },
     {
@@ -79,36 +106,37 @@
       "cluster": "pla_maritime",
       "owns": [
         "PLA modernization, Rocket Force, nuclear arsenal, military aviation/drones & defense-industrial base",
-        "Central Military Commission (CMC) purges, leadership changes & PLA Daily editorial tells",
+        "Central Military Commission (CMC) leadership changes & PLA Daily editorial tells (report ONLY new shifts, not unchanged vacancy counts)",
         "PLAN (Navy) deployments in the Indian Ocean Region (IOR) & Western Pacific",
-        "Taiwan Strait military drills, gray-zone sorties & readiness",
-        "South China Sea bullying/coercion (Philippines, Vietnam, Scarborough/Second Thomas Shoal) & East China Sea/Senkaku patrols",
+        "Taiwan Strait military drills, gray-zone sorties & amphibious readiness (military posture only; Taiwan domestic politics owned by Desk 06)",
+        "South China Sea coercion/bullying (Philippines, Vietnam, Scarborough/Second Thomas Shoal) & East China Sea/Senkaku patrols",
         "Chinese distant-water fishing fleets & maritime militia disputes (SCS, IOR, Pacific, South America)"
       ],
       "feeds": [
         {"name": "USNI News", "url": "https://news.usni.org/feed"},
-        {"name": "Maritime Executive", "url": "https://maritime-executive.com/rss"},
-        {"name": "CSIS AMTI / ChinaPower (via Google News)", "url": "https://news.google.com/rss/search?q=PLA+OR+South+China+Sea+OR+China+coast+guard+OR+Taiwan+strait+OR+Chinese+fishing+fleet+when:3d&hl=en-US&gl=US&ceid=US:en"}
+        {"name": "Google News: PLA / South China Sea / Taiwan Strait / Coast Guard", "url": "https://news.google.com/rss/search?q=China+(PLA+OR+%22South+China+Sea%22+OR+%22coast+guard%22+OR+%22Taiwan+strait%22+OR+Senkaku+OR+Philippine+OR+%22fishing+fleet%22)+when:3d&hl=en-US&gl=US&ceid=US:en"},
+        {"name": "Philippine & East Asia Maritime Press", "url": "https://news.google.com/rss/search?q=(site:inquirer.net+OR+site:abs-cbn.com+OR+site:japantimes.co.jp)+China+(sea+OR+vessel+OR+coast+guard+OR+navy)+when:3d&hl=en-US&gl=US&ceid=US:en"}
       ]
     },
     {
       "id": "06-china-wider-world",
-      "name": "China & The Wider World (Non-US Quota Protected)",
+      "name": "China & The Wider World (Taiwan Politics, Neighbors & Global Flashpoints)",
       "cluster": "wider_world",
       "owns": [
-        "US-China strategic competition, tariffs, sanctions & summitry",
-        "PROTECTED NON-US LANE — Japan & South Korea (bilateral friction, supply chains, maritime)",
-        "PROTECTED NON-US LANE — ASEAN & APEC (trade, Mekong, regional diplomacy, transshipment)",
-        "PROTECTED NON-US LANE — Europe (EU EV/trade disputes, Germany/France/Hungary splits, de-risking)",
-        "PROTECTED NON-US LANE — Brazil/LatAm & Africa (minerals, ports, EVs, currency/lending, diplomatic alignment)",
-        "PROTECTED NON-US LANE — China's strategic & dual-use backing of Russia and Iran (Beijing lens only) + third-country Chinese proxies"
+        "Taiwan domestic politics, elections (KMT/DPP/TPP) & cross-strait diplomatic alignment (MANDATORY OWNER — never punt to Desk 05)",
+        "Global wars & geopolitical flashpoints with a China angle: Iran–US conflict / Middle East / Strait of Hormuz, Russia–Ukraine war, North Korea / Kim Jong-un, global climate/COP & energy diplomacy",
+        "PROTECTED NON-US LANE — Japan, South Korea, ASEAN, Australia & APEC (local neighbor press perspective, summits, regional finance/payments, supply chains)",
+        "PROTECTED NON-US LANE — Europe (EU trade/EV/hybrid disputes, member splits, de-risking)",
+        "PROTECTED NON-US LANE — Brazil/LatAm & Africa (minerals, ports, EVs, trade deficits, currency/lending)",
+        "US-China strategic competition, tariffs, secondary sanctions & summitry"
       ],
-      "non_us_quota_rule": "At least 50% of Desk 6 output MUST cover non-US theaters (Japan, SK, ASEAN, APEC, EU, Brazil, Africa, Russia, Iran). US-China alone can never fill Desk 6.",
+      "non_us_quota_rule": "At least 50% of Desk 6 output MUST cover non-US theaters (Taiwan politics, Japan, SK, ASEAN, Australia, EU, Brazil, Africa, Russia, Iran, DPRK). US-China alone can never fill Desk 6.",
       "feeds": [
-        {"name": "DW Asia/China", "url": "https://rss.dw.com/rdf/rss-en-asia"},
         {"name": "France 24 Asia-Pacific", "url": "https://www.france24.com/en/asia-pacific/rss"},
-        {"name": "Google News: China-EU / Japan / Korea / ASEAN", "url": "https://news.google.com/rss/search?q=China+(Europe+OR+EU+OR+Japan+OR+South+Korea+OR+ASEAN+OR+APEC)+when:3d&hl=en-US&gl=US&ceid=US:en"},
-        {"name": "Google News: China-Brazil / Africa / Russia / Iran", "url": "https://news.google.com/rss/search?q=China+(Brazil+OR+Africa+OR+Russia+OR+Iran)+trade+OR+minerals+OR+sanctions+when:3d&hl=en-US&gl=US&ceid=US:en"}
+        {"name": "Taiwan Press (Focus Taiwan / Taipei Times / Taiwan News)", "url": "https://news.google.com/rss/search?q=(site:focustaiwan.tw+OR+site:taipeitimes.com+OR+site:taiwannews.com.tw)+(China+OR+election+OR+KMT+OR+DPP+OR+Beijing)+when:3d&hl=en-US&gl=US&ceid=US:en"},
+        {"name": "Neighbor Press (Nikkei / Japan Times / Yonhap / Straits Times / CNA)", "url": "https://news.google.com/rss/search?q=(site:asia.nikkei.com+OR+site:japantimes.co.jp+OR+site:koreaherald.com+OR+site:straitstimes.com+OR+site:channelnewsasia.com)+China+when:3d&hl=en-US&gl=US&ceid=US:en"},
+        {"name": "Google News: China-EU / Japan / Korea / ASEAN / Australia", "url": "https://news.google.com/rss/search?q=China+(Europe+OR+EU+OR+Japan+OR+%22South+Korea%22+OR+ASEAN+OR+Australia+OR+APEC)+when:3d&hl=en-US&gl=US&ceid=US:en"},
+        {"name": "Google News: China & Global Flashpoints (Iran / Russia / Ukraine / DPRK / Africa / Brazil)", "url": "https://news.google.com/rss/search?q=China+(Iran+OR+Ukraine+OR+Russia+OR+%22North+Korea%22+OR+Brazil+OR+Africa+OR+COP31)+when:3d&hl=en-US&gl=US&ceid=US:en"}
       ]
     },
     {
@@ -125,7 +153,7 @@
       ],
       "feeds": [
         {"name": "PIB India", "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"},
-        {"name": "Google News: India-China LAC/Trade/Visa/Supply", "url": "https://news.google.com/rss/search?q=India+China+(LAC+OR+border+OR+Indian+Ocean+OR+trade+OR+visa+OR+customs+OR+API+OR+rare+earth)+when:3d&hl=en-IN&gl=IN&ceid=IN:en"}
+        {"name": "Google News: India-China LAC/Trade/Visa/Supply", "url": "https://news.google.com/rss/search?q=India+China+(LAC+OR+border+OR+%22Indian+Ocean%22+OR+trade+OR+visa+OR+customs+OR+API+OR+%22rare+earth%22+OR+tunnel)+when:3d&hl=en-IN&gl=IN&ceid=IN:en"}
       ]
     },
     {
@@ -135,17 +163,17 @@
       "guaranteed_daily_pulse": true,
       "owns": [
         "China-Pakistan military hardware, weapons transfers, space cooperation & financial/debt propping",
-        "CPEC reality check (Gwadar, ML-1, power debt, insurgent attacks on Chinese workers)",
+        "CPEC reality check (Gwadar, ML-1, power debt, insurgent attacks on Chinese workers — report ONLY new changes)",
         "Encirclement, BRI & indirect/proxy influence in Bangladesh, Nepal, Sri Lanka, Myanmar & Maldives",
         "Local neighborhood press sentiment (Daily Star, Kathmandu Post, Dawn, Daily Mirror, Irrawaddy)",
-        "Global South & social-media/TikTok anti-India or pro-Beijing influence operations (Africa, Brazil, Singapore, US) logged via Haystack clusters"
+        "Global South & social-media/TikTok/AI-deepfake influence operations (Taiwan, South Asia, Africa, Brazil, US) logged via Haystack clusters"
       ],
       "feeds": [
         {"name": "Dawn Pakistan", "url": "https://www.dawn.com/feeds/home"},
-        {"name": "The Daily Star Bangladesh", "url": "https://www.thedailystar.net/frontpage/rss.xml"},
         {"name": "The Irrawaddy Myanmar", "url": "https://www.irrawaddy.com/feed"},
-        {"name": "Google News: China-Pakistan / CPEC / South Asia", "url": "https://news.google.com/rss/search?q=China+(Pakistan+OR+CPEC+OR+Bangladesh+OR+Nepal+OR+Sri+Lanka+OR+Myanmar+OR+Maldives)+when:3d&hl=en-IN&gl=IN&ceid=IN:en"},
-        {"name": "Google News: China Influence / Disinformation / TikTok", "url": "https://news.google.com/rss/search?q=China+(disinformation+OR+influence+operation+OR+United+Front+OR+anti-India)+when:5d&hl=en-US&gl=US&ceid=US:en"}
+        {"name": "South Asia Local Press (Daily Star / Kathmandu Post / Daily Mirror)", "url": "https://news.google.com/rss/search?q=(site:thedailystar.net+OR+site:kathmandupost.com+OR+site:dailymirror.lk)+China+when:5d&hl=en-IN&gl=IN&ceid=IN:en"},
+        {"name": "Google News: China-Pakistan / CPEC / South Asia", "url": "https://news.google.com/rss/search?q=China+(Pakistan+OR+CPEC+OR+Bangladesh+OR+Nepal+OR+%22Sri+Lanka%22+OR+Myanmar+OR+Maldives)+when:3d&hl=en-IN&gl=IN&ceid=IN:en"},
+        {"name": "Google News: China Influence / Disinformation / Deepfakes", "url": "https://news.google.com/rss/search?q=China+(disinformation+OR+%22influence+operation%22+OR+deepfake+OR+%22United+Front%22+OR+anti-India)+when:5d&hl=en-US&gl=US&ceid=US:en"}
       ]
     },
     {
@@ -156,10 +184,10 @@
         "China sovereign bond yields (10Y/30Y CGB deflation gauge, US-China spread, LGFV credit stress)",
         "Onshore USD/CNY vs. offshore USD/CNH fixing gap & PBOC FX management",
         "Chinese equity benchmarks (CSI 300, Shanghai, ChiNext/STAR 50, Hang Seng Tech) & sector bellwethers purely as economic X-rays",
-        "Dual Commodity Matrix: China as Dominant Buyer (copper, iron ore, oil, soy, coal, LNG) vs. China as Dominant Supplier/Chokepoint (rare earths, Ga/Ge/Sb/W/graphite, lithium, polysilicon, urea, steel, APIs) + active export restrictions"
+        "Dual Commodity Matrix: China as Dominant Buyer (copper, iron ore, oil/Iran-Hormuz energy, soy, coal, LNG) vs. China as Dominant Supplier/Chokepoint (rare earths, Ga/Ge/Sb/W/graphite, lithium, polysilicon, urea, steel, APIs) + active export restrictions"
       ],
       "feeds": [
-        {"name": "Google News: China Bonds / Yuan / Rare Earths / Export Controls", "url": "https://news.google.com/rss/search?q=China+(bond+yield+OR+yuan+OR+rare+earth+OR+export+control+OR+gallium+OR+lithium+OR+copper+OR+iron+ore)+when:3d&hl=en-US&gl=US&ceid=US:en"}
+        {"name": "Google News: China Bonds / Yuan / Commodities / Export Controls", "url": "https://news.google.com/rss/search?q=China+(%22bond+yield%22+OR+yuan+OR+%22rare+earth%22+OR+%22export+control%22+OR+oil+OR+fuel+quota+OR+lithium+OR+copper+OR+%22iron+ore%22)+when:3d&hl=en-US&gl=US&ceid=US:en"}
       ]
     }
   ]

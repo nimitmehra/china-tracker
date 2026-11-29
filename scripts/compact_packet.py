@@ -26,7 +26,7 @@ def read_opt(path: Path, max_chars: int = 0) -> str:
     return txt[:max_chars] if max_chars and len(txt) > max_chars else txt
 
 
-def compact_desk(path: Path, max_chars: int = 2400) -> str:
+def compact_desk(path: Path, max_chars: int = 4000) -> str:
     txt = read_opt(path)
     if not txt or len(txt) <= max_chars:
         return txt
@@ -34,7 +34,7 @@ def compact_desk(path: Path, max_chars: int = 2400) -> str:
     for sec in ("## Bottom Line", "## Daily India", "## A.", "## B.", "## C.", "## D.", "## E."):
         m = re.search(rf"({re.escape(sec)}[^\n]*\n[\s\S]*?)(?=\n## |\Z)", txt, re.I)
         if m:
-            parts.append(m.group(1).strip()[:750])
+            parts.append(m.group(1).strip()[:1400])
     return "\n\n".join(parts)[:max_chars]
 
 
@@ -70,16 +70,34 @@ def main() -> int:
             "errors": md.get("errors", []),
         }
 
-    # Collect compact node plain_english_explainers so Writer/Verifier always have ground truth
+    desks_dir = staging / "desks"
+    desk_digests = {}
+    raw_bytes = 0
+    if desks_dir.exists():
+        cap = 4000 if args.edition == "daily" else 5600
+        for fp in sorted(desks_dir.glob("*.md")):
+            raw_bytes += fp.stat().st_size
+            desk_digests[fp.stem] = compact_desk(fp, max_chars=cap)
+
+    cos_text = read_opt(staging / "cos-reconciliation.md", max_chars=14000)
+    changelog_text = read_opt(staging / "graph-changelog.md", max_chars=12000)
+    active_corpus = ("\n".join(desk_digests.values()) + "\n" + changelog_text + "\n" + cos_text).lower()
+
+    # Collect compact node plain_english_explainers ONLY for nodes referenced in this run
+    # (keeps packet compact and guarantees zero truncation while preserving 100% relevant explainers)
     explainers = {}
     for fp in sorted((ROOT / "graph" / "nodes").glob("*.json")):
         n = json.loads(fp.read_text(encoding="utf-8"))
-        explainers[n["id"]] = {
-            "name": n.get("name"),
-            "cluster": n.get("cluster"),
-            "explainer": n.get("plain_english_explainer", ""),
-            "status": (n.get("current") or {}).get("status", ""),
-        }
+        nid = n["id"]
+        nname = (n.get("name") or "").lower()
+        name_head = nname.split("(")[0].strip()
+        if nid.lower() in active_corpus or (name_head and len(name_head) >= 4 and name_head in active_corpus):
+            explainers[nid] = {
+                "name": n.get("name"),
+                "cluster": n.get("cluster"),
+                "explainer": n.get("plain_english_explainer", ""),
+                "status": (n.get("current") or {}).get("status", ""),
+            }
 
     theses = []
     for fp in sorted((ROOT / "graph" / "theses").glob("*.json")):
@@ -92,36 +110,30 @@ def main() -> int:
             "falsifiers": t.get("falsifiers", {}),
         })
 
-    desks_dir = staging / "desks"
-    desk_digests = {}
-    raw_bytes = 0
-    if desks_dir.exists():
-        cap = 2600 if args.edition == "daily" else 4200
-        for fp in sorted(desks_dir.glob("*.md")):
-            raw_bytes += fp.stat().st_size
-            desk_digests[fp.stem] = compact_desk(fp, max_chars=cap)
-
     haystack = json.loads(read_opt(ROOT / "state" / "haystack-clusters.json") or '{"clusters":[]}')
     dd_queue = json.loads(read_opt(ROOT / "state" / "deep-dive-queue.json") or '{"queue":[]}')
+    emerging = json.loads(read_opt(ROOT / "state" / "emerging-themes.json") or '{"themes":[]}')
 
     packet = {
         "date": args.date,
         "edition": args.edition,
         "graph_meta": meta,
-        "cos_reconciliation": read_opt(staging / "cos-reconciliation.md", max_chars=12000),
-        "graph_changelog": read_opt(staging / "graph-changelog.md", max_chars=9000),
+        "graph_changelog": changelog_text,
         "market_data_compact": mkt_compact,
         "desk_digests": desk_digests,
         "theses": theses,
         "haystack_clusters": haystack.get("clusters", []),
+        "emerging_themes": emerging.get("themes", []),
         "deep_dive_queue": dd_queue.get("queue", []),
         "node_explainers": explainers,
     }
+    if cos_text:
+        packet["cos_reconciliation"] = cos_text
 
     out = staging / "substance-packet.json"
     out.write_text(json.dumps(packet, indent=2, ensure_ascii=False), encoding="utf-8")
     out_bytes = out.stat().st_size
-    print(f"Built {out} ({out_bytes/1024:.1f} KB from {raw_bytes/1024:.1f} KB raw desks + graph/markets)")
+    print(f"Built {out} ({out_bytes/1024:.1f} KB from {raw_bytes/1024:.1f} KB raw desks | desks={len(desk_digests)}, explainers={len(explainers)}, emerging={len(packet['emerging_themes'])})")
     return 0
 
 

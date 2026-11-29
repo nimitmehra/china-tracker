@@ -23,6 +23,8 @@ import json
 from pathlib import Path
 import re
 import sys
+import time
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 import xml.etree.ElementTree as ET
 
@@ -61,15 +63,27 @@ def parse_ts(raw: str | None) -> datetime | None:
         return None
 
 
-def fetch_url(url: str, timeout: int = 15) -> bytes:
-    req = Request(url, headers={"User-Agent": USER_AGENT, "Accept": "*/*"})
-    with urlopen(req, timeout=timeout) as resp:
-        return resp.read()
+def fetch_url(url: str, timeout: int = 15, retries: int = 2) -> bytes:
+    last_exc = None
+    for attempt in range(retries + 1):
+        try:
+            req = Request(url, headers={"User-Agent": USER_AGENT, "Accept": "*/*"})
+            with urlopen(req, timeout=timeout) as resp:
+                return resp.read()
+        except HTTPError as exc:
+            last_exc = exc
+            if exc.code == 429 and attempt < retries:
+                time.sleep(1.5 * (attempt + 1))
+                continue
+            raise
+    raise last_exc  # type: ignore[misc]
 
 
 def fetch_rss_feed(feed: dict, cutoff_utc: datetime, max_items: int = 12) -> dict:
     name = feed["name"]
     url = feed["url"]
+    limit = int(feed.get("max_items", max_items))
+    keywords = [k.lower() for k in (feed.get("keywords") or [])]
     items = []
     error = None
     try:
@@ -114,6 +128,10 @@ def fetch_rss_feed(feed: dict, cutoff_utc: datetime, max_items: int = 12) -> dic
                 continue
             if not title:
                 continue
+            if keywords:
+                hay = f"{title} {desc}".lower()
+                if not any(kw in hay for kw in keywords):
+                    continue
             items.append({
                 "title": title,
                 "link": link,
@@ -121,7 +139,7 @@ def fetch_rss_feed(feed: dict, cutoff_utc: datetime, max_items: int = 12) -> dic
                 "published_ist": dt.astimezone(IST).strftime("%Y-%m-%d %H:%M IST") if dt else "unknown",
                 "excerpt": desc[:420] if desc and desc != title else "",
             })
-            if len(items) >= max_items:
+            if len(items) >= limit:
                 break
     except Exception as exc:
         error = str(exc)[:180]
@@ -166,14 +184,18 @@ def main() -> int:
     cutoff_utc = now_utc - timedelta(hours=args.hours)
 
     feed_jobs = []
+    for f in desks_cfg.get("open_horizon_and_social_feeds", []):
+        feed_jobs.append(("00-open-horizon-social", "Open-Horizon Breaking News & Social Sentiment Pulse", f))
     for d in desks_cfg["desks"]:
         for f in d.get("feeds", []):
             feed_jobs.append((d["id"], d["name"], f))
 
-    results_by_desk: dict[str, list[dict]] = {d["id"]: [] for d in desks_cfg["desks"]}
+    results_by_desk: dict[str, list[dict]] = {"00-open-horizon-social": []}
+    for d in desks_cfg["desks"]:
+        results_by_desk[d["id"]] = []
     fred_results: list[dict] = []
 
-    with ThreadPoolExecutor(max_workers=12) as pool:
+    with ThreadPoolExecutor(max_workers=5) as pool:
         rss_futs = {pool.submit(fetch_rss_feed, f, cutoff_utc): (did, dname) for did, dname, f in feed_jobs}
         fred_futs = [pool.submit(fetch_fred_series, s) for s in mkt_cfg.get("fred_series", [])]
 
@@ -200,9 +222,12 @@ def main() -> int:
     total_items = 0
     total_ok = 0
     total_err = 0
-    for d in desks_cfg["desks"]:
-        did = d["id"]
-        lines.extend(["", f"## {did} — {d['name']}"])
+
+    sections = [("00-open-horizon-social", "Open-Horizon Breaking News, Global Flashpoints & Social Sentiment (ALL DESKS READ FIRST)")] + [
+        (d["id"], d["name"]) for d in desks_cfg["desks"]
+    ]
+    for did, dname in sections:
+        lines.extend(["", f"## {did} — {dname}"])
         for res in results_by_desk[did]:
             if res["error"]:
                 total_err += 1
