@@ -4,7 +4,7 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "plain_english_explainer": "Megaspeed International is a Singapore-based data-center operator and Nvidia hardware partner investigated by US authorities as a potential conduit for diverting restricted AI GPUs into China. It matters because its blacklisting—and CEO Jensen Huang's ties to former Megaspeed executive Alice Huang—became the flashpoint triggering bipartisan US congressional legislation to mandate chip location-verification and seal Southeast Asian smuggling routes.",
   "summary": "Nov 2026 baseline (03-ai-compute-semis): On 2026-11-23, US BIS placed Megaspeed International and six Southeast Asian affiliates on the Entity List over suspected illicit Nvidia GPU diversion to China, coinciding with Jensen Huang's reinstatement as Nvidia CEO.",
   "current": {
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-30",
+      "headline": "Gigabyte serial-number audit traced the Shanghai Blackwell GB300 NVL72 servers linked to Megaspeed executive Alice Huang to an unnamed Malaysian customer shipped in late 2025.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Reuters / CNA (2026-11-30)",
+        "NBC News (2026-11-30)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-29",
       "headline": "Open-text corroboration of Shanghai bank-loan filings confirmed banned Nvidia Blackwell GB300 NVL72 (Shanghai Shuoyao) and GB200 (Shanghai Kezhan) racks inside Shanghai's Yangtze River Delta data center linked to Megaspeed, sparking a Nov 29 Capitol Hill clash.",

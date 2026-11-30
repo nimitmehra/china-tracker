@@ -5,8 +5,8 @@
   "camp_b": "Fourth-year property collapse (-21.6%), stalled retail (+0.4%), and 1.62% 10Y CGB yields lock China into a prolonged balance-sheet deflation trap",
   "current_lean": "leaning_b",
   "confidence": "high",
-  "last_updated": "2026-11-29",
-  "summary": "China's two-speed split widened: AI/electronics drove +20.1% Oct industrial profits and State Council 'national team' pledges sparked a sharp equity bounce, but 10Y CGB yields pinned at 1.59%-1.61%, Vanke's 5%-upfront deferral, -26% auto profits, and weak buyer commodities confirm entrenched balance-sheet caution.",
+  "last_updated": "2026-11-30",
+  "summary": "China's equity-macro split deepened on Nov 30: CSRC's margin cut (80%) lifted Shanghai Comp +1.89% and high-tech PMI hit 50.9 (22nd straight expansion), but Nov NBS PMI stayed in contraction (49.4), ex-factory prices plunged to a 17-month low (46.3), big banks cut interbank deposit rates to 1.25%, and 10Y CGB stayed pinned at 1.60%.",
   "evidence_for_a": [
     {
       "date": "2026-11-26",
@@ -38,6 +38,14 @@
       "evidence": "State Grid cleared China's first unified 6.2B kWh cross-regional green-electricity trade alongside draft NPC Renewable Energy Law reforms; domestic winter-sports flight bookings surged 270%.",
       "sources": [
         "Desk 02 (2026-11-29)"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Nov high-tech manufacturing PMI expanded for a 22nd straight month (50.9) and foreign onshore CGB holdings topped CNY 3.2T.",
+      "sources": [
+        "NBS / Breakingviews / Desk 02 & 09 (2026-11-30)"
       ]
     }
   ],
@@ -72,6 +80,14 @@
       "evidence": "GFEX lithium hydroxide futures plunged 7.2% on debut; <12% of Chinese steel mills profitable amid -24.4% YoY housing starts; 10Y CGB stayed pinned at 1.6038% and ICBC fell -2.74% despite national-team equity surge; consumer trade-down hit luxury & winter apparel.",
       "sources": [
         "Desk 02 & 09 (2026-11-29)"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Nov NBS PMI contracted again (49.4) with 17-month-low ex-factory prices (46.3); 10Y CGB stayed pinned at 1.60% despite CSRC 80% margin cut; big banks cut interbank deposit rates to 1.25%; iron ore (654-660 CNY/t) and hot metal (~2.27M t/day) confirmed weak physical demand.",
+      "sources": [
+        "NBS / ING / Mysteel / Desk 02 & 09 (2026-11-30)"
       ]
     }
   ],

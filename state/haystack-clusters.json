@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -52,6 +52,20 @@
           "epistemic": "ALLEGED_NARRATIVE_OP",
           "detail": "Security Risks Asia (Nov 28) noted persistent gray-zone cognitive pressure around Arunachal Pradesh coinciding with Nov Eastern Sector Corps Commander talks (following an Oct AI deepfake impersonating negotiator Lt. Gen. Girish Kalia).",
           "source": "Security Risks Asia / Desk 07 (2026-11-28)"
+        },
+        {
+          "date": "2026-11-30",
+          "channel": "Regional Defense / Border Commentary",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "detail": "Unconfirmed mid-November claims of a Chinese military aircraft nearing Indian airspace near Sikkim/Siliguri Corridor resurfaced in secondary Indian defense commentary alongside Red Sword 2026 coverage (no IAF/MEA confirmation).",
+          "source": "Desk 07 (2026-11-30)"
+        },
+        {
+          "date": "2026-11-30",
+          "channel": "Regional Press (Northeast India)",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "detail": "Morung Express (Nov 29) alleged Chinese cyber-scam syndicates displaced from northern Myanmar (Kokang/Laukkaing) are refilling and expanding into South Asia.",
+          "source": "Morung Express / Desk 08 (2026-11-29)"
         }
       ],
       "falsifier": "Independent attribution showing campaigns are purely commercial click-farms unrelated to CCP United Front / MPS networks."
@@ -188,6 +202,13 @@
           "epistemic": "ALLEGED_NARRATIVE_OP",
           "detail": "South Korea's NIS formally denied a TV Chosun report alleging it offered China Taiwan intelligence in exchange for a detained South Korean semiconductor engineer.",
           "source": "TV Chosun / NIS Denial / Desk 06 (2026-11-29)"
+        },
+        {
+          "date": "2026-11-30",
+          "channel": "US Press / Secondary Intelligence Summary",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "detail": "Late-November NYT reporting (via secondary summaries) alleged China's MSS ran a multi-year campaign to acquire restricted AI chips and map supply chains; logged for pattern correlation with Megaspeed/Malaysia diversion.",
+          "source": "NYT (secondary) / Desk 03 (2026-11-30)"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

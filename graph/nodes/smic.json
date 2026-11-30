@@ -4,11 +4,12 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "plain_english_explainer": "SMIC is China's largest state-backed contract semiconductor foundry, responsible for fabricating advanced logic chips for domestic designers cut off from Taiwan's TSMC. It matters because SMIC's ability to squeeze 5nm-class output out of older Deep Ultraviolet (DUV) lithography machines sets the physical volume ceiling for China's domestic AI accelerators.",
   "summary": "Nov 2026 baseline (03-ai-compute-semis): SMIC has pushed into pilot and early production on 5nm-class (N+3) processors for domestic clients like Huawei via DUV multi-patterning, trading high fabrication costs and lower yields for strategic self-reliance.",
   "current": {
-    "status": "0981.HK surged +16.39% 1D (+18.77% 1M) to HK$53.40 on domestic-chip policy tailwinds and Dutch ASML servicing pushback."
+    "status": "0981.HK surged +16.39% 1D (+18.77% 1M) to HK$53.40 on domestic-chip policy tailwinds and Dutch ASML servicing pushback.",
+    "hk_price": "HK$55.70 (+4.31% 1D, +29.60% 1M)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -23,6 +24,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-30",
+      "headline": "SMIC (0981.HK) climbed +4.31% to HK$55.70 (+29.60% 1M), leading mainland/HK chip-localization rotation during Beijing's equity rescue.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "market-data.json (2026-11-30)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-29",
       "headline": "Mainland advanced packaging/substrate IPO wave (Xinde Semiconductor +28% HKEX debut; AaltoSemi IPO kickoff) channels equity capital into 2.5D/3D chiplet workarounds; SMIC (0981.HK) surged +16.39% 1D / +18.77% 1M to HK$53.40.",

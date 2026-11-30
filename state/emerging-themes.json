@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,10 +13,10 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-29",
-      "brief_appearances_14d": 2,
+      "last_seen": "2026-11-30",
+      "brief_appearances_14d": 3,
       "urgency": "high",
-      "summary": "Taiwan's Nov 28 nine-in-one local elections saw DPP double its seats (5->10, flipping Taichung) while KMT fell to 11 (holding Taipei), and voters passed a nuclear referendum (~7.4M 'yes') overturning the Nuclear-Free Homeland policy; Beijing's TAO insisted reunification is unstoppable as Taipei's MAC urged precondition-free dialogue.",
+      "summary": "Post-Nov 28 local elections, CCG's Zhujiajian task group patrolled east of Taiwan (Nov 30) while PLA air sorties dropped near zero (0 Nov 29; 3 Nov 30); KMT Chairwoman Cheng Li-wun cancelled her UK trip, and PNG's PM admitted closing Taiwan's trade office for China's UNSC backing.",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race."
     },
     {
@@ -24,10 +24,10 @@
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-29",
-      "brief_appearances_14d": 2,
+      "last_seen": "2026-11-30",
+      "brief_appearances_14d": 3,
       "urgency": "high",
-      "summary": "US naval blockade of Iranian ports in the Strait of Hormuz and Treasury sanctions on HK/UAE shadow networks test Beijing's energy shield: China's crude imports rebounded to 9.88M bpd in Oct (pulling Brent -21.23% 1M to $90.84) while Beijing curtailed refined-fuel exports to stockpile crude.",
+      "summary": "China's Middle East Envoy Zhai Jun pushed a 'new regional security architecture' for Strait of Hormuz energy corridors after his third Gulf tour, while Brent crude fell -3.83% to $91.78 (-20.11% 1M) on weak Chinese demand.",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions."
     },
     {
@@ -43,13 +43,13 @@
     },
     {
       "id": "dprk-china-summit-watch",
-      "title": "DPRK–China Early-December Summit Watch (Dandong Border Anomalies)",
-      "status": "watching",
+      "title": "Kim Jong-un First Formal State Visit to China (Nov 30–Dec 3)",
+      "status": "event_section",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "brief_appearances_14d": 1,
-      "urgency": "medium",
-      "summary": "Dandong Zhonglian Hotel booking freeze through Dec 4 and Yalu River rail-screen shifts point to a possible early-December Kim Jong-un visit to China (CORROBORATED_PATTERN), which ROK President Lee Jae-myung called 'desirable' yet 'hard to predict.'",
+      "last_seen": "2026-11-30",
+      "brief_appearances_14d": 2,
+      "urgency": "high",
+      "summary": "Xinhua and KCNA confirmed Nov 30 that Kim Jong-un will pay his first-ever formal 'state visit' to China at Xi Jinping's invitation (armored train Nov 30–Dec 3 per ROK NIS), elevating protocol ahead of Xi's mid-December G20 talks with Trump.",
       "china_angle": "Tests Beijing's effort to reassert diplomatic leverage over Pyongyang amid deepening DPRK-Russia alignment ahead of 2027 US-China talks."
     },
     {
@@ -62,6 +62,28 @@
       "urgency": "medium",
       "summary": "Indonesia's Navy revealed seizing Comoros-flagged MV Star Line (departed Lianyungang, China) carrying 405 tonnes of undeclared sodium perchlorate (~100 missiles' worth) and millions of blank 4G SIM cards listed for Mongla, Bangladesh—cargo Dhaka disavowed.",
       "china_angle": "Exposes a live dual-use chemical and illicit-telecoms maritime corridor originating from a major Chinese port into the Bay of Bengal."
+    },
+    {
+      "id": "eu-green-tech-trade-wall-spain-shift",
+      "title": "EU Green-Tech Trade Wall (SAF Probe) & Spain's Right-Wing Shift",
+      "status": "watching",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Brussels opened an anti-dumping probe and import registration on Chinese/Singaporean sustainable aviation fuel (SAF) ahead of Dec 1 hybrid caps, just as Spain's Nov 29 election ousted pro-China PM Pedro Sánchez (PP+Vox majority).",
+      "china_angle": "Widens EU trade walls beyond EVs/hybrids into biofuels while stripping Beijing of its warmest major EU Council backer."
+    },
+    {
+      "id": "china-sovereign-did-and-ai-energy-infra",
+      "title": "China Sovereign Digital Identity (DID) & Hydrogen/Nuclear-for-AI Energy Plan",
+      "status": "watching",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "CAC and 10 ministries finalized binding Distributed Digital Identity ('Identity Chain') rules (eff Mar 1, 2027) integrating e-CNY, while 4 ministries launched an RMB 8B plan linking green hydrogen and nuclear power directly to AI data centers.",
+      "china_angle": "Advances Beijing's sovereign digital-governance and compute-energy infrastructure ahead of 2030 targets."
     }
   ]
 }

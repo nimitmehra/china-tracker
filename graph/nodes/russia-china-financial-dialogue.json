@@ -15,7 +15,7 @@
     {
       "to": "tianwan-nuclear-unit-8",
       "type": "sanctions_insulated_energy",
-      "weight": 5.0,
+      "weight": 4.92,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -24,7 +24,7 @@
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "sanctions_friction",
-      "weight": 4.28,
+      "weight": 4.21,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,

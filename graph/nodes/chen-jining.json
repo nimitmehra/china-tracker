@@ -4,7 +4,7 @@
   "type": "person",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "plain_english_explainer": "A 62-year-old UK-trained environmental scientist who rose from Tsinghua University President and Beijing Mayor to become Shanghai Communist Party Secretary and a sitting member of China's 24-seat Politburo. Because the Shanghai Party chief post is a traditional launching pad to China's supreme Politburo Standing Committee, his sudden purge jolts both 2027 succession math and foreign business confidence.",
   "summary": "Nov 2026 baseline (01-ccp-politics-society): Placed under formal CCDI investigation on 2026-11-24 for suspected serious violations of discipline and law, five days after his last public appearance in Shanghai, with no permanent successor yet named.",
   "current": {
@@ -21,9 +21,8 @@
         "xi-jinping"
       ],
       "added": "2026-11-26",
-      "note_2026-11-26": "CCDI probe announced Nov 24; dual leadership vacuum active in Shanghai.",
-      "note_2026-11-28": "Permanent Party Secretary still unnamed 4 days post-probe; Acting Mayor Zhu Zhongming maintaining administrative continuity.",
-      "note_2026-11-29": "Day 5 of vacancy; permanent Shanghai Party Secretary still unnamed; Acting Mayor Zhu Zhongming maintaining municipal continuity; no confirmed secondary Tsinghua/environment purges yet."
+      "last_checked": "2026-11-30",
+      "note_2026-11-30": "Day 6 of Shanghai Party Secretary vacancy; permanent successor still unnamed and no secondary Tsinghua/environment purges confirmed (RFA, 2026-11-30)."
     }
   ],
   "top_edges": [
@@ -39,7 +38,7 @@
     {
       "to": "twentieth-politburo",
       "type": "elite_attrition",
-      "weight": 9.51,
+      "weight": 9.36,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,

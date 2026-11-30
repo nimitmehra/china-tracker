@@ -4,15 +4,27 @@
   "type": "capability",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "plain_english_explainer": "Shenzhou-24 is a Chinese crewed spacecraft mission to the Tiangong space station developed in partnership with SUPARCO, Pakistan's national space agency. Beyond scientific prestige, it signals deepening China-Pakistan aerospace and dual-use space diplomacy aimed at projecting \"iron-brother\" alignment across South Asia.",
-  "summary": "Nov 2026 baseline (08-pakistan-sasia-influence): On 2026-11-25, payload specialist Muhammad Zeeshan Ali docked at Tiangong aboard Shenzhou-24 for a 5–10 day scientific mission, marking China's first foreign astronaut on a crewed flight.",
+  "summary": "Pakistan Air Force Wing Cdr. Muhammad Zeeshan Ali returned safely to Inner Mongolia aboard Shenzhou-23 on Nov 29-30, completing Tiangong's first foreign crewed mission and prompting India's CDS Gen. Subramani to flag expanding Sino-Pakistani space-ISR capabilities.",
   "current": {
-    "status": "On 2026-11-25, payload specialist Muhammad Zeeshan Ali docked at Tiangong aboard Shenzhou-24 for a 5–10 day scientific mission, marking China's first foreign astronaut on a crewed flight."
+    "status": "Mission completed: Ali landed safely on Shenzhou-23 (Nov 29-30)."
   },
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-11-30",
+      "headline": "Pakistani astronaut PAF Wing Cdr. Muhammad Zeeshan Ali landed safely aboard Shenzhou-23 (Nov 29-30), closing Tiangong's first foreign mission; India's CDS flagged Sino-Pakistani space-ISR implications.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Dawn (2026-11-30)",
+        "CNA (2026-11-30)",
+        "The Hindu (2026-11-30)",
+        "Xinhua (2026-11-30)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-29",
       "headline": "Pakistan PM Shehbaz Sharif and Army Chief Asim Munir held a live orbital call with PAF Wing Cdr. Muhammad Zeeshan Ali aboard Tiangong (Nov 29) a day after India's CDS warned of China-Pakistan space-security risks, while Sharif warned of 'bitter decisions' on external debt.",

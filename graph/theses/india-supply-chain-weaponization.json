@@ -5,8 +5,8 @@
   "camp_b": "Commercial interdependence keeps trade flowing ($105.93B 9M-2026 deficit) while tactical border/flight normalization stabilizes bilateral business",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-11-29",
-  "summary": "Tactical LAC calm and selective magnet licensing coexist with sharpening structural leverage: Beijing widened dual-use controls to TBMs ahead of the Jan 10 rare-earth cliff, prompting India's Rs 11,000-cr CIE scheme and DGTR anti-circumvention probes.",
+  "last_updated": "2026-11-30",
+  "summary": "Structural supply-chain leverage remains active ahead of the Jan 10 rare-earth cliff and Nov 18 TBM curbs, but Thailand's Nov 30 ban on rare-earth mining chemicals to Myanmar exposes China's own upstream HREE vulnerability while India's calibrated Press Note 3 relaxation shows selective pragmatism.",
   "evidence_for_a": [
     {
       "date": "2026-11-26",
@@ -72,6 +72,14 @@
       "evidence": "Nearly 10-day 2nd Eastern Sector Corps Commander round established winter friction-management protocols around Upper Subansiri/Taksing; India's e-B-4 portal cut Chinese technician visa turnaround to ~4 weeks.",
       "sources": [
         "Desk 07 (2026-11-29)"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Thailand banned rare-earth mining chemical exports to Myanmar's Shan State (eff Nov 30), creating a reverse chokepoint on China's upstream HREE pipeline; India's calibrated Press Note 3 relaxation (10% passive automatic route + 60-day fast-track) showed selective pragmatism.",
+      "sources": [
+        "Bangkok Post / SMM / Desk 07 & 09 (2026-11-30)"
       ]
     }
   ],

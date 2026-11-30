@@ -4,11 +4,14 @@
   "type": "institution",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "plain_english_explainer": "China's central government agency responsible for collecting and publishing official macroeconomic statistics including GDP, inflation, retail sales, investment, and industrial output. Its monthly releases set the official baseline for Beijing's economic narrative and are cross-checked by analysts against corporate earnings and private surveys for real-economy truth.",
-  "summary": "Nov 2026 baseline (02-domestic-economy-sectors): Released October 2026 macro prints in November showing a stark split between +17.6% high-tech industrial growth and +5.7% PPI versus +0.4% retail sales, -8.1% FAI, and a contracting 49.3 Manufacturing PMI.",
+  "summary": "NBS Nov 2026 Manufacturing PMI stayed in contraction at 49.4 (4th contraction in 5 months) with ex-factory output prices plunging to a 17-month low of 46.3 and input prices dropping to 49.5, even as production edged to 50.5 and high-tech manufacturing expanded for a 22nd straight month (50.9).",
   "current": {
-    "status": "Stark two-speed macro split: Oct industrial profits +20.1% YoY on AI/electronics (+100.9%), while auto profits fell -26.0% YoY and Jan-Oct import logistics contracted -0.6%."
+    "status": "Stark two-speed macro split: Oct industrial profits +20.1% YoY on AI/electronics (+100.9%), while auto profits fell -26.0% YoY and Jan-Oct import logistics contracted -0.6%.",
+    "nov_mfg_pmi": "49.4",
+    "nov_ex_factory_prices": "46.3 (17-month low)",
+    "nov_non_mfg_pmi": "49.7"
   },
   "active_triggers": [],
   "top_edges": [
@@ -17,14 +20,14 @@
       "type": "macro_deflation_signal",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-11-28",
-      "activation_count": 5,
-      "context": "Oct industrial profits +20.1% on AI electronics vs 10Y CGB pinned at 1.60%–1.61%."
+      "last_activated": "2026-11-30",
+      "activation_count": 6,
+      "context": "Nov NBS PMI 49.4 and 17-month-low 46.3 ex-factory prices kept 10Y CGB pinned at 1.60% despite equity rescue."
     },
     {
       "to": "kweichow-moutai",
       "type": "defensive_rotation",
-      "weight": 4.28,
+      "weight": 4.21,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -32,6 +35,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-30",
+      "headline": "Nov NBS Manufacturing PMI contracted again at 49.4 (orders 49.4 vs production 50.5); ex-factory prices hit 17-month low of 46.3 and input prices plunged from 56.8 to 49.5; high-tech held at 50.9.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "NBS / China Daily (2026-11-30)",
+        "ING Macro Research (2026-11-30)",
+        "CNBC (2026-11-30)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-29",
       "headline": "Oct industrial profits jumped +20.1% YoY (+16.0% Jan-Oct) on AI hardware/electronics (+100.9%), masking a -26.0% YoY auto profit plunge, -0.6% YoY CFLP import logistics contraction, and Stoxx Europe 600 Q3 China sentiment falling to 0.27 (post-2024 low).",

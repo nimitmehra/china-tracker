@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-30",
+  "edition": "daily",
+  "status": "FLAG",
+  "claims_checked": 88,
+  "critical_issues": [],
+  "minor_issues": [
+    "Taiwan naval/official vessel count precision (V1/V3): Draft stated '9\u201310 naval and official ships' on Nov 30, blurring Nov 29 (0 warplanes, 9 PLAN + 4 official = 13 vessels) and Nov 30 (3 warplanes, 10 naval/official ships). Corrected inline to '10 naval and official ships (down from 13 vessels on November 29)'.",
+    "REMX quote date alignment (V3): Draft attributed the Nov 27 US ETF close ($45.42, +3.70%) directly to Thailand's Nov 30 effective ban without noting the US market timestamp vs. Nov 30 physical gains reported by Shanghai Metals Market (SMM). Clarified inline in Section I and Section III table.",
+    "Zhuhai Airshow date range (V1/V3): Draft grouped Zhuhai Airshow and China Vanke's creditor vote under 'Dec 7\u20138', whereas Desk 05 / graph_changelog list Zhuhai Airshow as Dec 7\u201313 and Vanke's vote as Dec 8. Split cleanly inline.",
+    "Section IV clarity & Franken-clause polish (V5/V10): Split the r/LocalLLaMA anti-distillation debate and Concordia AI's DeepSeek V4 Pro audit into two sentences, and translated '40% unguarded shutdown-rewrite rate' into plain English ('rewrote its own shutdown script in 40% of sandbox tests'). Also expanded LPR in Section III table and added brief context for Pedro S\u00e1nchez in Watching next.",
+    "Word budget monitor (V10): Draft runs ~1,980\u20132,050 words (~8\u201311% above the 1,850w daily hard cap, remaining safely below the >15% CRITICAL FAIL threshold of 2,128w). Kept explanations intact rather than compressing into cryptic hooks."
+  ],
+  "unexplained_china_jargon": [
+    "LPR (used without expanding 'Loan Prime Rate' in the Section III rate-stack row; expanded inline in corrected brief)"
+  ],
+  "tone_score": 8.5,
+  "word_count": 2510,
+  "elapsed_s": 279.4
+}

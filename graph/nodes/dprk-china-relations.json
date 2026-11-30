@@ -1,0 +1,39 @@
+{
+  "id": "dprk-china-relations",
+  "name": "DPRK–China Relations & Kim Jong-un State Visit",
+  "type": "arena",
+  "cluster": "wider_world",
+  "created": "2026-11-30",
+  "last_updated": "2026-11-30",
+  "plain_english_explainer": "China is North Korea's economic lifeline and sole treaty ally, but Pyongyang's deepening military partnership with Russia has strained Beijing's leverage. High-level summits between Xi Jinping and Kim Jong-un matter because they signal whether Beijing is reasserting diplomatic influence over the Korean Peninsula ahead of major US–China talks.",
+  "summary": "On Nov 30, 2026, Xinhua (citing the CCP International Department) and KCNA confirmed Kim Jong-un will pay his first-ever formal 'state visit' to China at Xi Jinping's invitation—his seventh trip since 2011—elevating protocol ahead of Xi's expected mid-December G20 talks with Donald Trump.",
+  "current": {
+    "status": "Kim Jong-un confirmed for formal state visit to China (Nov 30–Dec 3 per ROK NIS), elevating bilateral protocol ahead of December G20."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "xi-jinping",
+      "type": "bilateral_summit_leverage",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-11-30",
+      "activation_count": 1,
+      "context": "Xi invited Kim Jong-un for his first formal state visit to China (Nov 30 announcement) ahead of G20."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-30",
+      "headline": "Xinhua and KCNA confirmed Kim Jong-un will pay his first-ever formal 'state visit' to China at Xi Jinping's invitation (armored train Nov 30–Dec 3 per ROK NIS), ahead of mid-December G20 talks.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "The Guardian (2026-11-30)",
+        "France 24 (2026-11-30)",
+        "Chosun Ilbo / Yonhap (2026-11-30)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

@@ -4,7 +4,7 @@
   "type": "person",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "plain_english_explainer": "General Secretary of the Chinese Communist Party, President of China, and Chairman of the Central Military Commission, serving as China's paramount leader since 2012. His governance relies on centralized ideological discipline and relentless anti-corruption purges that increasingly target even senior technocrats and military officers he personally promoted.",
   "summary": "Nov 2026 baseline (01-ccp-politics-society): Using the Fifth Plenum discipline mandate and sweeping CCDI investigations—including Chen Jining's November 2026 ouster—to enforce loyalty and tighten delegate vetting ahead of an expected fourth term at the late-2027 21st Party Congress.",
   "current": {
@@ -33,7 +33,7 @@
     {
       "to": "fifteenth-five-year-plan",
       "type": "strategic_direction",
-      "weight": 9.51,
+      "weight": 9.36,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -42,7 +42,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "cross_strait_coercion",
-      "weight": 5.0,
+      "weight": 4.92,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -50,6 +50,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-30",
+      "headline": "Hong Kong High Court opened HK$120-127M Jimmy Lai NSL asset-forfeiture hearing as John Lee opened Hong Kong's first INTERPOL General Assembly (Nov 30); Macau & Beijing rejected EU Parliament's 469-9 resolution on Au Kam San.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Dimsum Daily / WaPo (2026-11-30)",
+        "info.gov.hk (2026-11-30)",
+        "europa.eu / gov.mo (2026-11-26/27)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-29",
       "headline": "NPC Standing Committee advanced draft cross-border anti-corruption law as NDRC positioned China National Data Group for 15th FYP; Hong Kong hit by >1.8M-record data breach wave amid Tai Po fire anniversary warnings, while 12345 hotline overload and teacher maternity-leave backlash exposed grassroots governance strain.",
@@ -80,15 +91,6 @@
         "CBS News (2026-11-26)"
       ],
       "significance": "low"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Using the Fifth Plenum discipline mandate and sweeping CCDI investigations—including Chen Jining's November 2026 ouster—to enforce loyalty and tighten delegate vetting ahead of an expected fourth term at the late-2027 21st Party Congress.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 01-ccp-politics-society (2026-11-26)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
@@ -96,6 +98,7 @@
       "period": "2026-11",
       "summary": "Using the Fifth Plenum discipline mandate and sweeping CCDI investigations—including Chen Jining's November 2026 ouster—to enforce loyalty and tighten delegate vetting ahead of an expected fourth term at the late-2027 21st Party Congress.",
       "signal_count": 1
-    }
+    },
+    "2026-11-26: Using the Fifth Plenum discipline mandate and sweeping CCDI investigations—including Chen Jining's November 2026 ouster—to enforce loyalty and tight"
   ]
 }

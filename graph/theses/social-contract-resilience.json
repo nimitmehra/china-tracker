@@ -5,8 +5,8 @@
   "camp_b": "17.2% youth unemployment across 12.7M graduates, sub-8M births, wage compression, and cascading elite purges erode quiet legitimacy and cadre initiative",
   "current_lean": "leaning_b",
   "confidence": "medium",
-  "last_updated": "2026-11-29",
-  "summary": "Beijing faces no organized political challenge and municipal administration in Shanghai remains functional, yet elite fear (Chen Jining vacancy, espionage execution, CR Land exit), Hong Kong talent exit (57,040 UK BN(O)), and grassroots pushback on spending spin continue to erode social-contract optimism.",
+  "last_updated": "2026-11-30",
+  "summary": "Beijing faces no organized challenge and rolled out a 2030 Elderly & Childcare Infrastructure Blueprint, yet Hong Kong's HK$120M+ Jimmy Lai NSL forfeiture hearing, Macau's rejection of EU Parliament's 469-9 resolution on Au Kam San, and CAC's sovereign DID Identity Chain underscore tightening legal-digital control.",
   "evidence_for_a": [
     {
       "date": "2026-11-25",
@@ -30,6 +30,14 @@
       "evidence": "NPC Standing Committee advanced cross-border anti-corruption legislation as NDRC positioned China National Data Group for 15th FYP; Hong Kong Bar Association launched Beijing mission with first CNSA space-law meeting.",
       "sources": [
         "Desk 01 (2026-11-29)"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "NDRC and civil affairs/health/education ministries released a 2030 Elderly & Childcare Infrastructure Blueprint funded by central budgets and special bonds to cushion demographic stress.",
+      "sources": [
+        "Japan Times / Desk 01 (2026-11-30)"
       ]
     }
   ],
@@ -64,6 +72,14 @@
       "evidence": "Hong Kong hit by >1.8M-record data breach wave amid Tai Po fire anniversary warnings; viral 12345 hotline overload and teacher maternity-leave backlash exposed grassroots governance strain as consumer confidence stays near ~89.",
       "sources": [
         "Desk 01 (2026-11-29)"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Hong Kong opened HK$120-127M Jimmy Lai NSL asset-forfeiture hearing alongside INTERPOL; Macau & Beijing rejected EU Parliament's 469-9 resolution on Au Kam San; CAC finalized sovereign blockchain DID Identity Chain rules.",
+      "sources": [
+        "Dimsum Daily / europa.eu / SCLA / Desk 01 (2026-11-30)"
       ]
     }
   ],

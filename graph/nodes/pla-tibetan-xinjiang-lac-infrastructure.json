@@ -4,9 +4,9 @@
   "type": "capability",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-30",
   "plain_english_explainer": "This network comprises hardened People's Liberation Army (PLA) airbases, surface-to-air missile shelters, drone hubs, and dual-use transport corridors spanning Tibet and southern Xinjiang opposite India's northern frontier. It matters because permanent high-altitude basing compresses Chinese mobilization timelines and neutralizes the buffer benefits of localized border disengagement.",
-  "summary": "Nov 2026 baseline (07-india-china-direct): As of 2026 satellite imagery assessments, China has forward-deployed 12 J-20 stealth fighters across Hotan and Damxung airbases, constructed retractable-roof HQ-9 SAM shelters near Gar County/Pangong Tso, and operationalized a 4,300m-altitude UAV test hub near Shiquanhe.",
+  "summary": "Satellite imagery from the Mitchell Institute revealed 279 visible (~300+ total) PLAAF aircraft—including J-20s, H-6s, and Y-20 tankers—dispersed across 11 Western Theater airbases for Red Sword 2026 (+44% vs late 2025), while India inaugurated ₹8 cr Vibrant Villages border roads in Anini, Arunachal Pradesh.",
   "current": {
     "status": "As of 2026 satellite imagery assessments, China has forward-deployed 12 J-20 stealth fighters across Hotan and Damxung airbases, constructed retractable-roof HQ-9 SAM shelters near Gar County/Pangong Tso, and operationalized a 4,300m-altitude UAV test hub near Shiquanhe."
   },
@@ -15,7 +15,7 @@
     {
       "to": "india-china-sr-eastern-corps-mechanism",
       "type": "tactical_thaw_vs_buildup",
-      "weight": 9.51,
+      "weight": 9.36,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-30",
+      "headline": "Mitchell Institute satellite imagery revealed 279 visible (~300+ total) PLAAF aircraft (J-20, H-6, Y-20) across 11 Western Theater airbases for Red Sword 2026 (+44% vs late 2025).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Mitchell Institute / Air & Space Forces Magazine (Nov 2026)",
+        "Prameya News (2026-11-29)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-26",
       "headline": "As of 2026 satellite imagery assessments, China has forward-deployed 12 J-20 stealth fighters across Hotan and Damxung airbases, constructed retractable-roof HQ-9 SAM shelters near Gar County/Pangong Tso, and operationalized a 4,300m-altitude UAV test hub near Shiquanhe.",

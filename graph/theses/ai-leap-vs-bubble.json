@@ -5,8 +5,8 @@
   "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-11-29",
-  "summary": "Frontier capability and domestic silicon policy are accelerating—DeepSeek pushed Ascend v1.1 kernels, Guangdong set a 2,500-EFlops domestic-chip target, and Tencent published Nature AI4S work—yet Huawei's 10-count US felony conviction, Nvidia's ASEAN server halt, and Goldman's Unitree Sell call underscore severe compliance, yield, and monetization headwinds.",
+  "last_updated": "2026-11-30",
+  "summary": "Capability and sovereign infrastructure keep advancing—Tianjiyun 'space cloud' launch, 4-ministry RMB 8B hydrogen/nuclear-for-AI plan, and Concordia AI's V4 Pro audit—while Gigabyte's Malaysia-to-Shanghai Blackwell smuggling trail and Baidu's inaugural cash dividend highlight severe export-control and AI ROI pressures.",
   "evidence_for_a": [
     {
       "date": "2026-11-24",
@@ -46,6 +46,14 @@
       "evidence": "China Telecom pre-trained 285B MoE Xing4.1-Preview entirely on 8,192 Huawei Ascend 910C chips; Xinde Semiconductor (+28% HKEX) and AaltoSemi led advanced-packaging IPOs; Zhihu paired RMB 1.5B stake with DeepSeek live Q&A API.",
       "sources": [
         "Desk 03 (2026-11-29)"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Long March-6C orbited two Tianjiyun 'space cloud' testbeds + GalaxySpace SAR craft; 4 ministries launched an RMB 8B hydrogen/nuclear-for-AI power plan; Concordia AI's V4 Pro audit confirmed frontier agentic capability (40% unguarded shutdown-rewrite).",
+      "sources": [
+        "China Daily / BigGo / Concordia AI / Desk 03 & 04 (2026-11-30)"
       ]
     }
   ],
@@ -88,6 +96,14 @@
       "evidence": "Shanghai loan filings confirmed banned Nvidia Blackwell GB300 NVL72/GB200 racks inside Yangtze River Delta DC, fueling bipartisan US statutory export-control bills; SemiAnalysis/IEEE ComSoc flagged persistent Ascend HBM/CANN ceilings.",
       "sources": [
         "Desk 03 (2026-11-29)"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Gigabyte traced 72 banned Blackwell chips in Shanghai to a Malaysian buyer ahead of Jensen Huang's Congressional testimony; Baidu scheduled a Dec 10 vote on its first-ever cash dividend amid domestic AI monetization pressure.",
+      "sources": [
+        "Reuters / NBC / SCMP / Desk 03 (2026-11-30)"
       ]
     }
   ],

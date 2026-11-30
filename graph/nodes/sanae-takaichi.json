@@ -4,7 +4,7 @@
   "type": "person",
   "cluster": "wider_world",
   "created": "2026-11-26",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "plain_english_explainer": "The Prime Minister of Japan, a conservative leader whose prior remarks on Taiwan and regional security triggered sharp pushback from Beijing. Her diplomatic deep freeze with Xi Jinping illustrates China's willingness to weaponize leader-level access against Tokyo while courting Seoul.",
   "summary": "Nov 2026 baseline (06-china-wider-world): Faced a frosty reception and zero formal bilateral talks with Xi Jinping at APEC Shenzhen in November 2026, while deepening energy and supply-chain shuttle diplomacy with South Korea's Lee Jae Myung.",
   "current": {
@@ -13,6 +13,16 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-11-30",
+      "headline": "Japan MoF data (Nov 29-30) showed Jan-Oct imports from China rose +17% YoY to ¥25.61T (24% share, record ~$188B pace), led by AI electronics (+74%), cars (+65%), and chemicals (+27%).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Nikkei Asia (2026-11-29)",
+        "Anadolu Agency (2026-11-30)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-29",
       "headline": "Japan's Genron NPO and China's SIIS resumed their first in-person Shanghai Track-2 talks (Nov 27-28) since Takaichi's Nov 2025 Taiwan remark, even as Beijing condemned Tokyo's JPY 4.3B Philippine radar/drone transfer.",

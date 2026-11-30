@@ -5,8 +5,8 @@
   "camp_b": "Local sovereignty politics, IMF debt guardrails, active civil war in Myanmar, and Indian counter-diplomacy sharply cap Beijing's durable control",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-11-29",
-  "summary": "Beijing is advancing selective diplomatic and maritime wedges—CMBEC talks in Dhaka and Beibu Gulf patrols with Hanoi—but faces hard structural friction from Arakan Army encirclement at Kyaukphyu, Nepal's New Delhi-first pivot, and >16:1 Sri Lanka trade asymmetry.",
+  "last_updated": "2026-11-30",
+  "summary": "Beijing scored diplomatic wedges—PNG admitting it closed Taiwan's trade office for China's UNSC backing and Bangladesh–Pakistan's 5-year G2G trade pact—while facing European political headwinds (Spain's right-wing ouster of Pedro Sánchez) even as Japan's China imports hit a record ~$188B pace.",
   "evidence_for_a": [
     {
       "date": "2026-11-26",
@@ -30,6 +30,14 @@
       "evidence": "Beijing counter-pivoted in Nepal with a pre-LNY invite for PM Balendra Shah and IDCPC-RSP talks (Nov 29); Indonesia disclosed seizing China-origin MV Star Line carrying 405t rocket-fuel oxidizer listed for Bangladesh.",
       "sources": [
         "Desk 08 (2026-11-29)"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "PNG PM James Marape admitted closing Taiwan's trade office for China's UNSC backing on Bougainville; Bangladesh and Pakistan signed a 5-year G2G essential goods trade MoU diversifying away from India.",
+      "sources": [
+        "Al Jazeera / The Daily Star / Pakistan Today / Desk 06 & 08 (2026-11-30)"
       ]
     }
   ],
@@ -64,6 +72,14 @@
       "evidence": "Colombo Security Conclave adopted its 2026-2027 maritime/cyber roadmap in Male (Nov 25); Philippine DND rejected Beijing's rebuke of Japan's JPY 4.3B OSA radar/drone transfer; Taiwan commissioned its 12th/final Tuo Chiang corvette.",
       "sources": [
         "Desk 05 & 08 (2026-11-29)"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Spain's Nov 29 right-wing sweep (PP+Vox) ousted Beijing's warmest EU backer Pedro Sánchez, while Japan's MoF data showed Jan-Oct imports from China rose +17% YoY to a record ~$188B pace despite geopolitical friction.",
+      "sources": [
+        "The Guardian / SCMP / Nikkei Asia / Desk 06 (2026-11-30)"
       ]
     }
   ],

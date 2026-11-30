@@ -4,7 +4,7 @@
   "type": "macro_pillar",
   "cluster": "wider_world",
   "created": "2026-11-26",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "plain_english_explainer": "This European Commission trade regulation imposes strict quantitative border caps on imported hybrid vehicles (HEVs, PHEVs, and MHEVs) entering the EU under WTO safeguard rules. It matters because it closes the major tariff loophole Chinese automakers used after Brussels levied up to 45% anti-subsidy duties on pure electric cars, blocking excess units outright rather than merely taxing them.",
   "summary": "Nov 2026 baseline (06-china-wider-world): Takes effect December 1, 2026 for an initial 200-day safeguard window capping Chinese hybrid exports at 191,780 units across three phased tranches.",
   "current": {
@@ -22,9 +22,8 @@
         "byd"
       ],
       "added": "2026-11-26",
-      "note_2026-11-26": "EREVs carved out into harsher up-to-45% BEV tariff bucket.",
-      "note_2026-11-28": "Takes effect 2026-12-01; MOFCOM reserved WTO rights but withheld retaliatory duties; BYD in exclusive talks for INEOS Hambach, France plant.",
-      "note_2026-11-29": "48h to 2026-12-01 effective date; MOFCOM still withholding retaliatory duties; BYD pursuing INEOS Hambach, France plant."
+      "last_checked": "2026-11-30",
+      "note_2026-11-30": "24h to 2026-12-01 effective date (191,780-unit cap); MOFCOM still withholding retaliatory duties. Brussels also opened an anti-dumping probe + import registration on Chinese/Singaporean SAF, and Spain's Nov 29 right-wing sweep ousted Beijing's key EU backer Pedro Sánchez."
     }
   ],
   "top_edges": [
@@ -39,6 +38,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-30",
+      "headline": "Ahead of Dec 1 hybrid cap, EU opened anti-dumping probe & import registration on Chinese/Singaporean SAF, while Spain's Nov 29 election ousted pro-China PM Pedro Sánchez (PP+Vox majority).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "S&P Global (2026-11-30)",
+        "Caixin Global (2026-11-30)",
+        "The Guardian / SCMP (2026-11-30)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-29",
       "headline": "48 hours to Dec 1 enforcement (191,780-unit 200-day cap, EREV excluded); MOFCOM reserved WTO rights without retaliatory duties while BYD entered exclusive talks to acquire INEOS's 900-worker Hambach, France plant.",

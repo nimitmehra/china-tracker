@@ -4,11 +4,14 @@
   "type": "institution",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "plain_english_explainer": "China's central bank, which sets monetary policy, manages banking-system liquidity, oversees interest-rate benchmarks like the Loan Prime Rate (LPR), and guides the renminbi exchange rate. Its policy calibration determines whether credit flows revive domestic demand or stay constrained to protect commercial banks' thin net interest margins.",
-  "summary": "Nov 2026 baseline (02-domestic-economy-sectors): Held the 1-year LPR at 3.0% (18th straight month) and 5-year LPR at 3.5% on November 20, 2026, while dropping near-term easing language in its Q3 report and piloting DR001-linked floating loan benchmarks.",
+  "summary": "Major Chinese banks cut interbank demand deposit rates from 1.4% to 1.25% (eff Dec 1) to align with the PBOC's 1.25% overnight repo anchor; PBOC injected CNY 1.08T overnight repos (net CNY 290B), held 1Y/5Y LPR at 3.00%/3.50%, and vowed in its Financial Stability Report to prevent financial 'blow-ups.'",
   "current": {
-    "status": "1Y/5Y LPR frozen at 3.00%/3.50% (18th month) under 1.25% overnight reverse-repo anchor; targeted equity liquidity favored over broad rate cuts."
+    "status": "1Y/5Y LPR frozen at 3.00%/3.50% (18th month) under 1.25% overnight reverse-repo anchor; targeted equity liquidity favored over broad rate cuts.",
+    "interbank_deposit_rate": "1.25% (eff Dec 1)",
+    "lpr_1y_5y": "3.00% / 3.50%",
+    "overnight_repo_anchor": "1.25%"
   },
   "active_triggers": [],
   "top_edges": [
@@ -20,9 +23,29 @@
       "last_activated": "2026-11-28",
       "activation_count": 6,
       "context": "PBOC fixed USD/CNY ~534 pips weaker than spot (6.7075 vs 6.6541) while holding LPRs flat."
+    },
+    {
+      "to": "china-cgb-lgfv-debt-complex",
+      "type": "funding_cost_compression",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-11-30",
+      "activation_count": 1,
+      "context": "Big banks cut interbank demand deposit rate 1.4%->1.25% (eff Dec 1) to protect NIMs and align with PBOC's 1.25% anchor."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-11-30",
+      "headline": "Big banks cut interbank demand deposit rate 1.4%->1.25% (eff Dec 1) to match PBOC's 1.25% overnight anchor; PBOC injected CNY 1.08T repos and vowed to prevent financial 'blow-ups' while lowering CD thresholds.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-11-30)",
+        "Newsquawk (2026-11-30)",
+        "Investing.com (2026-11-30)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-29",
       "headline": "PBOC held 1Y/5Y LPR frozen at 3.00%/3.50% for an 18th consecutive month under its new 1.25% overnight reverse-repo anchor while cutting stock-buyback re-lending rates alongside the State Council's Central Huijin equity pledge.",

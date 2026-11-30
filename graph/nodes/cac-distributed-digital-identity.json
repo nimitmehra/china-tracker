@@ -1,0 +1,38 @@
+{
+  "id": "cac-distributed-digital-identity",
+  "name": "CAC Sovereign Distributed Digital Identity (DID) 'Identity Chain'",
+  "type": "policy",
+  "cluster": "ccp",
+  "created": "2026-11-30",
+  "last_updated": "2026-11-30",
+  "plain_english_explainer": "The Cyberspace Administration of China (CAC)—Beijing's powerful internet regulator—and 10 ministries including the central bank (PBOC) and police (MPS) are building a state-backed blockchain digital ID system. It matters because it curbs private tech giants' data hoarding while centralizing verifiable identity and digital yuan (e-CNY) rails under state oversight.",
+  "summary": "CAC and 10 ministries finalized binding Distributed Digital Identity (DID) rules (effective March 1, 2027) establishing a national blockchain 'Identity Chain' integrated with the digital yuan (e-CNY) across finance, tax, and customs while banning commercial cross-platform ad profiling.",
+  "current": {
+    "status": "Rules finalized (Nov 27); takes effect March 1, 2027 across China's National Blockchain Network."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "peoples-bank-of-china",
+      "type": "ecny_infrastructure_integration",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-11-30",
+      "activation_count": 1,
+      "context": "CAC-PBOC DID rules (eff Mar 1, 2027) integrate e-CNY into finance, tax, and customs."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-30",
+      "headline": "CAC and 10 ministries (incl. PBOC, MPS) finalized binding Distributed Digital Identity (DID) 'Identity Chain' rules effective March 1, 2027, integrating e-CNY while banning cross-platform ad profiling.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Swiss-Chinese Law Association (2026-11-27)",
+        "Cryptonews (2026-11-27)"
+      ],
+      "significance": "medium"
+    }
+  ],
+  "historical_summaries": []
+}

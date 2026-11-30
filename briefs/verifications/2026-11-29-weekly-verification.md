@@ -1,32 +1,35 @@
 # Verification Report — 2026-11-29 (Weekly Edition)
 
-**Verdict:** `FLAG` (0 critical failures; 6 minor inline corrections applied)  
-**Claims Checked:** 142 | **Tone & Clarity Score:** 7.5 / 10 | **Original Draft Word Count:** ~3,238w (slightly above 3,100w hard cap, <15% tolerance; tightened inline)
+**Verdict:** `FLAG` (0 critical failures; 5 minor corrections applied cleanly inline)  
+**Claims Checked:** 77  
+**Tone & Clarity Score:** 7.5 / 10  
+**Scope:** Weekly structural synthesis covering 2026-11-22 to 2026-11-29 against `substance-packet.json`, `cos-reconciliation.md`, `graph-changelog.md`, `market-data.json`, and prior daily briefs (`2026-11-26`, `2026-11-28`, `2026-11-29`).
 
 ---
 
-## Audit Summary (V1–V10)
+## Audit Summary Across the 10 Mandatory Checks
 
-| Check | Status | Notes |
-|---|---|---|
-| **V1 — Factual & Attribution Accuracy** | Minor Fix Applied | 141/142 claims matched staged digests, changelog, and COS rulings verbatim. Fixed backwards causal phrasing in Section I (Iran–US Bullet 1) where China's import rebound appeared to pull Brent crude down; updated to reflect resumed Middle Eastern tanker transits pulling Brent down. |
-| **V2 — Epistemic Tag Drift** | PASS | `REPORTED` items (Louis Vuitton China CEO replacement, Moonshot/Zhipu delays) and `CORROBORATED_PATTERN` (Dandong Kim Jong-un summit watch) are properly hedged; `ALLEGED_NARRATIVE_OP` items (California GPU buyers, NIS-denied Taiwan intel swap) are quarantined in Section IV. |
-| **V3 — Numeric & Market Provenance** | Minor Fix Applied | Every bond yield, FX rate, equity move, commodity price, and macro print matched `market_data_compact` and desk dossiers. Clarified `(CNY)` on the `-0.15% / -0.10%` 1D/1M move in the `USD/CNY / CNH` table row to remove ambiguity. |
-| **V4 — Edition Scope & Freshness** | PASS | Properly synthesizes the full Nov 22–29 structural arcs (Shanghai vacancy, CMC 5/7 empty seats, CPEC/debt, green-power reform, economy, AI, India) while leading Section I and thematic buckets with `NEW_LAST_48H` items (Taiwan elections/nuclear referendum, China Telecom 8,192 Ascend run, GFEX lithium debut, Scarborough Shoal, *MV Star Line*). |
-| **V5 — Plain-English, Franken-Bullet & Backstory Gate** | Minor Fix Applied | Zero bureaucratic-soup bullets; every bullet carries an explicit *Impact*; Markets table uses specific `Sector — ...` labels and full rate stack (`1.60%`, `PBOC overnight 1.25%`, `1Y/5Y LPR 3.00%/3.50%`). Split two dense clubbed bullets inline (`Economy #3` lithium/steel and `AI #2` Megaspeed/delays vs. Xinde IPO/ASML), smoothed `Politics #2` (`As Hong Kong marked...`), and clarified `green-certificate prices`. |
-| **V6 — Domain Balance & Non-US Protection** | PASS | No desk >25% of Sections I–II. Broad non-US coverage (Taiwan, Philippines, Japan, DPRK/ROK, EU/France/Netherlands, Russia, Iran/UAE, India, Pakistan, Bangladesh, Maldives, Sri Lanka, Indonesia). Rescued orphan pointers (*MV Star Line*, Dandong Kim watch) and Tetra Pak placed cleanly in `Also Making News`. (Nepal pre-LNY China visit and Japan–China Track-2 talks omitted for space.) |
-| **V7 — Guaranteed India–China Pulse** | PASS | Four crisp, accurate bullets covering Eastern Sector Corps Commander talks / Zangnan / Tibet funding, DGTR 6-APA & halo-butyl rubber / ₹11,000-cr TBM push, Pakistan Shenzhou-24 vs. external debt / CPEC, and Colombo Security Conclave Malé roadmap. |
-| **V8 — Mirror-Framing & Social Sentiment** | Minor Fix Applied | Contrasts *Xinhua*/*Global Times* vs. *Caixin*, TAO vs. MAC/Taiwanese press, and Beijing vs. Manila; includes concrete Weibo (12345 hotline, puffer coats, Joyoung +370%) and Reddit (`r/taiwan`, `r/LocalLLaMA`) sentiment. Adjusted `Weibo, WeChat & Reddit Pulse` label to `Weibo & Reddit Pulse` to match cited platforms. |
-| **V9 — Graph, Emerging Themes & Triggers** | PASS | Section VI links unified green-power reform, GFEX lithium/steel overcapacity, and foreign tariff walls per `graph_changelog` and COS R8. Emerging themes align with `state/emerging-themes.json`; zero triggers fired on rhetoric. |
-| **V10 — Word Budget, Clarity & Tone** | Minor Fix Applied | Draft ran ~3,238 words (4.5% above the 3,100w cap, well under the >15% fail line) and contained 3–4 dense multi-clause sentences requiring re-reading, holding tone score to 7.5/10. Applied inline tightening and bullet splits in `corrected_brief_markdown`. |
-
----
-
-## Minor Corrections Applied Inline
-1. **Section I (Iran–US Bullet 1) & Section V (Brent Crude):** Reversed causal link so resumed Middle Eastern tanker transits—not China's crude import rebound—explain Brent's 21.2% monthly drop to `$90.84`.
-2. **Section II (Politics Bullet 2):** Removed the `As...` glue clause linking the Tai Po fire anniversary to the Hong Kong cyberattack wave.
-3. **Section II (Economy Bullet 2 & Bullet 3):** Clarified `green-certificate prices` and split `Lithium futures plunge on debut` from `Property slump keeps steel mills bleeding`.
-4. **Section II (AI, Chips & Hard Tech Bullet 2):** Split the 4-story export-control bullet into `Blackwell smuggling leaks clash with US cloud delays` and `Packaging IPOs and Dutch pushback offset chip curbs`.
-5. **Section II (Military Bullet 1):** Broke the 92-word single-sentence Philippines maritime friction summary into two clear sentences.
-6. **Section IV & Section V:** Renamed `Weibo, WeChat & Reddit Pulse` to `Weibo & Reddit Pulse`, labeled `-0.15% / -0.10% (CNY)` in the FX row, and expanded `PBOC overnight 1.25%; 1Y/5Y LPR 3.00%/3.50%`.
-
+1. **V1 — Factual & Attribution Accuracy (`PASS` with 1 minor polish):**  
+   - All entities, dates, and causal mechanisms trace to staged desk dossiers, `graph-changelog`, `weekly_daily_briefs`, and `emerging_themes`.  
+   - *Minor fix:* AI Bullet 2 attributed `"and preserves commercial predictability"` to Treasury Secretary Scott Bessent's H200 stance; visible `graph-changelog` records only that Bessent criticized Commerce's Megaspeed stall yet said no further H200 curbs are needed after the Nov 19 cloud ban. Removed the ungrounded clause.
+2. **V2 — Epistemic Tag Drift (`PASS`):**  
+   - Zero `REPORTED` or `ALLEGED_NARRATIVE_OP` items were promoted as confirmed fact. Louis Vuitton China CEO replacement (`REPORTED`), Moonshot/Zhipu delays (`reportedly`), Africa +24.5% export surge (`reportedly`), and DF-61 ICBM training (`reported`) are properly hedged. Quarantined noise (California GPU buyers, Pyongyang-term censorship, TV Chosun NIS Taiwan-intel denial) is isolated in Section IV with official denials noted.
+3. **V3 — Numeric & Market Provenance (`PASS`):**  
+   - Verified 100% of market prices, 1D/1M/3M moves, FX fixings (`6.6541`/`6.6480` vs PBOC `6.7075` = ~534 pips), sovereign yields (`1.60%` 10Y CGB, `4.94%` US 10Y, `-333 bps` spread, `30Y ~2.07%–2.10%`, `1Y/5Y LPR 3.0%/3.5%`, `o/n repo 1.25%`), macro figures (`+20.1%` Oct industrial profits, `-24.4%` housing starts, `<12%` profitable steel mills, `$105.93B` India deficit), and incident metrics (`7.4M`/`62%`, `7.12M`/`9.88M bpd`, `LI2706` `-7.2%` to `69,600 yuan`, `6.2B`/`1.9B kWh`, `191,780` EU hybrid cap, `8,192` Ascend 910C, `405t` sodium perchlorate) against `market_data_compact` and `graph_changelog`.
+4. **V4 — Edition Scope, Freshness & Weekly 7-Day Balance (`PASS`):**  
+   - Balances early-week (Nov 23–24 Megaspeed blacklisting, Chen Jining purge), mid-week (Nov 25–26 CSC Malé roadmap, GFEX lithium debut, unified green-power trade, Dutch *MATCH* Act block, Eastern Sector readout), and late-week/weekend developments (Nov 27–29 Li Qiang equity mobilization, Vanke deferral, Tianwan fuel load, Taiwan local elections/nuclear vote, China Telecom Ascend training, Scarborough Shoal patrols, *MV Star Line*). Does not merely repeat the `2026-11-29` daily brief.
+5. **V5 — Executive Clarity, Core-Story First & No Dangling Hooks (`PASS`):**  
+   - Every Section I–II bullet opens with a plain-English core story and preserves concrete names/numbers in Sentences 2–3. Backstories (Dandong hotel/train, China >65% lithium refining vs overseas mining, western-to-coastal grid bottlenecks, India 6-APA >90% import dependency & who-wins/who-loses) and Washington/Dutch policy rifts are explained. Markets table uses specific sector labels and includes the full China rate stack.  
+   - *Minor polish:* Split Economy Bullet 1's trailing steel/puffer-coat *"while"* clause into a crisp standalone sentence.
+6. **V6 — Domain Balance, Non-US Protection & No Force-Fitting (`PASS` with 1 minor omission):**  
+   - No single desk exceeds 50% of Sections I–II. Active non-US theaters (Taiwan, Japan, South Korea, Philippines/ASEAN, EU, Africa, Russia, India, South Asia) are thoroughly represented.  
+   - *Minor fix:* Restored the Tetra Pak `¥492M (~$74M)` Supreme People's Court antitrust damages ruling to *Also Making News* per `cos-reconciliation.md` R11 and `emerging_themes`.
+7. **V7 — Guaranteed India–China Pulse (`PASS`):**  
+   - Cleanly structured under *India–China & South Asia* with Eastern Sector winter protocols vs. Zangnan/Yarlung Tsangpo and DGTR 6-APA/halo-butyl anti-dumping cost tradeoffs, plus *MV Star Line* and CSC context.
+8. **V8 — Mirror-Framing & Social Sentiment (`PASS` with 1 minor header fix):**  
+   - Captures state media vs. *Caixin*/market reality and Beijing vs. regional/global framing, plus concrete Weibo/WeChat/HK social signals.  
+   - *Minor fix:* Renamed *Weibo & Reddit Pulse* to *Weibo & Domestic Social Pulse* since no Reddit signal was present.
+9. **V9 — Graph, Emerging-Theme & Trigger Discipline (`PASS`):**  
+   - Cross-domain synthesis (`One Big Idea Decoded`) and 7-thesis Scorecard align with `graph_changelog` and `emerging_themes`; no trigger fired on rhetoric.
+10. **V10 — Policy A Word Budget, Clarity & Honest Tone (`FLAG` — minor overflow & jargon polish):**  
+   - Original draft ran ~3,775 words (~14.4% above the 3,300w hard cap, just shy of the >15% critical overflow gate). Tightened redundant phrasing across Sections I–VII in the corrected brief to fit comfortably under the 3,300w hard cap while preserving all facts and explanations. Added brief plain-English anchors for `Teesta`, `Kyaukphyu`, `China National Data Group`, `Track-2`, `APEC`, and `exaflop` in Sections III–IV.

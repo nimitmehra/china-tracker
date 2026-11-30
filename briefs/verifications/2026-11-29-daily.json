@@ -2,17 +2,15 @@
   "date": "2026-11-29",
   "edition": "daily",
   "status": "FLAG",
-  "claims_checked": 31,
+  "claims_checked": 111,
   "critical_issues": [],
   "minor_issues": [
-    "Removed unverified 'Swedish' descriptor before Tetra Pak (Tetra Pak is not labeled Swedish in staged ground truth and is headquartered in Switzerland).",
-    "Clarified Hormuz oil causality ('as Middle East transits resumed') so October's 9.88M bpd import print is not misread as directly causing November's -21.23% 1M Brent drop.",
-    "Aligned Treasury Secretary Scott Bessent's quote strictly with ground truth ('said no further H200 curbs are needed' instead of 'opposed further H200 curbs').",
-    "Clarified '5\u201310x quota fines' to '5\u201310x fines on unmet clean-energy quotas' and added 'public complaint hotline' to '12345' in Section IV for smart-outsider clarity.",
-    "Labeled 'PBOC O/N 1.25%, 1Y/5Y LPR 3.00%/3.50%' explicitly in the Section III rate-stack cell."
+    "Dandong Zhonglian Hotel grounding precision (V1/V5): The draft added ungrounded detail claiming the hotel 'overlooks the Yalu River rail bridge' and that authorities 'historically frozen hotel bookings and altered rail displays before top leadership crossings\u2014both of which just occurred through December 4' (ground truth only specifies the hotel booking freeze runs through Dec 4 alongside Yalu River rail-screen changes). Tightened inline to match staged ground truth verbatim.",
+    "Iran\u2013US Hormuz blockade phrasing clarity (V5): Saying 'during the US naval blockade of Iran. As tankers resumed Strait of Hormuz transits' left a minor logical gap; clarified inline to 'US naval blockade of Iranian ports' (matching emerging_themes) so non-Iranian tanker transits read clearly.",
+    "DGTR procedural jargon polish (V5/V6): Clarified 'disclosure stage' on halo-butyl rubber to 'pre-ruling disclosure stage' in Section II Bullet 2 so non-specialist executives immediately grasp the procedural milestone."
   ],
   "unexplained_china_jargon": [],
-  "tone_score": 9,
-  "word_count": 1663,
-  "elapsed_s": 337.0
+  "tone_score": 8.5,
+  "word_count": 2096,
+  "elapsed_s": 872.9
 }

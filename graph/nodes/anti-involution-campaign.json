@@ -17,9 +17,9 @@
       "type": "overcapacity_backlash",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-11-26",
-      "activation_count": 5,
-      "context": "Chinese hybrid export surge after EU BEV tariffs triggered EU Reg 2026/2614 capping hybrids at 191,780 units Dec 1."
+      "last_activated": "2026-11-30",
+      "activation_count": 6,
+      "context": "EU widened green-tech walls to SAF anti-dumping probe + import registration ahead of Dec 1 hybrid cap."
     },
     {
       "to": "ustr-section-301-excess-capacity-2026",
@@ -33,7 +33,7 @@
     {
       "to": "byd",
       "type": "margin_pressure",
-      "weight": 9.51,
+      "weight": 9.36,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -42,7 +42,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "dumping_countermeasure",
-      "weight": 9.51,
+      "weight": 9.36,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -51,7 +51,7 @@
     {
       "to": "catl",
       "type": "overcapacity_adjustment",
-      "weight": 7.13,
+      "weight": 7.02,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 3,

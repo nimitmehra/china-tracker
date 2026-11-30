@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "plain_english_explainer": "CMEC is China's strategic corridor linking landlocked Yunnan province to the Bay of Bengal via oil-gas pipelines, planned railways, and the Kyaukphyu deep-sea port and Special Economic Zone in Myanmar's Rakhine State. It gives Beijing vital Indian Ocean access bypassing the Malacca Strait, making Myanmar's civil war a direct threat to Chinese energy security.",
   "summary": "Nov 2026 baseline (08-pakistan-sasia-influence): In early Nov 2026, Chinese Foreign Minister Wang Yi pressed junta Investment Minister Aung Kyaw Hoe to accelerate CMEC and protect Chinese assets even as the Arakan Army encircles Kyaukphyu.",
   "current": {
@@ -21,16 +21,15 @@
         "chinese-ior-dual-use-survey-fleet"
       ],
       "added": "2026-11-26",
-      "note_2026-11-26": "Wang Yi pressed junta early Nov to protect CMEC assets as encirclement tightens.",
-      "note_2026-11-28": "No Kyaukphyu/pipeline breach, but Beijing shielded junta post-ICJ ruling and Dhaka conditioned CMBEC on Rakhine stability.",
-      "note_2026-11-29": "Watch pressure elevated (no port/pipeline breach): Arakan Army escalated Kyaukphyu Township assaults; Dhaka conditioned CMBEC on Rakhine stability."
+      "last_checked": "2026-11-30",
+      "note_2026-11-30": "No port/pipeline breach; Arakan Army offensives persist in Rakhine while junta holds Kyaukphyu via airstrikes and naval reinforcements."
     }
   ],
   "top_edges": [
     {
       "to": "cpec-2-0",
       "type": "malacca_bypass_pair",
-      "weight": 9.51,
+      "weight": 9.36,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,

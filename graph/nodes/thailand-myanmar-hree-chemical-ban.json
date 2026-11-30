@@ -1,0 +1,39 @@
+{
+  "id": "thailand-myanmar-hree-chemical-ban",
+  "name": "Thailand–Myanmar Heavy Rare-Earth (HREE) Chemical Export Ban",
+  "type": "chokepoint",
+  "cluster": "markets_commodities",
+  "created": "2026-11-30",
+  "last_updated": "2026-11-30",
+  "plain_english_explainer": "While China dominates global rare-earth refining, its heavy rare-earth (HREE) supply—vital for EV magnets and defense alloys—relies heavily on unregulated mines in Myanmar's Shan State. Thailand's ban on exporting mining chemicals across the border into Shan State matters because it creates a reverse upstream chokepoint on China's own refining monopoly.",
+  "summary": "Effective Nov 30, 2026, Thailand banned exports of rare-earth mining chemicals (ammonium sulfate, smelting reagents) into Myanmar's Shan State over river arsenic pollution from Chinese-run mines, squeezing China's upstream HREE feedstock as ex-China rare-earth prices rose.",
+  "current": {
+    "status": "Active as of 2026-11-30; Bangkok halted Shan State chemical exports while ex-China rare-earth prices rallied."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "mofcom-critical-mineral-controls",
+      "type": "upstream_feedstock_squeeze",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-11-30",
+      "activation_count": 1,
+      "context": "Thailand's Nov 30 ban on Shan State rare-earth chemicals squeezes China's upstream HREE refining pipeline."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-11-30",
+      "headline": "Thailand banned rare-earth mining chemical exports to Myanmar's Shan State (eff Nov 30) over Kok/Sai/Ruak river arsenic pollution from Chinese-run mines; SMM reported broad ex-China rare-earth price gains.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Bangkok Post (2026-11-30)",
+        "Shanghai Metals Market (2026-11-30)",
+        "Mining.com (2026-11-30)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

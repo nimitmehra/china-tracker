@@ -4,7 +4,7 @@
   "type": "commodity_chokepoint",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "plain_english_explainer": "MOFCOM is China's central trade ministry that administers export licenses and dual-use technology controls across global supply chains. Because China controls roughly 90% of global rare-earth refining and supplies ~85% of India's permanent magnets, MOFCOM licensing decisions directly dictate production risk for Indian EV, wind, and defense manufacturers.",
   "summary": "Nov 2026 baseline (07-india-china-direct): As of November 2026, MOFCOM extended its temporary suspension of secondary rare-earth export curbs by only two months to January 10, 2027, while maintaining strict export licensing on heavy rare earths vital for permanent magnets.",
   "current": {
@@ -21,9 +21,8 @@
         "india-dgtr-igcr-trade-remedies"
       ],
       "added": "2026-11-26",
-      "note_2026-11-26": "Two-month extension only; heavy rare earths remain under strict export licensing.",
-      "note_2026-11-28": "Jan 10 cliff unchanged; controls widened to TBMs (Nov 18), drawing Global Times pushback against India's ₹11,000-cr TBM scheme.",
-      "note_2026-11-29": "Jan 10 rare-earth cliff unchanged; controls widened to TBMs (Nov 18), triggering India's Rs 11,000-cr CIE scheme (Nov 25) and Global Times pushback (Nov 27)."
+      "last_checked": "2026-11-30",
+      "note_2026-11-30": "Jan 10, 2027 rare-earth cliff and Nov 18 TBM dual-use curbs unchanged; no new MOFCOM circulars in 36h window."
     }
   ],
   "top_edges": [
@@ -39,7 +38,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "export_control_escalation",
-      "weight": 4.92,
+      "weight": 4.84,
       "directness": 1,
       "last_activated": "2026-11-28",
       "activation_count": 2,

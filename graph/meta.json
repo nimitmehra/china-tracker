@@ -1,14 +1,15 @@
 {
-  "last_updated": "2026-11-29",
-  "total_nodes": 68,
-  "total_edges": 75,
+  "last_updated": "2026-11-30",
+  "total_nodes": 71,
+  "total_edges": 81,
   "total_theses": 7,
   "haystack_clusters": 5,
   "open_triggers": 13,
-  "briefs_generated": 3,
+  "briefs_generated": 5,
   "node_types": {
-    "arena": 1,
+    "arena": 2,
     "capability": 13,
+    "chokepoint": 1,
     "commodity_chokepoint": 3,
     "company_champion": 9,
     "corridor_zone": 6,
@@ -18,20 +19,20 @@
     "macro_pillar": 10,
     "market_benchmark": 1,
     "person": 4,
-    "policy": 1,
+    "policy": 2,
     "tech_lab": 3
   },
   "clusters": {
     "ai_semis": 7,
-    "ccp": 7,
+    "ccp": 8,
     "economy": 8,
     "hardtech": 1,
     "hardtech_space": 8,
     "india_direct": 7,
-    "markets_commodities": 7,
+    "markets_commodities": 8,
     "pla_maritime": 7,
     "sasia_influence": 8,
-    "wider_world": 8
+    "wider_world": 9
   },
   "layer_thresholds": {
     "layer_1_min_connections": 8,

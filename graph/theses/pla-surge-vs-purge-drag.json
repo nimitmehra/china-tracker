@@ -5,8 +5,8 @@
   "camp_b": "Hollowing the 7-seat CMC down to just Xi and anti-graft commissar Zhang Shengmin paralyzes joint-command trust and raises caution against high-risk kinetic war",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-11-29",
-  "summary": "The hardware/tactical-vs-command split sharpened: theater-level PLA tempo, Military-Civil Fusion barge drills, and dual-use SAR launches ran unimpaired despite 5 of 7 CMC seats remaining vacant—tilting Beijing toward persistent gray-zone coercion over major kinetic gambles.",
+  "last_updated": "2026-11-30",
+  "summary": "The hardware/tactical-vs-readiness split persisted: Red Sword 2026 expanded +44% to 300+ PLAAF aircraft across 11 western bases, CCG patrolled east of Taiwan, and Zhuhai opened PLAN warship tours, yet 5 of 7 CMC seats remain vacant and CSIS's Peace Disease report flags scripted drills, corruption, and dual-command drag.",
   "evidence_for_a": [
     {
       "date": "2026-10-30",
@@ -39,6 +39,14 @@
       "sources": [
         "Desk 05 (2026-11-29)"
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Satellite imagery showed 300+ PLAAF aircraft across 11 Western Theater bases for Red Sword 2026 (+44%); CCG Zhujiajian patrolled east of Taiwan; Zhuhai Airshow added first-ever PLAN Type 055/075/054A tours & Z-20F debut.",
+      "sources": [
+        "Mitchell Institute / Xinhua / SCMP / Desk 05 & 07 (2026-11-30)"
+      ]
     }
   ],
   "evidence_for_b": [
@@ -64,6 +72,14 @@
       "evidence": "5 of 7 CMC seats remain vacant with zero new uniformed appointments; CSIS/ISW analysts note lack of post-1979 peer combat experience still constrains Beijing's appetite for high-intensity amphibious escalation.",
       "sources": [
         "Desk 05 (2026-11-29)"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "CSIS Peace Disease report found heavily scripted drills, falsified training data, corruption, and Leninist dual-command continue to constrain PLA warfighting readiness while 5 of 7 CMC seats remain vacant.",
+      "sources": [
+        "CSIS / Fortune / Desk 05 (2026-11-30)"
       ]
     }
   ],
