@@ -15,7 +15,7 @@
     {
       "to": "india-china-sr-eastern-corps-mechanism",
       "type": "cognitive_pressure",
-      "weight": 4.21,
+      "weight": 4.14,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -24,7 +24,7 @@
     {
       "to": "brazil-cimce-mineral-list",
       "type": "global_south_narrative",
-      "weight": 2.81,
+      "weight": 2.76,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 2,

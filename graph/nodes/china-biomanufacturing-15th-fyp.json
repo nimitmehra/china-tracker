@@ -1,0 +1,39 @@
+{
+  "id": "china-biomanufacturing-15th-fyp",
+  "name": "China Biomanufacturing Five-Year Plan (2026–2030)",
+  "type": "policy_regime",
+  "cluster": "economy",
+  "created": "2026-12-01",
+  "last_updated": "2026-12-01",
+  "plain_english_explainer": "China's first dedicated national Five-Year Plan for biomanufacturing—using engineered microbes, enzymes, and cell factories to produce chemicals, plastics, sustainable aviation fuel (SAF), and proteins instead of refining petroleum. Jointly issued by MIIT, NDRC, the Ministry of Education, and CAS, it applies Beijing's EV/solar industrial-cluster playbook to synthetic biology.",
+  "summary": "Unveiled Nov 30, 2026, the 2026–2030 plan targets doubling biomanufacturing output by 2030, lifting leading firms' R&D intensity to 5%, and building 10 clusters >RMB 50B and 20 clusters >RMB 10B using AI/digital-twin bioreactors.",
+  "current": {
+    "status": "Released Nov 30, 2026; targets 2x output by 2030 across 30+ regional industrial clusters."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "fifteenth-five-year-plan",
+      "type": "industrial_policy_pillar",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-01",
+      "activation_count": 2,
+      "context": "First dedicated Biomanufacturing 5-Year Plan (2026-2030) targets 2x output and 30+ regional clusters."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-01",
+      "headline": "MIIT, NDRC, MOE, and CAS unveiled China's first dedicated Biomanufacturing Five-Year Plan (2026–2030), targeting 2x output by 2030 and 10 clusters >RMB 50B.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "State Council / gov.cn (2026-11-30)",
+        "Yicai Global (2026-11-30)",
+        "Caixin Global (2026-12-01)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

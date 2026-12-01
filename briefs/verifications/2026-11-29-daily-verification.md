@@ -1,30 +1,44 @@
-# Verification Report — 2026-11-29 (Daily Edition)
+# Red-Team Verification Report — 2026-11-29 (Daily)
 
-**Verdict:** `FLAG` (0 critical failures; 3 minor inline clarifications applied)  
-**Claims Checked:** 111 | **Tone & Clarity Score:** 8.5 / 10  
-**Scope:** Strictly offline audit of `brief-draft.md` against untruncated `substance-packet.json`, `cos-reconciliation.md`, `graph-changelog.md`, and `2026-11-28-daily` previous brief.
-
----
-
-## 10-Point Audit Summary (V1–V10)
-
-| Check | Result | Findings |
-|---|---|---|
-| **V1 — Factual & Attribution Accuracy** | **PASS (1 minor polish)** | All major claims, actors (`Ho Hsin-chun`, `Chiang Wan-an`, `Xing4.1-Preview`, `Shanghai Shuoyao`, `Shanghai Kezhan`, `Megaspeed`, `Scott Bessent`, `Lt. Gen. Girish Kalia`, `KRI Sigalu-857`, `MV Star Line`, `Deny Septiana`), and causal links trace directly to `desk_digests`, `graph_changelog`, `emerging_themes`, and `node_explainers`. **Minor fix:** Tightened the Dandong Zhonglian Hotel sentence to remove unstated geographic/historical extrapolations (`"overlooks the Yalu River rail bridge"`, `"historically..."`, and extending the Dec 4 end date to rail screens). |
-| **V2 — Epistemic Tag Drift** | **PASS** | Zero `ALLEGED_NARRATIVE_OP` or uncorroborated `REPORTED` items promoted as confirmed fact (California concealed GPU buyers, NIS intelligence-swap rumor, DF-61 `REPORTED`, EHang/LandSpace `REPORTED`, and LV China CEO exit `REPORTED` were all properly excluded). The Dandong/Kim Jong-un watch (`CORROBORATED_PATTERN`) is properly framed as `"possible"` and `"unconfirmed"`. |
-| **V3 — Numeric & Market Provenance** | **PASS** | Every figure matches staged data verbatim: DPP `5→10` of `22` seats, KMT `11`, `~7.4M (~62%)` nuclear votes; China crude `7.12M bpd` (June) → `9.88M bpd` (Oct), Brent `$90.84/bbl` (`-3.98% 1D`, `-21.23% 1M`); `285B` params, `8,192` Ascend 910C; EU Reg `2026/2614` (`191,780` units / `200` days); Tetra Pak `¥492M ($74M)`; DGTR `>90%` 6-APA reliance, `$105.93B` 9M deficit; `405t` sodium perchlorate (~100 missiles); 10Y CGB `1.6038%` (`-333 bps` vs US 10Y `4.936%`), 30Y `2.07%–2.10%`, PBOC `1.25%` O/N, LPR `3.00%/3.50%`, `CNXT +11.43%`, `ASHR +4.24%`, `SMIC HK$53.40 (+16.39% 1D / +18.77% 1M)`, `ICBC -2.74% 1D`, `Vanke HK$1.81 (-17.73% 1M)`, `USD/CNY 6.6541 (-0.15%)`, `USD/CNH 6.6480 (-0.16%)`, PBOC fix `6.7075 (~534 pips)`, `GFEX LI2706 CNY 69,600/t ($10,400/t, -7.2% debut)`, `LIT -11.84% 1M`, spodumene `$1,105/t`, `GC=F $3,668.50/oz (+3.75% 1D)`, `$9/oz` premium. |
-| **V4 — Edition Scope & Freshness** | **PASS** | Strictly covers the Nov 28–29 (`NEW_LAST_48H`) cycle (Taiwan elections, China Telecom Ascend 910C, Blackwell loan leak & Nov 29 US clash, Scarborough Shoal patrols, Dandong/Lee Jae-myung, *MV Star Line* disclosure, plus Nov 27 Friday market close and late-Nov India-China/GFEX updates). Unchanged watches (`chen-jining`, `china-vanke` Dec 8 vote, `eu-hybrid-safeguard-2026-2614` Dec 1, `china-antitrust-foreign-mncs`) are excluded from leads or placed cleanly in *Watching next*. |
-| **V5 — Executive Clarity, Core-Story First & No Dangling Hooks** | **PASS (2 minor polishes)** | Sentence 1 of every bullet leads with the plain-English core story while retaining real names/numbers in Sentences 2–3. Zero franken-bullets and zero unexplained clashes (the Washington statutory tracking bills vs. Bessent H200 stance explicitly states both sides' arguments). Every bullet includes explicit Winners/Losers impacts. **Minor fixes:** Clarified `"US naval blockade of Iranian ports"` so resumed non-Iranian Hormuz transits read logically, and clarified `"pre-ruling disclosure stage"` on DGTR's halo-butyl rubber probe. |
-| **V6 — Domain Balance & Non-US Protection** | **PASS** | No desk exceeds ~28% of Sections I–II. Active coverage spans Taiwan, Philippines/South China Sea, DPRK/ROK, Iran/Hormuz, India/Arunachal, Indonesia/Bangladesh/IOR, and EU. All `cos_reconciliation` R11 `PROMOTE_EVENT_SECTION` and `ALSO_MAKING_NEWS` items are cleanly placed without force-fitting. |
-| **V7 — Guaranteed India–China Pulse** | **PASS** | Section II cleanly covers Arunachal winter protocols vs. Beijing's unchanged "Zangnan" claim (Desk 07), DGTR 6-APA/halo-butyl rubber enforcement with explicit domestic-producer vs. drugmaker trade-offs (Desk 07), and the *MV Star Line* / Colombo Security Conclave maritime proliferation link (Desk 08). |
-| **V8 — Mirror-Framing & Social Sentiment** | **PASS** | Section IV contrasts Beijing (TAO / *Global Times*) vs. Taipei (MAC / *Focus Taiwan*) and *Xinhua* vs. *Caixin*, alongside concrete Weibo ("defensive saving" puffer-jacket trade-down + 12345 teacher maternity-leave backlash) and Reddit (`r/LocalLLaMA` 4–7 month gap + `r/taiwan` Taichung reaction) sentiment. |
-| **V9 — Graph, Emerging-Theme & Trigger Discipline** | **PASS** | Aligns cleanly with all 5 active `emerging_themes` (`event_section` and `watching`); zero triggers fired on rhetoric; `Taken together` synthesis and competing-theses signals remain strictly evidence-backed. |
-| **V10 — Word Budget & Tone Score** | **PASS** | ~1,750 words (within the ≤1,850w hard cap; slightly above the 1,300–1,650w target without sacrificing clarity or completeness). Zero stock-picking advice and zero internal pipeline jargon. |
+**Verdict:** `FLAG` (0 critical errors, 0 Python critical lint errors; 7 surgical inline polish corrections applied)  
+**Claims Checked:** 78  
+**Tone Score:** 9.0 / 10
 
 ---
 
-## Inline Corrections Applied
-1. **Iran–US Hormuz blockade phrasing:** Changed `"US naval blockade of Iran"` → `"US naval blockade of Iranian ports"` in Section I (*Event Watch: Iran–US Conflict & Strait of Hormuz*).
-2. **Dandong hotel & rail-screen grounding:** Replaced extrapolated background (`"overlooks the Yalu River rail bridge"`, `"historically..."`, `"both of which just occurred through December 4"`) with staged ground truth (`"At China’s main Yalu River rail crossing into North Korea, Dandong’s Zhonglian Hotel froze bookings through December 4 alongside Yalu River rail-screen changes."`) in *Also Making News*.
-3. **DGTR procedural clarity:** Changed `"disclosure stage"` → `"pre-ruling disclosure stage"` in Section II, Bullet 2.
-4. **Verification footer:** Replaced pending placeholder with the official `FLAG` verification footer.
+## Check-by-Check Audit (V1–V6)
+
+### V1 — Python Linter Gate: **PASS**
+- `critical_lint_errors`: `[]` (0 critical errors; max point length 75 words, 19 points, 9 market rows).
+- `warnings`: 1 soft warning (`Total rendered brief is 2017 words, slightly above 1850 cap`). Noted as a minor issue; does not trigger `FAIL`.
+
+### V2 — Factual & Numeric Provenance: **PASS (with 2 minor wording polishes)**
+- Audited all 78 concrete names, dates, quotes, percentages, and market figures across Sections I–IV and `Watching next` against the Stage-1 Curated Shortlist.
+- **Exact matches confirmed:** Taiwan seat tallies (`5 to 10 of 22`, KMT `11`, `>62%` turnout, `~7.4M` / `~62%` nuclear yes votes, `Ho Hsin-chun`, `Johnny Chiang`, `Lu Shiow-yen`); Hormuz oil (`$90.84/bbl`, `-3.98% 1D`, `-21.23% 1M`, `7.12M` to `9.88M bpd`); AI compute (`285B Xing4.1-Preview`, `8,192 Ascend 910C`, `SMIC HK$53.40`, `+16.39% 1D / +18.77% 1M`, `Xinde >28%`, `CXMT ~20–30%`, `NVDA $150.49 / -30.13% 1M`, `GB300 NVL72`, `GB200`, `Megaspeed`, `Scott Bessent`, `AI OVERWATCH / MATCH / Chip Security`); Energy/Macro (`LI2706 CNY 69,600/t / $10,400/t / -7.2%`, Brazilian ore `$1,105/t`, `CATL <RMB 1T / -47.79% 3M`, State Grid `6.2B kWh` / `1.9B kWh` UHV, `5–10x` fines, `ChiNext +11.43%`, `Alibaba +7.03%`, `10Y CGB 1.6038% / -333 bps`, `ICBC -2.74%`, housing starts `-24.4%`, `<12%` mills profitable, PBOC fix `6.7075` vs spot `6.6541` / `534 pips` weak / `CNH 6.6480`, Gold `$3,668.50/oz / +3.75% 1D / $9/oz` prem., `Vanke HK$1.81 / -17.73% 1M`); PLA/Maritime (`JL-10`, `Tan Suo Er Hao`, `49 nm`, `¥4.3B / ~$27M`, `12th Tuo Chiang`); Also Making News (`KRI Sigalu-857`, `Nov 7`, `MV Star Line`, `405 tonnes`, `~100 missiles`, `54 pallets`, `Zhonglian Hotel` freeze through `Dec 4`, `Lee Jae-myung`, `Tianwan Unit 8`, `VVER-1200`, `~9.1 GW` vs `~8.0 GW`, Tetra Pak `¥492M / ~$74M`); India–China (`Lt. Gen. Girish Kalia`, `Upper Subansiri`, `Taksing`, `600B+ RMB`, `₹16,690 crore`, `$105.93B` 9M deficit, `6-APA >90%`, `Notification No. 28/2026`, `Muhammad Zeeshan Ali`, `Shehbaz Sharif`, `Asim Munir`, `$4B` rollover).
+- **Minor polishes applied:**
+  1. Point 16: Changed `"antitrust fine"` in the headline to `"antitrust payout"` to match the civil antitrust damages paid to domestic rivals.
+  2. Point 2: Refined `"reopening nuclear baseload power"` to `"reopening a mandate for nuclear baseload power"`.
+
+### V3 — Causal & Economic Logic: **PASS (with 2 minor clarity polishes)**
+- Supply/demand and macro causal links are economically sound throughout: resumed Hormuz shipping restores supply (pulling Brent down and lifting China crude inflows), curtailed Chinese refined exports tighten Asian fuel supply, battery overcapacity + Western tariffs depress lithium futures and Brazilian ore, unified grid dispatch lowers eastern power costs while exposing overbuilt developers, and pinned CGB yields + falling ICBC shares show credit markets rejecting the state-led equity bounce.
+- **Minor polishes applied:**
+  1. Point 6: Clarified `"After Nov 19's cloud-rental ban, Xingchen AGI Lab trained..."` to `"Amid US curbs and Nov 19's cloud-rental ban, Xingchen AGI Lab unveiled 285B Xing4.1-Preview trained on 8,192 Ascend 910C chips..."` so readers do not think a 285B pre-training run was completed in 10 days.
+  2. Section III (Brent Crude row): Expanded `"Restored Hormuz shipping lifted China imports to 9.88M bpd."` to `"Restored Hormuz shipping eased supply, cutting Brent and lifting China imports to 9.88M bpd."` to prevent misreading higher imports as causing lower crude prices.
+
+### V4 — Epistemic Tag Discipline: **PASS (Zero Violations)**
+- `REPORTED` (US Treasury sanctions on HK/UAE shadow banks): Explicitly hedged as `"reportedly hitting"` and `"reported shadow-bank sanctions"`, noting undisclosed entity names.
+- `CORROBORATED_PATTERN` (Dandong anomalies / Kim Jong-un visit): Properly framed as `"possible"` with `"no confirmation"` and `"timing remains unconfirmed"`.
+- **Quarantined rumors (`ALLEGED_NARRATIVE_OP` / downgraded single-source):** All 6 quarantined items (concealed California Nvidia GPU buyers, ROK–China Taiwan intel swap denial, Pyongyang-requested censorship, Borderless/Kalia cognitive ops, DWF dark fleet, LV China CEO replacement & DF-61 ICBM) are excluded from the brief, and cable-sabotage intent by *Tan Suo Er Hao* is explicitly marked `(sabotage unverified)`.
+
+### V5 — Busy Executive Clarity & Jargon: **PASS (with 3 minor inline polishes)**
+- Every bullet leads with a crisp plain-English `core_story`, pairs concrete names/numbers in `details_and_names`, and closes with clear winners/losers (`Impact`).
+- No unexplained insider riddles or dangling 4-word clashes (Dandong train crossings, lithium ore vs. refining/batteries, green-power winners/losers, India 6-APA pharma squeeze, and Bessent vs. Capitol Hill chip-tracking bills are all clearly explained).
+- **Minor polishes applied:**
+  1. Point 10: Replaced `"premium coat brands"` (unintroduced in that bullet) with `"premium consumer brands"`.
+  2. Added brief inline glosses for opaque acronyms/terms (`HBM memory`, `Huawei's CANN software`, `Chinese Academy of Sciences`, `SIIS think tank`, `Zangnan (South Tibet)`, `Border Roads (BRO)`, `ML-1 rail project`, `anti-graft CCDI`, `military CMC`).
+
+### V6 — Edition Scope & Domain Coverage: **PASS**
+- Strictly scoped to the daily 24–36h news window (Nov 27–29 core developments, with Nov 26 GFEX/State Grid/MND anchors tied to active Nov 28–29 follow-through).
+- Unchanged watches (EU Dec 1 hybrid cap, Vanke Dec 8 vote, Shanghai/CMC vacancies, MOFCOM Jan cliffs, HK cyberattacks, Nepal, i-Space) are properly confined to `Watching next`.
+- Strong India–China & Neighborhood Pulse (3 points), broad non-US theater coverage (Taiwan, Middle East, Philippines/Japan, Indonesia/Bangladesh, DPRK, Russia, India, Pakistan, Dominican Republic), and zero stock-picking advice.
+

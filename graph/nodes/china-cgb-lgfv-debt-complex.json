@@ -4,7 +4,7 @@
   "type": "macro_pillar",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "plain_english_explainer": "Chinese Government Bonds are Beijing's sovereign debt benchmarks and serve as the cleanest real-time gauge of domestic deflation expectations, while Local Government Financing Vehicles (LGFVs) are off-balance-sheet municipal borrowing arms used to fund infrastructure. Beijing's multi-year program swapping opaque LGFV debt into official municipal bonds lowers systemic default risk but channels cautious banks and insurers heavily into long-dated sovereign bonds.",
   "summary": "Equity-bond divergence widened on Nov 30: CSRC's margin cut (100%->80%) and Central Huijin pledges lifted Shanghai Comp +1.89% (3,674.49), yet 10Y CGB stayed pinned at 1.597%-1.60% (30Y ~2.08%, US-China spread ~-334 bps) alongside weak iron ore (654-660 CNY/t), hot metal (~2.27M t/day), and Brent (-3.83% to $91.78).",
   "current": {
@@ -12,7 +12,9 @@
     "cgb_10y": "1.597%-1.60%",
     "cgb_30y": "~2.08%",
     "us_china_10y_spread": "~-334 bps",
-    "foreign_cgb_holdings": ">CNY 3.2T"
+    "foreign_cgb_holdings": ">CNY 3.2T",
+    "10y_cgb": "1.58%–1.59% (2026-12-01)",
+    "30y_cgb": "2.06%–2.07% (2026-12-01)"
   },
   "active_triggers": [
     {
@@ -25,12 +27,23 @@
         "anti-involution-campaign"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-11-30",
-      "note_2026-11-30": "10Y CGB held 1.597%-1.60% on Nov 30 (<1.50% trigger not breached) despite CSRC 80% margin cut & Shanghai Comp +1.89%; foreign CGB holdings topped CNY 3.2T."
+      "last_checked": "2026-12-01",
+      "note_2026-11-30": "10Y CGB held 1.597%-1.60% on Nov 30 (<1.50% trigger not breached) despite CSRC 80% margin cut & Shanghai Comp +1.89%; foreign CGB holdings topped CNY 3.2T.",
+      "note_2026-12-01": "10Y CGB drifted down to 1.58%–1.59% (30Y 2.06%–2.07%) on Dec 1 as big banks' 1.25% interbank deposit cut took effect; <1.50% trigger not breached."
     }
   ],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-01",
+      "headline": "10Y CGB yield drifted down to 1.58%–1.59% (30Y 2.06%–2.07%, ~333 bps below US 10Y at 4.923%) on Dec 1 as big banks' 1.25% interbank deposit rate cuts took effect; Brent crude plunged -6.71% to $89.24/bbl (-24.14% 1M) on OPEC+ stalemate and cooling China stockpiling.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "market-data.json (2026-12-01)",
+        "ChinaMoney / TradingEconomics (2026-12-01)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-30",
       "headline": "10Y CGB pinned at 1.597%-1.60% despite CSRC margin cut (100%->80%) lifting Shanghai Comp +1.89%; iron ore hovered at 654-660 CNY/t (hot metal ~2.27M t/day) and Brent fell -3.83% to $91.78.",
@@ -63,34 +76,13 @@
         "market-data.json (2026-11-29)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-11-28",
-      "headline": "10Y CGB yield stayed pinned at 1.60%–1.61% (30Y 2.10%, ~333 bps below US 10Y at 4.936%) despite Premier Li Qiang's rare midday State Council readout mobilizing the 'national team' (Central Huijin), which sparked China's biggest equity rally in 2 years (ASHR +4.24%, CNXT +11.43%, SMIC +16.39%, ICBC -2.74%).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "State Council gov.cn (2026-11-27)",
-        "TradingEconomics (2026-11-27)",
-        "SCMP (2026-11-27)",
-        "market-data.json (2026-11-28)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "In late November 2026, 10Y CGB yields hover near 1.62% (roughly 323 bps below US 10Y Treasuries) and 30Y CGBs near 2.04%–2.08% as ongoing LGFV refinancing bond swaps compress institutional yield alternatives.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 09-quant-markets-commodities (2026-11-26)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "In late November 2026, 10Y CGB yields hover near 1.62% (roughly 323 bps below US 10Y Treasuries) and 30Y CGBs near 2.04%–2.08% as ongoing LGFV refinancing bond swaps compress institutional yield alternatives.",
-      "signal_count": 1
+      "signal_count": 3
     }
   ]
 }

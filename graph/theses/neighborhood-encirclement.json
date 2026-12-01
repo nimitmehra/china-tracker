@@ -5,8 +5,8 @@
   "camp_b": "Local sovereignty politics, IMF debt guardrails, active civil war in Myanmar, and Indian counter-diplomacy sharply cap Beijing's durable control",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-11-30",
-  "summary": "Beijing scored diplomatic wedges—PNG admitting it closed Taiwan's trade office for China's UNSC backing and Bangladesh–Pakistan's 5-year G2G trade pact—while facing European political headwinds (Spain's right-wing ouster of Pedro Sánchez) even as Japan's China imports hit a record ~$188B pace.",
+  "last_updated": "2026-12-01",
+  "summary": "Beijing notched high-profile diplomatic leverage (Kim Jong-un's first formal state visit since 1982, TAO outreach to Kinmen, Adi protests slowing India's Siang counter-dam) while facing pushback across Japan (Yonaguni/Osaka envoy exit), India (Pahalgam space-ISR clash), and Brazil ('China shock' industrial friction).",
   "evidence_for_a": [
     {
       "date": "2026-11-26",
@@ -38,6 +38,15 @@
       "evidence": "PNG PM James Marape admitted closing Taiwan's trade office for China's UNSC backing on Bougainville; Bangladesh and Pakistan signed a 5-year G2G essential goods trade MoU diversifying away from India.",
       "sources": [
         "Al Jazeera / The Daily Star / Pakistan Today / Desk 06 & 08 (2026-11-30)"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Kim Jong-un arrived in Beijing for the first formal DPRK state visit since 1982, TAO chief Song Tao pressed 'unstoppable' unification on visiting KMT/Kinmen officials, and indigenous Adi protests stalled India's 11,000 MW Siang counter-dam.",
+      "sources": [
+        "Al Jazeera (2026-12-01)",
+        "Focus Taiwan / Taipei Times (2026-12-01)"
       ]
     }
   ],
@@ -80,6 +89,16 @@
       "evidence": "Spain's Nov 29 right-wing sweep (PP+Vox) ousted Beijing's warmest EU backer Pedro Sánchez, while Japan's MoF data showed Jan-Oct imports from China rose +17% YoY to a record ~$188B pace despite geopolitical friction.",
       "sources": [
         "The Guardian / SCMP / Nikkei Asia / Desk 06 (2026-11-30)"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "PLA Daily's Yonaguni attack and Osaka Consul General Xue Jian's exit underscored Tokyo friction, Chinese MFA clashed with India over Pahalgam Yaogan satellite-maneuver claims, and Beijing pushed back against Brazilian 'China shock' industrial backlash.",
+      "sources": [
+        "SCMP (2026-12-01)",
+        "The Japan Times (2026-11-30)",
+        "MFA PRC / The Hindu (2026-11-30)"
       ]
     }
   ],

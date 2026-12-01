@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "policy": "Principal-triggered ONLY via /deep-dive-china <slug>. Never auto-runs.",
   "queue": [
     {
@@ -40,6 +40,18 @@
         "brazil-cimce-mineral-list"
       ],
       "pitch": "Audits China's two-way choke-and-flood leverage across rare earths and critical minerals ahead of the Jan 10 & Jan 27, 2027 deadlines."
+    },
+    {
+      "slug": "asean-ai-chip-smuggling-fleet-intelligence",
+      "title": "The $13.3B Megaspeed Trail, Nvidia's ASEAN Freeze & Software Chip-Tracking",
+      "template": "Template D (Macro / Supply-Chain Chokepoint)",
+      "linked_nodes": [
+        "megaspeed-international",
+        "nvidia-china-corridor",
+        "smic",
+        "us-china-business-advisory-2026"
+      ],
+      "pitch": "Maps how leaked Megaspeed–Alibaba/Inspur Blackwell deals triggered Nvidia's four-country ASEAN server pause and 'Fleet Intelligence' geolocation, closing China's offshore compute corridor."
     }
   ]
 }

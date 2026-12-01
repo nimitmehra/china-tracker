@@ -4,7 +4,7 @@
   "type": "arena",
   "cluster": "wider_world",
   "created": "2026-11-29",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "plain_english_explainer": "Taiwan's domestic electoral balance between the independence-leaning Democratic Progressive Party (DPP) and the Beijing-friendly Kuomintang (KMT) directly shapes Beijing's cross-strait coercion versus United Front outreach. It matters because local mayoral races serve as a mid-term referendum ahead of the 2028 presidential election, while energy votes determine Taiwan's resilience against a potential PLA blockade.",
   "summary": "Post-election cross-strait dynamics shifted to maritime gray-zone pressure on Nov 30: CCG's Zhujiajian task group patrolled east of Taiwan while PLA air sorties dropped near zero (0 Nov 29; 3 Nov 30), KMT Chairwoman Cheng Li-wun cancelled her UK trip after local losses, and PNG's PM admitted closing Taiwan's trade office for China's UNSC backing.",
   "current": {
@@ -14,16 +14,17 @@
     {
       "condition": "Beijing announces new cross-strait trade/ECFA tariff suspensions or large-scale Joint Sword encirclement drills explicitly tied to Taiwan's post-election political trajectory",
       "status": "watching",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "note": "No new ECFA tariff cuts or Joint Sword drill; CCG Zhujiajian patrolled east of Taiwan (Nov 30) while PLA air sorties dropped near zero (0 Nov 29; 3 Nov 30).",
-      "note_2026-11-30": "No new ECFA tariff cuts or Joint Sword drill; CCG Zhujiajian patrolled east of Taiwan (Nov 30) while PLA air sorties dropped near zero (0 Nov 29; 3 Nov 30)."
+      "note_2026-11-30": "No new ECFA tariff cuts or Joint Sword drill; CCG Zhujiajian patrolled east of Taiwan (Nov 30) while PLA air sorties dropped near zero (0 Nov 29; 3 Nov 30).",
+      "note_2026-12-01": "No new ECFA tariff cuts or Joint Sword drills; TAO hosted KMT/Kinmen delegation drawing MAC rebuke, while MND logged 6 PLA aircraft + 7 PLAN ships (Dec 1) with no large-scale exercise indicators."
     }
   ],
   "top_edges": [
     {
       "to": "luzon-strait-bashi-channel",
       "type": "blockade_resilience",
-      "weight": 2.95,
+      "weight": 2.9,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -32,7 +33,7 @@
     {
       "to": "china-maritime-militia",
       "type": "gray_zone_quarantine",
-      "weight": 2.5,
+      "weight": 2.46,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -40,6 +41,18 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-01",
+      "headline": "TAO chief Song Tao told visiting KMT Vice Chair Chang Jung-kung and Kinmen magistrate-elect Chen Yu-jen unification is 'unstoppable' (Nov 30), while KMT readout omitted unification and MAC rebuked optics; Taiwan MND logged 6 PLA aircraft + 7 PLAN ships (Dec 1) with no large-scale drill indicators.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "CGTN (2026-11-30)",
+        "Taipei Times (2026-12-01)",
+        "Focus Taiwan (2026-12-01)",
+        "Taiwan News (2026-12-01)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-30",
       "headline": "Taiwan prosecutors detailed a CCP-linked operation that built ~20,000 fake Facebook accounts using stolen passerby photos and AI-generated faces ahead of Nov 28 local elections.",

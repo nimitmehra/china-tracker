@@ -4,12 +4,12 @@
   "type": "company_champion",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "plain_english_explainer": "One of China's largest and historically most financially conservative property developers, backed by state-owned Shenzhen Metro Group. Because markets long viewed Vanke as a bellwether for surviving state-affiliated developers, its recurring debt extensions signal how deeply the property slump continues to drain sector liquidity.",
-  "summary": "China Vanke formally proposed paying 5% cash upfront and deferring 95% of its RMB 1.2B (~$180M) Dec 15 onshore bond by three years to Dec 2029, with a creditor vote scheduled for Dec 8, 2026. Despite a +4.02% 1D liquidity bounce to HK$1.81 on Beijing's 'national team' pledge, shares remain down -17.73% 1M after an ~RMB 8.99B Q3 loss.",
+  "summary": "China Vanke (2202.HK) jumped +12.47% to HK$2.03 (-7.31% 1M) on Dec 1 in a developer short-covering rally after narrower 11M sales declines, yet its Dec 8 creditor vote on paying 5% cash upfront and deferring 95% of its RMB 1.2B Dec 15 onshore bond by three years remains unresolved.",
   "current": {
-    "status": "Active bond-extension crunch: 5% upfront / 95% 3-year deferral tabled for RMB 1.2B bond maturing Dec 15; creditor vote Dec 8; 2202.HK at HK$1.81 (-17.73% 1M).",
-    "hk_price": "HK$1.805 (-0.28% 1D, -16.24% 1M)"
+    "status": "Active bond-extension crunch: 5% upfront / 95% 3-year deferral awaits Dec 8 creditor vote ahead of Dec 15 maturity; 2202.HK bounced +12.47% to HK$2.03 (-7.31% 1M) on Dec 1.",
+    "hk_price": "HK$2.03 (+12.47% 1D, -7.31% 1M)"
   },
   "active_triggers": [
     {
@@ -22,8 +22,9 @@
         "peoples-bank-of-china"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-11-30",
-      "note_2026-11-30": "2202.HK at HK$1.805 (-0.28% 1D, -16.24% 1M) on Nov 30; 5% upfront / 95% 3-year deferral awaits Dec 8 creditor vote ahead of Dec 15 maturity."
+      "last_checked": "2026-12-01",
+      "note_2026-11-30": "2202.HK at HK$1.805 (-0.28% 1D, -16.24% 1M) on Nov 30; 5% upfront / 95% 3-year deferral awaits Dec 8 creditor vote ahead of Dec 15 maturity.",
+      "note_2026-12-01": "2202.HK jumped +12.47% to HK$2.03 (-7.31% 1M) on Dec 1 in developer rotation, but the Dec 8 creditor vote on its 5% upfront / 95% 3-year deferral for the Dec 15 RMB 1.2B bond remains unresolved."
     }
   ],
   "top_edges": [
@@ -32,12 +33,22 @@
       "type": "property_credit_stress",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-11-29",
-      "activation_count": 6,
-      "context": "Formal 5% upfront / 95% 3-year deferral tabled Nov 27–28; Dec 8 vote."
+      "last_activated": "2026-12-01",
+      "activation_count": 8,
+      "context": "Vanke bounced +12.47% to HK$2.03 on Dec 1, but Dec 8 creditor vote on 5%/95% deferral remains unresolved as 10Y CGB slips to 1.58%-1.59%."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-01",
+      "headline": "China Vanke (2202.HK) surged +12.47% to HK$2.03 (-7.31% 1M) on Dec 1 in developer short-covering after narrower 11M sales declines, but its Dec 8 creditor vote on a 5% upfront / 95% 3-year deferral for the Dec 15 RMB 1.2B bond remains unresolved.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "market-data.json (2026-12-01)",
+        "SCMP / The Standard (2026-12-01)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-30",
       "headline": "China Vanke (2202.HK) languished at HK$1.805 (-0.28% 1D, -16.24% 1M) despite mainland equity rescue, awaiting Dec 8 creditor vote on RMB 1.2B bond deferral.",

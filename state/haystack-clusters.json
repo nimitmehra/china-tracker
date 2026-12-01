@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -66,6 +66,13 @@
           "epistemic": "ALLEGED_NARRATIVE_OP",
           "detail": "Morung Express (Nov 29) alleged Chinese cyber-scam syndicates displaced from northern Myanmar (Kokang/Laukkaing) are refilling and expanding into South Asia.",
           "source": "Morung Express / Desk 08 (2026-11-29)"
+        },
+        {
+          "date": "2026-12-01",
+          "channel": "AI Deepfake / Social Media (Fact-Checker Debunk)",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "detail": "Viral AI-synthesized audio deepfake layered onto Nov 25 Colombo Security Conclave footage falsely depicted Indian NSA Ajit Doval praising China–Pakistan space ties and attacking US tariffs (debunked by BOOM Nov 30, Factly Dec 1; attribution unconfirmed).",
+          "source": "BOOM / Factly / Desk 07 & 08 (2026-12-01)"
         }
       ],
       "falsifier": "Independent attribution showing campaigns are purely commercial click-farms unrelated to CCP United Front / MPS networks."
@@ -100,6 +107,13 @@
           "epistemic": "CONFIRMED_ACTION",
           "detail": "PCG challenged unauthorized CAS deep-sea submersible mothership Tan Suo Er Hao conducting slow-speed seabed surveys 49 nm off Burgos, Ilocos Norte near Luzon Strait subsea cables (Nov 28); cable-sabotage intent remains unverified.",
           "source": "ABS-CBN / Philippine Daily Inquirer / Desk 05 (2026-11-28)"
+        },
+        {
+          "date": "2026-12-01",
+          "channel": "Philippine Navy / DFA Maritime Domain Awareness",
+          "epistemic": "CONFIRMED_ACTION",
+          "detail": "CAS deep-sea mothership Tan Suo Er Hao remained inside Philippine EEZ (~94 nm NW of Burgos, Ilocos Norte, ~2.5 knots) on Day 6 of unauthorized seabed-mapping survey near Luzon Strait subsea cables.",
+          "source": "ABS-CBN / GMA News / Desk 05 (2026-12-01)"
         }
       ],
       "falsifier": "No official MFA/CCG echo and absence of CMM/CCG patrol expansion north of Luzon over next 90 days."
@@ -209,6 +223,20 @@
           "epistemic": "ALLEGED_NARRATIVE_OP",
           "detail": "Late-November NYT reporting (via secondary summaries) alleged China's MSS ran a multi-year campaign to acquire restricted AI chips and map supply chains; logged for pattern correlation with Megaspeed/Malaysia diversion.",
           "source": "NYT (secondary) / Desk 03 (2026-11-30)"
+        },
+        {
+          "date": "2026-12-01",
+          "channel": "PLA English Social-Media Push",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "detail": "PLAAF launched official English accounts ('China Air Force') on X, Facebook, YouTube, and Instagram to project training and humanitarian imagery.",
+          "source": "The Diplomatic Insight / Desk 05 (2026-12-01)"
+        },
+        {
+          "date": "2026-12-01",
+          "channel": "AI Model-Distillation Allegation",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "detail": "Single-source report alleged Chinese AI lab Moonshot AI used Google/Meta model outputs for training.",
+          "source": "TechRepublic / Desk 03 (2026-11-30)"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

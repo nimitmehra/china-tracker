@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-01",
+  "edition": "daily",
+  "status": "FLAG",
+  "claims_checked": 42,
+  "critical_issues": [],
+  "minor_issues": [
+    "Section III Markdown table had unescaped pipe characters (` | `) inside the `Move (1D / 1M)` column on 6 of 8 rows, breaking the 5-column table layout; replaced with ` / ` and dropped redundant `1D`/`1M` labels already stated in the column header.",
+    "Section II Myanmar rare-earth bullet is tagged `REPORTED` in Stage 1; added `reportedly` to the bold lead-in sentence so both headline and body strictly preserve epistemic hedging.",
+    "Section I Taiwan bullet stated 'losing six seats' and '30-lawmaker revolt' while Section IV cited 'four-seat net loss' and Stage 1 specified 'losing Taichung and five other jurisdictions' (net 15 to 11) and 'up to 30 KMT lawmakers'; harmonized to 'losing six jurisdictions (four net)' and 'up to 30 lawmakers'.",
+    "Section I Robotics bullet stated 'robots over 80 kg' vs Stage 1 threshold `>=80 kg` (changed to '80 kg or heavier'), and trimmed ~18 words across the brief to bring total length below the 1,850-word soft cap (1,868 -> ~1,846 words)."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9,
+  "word_count": 1856,
+  "render_stats": {
+    "total_words": 1868,
+    "total_points": 14,
+    "max_point_words": 82,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 1
+  },
+  "elapsed_s": 571.7
+}

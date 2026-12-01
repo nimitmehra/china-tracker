@@ -4,18 +4,19 @@
   "type": "company_champion",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-12-01",
   "plain_english_explainer": "BYD is China's largest electric-vehicle and plug-in hybrid automaker, vertically integrated from battery cells to finished cars. Its pricing behavior and overseas factory acquisitions serve as a real-time diagnostic of China's domestic auto price war and Beijing's strategy for routing industrial exports around Western tariff barriers.",
   "summary": "Nov 2026 baseline (09-quant-markets-commodities): In late November 2026, BYD shares traded near HK$56.90 (-37.64% 3M) amid domestic EV price-war pressure as the automaker entered exclusive talks with INEOS Automotive to acquire its Hambach, France manufacturing plant.",
   "current": {
-    "status": "In late November 2026, BYD shares traded near HK$56.90 (-37.64% 3M) amid domestic EV price-war pressure as the automaker entered exclusive talks with INEOS Automotive to acquire its Hambach, France manufacturing plant."
+    "status": "In late November 2026, BYD shares traded near HK$56.90 (-37.64% 3M) amid domestic EV price-war pressure as the automaker entered exclusive talks with INEOS Automotive to acquire its Hambach, France manufacturing plant.",
+    "hk_price": "HK$59.90 (+0.50% 1D, -14.98% 1M)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "byd-global-factories",
       "type": "tariff_bypass_expansion",
-      "weight": 9.36,
+      "weight": 9.2,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -23,6 +24,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-01",
+      "headline": "EU Regulation 2026/2614's 191,780-unit hybrid cap took effect Dec 1 (accelerating BYD's Hungary/Europe localization push); BYD (1211.HK) closed HK$59.90 (+0.50% 1D, -14.98% 1M) as Chinese NEV peers XPeng (60,041) and Leapmotor (111,823) posted surging Nov deliveries.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "EU Official Journal (2026-12-01)",
+        "CnEVPost (2026-12-01)",
+        "market-data.json (2026-12-01)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-28",
       "headline": "BYD (1211.HK) bounced +3.69% 1D to HK$59.00 (-14.06% 1M, -35.83% 3M) as it pursued exclusive talks for INEOS's Hambach, France plant ahead of Dec 1 EU hybrid cap.",

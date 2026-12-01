@@ -4,9 +4,9 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "plain_english_explainer": "Megaspeed International is a Singapore-based data-center operator and Nvidia hardware partner investigated by US authorities as a potential conduit for diverting restricted AI GPUs into China. It matters because its blacklisting—and CEO Jensen Huang's ties to former Megaspeed executive Alice Huang—became the flashpoint triggering bipartisan US congressional legislation to mandate chip location-verification and seal Southeast Asian smuggling routes.",
-  "summary": "Nov 2026 baseline (03-ai-compute-semis): On 2026-11-23, US BIS placed Megaspeed International and six Southeast Asian affiliates on the Entity List over suspected illicit Nvidia GPU diversion to China, coinciding with Jensen Huang's reinstatement as Nvidia CEO.",
+  "summary": "US BIS-blacklisted Singapore cloud operator Megaspeed International is at the center of an escalating AI-chip diversion scandal: leaked 2024–2025 records revealed $13.3B in Nvidia chip contracts tied to Alibaba's Apex Enterprise Solutions and Inspur-linked Aivres Systems, prompting Nvidia to freeze ASEAN AI-server shipments.",
   "current": {
     "status": "On 2026-11-23, US BIS placed Megaspeed International and six Southeast Asian affiliates on the Entity List over suspected illicit Nvidia GPU diversion to China, coinciding with Jensen Huang's reinstatement as Nvidia CEO."
   },
@@ -17,12 +17,21 @@
       "type": "smuggling_enforcement",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-11-29",
-      "activation_count": 7,
-      "context": "Shanghai loan filings tied banned GB300 NVL72 & GB200 racks to Megaspeed founder Alice Huang (REPORTED)."
+      "last_activated": "2026-12-01",
+      "activation_count": 9,
+      "context": "Leaked records exposed $13.3B Megaspeed-Nvidia deals (Alibaba Apex, Inspur-linked Aivres); Nvidia froze ASEAN shipments & launched Fleet Intelligence."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-01",
+      "headline": "Leaked 2024–2025 Megaspeed records exposed $13.3B in Nvidia AI-chip contracts and deposits involving Entity-Listed Alibaba Singapore unit Apex Enterprise Solutions and Inspur-linked California vendor Aivres Systems.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Reuters via Investing.com / Global Banking & Finance (2026-12-01)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-30",
       "headline": "Gigabyte serial-number audit traced the Shanghai Blackwell GB300 NVL72 servers linked to Megaspeed executive Alice Huang to an unnamed Malaysian customer shipped in late 2025.",

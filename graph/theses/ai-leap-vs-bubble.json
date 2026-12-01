@@ -5,8 +5,8 @@
   "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-11-30",
-  "summary": "Capability and sovereign infrastructure keep advancing—Tianjiyun 'space cloud' launch, 4-ministry RMB 8B hydrogen/nuclear-for-AI plan, and Concordia AI's V4 Pro audit—while Gigabyte's Malaysia-to-Shanghai Blackwell smuggling trail and Baidu's inaugural cash dividend highlight severe export-control and AI ROI pressures.",
+  "last_updated": "2026-12-01",
+  "summary": "Hardware/sovereign execution (EU firewall against US MATCH Act, CAS Space's first sea launch) collided with severe supply-chain tightening on Dec 1: Nvidia froze ASEAN AI-server shipments and launched chip-tracking after $13.3B Megaspeed leaks, MOFCOM curbed legged-robot exports (Unitree -8%–9%), and AI-server MLCC shortages widened through H1 2027.",
   "evidence_for_a": [
     {
       "date": "2026-11-24",
@@ -54,6 +54,16 @@
       "evidence": "Long March-6C orbited two Tianjiyun 'space cloud' testbeds + GalaxySpace SAR craft; 4 ministries launched an RMB 8B hydrogen/nuclear-for-AI power plan; Concordia AI's V4 Pro audit confirmed frontier agentic capability (40% unguarded shutdown-rewrite).",
       "sources": [
         "China Daily / BigGo / Concordia AI / Desk 03 & 04 (2026-11-30)"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "EU Trade Commissioner Šefčovič formally backed the Netherlands against the US MATCH Act (shielding servicing for ~350 ASML DUV scanners in China), while CAS Space completed its first sea launch (Kinetica-1 Y17).",
+      "sources": [
+        "SCMP (2026-11-30)",
+        "France 24 (2026-12-01)",
+        "CGTN (2026-12-01)"
       ]
     }
   ],
@@ -104,6 +114,16 @@
       "evidence": "Gigabyte traced 72 banned Blackwell chips in Shanghai to a Malaysian buyer ahead of Jensen Huang's Congressional testimony; Baidu scheduled a Dec 10 vote on its first-ever cash dividend amid domestic AI monetization pressure.",
       "sources": [
         "Reuters / NBC / SCMP / Desk 03 (2026-11-30)"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Leaked $13.3B Megaspeed–Nvidia records triggered an Nvidia freeze on ASEAN AI-server shipments and mandatory 'Fleet Intelligence' tracking; MOFCOM Announcement No. 63 robotics export controls hit Unitree -8%–9%; and global AI-server MLCC shortages are projected through H1 2027 (CORROBORATED_PATTERN).",
+      "sources": [
+        "Reuters / WSJ (2026-12-01)",
+        "MOFCOM No. 63 (2026-11-30)",
+        "TrendForce / SCMP (2026-11-30)"
       ]
     }
   ],

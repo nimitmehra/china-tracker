@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "plain_english_explainer": "CMEC is China's strategic corridor linking landlocked Yunnan province to the Bay of Bengal via oil-gas pipelines, planned railways, and the Kyaukphyu deep-sea port and Special Economic Zone in Myanmar's Rakhine State. It gives Beijing vital Indian Ocean access bypassing the Malacca Strait, making Myanmar's civil war a direct threat to Chinese energy security.",
   "summary": "Nov 2026 baseline (08-pakistan-sasia-influence): In early Nov 2026, Chinese Foreign Minister Wang Yi pressed junta Investment Minister Aung Kyaw Hoe to accelerate CMEC and protect Chinese assets even as the Arakan Army encircles Kyaukphyu.",
   "current": {
@@ -21,15 +21,16 @@
         "chinese-ior-dual-use-survey-fleet"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-11-30",
-      "note_2026-11-30": "No port/pipeline breach; Arakan Army offensives persist in Rakhine while junta holds Kyaukphyu via airstrikes and naval reinforcements."
+      "last_checked": "2026-12-01",
+      "note_2026-11-30": "No port/pipeline breach; Arakan Army offensives persist in Rakhine while junta holds Kyaukphyu via airstrikes and naval reinforcements.",
+      "note_2026-12-01": "No Arakan Army port/pipeline breach at Kyaukphyu; Myanmar junta reportedly rebuffed China-hosted KIO peace talks in Yunnan (Nov 30)."
     }
   ],
   "top_edges": [
     {
       "to": "cpec-2-0",
       "type": "malacca_bypass_pair",
-      "weight": 9.36,
+      "weight": 9.2,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -37,6 +38,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-01",
+      "headline": "Myanmar's junta reportedly rejected the Kachin Independence Organization's (KIO) proposal for China-hosted peace talks in Yunnan (Nov 30) and deadlocked with Thailand over a 6-month rare-earth/gold mine halt (Dec 1).",
+      "epistemic": "REPORTED",
+      "sources": [
+        "The Irrawaddy (2026-11-30, 2026-12-01)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-29",
       "headline": "No pipeline/port breach, but Arakan Army escalated assaults in Kyaukphyu Township; Dhaka explored a China-Myanmar-Bangladesh Economic Corridor (CMBEC) via Kyaukphyu while conditioning progress on Rakhine stability; Beijing shielded junta post-ICJ ruling.",

@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "plain_english_explainer": "This corridor encompasses US Commerce Department (BIS) export controls governing Nvidia's AI chips—from banned flagship Blackwell processors to contested H20/H200 licenses and overseas cloud rentals—and their spillover onto global partners like TSMC and ASML. It matters because every tightening or loophole in this policy corridor directly dictates both Chinese frontier AI compute access and the pace of Beijing's irreversible pivot to domestic silicon.",
   "summary": "Export-control leakage sharpened on Nov 30 as Taiwan's Gigabyte traced 72 banned Nvidia Blackwell (GB300 NVL72) chips found in a Shanghai data center to an unnamed Malaysian buyer shipped late 2025, ahead of Nvidia CEO Jensen Huang's Congressional testimony.",
   "current": {
@@ -24,7 +24,7 @@
     {
       "to": "smic",
       "type": "duv_servicing_risk",
-      "weight": 4.84,
+      "weight": 4.76,
       "directness": 1,
       "last_activated": "2026-11-28",
       "activation_count": 2,
@@ -33,7 +33,7 @@
     {
       "to": "megaspeed-international",
       "type": "export_control_leakage",
-      "weight": 2.5,
+      "weight": 2.46,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -41,6 +41,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-01",
+      "headline": "Ahead of Jensen Huang's Dec 1 Congressional testimony, Nvidia paused Dell/Supermicro AI-server shipments to Malaysia, Singapore, Thailand, and Indonesia and launched mandatory 'Fleet Intelligence' chip-tracking software; separately, EU Trade Commissioner Šefčovič formally backed the Netherlands against the US MATCH Act targeting ASML (Nov 30).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "WSJ via TradingView / Free Malaysia Today (2026-12-01)",
+        "SCMP / The Hindu (2026-12-01)",
+        "France 24 (2026-12-01)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-30",
       "headline": "Taiwan's Gigabyte traced 72 banned Nvidia Blackwell (GB300 NVL72) chips in a Shanghai data center (linked to Megaspeed's Alice Huang) to a late-2025 Malaysian customer; Gigabyte fell ~6% ahead of Jensen Huang's Congressional hearings.",
@@ -93,15 +104,6 @@
         "Taipei Times (2026-11-27)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Nvidia's board unanimously reinstated CEO Jensen Huang on 2026-11-23 after President Trump's intervention and a 2026-11-25 WSJ report finding no Beijing espionage direction, yet Congress is advancing three stricter NDAA chip-control bills alongside active SEC and DOJ probes.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 03-ai-compute-semis (2026-11-26)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [

@@ -5,8 +5,8 @@
   "camp_b": "Fourth-year property collapse (-21.6%), stalled retail (+0.4%), and 1.62% 10Y CGB yields lock China into a prolonged balance-sheet deflation trap",
   "current_lean": "leaning_b",
   "confidence": "high",
-  "last_updated": "2026-11-30",
-  "summary": "China's equity-macro split deepened on Nov 30: CSRC's margin cut (80%) lifted Shanghai Comp +1.89% and high-tech PMI hit 50.9 (22nd straight expansion), but Nov NBS PMI stayed in contraction (49.4), ex-factory prices plunged to a 17-month low (46.3), big banks cut interbank deposit rates to 1.25%, and 10Y CGB stayed pinned at 1.60%.",
+  "last_updated": "2026-12-01",
+  "summary": "China's K-shaped deflationary split sharpened on Dec 1: private RatingDog PMI (51.6), surging Nov NEV deliveries, and a new Biomanufacturing 5-Year Plan buoyed industrial volume, but fastest factory price discounting since July 2025, 1.58%–1.59% 10Y CGB yields, sub-$90 Brent (-6.71%), EU's Dec 1 hybrid cap, and a joint US business-risk advisory reinforced Japanification pressures.",
   "evidence_for_a": [
     {
       "date": "2026-11-26",
@@ -46,6 +46,16 @@
       "evidence": "Nov high-tech manufacturing PMI expanded for a 22nd straight month (50.9) and foreign onshore CGB holdings topped CNY 3.2T.",
       "sources": [
         "NBS / Breakingviews / Desk 02 & 09 (2026-11-30)"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Private RatingDog Manufacturing PMI printed 51.6 (12th straight expansion), Nov NEV deliveries surged (XPeng 60,041, Leapmotor 111,823), and Beijing unveiled its first Biomanufacturing 5-Year Plan (2026–2030, 2x output target).",
+      "sources": [
+        "S&P Global / RatingDog (2026-12-01)",
+        "CnEVPost (2026-12-01)",
+        "State Council (2026-11-30)"
       ]
     }
   ],
@@ -88,6 +98,17 @@
       "evidence": "Nov NBS PMI contracted again (49.4) with 17-month-low ex-factory prices (46.3); 10Y CGB stayed pinned at 1.60% despite CSRC 80% margin cut; big banks cut interbank deposit rates to 1.25%; iron ore (654-660 CNY/t) and hot metal (~2.27M t/day) confirmed weak physical demand.",
       "sources": [
         "NBS / ING / Mysteel / Desk 02 & 09 (2026-11-30)"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Despite 51.6 private PMI, factories cut jobs and slashed selling prices at the fastest pace since July 2025; 10Y CGB drifted to 1.58%–1.59%; Brent plunged -6.71% to $89.24; EU's 191,780-unit hybrid cap took effect Dec 1; and Washington's joint business advisory triggered a HK tech selloff.",
+      "sources": [
+        "S&P Global (2026-12-01)",
+        "market-data.json (2026-12-01)",
+        "US State Dept (2026-11-30)",
+        "EU Official Journal (2026-12-01)"
       ]
     }
   ],

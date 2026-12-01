@@ -1,25 +1,38 @@
 {
   "date": "2026-11-29",
   "edition": "weekly",
-  "status": "FLAG",
-  "claims_checked": 77,
-  "critical_issues": [],
+  "status": "FAIL",
+  "claims_checked": 142,
+  "critical_issues": [
+    "[V1 \u2014 Python Linter Gate: Point Cap Overflow] Brief contains 22 story points (hard cap: 20 for weekly). Fix: Merge 3 Writer-split pairs back to Stage-1's structure to hit 19 points total: (1) Merge the 2 points in 'Elite Purges & Governance Strain' into 1 tight point (Chen Jining probe + 20-seat Politburo + 5 empty CMC seats, noting Ma's espionage death sentence and Xu Rong's reported questioning in one clause); (2) Merge the 2 maritime/PLA points in 'Global Trade Walls & Indo-Pacific Maritime Pressure' (Scarborough Shoal/Japan OSA/Tan Suo Er Hao + Fujian 800m civilian-ship bridge/Senkaku/Tuo Chiang) into 1 unified gray-zone coercion point; and (3) Merge the Megaspeed Blackwell smuggling point and Western chip-control/ASML servicing point in 'AI Silicon, Export Controls & Nuclear Energy' into 1 tight export-controls point (or keep those 2 separate if staying at 20 points).",
+    "[V1 \u2014 Python Linter Gate: Word Cap Overflow] Total rendered brief is 3,815 words (hard cap: 3,300; +10% overflow ceiling: 3,630). Fix: Beyond merging 3 points (~240 words saved), tighten each remaining story point from ~76\u201384 words to ~58\u201366 words (~260 words saved), remove the duplicated 'Taken together, ' prefix from all 7 section takeaways, and trim ~120 words across Sections III, IV, VI, and VII so the rendered brief lands cleanly at ~3,100\u20133,250 words.",
+    "[V2 \u2014 Fabricated/Ungrounded Model Name in Section VII] Deep-Dive Queue item 1 cites 'Qwen3.8', which does NOT exist anywhere in the Stage-1 shortlist or market_data_compact (only Alibaba's generic 'Qwen AI capex' role appears). Fix: Replace 'DeepSeek V4, Qwen3.8 & Huawei Ascend Tau Stack' with grounded Stage-1 names: 'DeepSeek V4, China Telecom Xing4.1 & Huawei Ascend Tau Stack'.",
+    "[V2 \u2014 Factual Overstatement in Section III] The 'CCP Social Contract' Scorecard row states 'an espionage execution', whereas Stage-1 explicitly reports 'an espionage death sentence for former central official Ma (Nov 23)' (a death sentence is not a confirmed execution). Fix: Change 'an espionage execution' to 'an espionage death sentence' and change 'China Resources Land's CEO exit' to 'China Resources Land's president exit' (Xu Rong was President, not CEO).",
+    "[V2/V4 \u2014 Misattributed & Unhedged Africa Exports Clause in Section II] In 'Global Trade Walls & Indo-Pacific Maritime Pressure' Point 1, 'BYD entered exclusive talks for INEOS's Hambach, France plant as 9-month Africa exports jumped ~24.5%' reads as if BYD's Africa exports jumped 24.5%, whereas Stage-1 states China's overall goods exports to Africa jumped ~24.5% to ~$203B (carrying a REPORTED qualifier on the Africa trade-deficit context). Fix: Rewrite cleanly as 'as China's 9-month goods exports to Africa reportedly jumped ~24.5%'."
+  ],
   "minor_issues": [
-    "V10 Word Budget: Original draft totaled ~3,775 words, exceeding the 3,300-word hard cap by ~14.4% (just under the >15% CRITICAL threshold of 3,795w); tightened redundant phrasing across Sections I\u2013VII in the corrected brief to bring it cleanly within the ~3,000\u20133,200w range without turning explanations into cryptic hooks.",
-    "V1 Attribution Precision (Bessent H200 rationale): Original AI Bullet 2 added 'and preserves commercial predictability' to Treasury Secretary Scott Bessent's stance, which is not present in visible staged inputs (`graph_changelog` only records he argued no further H200 curbs are needed after the Nov 19 cloud ban); removed the ungrounded phrase.",
-    "V6/V9 COS R11 Alignment (Tetra Pak omission): Original brief omitted the Supreme People's Court's \u00a5492M (~$74M) antitrust damages ruling against Tetra Pak (`china-antitrust-foreign-mncs` in `emerging_themes`), which COS R11 explicitly assigned to 'Also Making News'; restored concisely under Section II 'Also Making News'.",
-    "V8 Social Header Accuracy: Section IV was titled 'Weibo & Reddit Pulse' despite containing only Weibo/WeChat/Hong Kong domestic social items and zero Reddit signals; renamed to 'Weibo & Domestic Social Pulse'.",
-    "V5/V10 Minor Jargon & Crowding Polish: Added brief plain-English anchors in Sections III\u2013IV for 'Teesta' (Bangladesh river project), 'Kyaukphyu' (Myanmar port), 'Track-2' (unofficial policy talks), 'APEC' (Asia-Pacific summit), 'exaflop' (computing-power metric), and 'China National Data Group', and broke out the housing-starts/steel/puffer-coat sentence in Economy Bullet 1 so it does not read as a trailing 'while' clause."
+    "[Layout / Renderer Duplication] All 7 section takeaways render as '*Taken together:* Taken together, ...' because the JSON `takeaway` strings start with 'Taken together, ' while the renderer already prepends '*Taken together:* '. Fix: Strip the leading 'Taken together, ' from every section `takeaway` value.",
+    "[V2 \u2014 Precision on State Grid Green Power (Section II & Section VI)] Both Section II ('first unified cross-provincial green-power session') and Section VI ('unified 6.2 billion kilowatt-hours of cross-provincial green power') conflate the 6.2B kWh total unified inter- and intra-provincial session with the 1.9B kWh actually transmitted cross-provincially via UHV lines. Fix: State 'first unified inter- and intra-provincial green-power session (6.2B kWh total, including 1.9B kWh sent cross-provincially via UHV lines)'.",
+    "[V2 \u2014 Precision on US Chip Bills & Senkaku Incident] In Section II ('AI Silicon'), 'Bipartisan US bills (AI OVERWATCH, MATCH, Chip Security) mandate tracking' over-generalizes MATCH/AI OVERWATCH; revise to 'push chip-tracking and allied export alignment'. In Section II ('Indo-Pacific'), change 'fifth Chinese Coast Guard clash near the Senkaku Islands' to 'fifth 2026 Chinese Coast Guard confrontation near the Senkaku Islands' (avoids implying kinetic clash).",
+    "[V5 \u2014 Missing Lithium Refining Context & Unit] In Section II ('Two-Speed Economy', Lithium point), explicitly note that China refines >65% of global lithium so busy executives understand why Guangzhou futures hand Beijing global pricing clout over overseas ore miners, and add '/tonne' after '$1,105'.",
+    "[V3/V5 \u2014 Minor Clarity & Punctuation Polish] (1) Section I Taiwan Point 3 has a double period `'1992 Consensus.'.` -> fix to `'1992 Consensus'` and add brief gloss '(one-China framing)'. (2) Section I Hormuz Point 4: change 'curbing Asian fuel exports' to 'curbing its own fuel exports to Asia'. (3) Section II India\u2013China Point 2 & 3: gloss 'state-run rare-earth miner IREL', 'China's Tiangong space station', and 'Pakistan's Q1 China trade deficit' (instead of 'Q1 China deficits'). (4) Section IV Bullet 1: change 'Xu Rong's questioning' to 'Xu Rong's reported questioning'. (5) Section V REMX driver: add '2027' after 'Jan 27'. (6) Section VII Item 3: expand 'Ga/Ge/Sb' and 'REPM' to 'gallium, germanium, antimony' and 'rare-earth magnet'."
   ],
   "unexplained_china_jargon": [
-    "Teesta (used in Section III without specifying Bangladesh river project)",
-    "Kyaukphyu (used in Section III without specifying Myanmar port)",
-    "China National Data Group (used in Section III without brief plain-English role)",
-    "Track-2 talks (used in Section IV without explaining unofficial policy dialogue)",
-    "APEC (used in Section IV without spelling out Asia-Pacific summit)",
-    "exaflop (used in Section III without brief computing-power anchor)"
+    "12345 hotline (Section IV \u2014 needs brief gloss: municipal citizen-complaint hotline)",
+    "1992 Consensus (Section I \u2014 needs brief gloss: Beijing's one-China political framing)",
+    "IREL (Section II India\u2013China \u2014 needs brief gloss: state-run rare-earth miner Indian Rare Earths Limited)",
+    "REPM (Section VII Deep-Dive Queue \u2014 unexplained acronym for rare-earth permanent magnet)",
+    "Tiangong (Section II & III \u2014 clearer with gloss: China's Tiangong space station)"
   ],
-  "tone_score": 7.5,
-  "word_count": 4020,
-  "elapsed_s": 681.1
+  "tone_score": 7.8,
+  "word_count": 3815,
+  "render_stats": {
+    "total_words": 3815,
+    "total_points": 22,
+    "max_point_words": 84,
+    "market_rows": 14,
+    "critical_lint_count": 2,
+    "warning_lint_count": 0
+  },
+  "elapsed_s": 1552.6
 }

@@ -4,7 +4,7 @@
   "type": "commodity_chokepoint",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "plain_english_explainer": "China's Ministry of Commerce (MOFCOM) administers dual-use export licensing and bans over critical minerals—including rare earths, gallium, germanium, antimony, and graphite—where China dominates global refining and processing. By alternating between tight restrictions and short tactical pauses, MOFCOM uses supply-chain chokepoints as bilateral bargaining leverage while destabilizing the financing economics of rival Western mining projects.",
   "summary": "Nov 2026 baseline (09-quant-markets-commodities): On Nov 24–25, 2026, MOFCOM extended its pause on US-targeted gallium, germanium, antimony, superhard-material, and graphite curbs until January 27, 2027, aligning with a January 10, 2027 rare-earth cliff and triggering a sell-off in Western critical-mineral equities.",
   "current": {
@@ -21,8 +21,9 @@
         "china-mofcom-rare-earth-controls"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-11-30",
-      "note_2026-11-30": "60-day US pause (Announcement No. 59) active through 2027-01-27; upstream Thai ban on Shan State rare-earth chemicals (eff Nov 30) lifted ex-China rare-earth prices (REMX $45.42, +3.70%)."
+      "last_checked": "2026-12-01",
+      "note_2026-11-30": "60-day US pause (Announcement No. 59) active through 2027-01-27; upstream Thai ban on Shan State rare-earth chemicals (eff Nov 30) lifted ex-China rare-earth prices (REMX $45.42, +3.70%).",
+      "note_2026-12-01": "60-day US pause (Announcement No. 59) active through 2027-01-27; Thai-Myanmar mine-halt deadlock keeps Thailand's Nov 30 rare-earth chemical ban in force (REMX $45.91, +1.08%)."
     }
   ],
   "top_edges": [
@@ -43,9 +44,29 @@
       "last_activated": "2026-11-26",
       "activation_count": 5,
       "context": "Beijing uses Jan 27, 2027 gallium/germanium/antimony/graphite cliff as tactical leverage against US tariffs."
+    },
+    {
+      "to": "china-robotics-export-controls-no63",
+      "type": "dual_use_perimeter_expansion",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-01",
+      "activation_count": 2,
+      "context": "Beijing extended dual-use export licensing from critical minerals into physical AI/robotics hardware ahead of mid-Dec US-China talks."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-01",
+      "headline": "Myanmar junta refused Thailand's 6-month rare-earth/gold mine halt in Dec 1 talks (REPORTED), keeping Thailand's Nov 30 Shan State chemical ban in force (REMX +1.08% to $45.91); separately, MOFCOM extended dual-use export licensing to legged robots via Announcement No. 63.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "market-data.json (2026-12-01)",
+        "The Irrawaddy (2026-12-01)",
+        "MOFCOM No. 63 (2026-11-30)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-30",
       "headline": "Thailand banned rare-earth mining chemical exports to Myanmar's Shan State (eff Nov 30), squeezing China's upstream HREE pipeline as SMM reported broad ex-China rare-earth price gains.",
@@ -67,33 +88,13 @@
         "market-data.json (2026-11-29)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-11-28",
-      "headline": "Two-month pause (Nov 28, 2026 – Jan 27, 2027) on US-targeted Ga/Ge/Sb/graphite curbs entered into force while US military end-user ban remains intact; REMX bounced +3.70% 1D to $45.42 (-16.43% 1M, -41.33% 3M).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Global Times / MOFCOM (2026-11-27)",
-        "VOA News (2026-11-27)",
-        "market-data.json (2026-11-28)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "On Nov 24–25, 2026, MOFCOM extended its pause on US-targeted gallium, germanium, antimony, superhard-material, and graphite curbs until January 27, 2027, aligning with a January 10, 2027 rare-earth cliff and triggering a sell-off in Western critical-mineral equities.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 09-quant-markets-commodities (2026-11-26)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "On Nov 24–25, 2026, MOFCOM extended its pause on US-targeted gallium, germanium, antimony, superhard-material, and graphite curbs until January 27, 2027, aligning with a January 10, 2027 rare-earth cliff and triggering a sell-off in Western",
-      "signal_count": 1
+      "signal_count": 3
     }
   ]
 }

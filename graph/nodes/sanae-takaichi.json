@@ -4,7 +4,7 @@
   "type": "person",
   "cluster": "wider_world",
   "created": "2026-11-26",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "plain_english_explainer": "The Prime Minister of Japan, a conservative leader whose prior remarks on Taiwan and regional security triggered sharp pushback from Beijing. Her diplomatic deep freeze with Xi Jinping illustrates China's willingness to weaponize leader-level access against Tokyo while courting Seoul.",
   "summary": "Nov 2026 baseline (06-china-wider-world): Faced a frosty reception and zero formal bilateral talks with Xi Jinping at APEC Shenzhen in November 2026, while deepening energy and supply-chain shuttle diplomacy with South Korea's Lee Jae Myung.",
   "current": {
@@ -13,6 +13,17 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-01",
+      "headline": "PLA Daily dedicated a full page (3 articles, Nov 30) attacking Japan's planned revisions to its three core national security documents and Yonaguni missile/ammo buildup (~111 km from Taiwan), as controversial Chinese Consul General in Osaka Xue Jian departed his post Nov 30 without a named successor.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "PLA Daily via SCMP (2026-11-30/12-01)",
+        "The Japan Times (2026-11-30)",
+        "Yomiuri Shimbun (2026-11-30)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-30",
       "headline": "Japan MoF data (Nov 29-30) showed Jan-Oct imports from China rose +17% YoY to ¥25.61T (24% share, record ~$188B pace), led by AI electronics (+74%), cars (+65%), and chemicals (+27%).",

@@ -2,15 +2,38 @@
   "date": "2026-11-29",
   "edition": "daily",
   "status": "FLAG",
-  "claims_checked": 111,
+  "claims_checked": 78,
   "critical_issues": [],
   "minor_issues": [
-    "Dandong Zhonglian Hotel grounding precision (V1/V5): The draft added ungrounded detail claiming the hotel 'overlooks the Yalu River rail bridge' and that authorities 'historically frozen hotel bookings and altered rail displays before top leadership crossings\u2014both of which just occurred through December 4' (ground truth only specifies the hotel booking freeze runs through Dec 4 alongside Yalu River rail-screen changes). Tightened inline to match staged ground truth verbatim.",
-    "Iran\u2013US Hormuz blockade phrasing clarity (V5): Saying 'during the US naval blockade of Iran. As tankers resumed Strait of Hormuz transits' left a minor logical gap; clarified inline to 'US naval blockade of Iranian ports' (matching emerging_themes) so non-Iranian tanker transits read clearly.",
-    "DGTR procedural jargon polish (V5/V6): Clarified 'disclosure stage' on halo-butyl rubber to 'pre-ruling disclosure stage' in Section II Bullet 2 so non-specialist executives immediately grasp the procedural milestone."
+    "Python lint warning: Total rendered brief is 2,017 words (slightly above the 1,850-word soft target), though critical_lint_errors is 0 and max point length is 75 words.",
+    "Point 6 (AI Compute): 'After Nov 19's cloud-rental ban, Xingchen AGI Lab trained 285B Xing4.1-Preview' compressed the timeline (details were unveiled Nov 29 after pre-training amid ongoing curbs); polished to 'Amid US curbs and Nov 19's cloud-rental ban, Xingchen AGI Lab unveiled 285B Xing4.1-Preview trained on 8,192 Ascend 910C chips' and briefly glossed HBM memory and Huawei's CANN software.",
+    "Point 10 (Deflation Stress): Impact cited 'premium coat brands' without mentioning coats earlier in the bullet (puffer jackets appear only in Section IV); polished to 'premium consumer brands' to match the Stage-1 shortlist cleanly.",
+    "Point 16 (Tetra Pak): Headline called the Supreme People's Court order an 'antitrust fine' while the body accurately identified it as 'civil antitrust damages' paid to domestic rivals; polished headline to 'antitrust payout'.",
+    "Section III (Brent Crude row): 'Restored Hormuz shipping lifted China imports to 9.88M bpd' sat beside a -3.98% 1D / -21.23% 1M price drop without stating the supply link; polished to 'Restored Hormuz shipping eased supply, cutting Brent and lifting China imports to 9.88M bpd.'",
+    "Point 2 (Taiwan Nuclear): Polished 'reopening nuclear baseload power' to 'reopening a mandate for nuclear baseload power' to reflect the policy/referendum reality accurately.",
+    "Several China/regional acronyms and terms (CAS, SIIS, Zangnan, BRO, ML-1, CCDI, CMC) lacked quick inline glosses; added concise 1\u20133 word glosses in corrected_brief_markdown."
   ],
-  "unexplained_china_jargon": [],
-  "tone_score": 8.5,
-  "word_count": 2096,
-  "elapsed_s": 872.9
+  "unexplained_china_jargon": [
+    "CANN",
+    "HBM",
+    "CAS",
+    "SIIS",
+    "Zangnan",
+    "ML-1",
+    "CCDI",
+    "CMC",
+    "MOFCOM",
+    "BRO"
+  ],
+  "tone_score": 9,
+  "word_count": 2054,
+  "render_stats": {
+    "total_words": 2017,
+    "total_points": 19,
+    "max_point_words": 75,
+    "market_rows": 9,
+    "critical_lint_count": 0,
+    "warning_lint_count": 1
+  },
+  "elapsed_s": 573.5
 }

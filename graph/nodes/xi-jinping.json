@@ -4,7 +4,7 @@
   "type": "person",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "plain_english_explainer": "General Secretary of the Chinese Communist Party, President of China, and Chairman of the Central Military Commission, serving as China's paramount leader since 2012. His governance relies on centralized ideological discipline and relentless anti-corruption purges that increasingly target even senior technocrats and military officers he personally promoted.",
   "summary": "Nov 2026 baseline (01-ccp-politics-society): Using the Fifth Plenum discipline mandate and sweeping CCDI investigations—including Chen Jining's November 2026 ouster—to enforce loyalty and tighten delegate vetting ahead of an expected fourth term at the late-2027 21st Party Congress.",
   "current": {
@@ -33,7 +33,7 @@
     {
       "to": "fifteenth-five-year-plan",
       "type": "strategic_direction",
-      "weight": 9.36,
+      "weight": 9.2,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -42,7 +42,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "cross_strait_coercion",
-      "weight": 4.92,
+      "weight": 4.84,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -50,6 +50,18 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-01",
+      "headline": "Renewed CCP anti-corruption austerity sweep shut or bulldozed 18+ golf courses nationwide (Beijing, Shanghai, Shenzhen, Hainan), while Hong Kong's High Court reserved judgment up to 6 months on Jimmy Lai's HK$123M+ NSL asset-forfeiture bid amid the 94th INTERPOL General Assembly.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-01)",
+        "Philstar (2026-12-01)",
+        "Dimsum Daily (2026-12-01)",
+        "Internazionale (2026-12-01)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-30",
       "headline": "Hong Kong High Court opened HK$120-127M Jimmy Lai NSL asset-forfeiture hearing as John Lee opened Hong Kong's first INTERPOL General Assembly (Nov 30); Macau & Beijing rejected EU Parliament's 469-9 resolution on Au Kam San.",

@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "plain_english_explainer": "China's central government agency responsible for collecting and publishing official macroeconomic statistics including GDP, inflation, retail sales, investment, and industrial output. Its monthly releases set the official baseline for Beijing's economic narrative and are cross-checked by analysts against corporate earnings and private surveys for real-economy truth.",
   "summary": "NBS Nov 2026 Manufacturing PMI stayed in contraction at 49.4 (4th contraction in 5 months) with ex-factory output prices plunging to a 17-month low of 46.3 and input prices dropping to 49.5, even as production edged to 50.5 and high-tech manufacturing expanded for a 22nd straight month (50.9).",
   "current": {
@@ -27,7 +27,7 @@
     {
       "to": "kweichow-moutai",
       "type": "defensive_rotation",
-      "weight": 4.21,
+      "weight": 4.14,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -35,6 +35,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-01",
+      "headline": "Private RatingDog Manufacturing PMI (formerly Caixin) printed 51.6 on Dec 1 (12th straight expansion vs NBS 49.4), yet factories cut jobs for the first time since May and slashed selling prices at the fastest pace since July 2025; NDRC also enforced stricter Outbound Investment Management Measures on capital, IP, and talent.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "S&P Global / RatingDog (2026-12-01)",
+        "The Edge Malaysia (2026-12-01)",
+        "Business Standard (2026-12-01)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-30",
       "headline": "Nov NBS Manufacturing PMI contracted again at 49.4 (orders 49.4 vs production 50.5); ex-factory prices hit 17-month low of 46.3 and input prices plunged from 56.8 to 49.5; high-tech held at 50.9.",
