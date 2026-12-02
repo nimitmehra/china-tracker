@@ -4,11 +4,11 @@
   "type": "company_champion",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "plain_english_explainer": "One of China's largest and historically most financially conservative property developers, backed by state-owned Shenzhen Metro Group. Because markets long viewed Vanke as a bellwether for surviving state-affiliated developers, its recurring debt extensions signal how deeply the property slump continues to drain sector liquidity.",
   "summary": "China Vanke (2202.HK) jumped +12.47% to HK$2.03 (-7.31% 1M) on Dec 1 in a developer short-covering rally after narrower 11M sales declines, yet its Dec 8 creditor vote on paying 5% cash upfront and deferring 95% of its RMB 1.2B Dec 15 onshore bond by three years remains unresolved.",
   "current": {
-    "status": "Active bond-extension crunch: 5% upfront / 95% 3-year deferral awaits Dec 8 creditor vote ahead of Dec 15 maturity; 2202.HK bounced +12.47% to HK$2.03 (-7.31% 1M) on Dec 1.",
+    "status": "2202.HK fell -4.93% to HK$1.93 (-11.87% 1M) on Dec 2 ahead of the Dec 8 creditor vote on its 5% upfront / 95% 3-year deferral for the Dec 15 RMB 1.2B onshore bond.",
     "hk_price": "HK$2.03 (+12.47% 1D, -7.31% 1M)"
   },
   "active_triggers": [
@@ -22,9 +22,10 @@
         "peoples-bank-of-china"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-02",
       "note_2026-11-30": "2202.HK at HK$1.805 (-0.28% 1D, -16.24% 1M) on Nov 30; 5% upfront / 95% 3-year deferral awaits Dec 8 creditor vote ahead of Dec 15 maturity.",
-      "note_2026-12-01": "2202.HK jumped +12.47% to HK$2.03 (-7.31% 1M) on Dec 1 in developer rotation, but the Dec 8 creditor vote on its 5% upfront / 95% 3-year deferral for the Dec 15 RMB 1.2B bond remains unresolved."
+      "note_2026-12-01": "2202.HK jumped +12.47% to HK$2.03 (-7.31% 1M) on Dec 1 in developer rotation, but the Dec 8 creditor vote on its 5% upfront / 95% 3-year deferral for the Dec 15 RMB 1.2B bond remains unresolved.",
+      "note_2026-12-02": "2202.HK fell -4.93% to HK$1.93 (-11.87% 1M) on Dec 2; Dec 8 creditor vote on the Dec 15 RMB 1.2B onshore bond extension remains pending."
     }
   ],
   "top_edges": [
@@ -39,6 +40,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-02",
+      "headline": "China Vanke (2202.HK) dropped -4.93% to HK$1.93 (-11.87% 1M) ahead of its Dec 8 creditor vote on the Dec 15 RMB 1.2B onshore bond extension.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Market Data Snapshot (2026-12-02)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-01",
       "headline": "China Vanke (2202.HK) surged +12.47% to HK$2.03 (-7.31% 1M) on Dec 1 in developer short-covering after narrower 11M sales declines, but its Dec 8 creditor vote on a 5% upfront / 95% 3-year deferral for the Dec 15 RMB 1.2B bond remains unresolved.",
@@ -80,31 +90,13 @@
         "market-data.json (2026-11-28)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Reportedly negotiating a three-year principal extension on an onshore RMB 1.2 billion (~$180 million) bond maturing December 15, 2026, with proposed upfront cash repayments falling well below half of the 40% offered in January.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 02-domestic-economy-sectors (2026-11-26)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "In late November 2026, Vanke's Hong Kong shares fell to record lows around HK$1.74 (-21.97% 1M) after reporting an ~RMB 8.99B Q3 net loss and seeking a three-year extension on a RMB 1.2B onshore bond due in December.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 09-quant-markets-commodities (2026-11-26)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "Reportedly negotiating a three-year principal extension on an onshore RMB 1.2 billion (~$180 million) bond maturing December 15, 2026, with proposed upfront cash repayments falling well below half of the 40% offered in January.",
-      "signal_count": 1
+      "signal_count": 3
     }
   ]
 }

@@ -5,8 +5,8 @@
   "camp_b": "17.2% youth unemployment across 12.7M graduates, sub-8M births, wage compression, and cascading elite purges erode quiet legitimacy and cadre initiative",
   "current_lean": "leaning_b",
   "confidence": "medium",
-  "last_updated": "2026-12-01",
-  "summary": "Beijing faces no organized domestic challenge and reinforced cadre discipline by shutting 18+ golf courses nationwide, while Hong Kong's High Court reserved judgment up to 6 months on Jimmy Lai's HK$123M+ NSL asset-forfeiture bid during the INTERPOL summit.",
+  "last_updated": "2026-12-02",
+  "summary": "Beijing tightened behavioral, administrative, and elite-cadre controls on Dec 2—ordering an 8-point NRTA micro-drama overhaul, gazetting immediate Hong Kong civil-service pay-forfeiture rules, and sentencing former Guangxi head Lan Tianli to life without parole—with no organized domestic challenge.",
   "evidence_for_a": [
     {
       "date": "2026-11-25",
@@ -98,6 +98,16 @@
       "sources": [
         "Dimsum Daily (2026-12-01)",
         "Internazionale (2026-12-01)"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "NRTA issued 8 directives ordering Douyin/Kuaishou/Tencent/Hongguo to end 'watch-for-cash' micro-drama loops by Dec 31; HKSAR gazetted immediate civil-service disciplinary & 50% pay-forfeiture rules; former Guangxi head Lan Tianli received life without parole for RMB 587M bribery.",
+      "sources": [
+        "China Daily / SCMP (2026-12-02)",
+        "HKSAR Gazette / The Standard (2026-12-02)",
+        "Xinhua / Caixin (2026-11-27/12-01)"
       ]
     }
   ],

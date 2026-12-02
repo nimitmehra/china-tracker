@@ -1,0 +1,48 @@
+{
+  "id": "zhuhai-huafa-group",
+  "name": "Zhuhai Huafa Group (LGFV Credit Bellwether)",
+  "type": "company_champion",
+  "cluster": "economy",
+  "created": "2026-12-02",
+  "last_updated": "2026-12-02",
+  "plain_english_explainer": "Zhuhai Huafa Group is a flagship city-owned conglomerate and Local Government Financing Vehicle (LGFV) backed by the Zhuhai municipal government in Guangdong province. It matters because its missed trust-product payments and bank-loan extension requests in late 2026 shattered market confidence that Beijing's RMB 10T LGFV debt swap had eliminated municipal credit shocks, freezing China's onshore LGFV bond market to a 9-year low.",
+  "summary": "Flagship Guangdong municipal LGFV/SOE Zhuhai Huafa Group missed trust-product payments and sought bank-loan extensions, triggering a collapse in November onshore LGFV bond issuance to RMB 70.6B (17% of last year; lowest since May 2017) and WMP redemption pressure.",
+  "current": {
+    "status": "Overdue trust payments and bank-loan extension requests sparking credit-spread widening and WMP redemption jitters across China's onshore bond market."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "china-cgb-lgfv-debt-complex",
+      "type": "spread_widening",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-02",
+      "activation_count": 2,
+      "context": "Zhuhai Huafa credit stress widened onshore spreads and triggered WMP redemption pressure."
+    },
+    {
+      "to": "local-government-financing-vehicles",
+      "type": "credit_contagion",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-02",
+      "activation_count": 2,
+      "context": "Zhuhai Huafa overdue trust payments froze Nov onshore LGFV bond issuance to a 9-year low (RMB 70.6B)."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-02",
+      "headline": "Zhuhai Huafa Group's overdue trust payments and bank-loan extension requests triggered a 9-year low in onshore LGFV bond issuance (RMB 70.6B in Nov, 17% of 2025) and prompted a stricter WMP self-discipline code.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Lianhe Zaobao / Bloomberg data (2026-12-01)",
+        "Caixin Global (2026-12-01)",
+        "Hedgeweek / SCMP (2026-12-01)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

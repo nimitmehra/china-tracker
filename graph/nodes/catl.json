@@ -4,18 +4,18 @@
   "type": "company_champion",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-12-02",
   "plain_english_explainer": "CATL is the world's largest electric-vehicle and grid energy-storage battery manufacturer, anchoring China's global dominance across lithium refining and cell production. Its equity performance and production schedules act as a leading indicator for global EV demand, battery-chemical pricing, and industrial overcapacity pressure.",
   "summary": "Nov 2026 baseline (09-quant-markets-commodities): In late November 2026, CATL's Shenzhen shares slipped to RMB 204.22 (-47.79% 3M), breaking below an RMB 1 trillion market capitalization on reported November energy-storage output cuts despite upcoming December inclusion in the expanded Hang Seng Tech Index.",
   "current": {
-    "status": "In late November 2026, CATL's Shenzhen shares slipped to RMB 204.22 (-47.79% 3M), breaking below an RMB 1 trillion market capitalization on reported November energy-storage output cuts despite upcoming December inclusion in the expanded Hang Seng Tech Index."
+    "status": "300750.SZ RMB 212.80 (-3.27% 1D, -14.65% 1M, -42.95% 3M), sliding in sympathy with BYD's EV target miss and EU hybrid-cap friction."
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "catl-debrecen",
       "type": "eu_localization",
-      "weight": 9.2,
+      "weight": 9.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -23,6 +23,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-02",
+      "headline": "CATL (300750.SZ) slid -3.27% to RMB 212.80 (-14.65% 1M) alongside BYD (-6.93%) and Xiaomi (-2.88%) on China EV domestic demand contraction and EU hybrid-cap friction.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Market Data Snapshot (2026-12-02)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-28",
       "headline": "CATL CEO Robin Zeng rated sulfide all-solid-state batteries at TRL 4/9 (20 Ah trial, ~500 Wh/kg, 2027 niche pilot, ~2030 mass EV), tempering Beijing's 2030 push; CATL (300750.SZ) bounced +5.71% 1D (-44.34% 3M).",

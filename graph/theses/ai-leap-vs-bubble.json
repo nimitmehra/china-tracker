@@ -5,8 +5,8 @@
   "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-01",
-  "summary": "Hardware/sovereign execution (EU firewall against US MATCH Act, CAS Space's first sea launch) collided with severe supply-chain tightening on Dec 1: Nvidia froze ASEAN AI-server shipments and launched chip-tracking after $13.3B Megaspeed leaks, MOFCOM curbed legged-robot exports (Unitree -8%–9%), and AI-server MLCC shortages widened through H1 2027.",
+  "last_updated": "2026-12-02",
+  "summary": "DeepSeek's open-source DeepInfer release (Dec 2) proved commercial inference viability on Huawei Ascend 950DT just as Jensen Huang admitted China chip diversion to US House panels and the DOJ subpoenaed Nvidia—accelerating domestic cloud migration even as SMIC fab ceilings (~93%+ utilization) and HBM lags preserve Nvidia's pre-training moat.",
   "evidence_for_a": [
     {
       "date": "2026-11-24",
@@ -64,6 +64,15 @@
         "SCMP (2026-11-30)",
         "France 24 (2026-12-01)",
         "CGTN (2026-12-01)"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "DeepSeek open-sourced DeepInfer (Apache 2.0) running live V4.1-Flash inference on Huawei Ascend 950DT (277 ms TTFT, ~138 tok/s); Tianwan-7 (1,100 MWe VVER-1200) entered commercial operation bolstering grid baseload.",
+      "sources": [
+        "GitHub deepseek-ai/DeepInfer (2026-12-02)",
+        "NucNet (2026-12-02)"
       ]
     }
   ],
@@ -124,6 +133,14 @@
         "Reuters / WSJ (2026-12-01)",
         "MOFCOM No. 63 (2026-11-30)",
         "TrendForce / SCMP (2026-11-30)"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Nvidia CEO Jensen Huang admitted China chip diversion in a 12-hour US House hearing (Dec 1) as the DOJ subpoenaed Nvidia as a witness in Megaspeed smuggling probes, locking in stricter ASEAN cloud-access enforcement.",
+      "sources": [
+        "US House Committees / CBS News / SCMP (2026-12-01/02)"
       ]
     }
   ],

@@ -5,8 +5,8 @@
   "camp_b": "Local sovereignty politics, IMF debt guardrails, active civil war in Myanmar, and Indian counter-diplomacy sharply cap Beijing's durable control",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-12-01",
-  "summary": "Beijing notched high-profile diplomatic leverage (Kim Jong-un's first formal state visit since 1982, TAO outreach to Kinmen, Adi protests slowing India's Siang counter-dam) while facing pushback across Japan (Yonaguni/Osaka envoy exit), India (Pahalgam space-ISR clash), and Brazil ('China shock' industrial friction).",
+  "last_updated": "2026-12-02",
+  "summary": "Beijing reinforced diplomatic leverage with Pyongyang (Xi–Kim 'important' agreements) and 49 visa-free partners, while facing hardened cross-strait digital decoupling (Taiwan's indefinite Xiaohongshu ban), Indian Navy 230-ship counter-build, and EU CBAM/SAF trade friction.",
   "evidence_for_a": [
     {
       "date": "2026-11-26",
@@ -47,6 +47,15 @@
       "sources": [
         "Al Jazeera (2026-12-01)",
         "Focus Taiwan / Taipei Times (2026-12-01)"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Xi Jinping hosted Kim Jong-un at Zhongnanhai (Dec 2), announcing 'important' agreements while Kim called China ties Pyongyang's 'first strategic task'; Beijing extended 30-day visa-free entry for 49 nations through 2028.",
+      "sources": [
+        "SCMP / France 24 / Yonhap (2026-12-02)",
+        "Nikkei Asia (2026-12-01)"
       ]
     }
   ],
@@ -99,6 +108,15 @@
         "SCMP (2026-12-01)",
         "The Japan Times (2026-11-30)",
         "MFA PRC / The Hindu (2026-11-30)"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Taiwan extended its Xiaohongshu ban indefinitely (citing 77.2% fraud drop); Indian Navy Chief Adm. Swaminathan confirmed a 230-ship, 3-carrier roadmap while keeping IOR rhetoric calibrated.",
+      "sources": [
+        "Lianhe Zaobao / Focus Taiwan (2026-12-01/02)",
+        "Hindustan Times (2026-12-02)"
       ]
     }
   ],

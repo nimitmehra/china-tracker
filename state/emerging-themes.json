@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,10 +13,10 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-01",
-      "brief_appearances_14d": 4,
+      "last_seen": "2026-12-02",
+      "brief_appearances_14d": 5,
       "urgency": "high",
-      "summary": "TAO chief Song Tao told visiting KMT Vice Chair Chang Jung-kung and Kinmen magistrate-elect Chen Yu-jen unification is 'unstoppable' (Nov 30), drawing a MAC rebuke while KMT's readout omitted unification; Taiwan MND logged 6 PLA aircraft + 7 PLAN ships (Dec 1) with no large-scale drill indicators.",
+      "summary": "Taiwan's Interior Ministry extended its Xiaohongshu (RedNote) block indefinitely (citing a 77.2% fraud drop and 15 failed security checks), drawing a TAO rebuke; Taiwan MND confirmed no signs of large-scale PLA drills post-election.",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race."
     },
     {
@@ -24,10 +24,10 @@
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-01",
-      "brief_appearances_14d": 4,
+      "last_seen": "2026-12-02",
+      "brief_appearances_14d": 5,
       "urgency": "high",
-      "summary": "Brent crude plunged -6.71% to $89.24/bbl (-24.14% 1M) on an OPEC+ 2027 quota stalemate and cooling China stockpiling, overriding a Nov 29–30 US–Iran Hormuz sea-mine drone clash; China still absorbs ~80–90% of Iranian seaborne crude while staying militarily sidelined.",
+      "summary": "Brent rebounded +1.33% to $96.05/bbl as US blockade enforcement squeezed Chinese teapot refineries' direct Iranian crude imports and Hormuz disruptions choked Middle East sulphur flows (~75% of Indonesian nickel-processing needs feeding China).",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions."
     },
     {
@@ -46,10 +46,10 @@
       "title": "Kim Jong-un First Formal State Visit to China (Nov 30–Dec 3)",
       "status": "event_section",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-01",
-      "brief_appearances_14d": 3,
+      "last_seen": "2026-12-02",
+      "brief_appearances_14d": 4,
       "urgency": "high",
-      "summary": "Kim Jong-un arrived in Beijing by armored train Dec 1 for the first formal North Korean state visit since 1982 (with FM Choe Son Hui and Jo Yong Won), positioning Xi ahead of mid-Dec Miami talks with Trump.",
+      "summary": "On Day 2 of Kim Jong-un's Beijing state visit (Dec 2), Xi hosted Kim at Zhongnanhai, announcing 'important' agreements and expanded inter-party ties while Kim called China ties North Korea's 'first strategic task.'",
       "china_angle": "Tests Beijing's effort to reassert diplomatic leverage over Pyongyang amid deepening DPRK-Russia alignment ahead of 2027 US-China talks."
     },
     {
@@ -68,10 +68,10 @@
       "title": "EU Green-Tech Trade Wall (SAF Probe) & Spain's Right-Wing Shift",
       "status": "watching",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-02",
+      "brief_appearances_14d": 2,
       "urgency": "medium",
-      "summary": "Brussels opened an anti-dumping probe and import registration on Chinese/Singaporean sustainable aviation fuel (SAF) ahead of Dec 1 hybrid caps, just as Spain's Nov 29 election ousted pro-China PM Pedro Sánchez (PP+Vox majority).",
+      "summary": "MOFCOM opened a Dec 2 discrimination probe into the EU's Carbon Border Adjustment Mechanism (CBAM) through Dec 31, while the European Biodiesel Board backed Brussels' anti-dumping probe into Chinese/Singaporean SAF.",
       "china_angle": "Widens EU trade walls beyond EVs/hybrids into biofuels while stripping Beijing of its warmest major EU Council backer."
     },
     {
@@ -106,6 +106,17 @@
       "urgency": "medium",
       "summary": "China's MFA formally rejected Indian space-startup Digantara's report alleging anomalous Yaogan satellite maneuvers over Pahalgam as 'fabricated and ill-motivated' (Nov 30), days after Pakistan's Tiangong astronaut return.",
       "china_angle": "Moves orbital ISR and China–Pakistan space cooperation to the center of India–China bilateral friction."
+    },
+    {
+      "id": "china-orbital-kinetic-asat-test",
+      "title": "Pentagon-Confirmed China Orbiting Kinetic ASAT Weapon Test",
+      "status": "event_section",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "brief_appearances_14d": 1,
+      "urgency": "high",
+      "summary": "On Dec 2, the Pentagon formally confirmed China tested an orbiting kinetic anti-satellite (ASAT) weapon in low-Earth orbit in late October 2026 without creating a debris field; Trump touted US Space Force tests ahead of Miami Trump–Xi talks.",
+      "china_angle": "Compresses warning times against US/allied LEO constellations (Starlink/Starshield) and escalates orbital deterrence days before the Miami G20 summit."
     }
   ]
 }

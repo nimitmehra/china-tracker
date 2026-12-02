@@ -5,8 +5,8 @@
   "camp_b": "Balochistan insurgent attacks, circular power debt, and stalled Gwadar/ML-1 projects turn CPEC into an unviable financial sinkhole",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-11-30",
-  "summary": "Military-space lock-in peaked as Pakistani astronaut Muhammad Zeeshan Ali returned safely aboard Shenzhou-23 (prompting an Indian CDS ISR warning), while CPEC's commercial backbone remained stalled with Ahsan Iqbal's Beijing visit yielding only a think-tank study pitch and unsigned ML-1 loans.",
+  "last_updated": "2026-12-02",
+  "summary": "Incremental CPEC 2.0 facilitation (Dec 2 Khunjerab agricultural 'Green Channel' and Tiangong space-sample handover) continued alongside active Pakistani hedging as PM Sharif and Army Chief Munir signed ~16 Moscow deals ($5B 2030 trade target) while ML-1 rail financing remains unsigned.",
   "evidence_for_a": [
     {
       "date": "2026-11-25",
@@ -46,6 +46,14 @@
       "evidence": "PAF Wing Cdr. Muhammad Zeeshan Ali returned safely on Shenzhou-23 (Nov 29-30), completing Tiangong's first foreign crewed mission and prompting India's CDS to warn on Sino-Pakistani space-ISR capabilities.",
       "sources": [
         "Dawn / The Hindu / Xinhua / Desk 04 & 08 (2026-11-30)"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "China and Pakistan operationalized a fast-track agricultural 'Green Channel' at Khunjerab–Sost (~30% faster clearance) alongside a Tiangong biological space-sample handover.",
+      "sources": [
+        "Xinhua / Pakistan Today / CGTN (2026-12-02)"
       ]
     }
   ],
@@ -88,6 +96,14 @@
       "evidence": "Planning Minister Ahsan Iqbal's Nov 29 Beijing meeting with China's DRC produced only a joint export-study pitch, with ML-1 Phase 1 ($2.1B) railway loans still unsigned.",
       "sources": [
         "Desk 08 (2026-11-30)"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "PM Shehbaz Sharif and Army Chief Asim Munir signed ~16 trade, energy, AI, and space MoUs in Moscow targeting $5B bilateral trade by 2030 while CPEC's ML-1 rail loan remained unsigned.",
+      "sources": [
+        "Dawn (2026-12-02)"
       ]
     }
   ],

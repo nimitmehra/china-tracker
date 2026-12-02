@@ -4,15 +4,25 @@
   "type": "infrastructure",
   "cluster": "hardtech",
   "created": "2026-11-29",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-02",
   "plain_english_explainer": "Tianwan in Jiangsu province is China's flagship Sino-Russian civil nuclear complex, built jointly by state-owned CNNC and Russia's Rosatom using Generation III+ VVER-1200 reactors. Once Unit 8 enters commercial operation in 2027, Tianwan will reach ~9.1 GW—surpassing Japan's Kashiwazaki-Kariwa to become the world's largest nuclear power plant and proving Sino-Russian baseload energy cooperation is insulated from Western sanctions.",
-  "summary": "Russia's Rosatom (TVEL) delivered the initial nuclear fuel load to Tianwan Unit 8 as CNNC/CNNP completed hot functional testing (Nov 27), putting the Jiangsu complex on track for ~9.1 GW commercial capacity in 2027.",
+  "summary": "Tianwan Unit 7 (first Russian 1,100 MWe VVER-1200 in China) entered commercial operation Dec 1 after a 100-hour full-power run, following Rosatom's Nov 27 fuel delivery to twin Unit 8—putting Jiangsu's 8-unit complex on track to exceed 9,000 MW in 2027.",
   "current": {
-    "status": "Initial fuel load delivered and hot functional tests completed Nov 27; targeting 2027 commercial operation (~9.1 GW total site capacity)."
+    "status": "Unit 7 in commercial operation (Dec 1); Unit 8 fueled (Nov 27) for 2027 commissioning; CNNC operating fleet at 28 reactors."
   },
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-02",
+      "headline": "Tianwan-7 (first Russian 1,100 MWe VVER-1200 in China) entered commercial operation Dec 1, bringing CNNC's fleet to 28 reactors and putting the 8-unit Jiangsu complex on track to exceed 9,000 MW in 2027.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "NucNet (2026-12-02)",
+        "World Nuclear News / Sxcoal (2026-12-01/02)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-29",
       "headline": "Rosatom TVEL delivered initial fuel assemblies to Jiangsu's Tianwan Unit 8 as CNNP completed hot functional testing, putting the complex on track to become the world's largest nuclear plant (~9.1 GW) in 2027.",

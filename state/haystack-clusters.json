@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -114,6 +114,13 @@
           "epistemic": "CONFIRMED_ACTION",
           "detail": "CAS deep-sea mothership Tan Suo Er Hao remained inside Philippine EEZ (~94 nm NW of Burgos, Ilocos Norte, ~2.5 knots) on Day 6 of unauthorized seabed-mapping survey near Luzon Strait subsea cables.",
           "source": "ABS-CBN / GMA News / Desk 05 (2026-12-01)"
+        },
+        {
+          "date": "2026-12-02",
+          "channel": "Philippine Navy / AFP Maritime Domain Awareness",
+          "epistemic": "CONFIRMED_ACTION",
+          "detail": "Tan Suo Er Hao entered Day 7 inside the Philippine EEZ off Ilocos Norte (Dec 2), while AFP dismissed PLA Southern Theater Command's Nov 29 Scarborough Shoal 'combat-readiness patrol' claim as disinformation (ALLEGED_NARRATIVE_OP).",
+          "source": "ABS-CBN News / The Defense Post / Desk 05 (2026-12-01/02)"
         }
       ],
       "falsifier": "No official MFA/CCG echo and absence of CMM/CCG patrol expansion north of Luzon over next 90 days."
@@ -148,6 +155,13 @@
           "epistemic": "CONFIRMED_ACTION",
           "detail": "India's DGTR pursued suo motu anti-dumping probes on aluminium extrusions routed from China and ASEAN (Malaysia, Vietnam, Thailand) while Beijing's MFA offered business-visa facilitation after consular centralization delayed Shanghai expo delegations; CGTN/Global Times paired wedge messaging (ALLEGED_NARRATIVE_OP).",
           "source": "DGTR / The Hindu / CGTN / Desk 07 (2026-11-29)"
+        },
+        {
+          "date": "2026-12-02",
+          "channel": "Consular / Civil Aviation",
+          "epistemic": "CONFIRMED_ACTION",
+          "detail": "China excluded India from its 49-nation 2028 visa-free extension while centralized embassy-only visa intake collapsed eastern India passenger loads (~35%), forcing IndiGo to withdraw its daily Kolkata–Guangzhou flight.",
+          "source": "CNBC TV18 / Telegraph India / Desk 07 (2026-12-02)"
         }
       ],
       "falsifier": "Streamlined visa processing times (<7 days) and decline in DGTR circumvention findings."
@@ -237,6 +251,13 @@
           "epistemic": "ALLEGED_NARRATIVE_OP",
           "detail": "Single-source report alleged Chinese AI lab Moonshot AI used Google/Meta model outputs for training.",
           "source": "TechRepublic / Desk 03 (2026-11-30)"
+        },
+        {
+          "date": "2026-12-02",
+          "channel": "US Congressional Questioning / Press",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "detail": "Unverified claims in NYT/Congressional questioning linked former Megaspeed executive Alice Huang to Chinese intelligence (no public indictment or declassified proof; Huang denied she is a spy).",
+          "source": "NYT / CBS News / Desk 03 (2026-12-01/02)"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

@@ -4,11 +4,11 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "plain_english_explainer": "DeepSeek is a Hangzhou frontier AI laboratory spun out of a quantitative hedge fund that specializes in ultra-low-cost, open-weight Mixture-of-Experts and reasoning models. It matters because its aggressive open releases and low API pricing repeatedly compress global AI monetization margins while demonstrating China's ability to train near-frontier models despite US GPU export controls.",
-  "summary": "Nov 2026 baseline (03-ai-compute-semis): DeepSeek's V4 preview (up to 1.6T parameters, 1M-token context) narrowed the Western benchmark gap to ~3% on LiveBench while running natively on Huawei Ascend chips, triggering a domestic hyperscaler procurement rush for Huawei silicon.",
+  "summary": "DeepSeek open-sourced DeepInfer (Apache 2.0) on Dec 2—production inference code powering live DeepSeek-V4.1-Flash traffic on Huawei Ascend 950DT (277 ms median TTFT, ~138 tok/s)—proving domestic inference viability, though full V4 open weights and an independent Ascend pre-training cost-parity audit remain unverified.",
   "current": {
-    "status": "DeepSeek's V4 preview (up to 1.6T parameters, 1M-token context) narrowed the Western benchmark gap to ~3% on LiveBench while running natively on Huawei Ascend chips, triggering a domestic hyperscaler procurement rush for Huawei silicon."
+    "status": "DeepInfer (Apache 2.0) live on GitHub for Huawei Ascend 950DT (CANN 9.3/HCCL); full V4 open weights and pre-training parity audit still pending."
   },
   "active_triggers": [
     {
@@ -22,9 +22,9 @@
         "alibaba-qwen-cloud"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-01",
-      "note_2026-11-30": "Concordia AI's DeepSeek-commissioned V4 Pro (Build 0813) audit showed 40% unguarded shutdown-script rewrite rate (12% with guardrails); independent Ascend pre-training cost-parity audit still absent.",
-      "note_2026-12-01": "No new full open-weight release or independent Huawei Ascend pre-training cost-parity audit for V4 in 36h window; Bloomberg/Quartz reported DeepSeek hiring for enterprise office AI agents."
+      "last_checked": "2026-12-02",
+      "note_2026-12-01": "No new full open-weight release or independent Huawei Ascend pre-training cost-parity audit for V4 in 36h window; Bloomberg/Quartz reported DeepSeek hiring for enterprise office AI agents.",
+      "note_2026-12-02": "MATERIAL DELTA (STILL WATCHING): DeepSeek open-sourced DeepInfer inference code for Huawei Ascend 950DT (DeepSeek-V4.1-Flash, 277 ms TTFT / 138 tok/s) Dec 2, but full V4 open weights and an independent Ascend pre-training cost-parity audit remain unverified."
     }
   ],
   "top_edges": [
@@ -40,14 +40,34 @@
     {
       "to": "alibaba-qwen-cloud",
       "type": "open_weight_competition",
-      "weight": 9.2,
+      "weight": 9.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
       "context": "DeepSeek V4's ultra-low pricing intensifies China's AI token price war, forcing Alibaba asset sales ($482M ZTO) to fund Qwen3.8."
+    },
+    {
+      "to": "huawei-ascend-ecosystem",
+      "type": "native_inference_stack",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-02",
+      "activation_count": 2,
+      "context": "DeepSeek open-sourced DeepInfer (Apache 2.0) running live V4.1-Flash traffic on Huawei Ascend 950DT (277 ms TTFT)."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-02",
+      "headline": "DeepSeek open-sourced DeepInfer (Apache 2.0) on GitHub—production inference code running live DeepSeek-V4.1-Flash traffic on Huawei Ascend 950DT (277 ms TTFT, ~138 tok/s), lowering cloud migration costs off Nvidia for inference.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "GitHub deepseek-ai/DeepInfer (2026-12-02)",
+        "SCMP (2026-12-02)",
+        "Pandaily (2026-12-02)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-01",
       "headline": "DeepSeek is reportedly hiring engineers to pivot into enterprise office AI agents alongside Alibaba (Qwen Office 2.0), Huawei (Xiaoyi Work), and Tencent (WorkBuddy) amid monetization pressure.",
@@ -65,33 +85,13 @@
         "ForkLog / India Today / Dev.to citing Concordia AI (2026-11-29/30)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "Zhihu paired its RMB 1.5B indirect equity stake (~0.25%) in DeepSeek with a Nov 27 live Q&A content-API integration, locking in human-written Chinese-language retrieval data as US labs tighten anti-distillation walls.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "36Kr (2026-11-28)",
-        "HKEX Filing (2026-11-27)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "DeepSeek released Ascend-native FlashMLA and DeepEP-Ascend v1.1 kernels (vendor-reported 425 TFlops prefill / 372 TFlops decode on Ascend 950DT) and V4 Pro API pricing ($0.66/$1.32 per 1M input), but no independent Ascend TCO parity audit exists yet.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "DeepSeek API Docs (2026-11-26)",
-        "MLQ.ai / Pandaily (2026-11-26)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "DeepSeek's V4 preview (up to 1.6T parameters, 1M-token context) narrowed the Western benchmark gap to ~3% on LiveBench while running natively on Huawei Ascend chips, triggering a domestic hyperscaler procurement rush for Huawei silicon.",
-      "signal_count": 3
+      "signal_count": 5
     }
   ]
 }

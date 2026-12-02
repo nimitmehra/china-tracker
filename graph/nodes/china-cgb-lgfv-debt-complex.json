@@ -4,11 +4,11 @@
   "type": "macro_pillar",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "plain_english_explainer": "Chinese Government Bonds are Beijing's sovereign debt benchmarks and serve as the cleanest real-time gauge of domestic deflation expectations, while Local Government Financing Vehicles (LGFVs) are off-balance-sheet municipal borrowing arms used to fund infrastructure. Beijing's multi-year program swapping opaque LGFV debt into official municipal bonds lowers systemic default risk but channels cautious banks and insurers heavily into long-dated sovereign bonds.",
-  "summary": "Equity-bond divergence widened on Nov 30: CSRC's margin cut (100%->80%) and Central Huijin pledges lifted Shanghai Comp +1.89% (3,674.49), yet 10Y CGB stayed pinned at 1.597%-1.60% (30Y ~2.08%, US-China spread ~-334 bps) alongside weak iron ore (654-660 CNY/t), hot metal (~2.27M t/day), and Brent (-3.83% to $91.78).",
+  "summary": "China's 10Y CGB yield edged down to 1.57%–1.58% (30Y 2.06%–2.07%) on Dec 2 as the US 10Y Treasury jumped +2.66% to 5.054%, widening the US–China yield gap to ~-348 bps while November LGFV bond issuance froze at a 9-year low (RMB 70.6B).",
   "current": {
-    "status": "10Y CGB pinned at 1.59%-1.61% (30Y 2.07%-2.10%, ~333 bps below US 10Y) despite Nov 27 State Council Central Huijin equity rally; ICBC -2.74% 1D.",
+    "status": "10Y CGB 1.57%–1.58% (30Y 2.06%–2.07%); US 10Y 5.054% (~-348 bps spread); Nov LGFV issuance RMB 70.6B (9-year low).",
     "cgb_10y": "1.597%-1.60%",
     "cgb_30y": "~2.08%",
     "us_china_10y_spread": "~-334 bps",
@@ -27,13 +27,24 @@
         "anti-involution-campaign"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-01",
+      "last_checked": "2026-12-02",
       "note_2026-11-30": "10Y CGB held 1.597%-1.60% on Nov 30 (<1.50% trigger not breached) despite CSRC 80% margin cut & Shanghai Comp +1.89%; foreign CGB holdings topped CNY 3.2T.",
-      "note_2026-12-01": "10Y CGB drifted down to 1.58%–1.59% (30Y 2.06%–2.07%) on Dec 1 as big banks' 1.25% interbank deposit cut took effect; <1.50% trigger not breached."
+      "note_2026-12-01": "10Y CGB drifted down to 1.58%–1.59% (30Y 2.06%–2.07%) on Dec 1 as big banks' 1.25% interbank deposit cut took effect; <1.50% trigger not breached.",
+      "note_2026-12-02": "10Y CGB edged down to 1.57%–1.58% (30Y 2.06%–2.07%) on Dec 2 while US 10Y jumped to 5.054% (~-348 bps spread); <1.50% trigger not breached."
     }
   ],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-02",
+      "headline": "China 10Y CGB yield slipped to 1.57%–1.58% (30Y 2.06%–2.07%) as US 10Y Treasury surged +2.66% to 5.054%, widening the US–China 10Y spread to ~-348 bps amid a 9-year LGFV issuance freeze.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Trading Economics / ChinaBond (2026-12-02)",
+        "Market Data Snapshot (2026-12-02)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-01",
       "headline": "10Y CGB yield drifted down to 1.58%–1.59% (30Y 2.06%–2.07%, ~333 bps below US 10Y at 4.923%) on Dec 1 as big banks' 1.25% interbank deposit rate cuts took effect; Brent crude plunged -6.71% to $89.24/bbl (-24.14% 1M) on OPEC+ stalemate and cooling China stockpiling.",

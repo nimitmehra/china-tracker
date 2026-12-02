@@ -1,0 +1,48 @@
+{
+  "id": "pla-asat-orbital-weapons",
+  "name": "PLA Orbiting Kinetic ASAT Weapons Program",
+  "type": "capability",
+  "cluster": "pla_maritime",
+  "created": "2026-12-02",
+  "last_updated": "2026-12-02",
+  "plain_english_explainer": "China's orbiting kinetic anti-satellite (ASAT) weapon is a space-based spacecraft designed to physically strike or disable another satellite in low-Earth orbit using a projectile rather than a ground-launched missile. It matters because an orbital platform compresses warning times against US and allied reconnaissance, navigation, and broadband constellations (like Starlink/Starshield) while avoiding the international backlash of a debris-generating 2007-style ground-launched test.",
+  "summary": "On Dec 2, 2026, the Pentagon formally confirmed China tested an orbiting kinetic ASAT weapon in low-Earth orbit in late October without creating a debris field; President Trump responded by touting US Space Force orbital tests ahead of Miami Trump–Xi talks.",
+  "current": {
+    "status": "Pentagon-confirmed late-October 2026 debris-free LEO orbiting kinetic ASAT test; Beijing's Washington embassy issued a boilerplate 'peaceful use' denial."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "central-military-commission",
+      "type": "strategic_capability",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-02",
+      "activation_count": 2,
+      "context": "Pentagon-confirmed Oct 2026 debris-free LEO kinetic ASAT test demonstrates resilient PLA R&D despite 5 vacant CMC seats."
+    },
+    {
+      "to": "qianfan-guowang-constellations",
+      "type": "orbital_domain_synergy",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-02",
+      "activation_count": 1,
+      "context": "Orbital kinetic strike capability complements China's expanding LEO mega-constellations."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-02",
+      "headline": "Pentagon formally confirmed China tested an orbiting kinetic anti-satellite (ASAT) weapon in low-Earth orbit in late October 2026 without creating a debris field; Trump said the US is also testing space-control assets.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "The Guardian / Pentagon statement (2026-12-02)",
+        "AP News / BBC (2026-12-02)",
+        "SCMP (2026-12-02)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-02",
   "plain_english_explainer": "The Chinese Communist Party's powerful internal anti-corruption and political-loyalty watchdog, operating outside the regular court system to detain and investigate Party officials. Its standard phrase—\"suspected serious violations of discipline and law\"—serves as the definitive public signal that a senior official's political career is over.",
   "summary": "Nov 2026 baseline (01-ccp-politics-society): Spearheading the November 2026 probe into Chen Jining after driving the expulsion of 33 senior officials ratified at October's Fifth Plenum.",
   "current": {
@@ -23,6 +23,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-02",
+      "headline": "Former Guangxi chairman Lan Tianli was sentenced to death with a 2-year reprieve (commuting to life without parole) for taking RMB 587M (~$88M) in bribes; HKSAR gazetted immediate civil-service disciplinary & 50% pay-forfeiture rules (Dec 2).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Xinhua (2026-11-27)",
+        "Caixin Global (2026-12-01)",
+        "HKSAR Gazette / The Standard (2026-12-02)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-29",
       "headline": "Anti-graft and counter-espionage deterrence widened: Gold Wall Press publicized a rare espionage death sentence for former central-ministry official 'Ma' (Nov 23), while CR Land President Xu Rong resigned (Nov 25) amid Caixin-reported official questioning.",

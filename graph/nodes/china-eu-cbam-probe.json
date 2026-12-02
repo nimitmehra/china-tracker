@@ -1,0 +1,39 @@
+{
+  "id": "china-eu-cbam-probe",
+  "name": "MOFCOM EU Carbon Border Adjustment (CBAM) Probe",
+  "type": "policy_regime",
+  "cluster": "wider_world",
+  "created": "2026-12-02",
+  "last_updated": "2026-12-02",
+  "plain_english_explainer": "China's Ministry of Commerce (MOFCOM) opened a formal trade-barrier consultation on December 2, 2026, investigating whether the European Union's Carbon Border Adjustment Mechanism (CBAM)—a carbon tariff on imported steel, aluminum, and downstream metal/machinery goods—discriminates against Chinese exporters. It matters because Beijing is using legal climate-trade counter-offensives rather than immediate auto tariffs to push back against Europe's widening green-tech trade wall.",
+  "summary": "MOFCOM opened a consultation through Dec 31, 2026 probing whether the EU's Carbon Border Adjustment Mechanism (CBAM) discriminates against Chinese firms as EU lawmakers expand CBAM downstream and EU biodiesel producers back an anti-dumping probe into Chinese SAF.",
+  "current": {
+    "status": "MOFCOM CBAM discrimination consultation open through Dec 31, 2026; EU biodiesel producers backing parallel SAF anti-dumping probe."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "eu-hybrid-safeguard-2026-2614",
+      "type": "trade_countermeasure",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-02",
+      "activation_count": 2,
+      "context": "MOFCOM opened an EU CBAM discrimination probe (Dec 2) rather than immediate auto-tariff retaliation against Regulation 2026/2614."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-02",
+      "headline": "MOFCOM opened a consultation through Dec 31, 2026 probing whether the EU's CBAM carbon tariff discriminates against Chinese exporters, while the European Biodiesel Board backed an EU anti-dumping probe into Chinese/Singaporean SAF.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Xinhua / Global Times (2026-12-02)",
+        "ESG News / Mysteel (2026-12-02)",
+        "Oils & Fats International (2026-12-02)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

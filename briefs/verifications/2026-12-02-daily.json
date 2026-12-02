@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-02",
+  "edition": "daily",
+  "status": "FLAG",
+  "claims_checked": 48,
+  "critical_issues": [],
+  "minor_issues": [
+    "DeepSeek headline omitted 'reportedly' before 'shift 2027 budgets from Nvidia' (even though the following sentence properly attributed it to Reuters); added 'reportedly' inline.",
+    "Watching next omitted 'reportedly' on the Stage-1 REPORTED item 'J-15T carrier fighters spotted with domestic WS-10H engines'; added 'reportedly' inline.",
+    "Kim Jong-un Event Watch said 'signing bilateral deals' whereas Stage-1 specifies 'announcement of important bilateral agreements'; tightened to 'announcing bilateral agreements' and glossed Zhongnanhai.",
+    "Also Making News referenced 'Thailand's November 30 Shan State ban' without specifying it was a chemical-export ban into Myanmar's Shan State; clarified inline.",
+    "India\u2013China Pulse point #1 was 86 words (1 word over the 85-word target warning); trimmed cleanly to 83 words."
+  ],
+  "unexplained_china_jargon": [
+    "Zhongnanhai (glossed inline in Section I as 'Beijing's top Party compound')",
+    "CMC in Watching next (expanded inline to 'Central Military Commission (CMC)')"
+  ],
+  "tone_score": 9.2,
+  "word_count": 1784,
+  "render_stats": {
+    "total_words": 1775,
+    "total_points": 12,
+    "max_point_words": 86,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 1
+  },
+  "elapsed_s": 573.5
+}

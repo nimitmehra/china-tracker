@@ -5,8 +5,8 @@
   "camp_b": "Commercial interdependence keeps trade flowing ($105.93B 9M-2026 deficit) while tactical border/flight normalization stabilizes bilateral business",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-11-30",
-  "summary": "Structural supply-chain leverage remains active ahead of the Jan 10 rare-earth cliff and Nov 18 TBM curbs, but Thailand's Nov 30 ban on rare-earth mining chemicals to Myanmar exposes China's own upstream HREE vulnerability while India's calibrated Press Note 3 relaxation shows selective pragmatism.",
+  "last_updated": "2026-12-02",
+  "summary": "Administrative and consular chokepoints tightened on Dec 2 (India excluded from China's 49-nation visa-free extension; IndiGo withdrew Kolkata–Guangzhou), even as ex-China rare-earth separation milestones (Energy Fuels Utah Gd/Tb validation; REMX +4.53%) and Thai-Myanmar chemical-export data highlighted long-term erosion of Beijing's monopoly.",
   "evidence_for_a": [
     {
       "date": "2026-11-26",
@@ -38,6 +38,14 @@
       "evidence": "India's DGTR widened late-Nov anti-dumping enforcement into Chinese pharma APIs (6-APA, >90% China dependency) and halo-butyl rubber; China's statutory Tibet border-infrastructure buildout continues outpacing India's annual BRO budgets.",
       "sources": [
         "Desk 07 (2026-11-29)"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "China excluded India from its 49-nation 2028 visa-free extension while centralized embassy-only visa rules collapsed eastern India loads (~35%) and forced IndiGo to withdraw its daily Kolkata–Guangzhou flight.",
+      "sources": [
+        "CNBC TV18 / Telegraph India / gov.cn (2026-12-02)"
       ]
     }
   ],
@@ -80,6 +88,15 @@
       "evidence": "Thailand banned rare-earth mining chemical exports to Myanmar's Shan State (eff Nov 30), creating a reverse chokepoint on China's upstream HREE pipeline; India's calibrated Press Note 3 relaxation (10% passive automatic route + 60-day fast-track) showed selective pragmatism.",
       "sources": [
         "Bangkok Post / SMM / Desk 07 & 09 (2026-11-30)"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Ex-China heavy rare-earth separation hit Japanese magnet-maker validation (Energy Fuels Utah) and Phoenix Tailings signed a 5-year US-Brazil processing pact (REMX +4.53%), while Thai PBS data exposed China's Myanmar chemical-supply dependence.",
+      "sources": [
+        "Energy Fuels / Mining.com (2026-12-01/02)",
+        "Thai PBS World (2026-12-02)"
       ]
     }
   ],

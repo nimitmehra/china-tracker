@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-12-02",
   "plain_english_explainer": "China's cabinet-level fiscal ministry that manages central government budgets, sovereign and special treasury bond issuance, tax policy, and local government debt quotas. It is the primary institution capable of deploying direct fiscal stimulus or restructuring off-balance-sheet municipal debt when monetary easing loses traction.",
   "summary": "Nov 2026 baseline (02-domestic-economy-sectors): Entering the 15th Five-Year Plan (2026–2030), the MoF is prioritizing execution of previously allocated special treasury bonds and the RMB 10 trillion LGFV hidden-debt swap rather than unveiling a sudden late-2026 headline stimulus package.",
   "current": {
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-02",
+      "headline": "MoF set its sixth 2026 Hong Kong offshore yuan ('dim sum') sovereign bond sale for Dec 9 (RMB 9B / ~$1.35B) as Premier Li Qiang hosted IMF, World Bank, and OECD heads at the Xiamen '1+10' Dialogue.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "HKMA / info.gov.hk (2026-12-02)",
+        "Gov.cn / Newsquawk (2026-12-02)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-26",
       "headline": "Entering the 15th Five-Year Plan (2026–2030), the MoF is prioritizing execution of previously allocated special treasury bonds and the RMB 10 trillion LGFV hidden-debt swap rather than unveiling a sudden late-2026 headline stimulus package.",

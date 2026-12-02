@@ -4,18 +4,18 @@
   "type": "macro_pillar",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-12-02",
   "plain_english_explainer": "Off-balance-sheet investment companies created by Chinese municipal governments to borrow money for infrastructure and land development outside official fiscal quotas. Resolving their massive hidden debt without triggering regional bank defaults is central to restoring local fiscal capacity across China.",
-  "summary": "Nov 2026 baseline (02-domestic-economy-sectors): Beijing's RMB 10 trillion debt-swap rollout remains on schedule in late 2026, cutting average LGFV borrowing costs by over 2.5 percentage points and phasing out most legacy shells, though Fitch Ratings warns self-sufficiency remains weak.",
+  "summary": "Onshore LGFV bond issuance plunged to a 9-year low of RMB 70.6B in November 2026 (17% of last year; lowest since May 2017) after Zhuhai Huafa Group's overdue trust payments sparked credit-spread widening and WMP redemption pressure.",
   "current": {
-    "status": "Beijing's RMB 10 trillion debt-swap rollout remains on schedule in late 2026, cutting average LGFV borrowing costs by over 2.5 percentage points and phasing out most legacy shells, though Fitch Ratings warns self-sufficiency remains weak."
+    "status": "Primary-market freeze (Nov issuance RMB 70.6B, -83% YoY) following Zhuhai Huafa trust stress; WMP self-discipline code tightened."
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "yield_compression",
-      "weight": 9.2,
+      "weight": 9.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-02",
+      "headline": "China's onshore LGFV bond issuance collapsed to RMB 70.6B in November (17% of last year; lowest since May 2017) after Zhuhai Huafa Group's overdue trust payments triggered credit-spread widening and WMP redemption pressure.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Lianhe Zaobao / Bloomberg data (2026-12-01)",
+        "Caixin Global (2026-12-01)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-26",
       "headline": "Beijing's RMB 10 trillion debt-swap rollout remains on schedule in late 2026, cutting average LGFV borrowing costs by over 2.5 percentage points and phasing out most legacy shells, though Fitch Ratings warns self-sufficiency remains weak.",

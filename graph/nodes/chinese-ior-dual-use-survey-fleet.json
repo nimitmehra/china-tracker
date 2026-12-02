@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-12-02",
   "plain_english_explainer": "These civilian-flagged Chinese oceanographic, geophysical, and space-tracking ships operate across the Indian Ocean officially for marine science and satellite telemetry. Indian and Western navies classify them as dual-use military-civil fusion assets because seabed bathymetry and thermal-layer mapping directly support People's Liberation Army Navy (PLAN) submarine operations and missile-test monitoring.",
   "summary": "Nov 2026 baseline (07-india-china-direct): In 2026, Beijing's survey vessels sustain persistent Indian Ocean sweeps and shifted port replenishment calls from Sri Lanka to President Mohamed Muizzu's Maldives under continuous Indian Navy surveillance.",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "pla-tibetan-xinjiang-lac-infrastructure",
       "type": "two_front_maritime_land",
-      "weight": 4.14,
+      "weight": 4.07,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-02",
+      "headline": "Indian Navy Chief Adm. Krishna Swaminathan stated (Dec 2) that China's expanding IOR presence since 2008 has not posed a direct naval threat so far, while confirming India's 230-ship, 500-aircraft, and 3-carrier roadmap.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Hindustan Times (2026-12-02)",
+        "India Gazette / Economic Times (2026-12-02)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-26",
       "headline": "In 2026, Beijing's survey vessels sustain persistent Indian Ocean sweeps and shifted port replenishment calls from Sri Lanka to President Mohamed Muizzu's Maldives under continuous Indian Navy surveillance.",

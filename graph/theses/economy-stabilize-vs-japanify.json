@@ -5,8 +5,8 @@
   "camp_b": "Fourth-year property collapse (-21.6%), stalled retail (+0.4%), and 1.62% 10Y CGB yields lock China into a prolonged balance-sheet deflation trap",
   "current_lean": "leaning_b",
   "confidence": "high",
-  "last_updated": "2026-12-01",
-  "summary": "China's K-shaped deflationary split sharpened on Dec 1: private RatingDog PMI (51.6), surging Nov NEV deliveries, and a new Biomanufacturing 5-Year Plan buoyed industrial volume, but fastest factory price discounting since July 2025, 1.58%–1.59% 10Y CGB yields, sub-$90 Brent (-6.71%), EU's Dec 1 hybrid cap, and a joint US business-risk advisory reinforced Japanification pressures.",
+  "last_updated": "2026-12-02",
+  "summary": "China's K-shaped Japanification split deepened on Dec 2: onshore LGFV bond issuance plunged to a 9-year low (RMB 70.6B) after Zhuhai Huafa's overdue trust payments, 10Y CGB yields fell to 1.57%–1.58% (~-348 bps vs US 10Y), and BYD (-6.93%) revealed ~6% YoY domestic retail contraction despite record exports and a record 35.8 Caixin New Economy Index.",
   "evidence_for_a": [
     {
       "date": "2026-11-26",
@@ -56,6 +56,14 @@
         "S&P Global / RatingDog (2026-12-01)",
         "CnEVPost (2026-12-01)",
         "State Council (2026-11-30)"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Caixin BBD New Economy Index hit a record 35.8 in Nov (+0.4 MoM), while Chery opened a $319M Vietnam NEV plant (120k–200k/yr) with companion chip/robotics facilities.",
+      "sources": [
+        "Caixin Global (2026-12-01/02)"
       ]
     }
   ],
@@ -109,6 +117,16 @@
         "market-data.json (2026-12-01)",
         "US State Dept (2026-11-30)",
         "EU Official Journal (2026-12-01)"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Onshore LGFV bond issuance collapsed to a 9-year low (RMB 70.6B in Nov) after Zhuhai Huafa missed trust payments; 10Y CGB hit 1.57%–1.58% (~-348 bps vs US 10Y 5.054%); BYD (-6.93%) and Geely saw YoY domestic China retail declines masked only by exports.",
+      "sources": [
+        "Lianhe Zaobao / Caixin (2026-12-01)",
+        "Market Data Snapshot (2026-12-02)",
+        "Yicai / SCMP (2026-12-02)"
       ]
     }
   ],

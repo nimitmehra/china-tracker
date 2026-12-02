@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-12-02",
   "plain_english_explainer": "China's third and most advanced aircraft carrier, the Fujian is the first Chinese flattop equipped with an Electromagnetic Aircraft Launch System (EMALS) rather than a ski-jump ramp. Electromagnetic catapults allow the carrier to launch heavier stealth fighters and fixed-wing radar planes, closing a decades-long gap with U.S. Navy supercarriers.",
   "summary": "Nov 2026 baseline (05-pla-cmc-maritime): Commissioned on November 5, 2025, the Fujian spent 2026 executing intensive cross-theater sea trials and catapult integration work-ups with its J-35, J-15T, and KJ-600 air wing ahead of full combat capability.",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "type-076-sichuan",
       "type": "carrier_doctrine",
-      "weight": 9.2,
+      "weight": 9.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-02",
+      "headline": "Operational, serial-numbered PLAN J-15T catapult-capable carrier fighters arrived ahead of the Dec 7–13 Zhuhai Airshow powered by domestic WS-10H ('Sea Taihang') engines instead of Russian AL-31F powerplants.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "SCMP (2026-12-02)",
+        "The Aviationist (2026-12-02)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-26",
       "headline": "Commissioned on November 5, 2025, the Fujian spent 2026 executing intensive cross-theater sea trials and catapult integration work-ups with its J-35, J-15T, and KJ-600 air wing ahead of full combat capability.",
