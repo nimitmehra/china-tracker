@@ -4,9 +4,9 @@
   "type": "company_champion",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "plain_english_explainer": "CATL is the world's largest electric-vehicle and grid energy-storage battery manufacturer, anchoring China's global dominance across lithium refining and cell production. Its equity performance and production schedules act as a leading indicator for global EV demand, battery-chemical pricing, and industrial overcapacity pressure.",
-  "summary": "Nov 2026 baseline (09-quant-markets-commodities): In late November 2026, CATL's Shenzhen shares slipped to RMB 204.22 (-47.79% 3M), breaking below an RMB 1 trillion market capitalization on reported November energy-storage output cuts despite upcoming December inclusion in the expanded Hang Seng Tech Index.",
+  "summary": "CATL (300750.SZ, -0.54% 1D, -16.30% 1M) sued a Fuzhou used-car dealer for RMB 100M+ over patents in used EVs carrying rival Sunwoda batteries (Caixin Dec 2), signaling downstream IP enforcement amid a 2,608.5 GWh industry battery-expansion pipeline.",
   "current": {
     "status": "300750.SZ RMB 212.80 (-3.27% 1D, -14.65% 1M, -42.95% 3M), sliding in sympathy with BYD's EV target miss and EU hybrid-cap friction."
   },
@@ -15,7 +15,7 @@
     {
       "to": "catl-debrecen",
       "type": "eu_localization",
-      "weight": 9.05,
+      "weight": 8.9,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-02",
+      "headline": "CATL sued a Fuzhou used-car dealer for RMB 100M+ over patents in used EVs with rival Sunwoda batteries, as CATL shares sat -16.30% 1M amid battery overcapacity.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "Caixin Global (2026-12-02)",
+        "Market Data Snapshot (2026-12-03)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-02",
       "headline": "CATL (300750.SZ) slid -3.27% to RMB 212.80 (-14.65% 1M) alongside BYD (-6.93%) and Xiaomi (-2.88%) on China EV domestic demand contraction and EU hybrid-cap friction.",

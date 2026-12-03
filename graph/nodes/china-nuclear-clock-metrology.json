@@ -1,0 +1,48 @@
+{
+  "id": "china-nuclear-clock-metrology",
+  "name": "China Thorium-229 Nuclear Clock Program",
+  "type": "tech_capability",
+  "cluster": "hardtech_space",
+  "created": "2026-12-03",
+  "last_updated": "2026-12-03",
+  "plain_english_explainer": "A next-generation precision timekeeping technology that tracks energy transitions inside the tightly shielded nucleus of thorium-229 atoms rather than outer electrons, making it far more resistant to electromagnetic interference than standard atomic clocks. Because China now operates two of the world's three working prototypes (at USTC and Tsinghua, alongside Vienna), it gains a foundational dual-use edge in GPS-denied submarine and spacecraft navigation.",
+  "summary": "USTC physicists led by Pan Jianwei published Physical Review Letters results (reported Dec 2) operating a solid-state thorium-229 nuclear clock continuously for 30 hours, giving China two of the world's three working nuclear clocks alongside Tsinghua's October 2026 prototype and TU Wien.",
+  "current": {
+    "status": "USTC achieved 30-hour continuous solid-state thorium-229 nuclear clock operation (PRL, 2026-12-02); China holds 2 of 3 global prototypes.",
+    "lead_institution": "USTC (Pan Jianwei) & Tsinghua University"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "ustc-zuchongzhi-quantum",
+      "type": "quantum_metrology_synergy",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-03",
+      "activation_count": 1,
+      "context": "Pan Jianwei's USTC team ran a solid-state thorium-229 nuclear clock for 30 continuous hours (Dec 2)."
+    },
+    {
+      "to": "pla-asat-orbital-weapons",
+      "type": "dual_use_pnt_resilience",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-03",
+      "activation_count": 1,
+      "context": "Jam-resistant nuclear clocks underpin GPS-denied submarine, spacecraft, and orbital PNT."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-02",
+      "headline": "USTC physicists led by Pan Jianwei ran a solid-state thorium-229 nuclear clock continuously for 30 hours (PRL), giving China 2 of the world's 3 working prototypes.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Physical Review Letters / SCMP (2026-12-02)",
+        "Xinhua (2026-12-02)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

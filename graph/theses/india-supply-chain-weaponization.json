@@ -5,8 +5,8 @@
   "camp_b": "Commercial interdependence keeps trade flowing ($105.93B 9M-2026 deficit) while tactical border/flight normalization stabilizes bilateral business",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-02",
-  "summary": "Administrative and consular chokepoints tightened on Dec 2 (India excluded from China's 49-nation visa-free extension; IndiGo withdrew Kolkata–Guangzhou), even as ex-China rare-earth separation milestones (Energy Fuels Utah Gd/Tb validation; REMX +4.53%) and Thai-Myanmar chemical-export data highlighted long-term erosion of Beijing's monopoly.",
+  "last_updated": "2026-12-03",
+  "summary": "Consular friction remained live on Dec 2–3 as China's Kolkata Consul General pledged to restore local visa services after the October shutdown disrupted eastern India links (while India stays off China's 49-nation visa-free list), even as Global Times warned New Delhi during US–India BTA talks.",
   "evidence_for_a": [
     {
       "date": "2026-11-26",
@@ -46,6 +46,16 @@
       "evidence": "China excluded India from its 49-nation 2028 visa-free extension while centralized embassy-only visa rules collapsed eastern India loads (~35%) and forced IndiGo to withdraw its daily Kolkata–Guangzhou flight.",
       "sources": [
         "CNBC TV18 / Telegraph India / gov.cn (2026-12-02)"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "China's Kolkata Consul General pledged to restore local visa services after the late-October shutdown disrupted eastern India travel, while India remains excluded from China's 49-nation visa-free list and Global Times warned against US 'replacing China' rhetoric during US–India BTA talks.",
+      "sources": [
+        "Economic Times (2026-12-02)",
+        "The Print (2026-12-02)",
+        "Global Times / PIB India (2026-12-02)"
       ]
     }
   ],

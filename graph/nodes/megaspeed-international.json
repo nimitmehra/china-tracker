@@ -4,9 +4,9 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-03",
   "plain_english_explainer": "Megaspeed International is a Singapore-based data-center operator and Nvidia hardware partner investigated by US authorities as a potential conduit for diverting restricted AI GPUs into China. It matters because its blacklisting—and CEO Jensen Huang's ties to former Megaspeed executive Alice Huang—became the flashpoint triggering bipartisan US congressional legislation to mandate chip location-verification and seal Southeast Asian smuggling routes.",
-  "summary": "US BIS-blacklisted Singapore cloud operator Megaspeed International is at the center of an escalating AI-chip diversion scandal: leaked 2024–2025 records revealed $13.3B in Nvidia chip contracts tied to Alibaba's Apex Enterprise Solutions and Inspur-linked Aivres Systems, prompting Nvidia to freeze ASEAN AI-server shipments.",
+  "summary": "House committee chairs stated Nvidia General Counsel Tim Teter's 9+ hour Dec 2 deposition contradicted CEO Jensen Huang on export-control due diligence and whether Megaspeed was on internal 'no-sell lists', raising statutory liability risk ahead of Huang's Dec 3 Senate Banking hearing.",
   "current": {
     "status": "On 2026-11-23, US BIS placed Megaspeed International and six Southeast Asian affiliates on the Entity List over suspected illicit Nvidia GPU diversion to China, coinciding with Jensen Huang's reinstatement as Nvidia CEO."
   },
@@ -17,12 +17,22 @@
       "type": "smuggling_enforcement",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-12-01",
-      "activation_count": 9,
-      "context": "Leaked records exposed $13.3B Megaspeed-Nvidia deals (Alibaba Apex, Inspur-linked Aivres); Nvidia froze ASEAN shipments & launched Fleet Intelligence."
+      "last_activated": "2026-12-03",
+      "activation_count": 10,
+      "context": "Nvidia GC Tim Teter contradicted Jensen Huang in a 9+ hr Dec 2 House deposition over Megaspeed compliance."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-02",
+      "headline": "Nvidia GC Tim Teter contradicted CEO Jensen Huang in a 9+ hr House deposition over Megaspeed due diligence and internal 'no-sell lists'.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-03)",
+        "The Guardian / CBS News / CNBC (2026-12-02/03)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-01",
       "headline": "Leaked 2024–2025 Megaspeed records exposed $13.3B in Nvidia AI-chip contracts and deposits involving Entity-Listed Alibaba Singapore unit Apex Enterprise Solutions and Inspur-linked California vendor Aivres Systems.",
@@ -63,31 +73,13 @@
         "Bloomberg / Benzinga (2026-11-27)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-11-28",
-      "headline": "Chinese collateral loan filings (Nov 27) revealed a banned 1,500 kg Nvidia GB300 NVL72 rack (RMB 96M loan) and GB200 server in Shanghai linked to BIS-blacklisted Megaspeed founder Alice Huang.",
-      "epistemic": "REPORTED",
-      "sources": [
-        "Business Today / Engadget / BigGo (2026-11-27)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "On 2026-11-23, US BIS placed Megaspeed International and six Southeast Asian affiliates on the Entity List over suspected illicit Nvidia GPU diversion to China, coinciding with Jensen Huang's reinstatement as Nvidia CEO.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 03-ai-compute-semis (2026-11-26)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "On 2026-11-23, US BIS placed Megaspeed International and six Southeast Asian affiliates on the Entity List over suspected illicit Nvidia GPU diversion to China, coinciding with Jensen Huang's reinstatement as Nvidia CEO.",
-      "signal_count": 1
+      "signal_count": 3
     }
   ]
 }

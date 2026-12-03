@@ -4,9 +4,9 @@
   "type": "institution",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "plain_english_explainer": "The Chinese Communist Party's powerful internal anti-corruption and political-loyalty watchdog, operating outside the regular court system to detain and investigate Party officials. Its standard phrase—\"suspected serious violations of discipline and law\"—serves as the definitive public signal that a senior official's political career is over.",
-  "summary": "Nov 2026 baseline (01-ccp-politics-society): Spearheading the November 2026 probe into Chen Jining after driving the expulsion of 33 senior officials ratified at October's Fifth Plenum.",
+  "summary": "CCDI escalated pre-21st Party Congress vetting on Dec 2, placing former Hunan/Hainan Party Secretary Shen Xiaoming under investigation 26 days after his NPC move, while former Inner Mongolia Chairwoman Wang Lixia received life imprisonment (avoiding life without parole via 'major meritorious service' by implicating other officials).",
   "current": {
     "status": "Post-Fifth Plenum anti-graft and counter-espionage deterrence actively targeting Politburo technocrats (Chen Jining), central-ministry officials, and Tier-1 central SOE executives (CR Land)."
   },
@@ -23,6 +23,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-02",
+      "headline": "CCDI detained former Hunan/Hainan chief Shen Xiaoming (26 days post-NPC transfer) as former Inner Mongolia chair Wang Lixia received life with leniency for implicating other officials.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Caixin Global (2026-12-02/03)",
+        "Xinhua (2026-12-02)",
+        "SCMP (2026-12-03)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-02",
       "headline": "Former Guangxi chairman Lan Tianli was sentenced to death with a 2-year reprieve (commuting to life without parole) for taking RMB 587M (~$88M) in bribes; HKSAR gazetted immediate civil-service disciplinary & 50% pay-forfeiture rules (Dec 2).",

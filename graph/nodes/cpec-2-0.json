@@ -4,9 +4,9 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "plain_english_explainer": "CPEC is China's flagship Belt and Road overland corridor connecting Xinjiang to Pakistan's Arabian Sea port of Gwadar via highways, energy grids, and planned railways. Its \"CPEC 2.0\" rebrand shifts focus from debt-heavy infrastructure toward agriculture, IT, and Balochistan minerals, but it remains critical as a strategic bypass of the Malacca Strait and a barometer of Beijing's debt exposure in Islamabad.",
-  "summary": "Nov 2026 baseline (08-pakistan-sasia-influence): In Nov 2026, Beijing rolled over $4 billion in Pakistani loans to maintain liquidity while Gwadar underutilization, ML-1 financing delays, and Balochistan insurgent threats keep physical expansion stalled.",
+  "summary": "Pakistan widened multi-vector hedging on Dec 2–3—PM Sharif flew to Tehran for the ECO Summit while Finance Minister Aurangzeb met US Treasury Sec. Bessent and US FinCEN targeted UBL's UAE branches—even as CPEC ML-1 rail financing remains unsigned.",
   "current": {
     "status": "In Nov 2026, Beijing rolled over $4 billion in Pakistani loans to maintain liquidity while Gwadar underutilization, ML-1 financing delays, and Balochistan insurgent threats keep physical expansion stalled."
   },
@@ -21,17 +21,18 @@
         "shenzhou-24-suparco"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "note_2026-11-30": "No insurgent halt or ML-1 financing close; Planning Minister Ahsan Iqbal pitched a DRC-PIDE export study in Beijing (Nov 29) with no new credit lines signed.",
       "note_2026-12-01": "No insurgent halt or ML-1 railway financing close in 36h window (PM Shehbaz Sharif on 4-day Moscow visit); China-built PEACE cable under repair through Dec 10.",
-      "note_2026-12-02": "UNCHANGED: No CPEC workforce halt or ML-1 rail financing close; Khunjerab agricultural 'Green Channel' opened Dec 2 while PM Sharif signed 16 Moscow deals."
+      "note_2026-12-02": "UNCHANGED: No CPEC workforce halt or ML-1 rail financing close; Khunjerab agricultural 'Green Channel' opened Dec 2 while PM Sharif signed 16 Moscow deals.",
+      "note_2026-12-03": "UNCHANGED (WATCHING): No CPEC workforce halt or ML-1 rail financing close in 36h; PM Sharif flew to Tehran (ECO Summit) while FinMin Aurangzeb met US Treasury Sec. Bessent."
     }
   ],
   "top_edges": [
     {
       "to": "hangor-class-submarines",
       "type": "iron_brother_security",
-      "weight": 9.05,
+      "weight": 8.9,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -40,7 +41,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "space_diplomacy",
-      "weight": 9.05,
+      "weight": 8.9,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -48,6 +49,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-03",
+      "headline": "PM Sharif flew to Tehran for the ECO Summit while FinMin Aurangzeb met US Treasury Sec. Bessent and US FinCEN targeted UBL's UAE branches over Iran links.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Dawn (2026-12-03)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-02",
       "headline": "China and Pakistan operationalized a fast-track agricultural 'Green Channel' at Khunjerab–Sost (~30% faster clearance) alongside a Tiangong space-sample handover, even as PM Sharif and Army Chief Munir signed ~16 Moscow deals targeting $5B trade by 2030.",
@@ -69,42 +79,13 @@
         "Global Times (2026-12-01)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "No insurgent halt or ML-1 financing close (neither NDRC nor ADB signed main ML-1 construction loan); State Bank of Pakistan data (Nov 29) showed Pakistan's bilateral trade deficit with China hit $6.717B in Q1 FY26-27 (+26% YoY regional deficit jump).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Dawn / State Bank of Pakistan (2026-11-29)",
-        "APP / PID (2026-11-27)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-11-28",
-      "headline": "Nov 27 Beijing talks between Pakistani Planning Minister Ahsan Iqbal and NDRC Vice Chairman Zhou Haibing confirmed no ML-1 financing close and Gwadar still lacks regular COSCO shipping; no major insurgent work-stoppage in window.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "PID Pakistan (2026-11-27)",
-        "The Daily CPEC (2026-11-27)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "In Nov 2026, Beijing rolled over $4 billion in Pakistani loans to maintain liquidity while Gwadar underutilization, ML-1 financing delays, and Balochistan insurgent threats keep physical expansion stalled.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 08-pakistan-sasia-influence (2026-11-26)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "In Nov 2026, Beijing rolled over $4 billion in Pakistani loans to maintain liquidity while Gwadar underutilization, ML-1 financing delays, and Balochistan insurgent threats keep physical expansion stalled.",
-      "signal_count": 1
+      "signal_count": 4
     }
   ]
 }

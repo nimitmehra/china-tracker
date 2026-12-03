@@ -2,37 +2,35 @@
   "date": "2026-11-29",
   "edition": "weekly",
   "status": "FAIL",
-  "claims_checked": 142,
+  "claims_checked": 96,
   "critical_issues": [
-    "[V1 \u2014 Python Linter Gate: Point Cap Overflow] Brief contains 22 story points (hard cap: 20 for weekly). Fix: Merge 3 Writer-split pairs back to Stage-1's structure to hit 19 points total: (1) Merge the 2 points in 'Elite Purges & Governance Strain' into 1 tight point (Chen Jining probe + 20-seat Politburo + 5 empty CMC seats, noting Ma's espionage death sentence and Xu Rong's reported questioning in one clause); (2) Merge the 2 maritime/PLA points in 'Global Trade Walls & Indo-Pacific Maritime Pressure' (Scarborough Shoal/Japan OSA/Tan Suo Er Hao + Fujian 800m civilian-ship bridge/Senkaku/Tuo Chiang) into 1 unified gray-zone coercion point; and (3) Merge the Megaspeed Blackwell smuggling point and Western chip-control/ASML servicing point in 'AI Silicon, Export Controls & Nuclear Energy' into 1 tight export-controls point (or keep those 2 separate if staying at 20 points).",
-    "[V1 \u2014 Python Linter Gate: Word Cap Overflow] Total rendered brief is 3,815 words (hard cap: 3,300; +10% overflow ceiling: 3,630). Fix: Beyond merging 3 points (~240 words saved), tighten each remaining story point from ~76\u201384 words to ~58\u201366 words (~260 words saved), remove the duplicated 'Taken together, ' prefix from all 7 section takeaways, and trim ~120 words across Sections III, IV, VI, and VII so the rendered brief lands cleanly at ~3,100\u20133,250 words.",
-    "[V2 \u2014 Fabricated/Ungrounded Model Name in Section VII] Deep-Dive Queue item 1 cites 'Qwen3.8', which does NOT exist anywhere in the Stage-1 shortlist or market_data_compact (only Alibaba's generic 'Qwen AI capex' role appears). Fix: Replace 'DeepSeek V4, Qwen3.8 & Huawei Ascend Tau Stack' with grounded Stage-1 names: 'DeepSeek V4, China Telecom Xing4.1 & Huawei Ascend Tau Stack'.",
-    "[V2 \u2014 Factual Overstatement in Section III] The 'CCP Social Contract' Scorecard row states 'an espionage execution', whereas Stage-1 explicitly reports 'an espionage death sentence for former central official Ma (Nov 23)' (a death sentence is not a confirmed execution). Fix: Change 'an espionage execution' to 'an espionage death sentence' and change 'China Resources Land's CEO exit' to 'China Resources Land's president exit' (Xu Rong was President, not CEO).",
-    "[V2/V4 \u2014 Misattributed & Unhedged Africa Exports Clause in Section II] In 'Global Trade Walls & Indo-Pacific Maritime Pressure' Point 1, 'BYD entered exclusive talks for INEOS's Hambach, France plant as 9-month Africa exports jumped ~24.5%' reads as if BYD's Africa exports jumped 24.5%, whereas Stage-1 states China's overall goods exports to Africa jumped ~24.5% to ~$203B (carrying a REPORTED qualifier on the Africa trade-deficit context). Fix: Rewrite cleanly as 'as China's 9-month goods exports to Africa reportedly jumped ~24.5%'."
+    "V1 PYTHON LINT GATE FAILURE: Total rendered brief is 3871 words (hard cap 3300, +10% overflow ceiling 3630) \u2014 cut at least 580\u2013650 words in the Stage-2 JSON so the rendered brief lands cleanly at ~3150\u20133280 words.",
+    "SURGICAL TRIM 1 (Top Lines, -45w): Reduce `top_lines` under 'The Week in 4 Lines' from 5 bullets to 4 bullets (combining Purges/Gray-Zone and India/South Asia or tightening to 4 crisp thematic lines) to fix the heading-vs-bullet mismatch and save ~45 words.",
+    "SURGICAL TRIM 2 (Sections I\u2013II Story Points, -280w to -320w): Tighten average point length across the 20 points from ~78w to ~60\u201364w (trimming redundant modifiers in `details_and_names` and `impact` while keeping all numbers, names, and winners/losers), and optionally consolidate Taiwan Event Watch from 3 points to 2 (folding the Nov 29 TAO/MAC standoff + 500+ deepfake attribution into Point 1, saving ~85w) while preserving 7-day coverage.",
+    "SURGICAL TRIM 3 (Section III Scorecard & Section IV Press Pulse, -180w): Compress each of the 7 `theses_scorecard` rows (`what_moved` and `what_would_flip`) by ~15\u201318 words per row (~120w saved) without dropping any of the 7 theses, and tighten `media_and_social_notes` from 5 bullets to 4 crisp ~32-word bullets (~65w saved).",
+    "SURGICAL TRIM 4 (Section V Markets Table & Section VI Big Idea, -140w): Trim the Markets table from 15 rows to 12\u201313 high-signal rows (e.g., drop `ASHR` or `3033.HK` where `CNXT`/`9988.HK` already cover equity beta, and cap each `driver` cell at \u226416 words, saving ~90w), and tighten Section VI ('One Big Idea Decoded') from ~195 words to ~140 words (~50w saved)."
   ],
   "minor_issues": [
-    "[Layout / Renderer Duplication] All 7 section takeaways render as '*Taken together:* Taken together, ...' because the JSON `takeaway` strings start with 'Taken together, ' while the renderer already prepends '*Taken together:* '. Fix: Strip the leading 'Taken together, ' from every section `takeaway` value.",
-    "[V2 \u2014 Precision on State Grid Green Power (Section II & Section VI)] Both Section II ('first unified cross-provincial green-power session') and Section VI ('unified 6.2 billion kilowatt-hours of cross-provincial green power') conflate the 6.2B kWh total unified inter- and intra-provincial session with the 1.9B kWh actually transmitted cross-provincially via UHV lines. Fix: State 'first unified inter- and intra-provincial green-power session (6.2B kWh total, including 1.9B kWh sent cross-provincially via UHV lines)'.",
-    "[V2 \u2014 Precision on US Chip Bills & Senkaku Incident] In Section II ('AI Silicon'), 'Bipartisan US bills (AI OVERWATCH, MATCH, Chip Security) mandate tracking' over-generalizes MATCH/AI OVERWATCH; revise to 'push chip-tracking and allied export alignment'. In Section II ('Indo-Pacific'), change 'fifth Chinese Coast Guard clash near the Senkaku Islands' to 'fifth 2026 Chinese Coast Guard confrontation near the Senkaku Islands' (avoids implying kinetic clash).",
-    "[V5 \u2014 Missing Lithium Refining Context & Unit] In Section II ('Two-Speed Economy', Lithium point), explicitly note that China refines >65% of global lithium so busy executives understand why Guangzhou futures hand Beijing global pricing clout over overseas ore miners, and add '/tonne' after '$1,105'.",
-    "[V3/V5 \u2014 Minor Clarity & Punctuation Polish] (1) Section I Taiwan Point 3 has a double period `'1992 Consensus.'.` -> fix to `'1992 Consensus'` and add brief gloss '(one-China framing)'. (2) Section I Hormuz Point 4: change 'curbing Asian fuel exports' to 'curbing its own fuel exports to Asia'. (3) Section II India\u2013China Point 2 & 3: gloss 'state-run rare-earth miner IREL', 'China's Tiangong space station', and 'Pakistan's Q1 China trade deficit' (instead of 'Q1 China deficits'). (4) Section IV Bullet 1: change 'Xu Rong's questioning' to 'Xu Rong's reported questioning'. (5) Section V REMX driver: add '2027' after 'Jan 27'. (6) Section VII Item 3: expand 'Ga/Ge/Sb' and 'REPM' to 'gallium, germanium, antimony' and 'rare-earth magnet'."
+    "Header mismatch: '**The Week in 4 Lines:**' contains 5 bullets instead of 4.",
+    "Top Line 4 slightly conflates PLA/CCG Scarborough Shoal patrols with the Chinese Academy of Sciences survey vessel (`Tan Suo Er Hao`) off Luzon ('PLA patrols surged across Scarborough Shoal and the Luzon Strait'); clarify as Scarborough Shoal patrols and Luzon seabed surveys (Manila ran BrahMos drills in the Luzon Strait).",
+    "Section II (Vanke/steel point): Impact cites 'foreign luxury brands lose pricing power' even though luxury/apparel trade-down was not mentioned in the bullet body\u2014either add a brief reference to retail/luxury trade-down or remove 'foreign luxury brands' from Impact.",
+    "Section I (Taiwan Point 3): 'Taipei's Mainland Affairs Council demanded unconditional dialogue after researchers documented 500+ China-linked deepfake videos' slightly implies direct chronology/causality between the Nov 25 BBC Verify report and the Nov 29 MAC rebuttal to TAO; decouple cleanly ('Separately, researchers documented...').",
+    "Minor unexplained jargon/acronyms: gloss `'Zangnan'` (Beijing's name for Arunachal Pradesh), `ML-1 rail` (Pakistan's flagship China-backed railway upgrade), `CIMCE 27` (Brazil's domestic mineral-processing rules), and `Track-2 talks` (unofficial bilateral talks)."
   ],
   "unexplained_china_jargon": [
-    "12345 hotline (Section IV \u2014 needs brief gloss: municipal citizen-complaint hotline)",
-    "1992 Consensus (Section I \u2014 needs brief gloss: Beijing's one-China political framing)",
-    "IREL (Section II India\u2013China \u2014 needs brief gloss: state-run rare-earth miner Indian Rare Earths Limited)",
-    "REPM (Section VII Deep-Dive Queue \u2014 unexplained acronym for rare-earth permanent magnet)",
-    "Tiangong (Section II & III \u2014 clearer with gloss: China's Tiangong space station)"
+    "'Zangnan' (Beijing's Chinese territorial name for Arunachal Pradesh \u2014 implied by context but not glossed inline)",
+    "ML-1 rail (Pakistan's flagship China-backed CPEC railway upgrade \u2014 unexplained acronym in Section II & Section III)",
+    "CIMCE 27 (Brazil's domestic critical-mineral processing framework \u2014 unexplained acronym in Section II)"
   ],
-  "tone_score": 7.8,
-  "word_count": 3815,
+  "tone_score": 8.8,
+  "word_count": 3871,
   "render_stats": {
-    "total_words": 3815,
-    "total_points": 22,
+    "total_words": 3871,
+    "total_points": 20,
     "max_point_words": 84,
-    "market_rows": 14,
-    "critical_lint_count": 2,
+    "market_rows": 15,
+    "critical_lint_count": 1,
     "warning_lint_count": 0
   },
-  "elapsed_s": 1552.6
+  "elapsed_s": 1467.1
 }

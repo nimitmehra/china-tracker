@@ -4,7 +4,7 @@
   "type": "commodity_chokepoint",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "plain_english_explainer": "China's Ministry of Commerce (MOFCOM) administers dual-use export licensing and bans over critical minerals—including rare earths, gallium, germanium, antimony, and graphite—where China dominates global refining and processing. By alternating between tight restrictions and short tactical pauses, MOFCOM uses supply-chain chokepoints as bilateral bargaining leverage while destabilizing the financing economics of rival Western mining projects.",
   "summary": "Nov 2026 baseline (09-quant-markets-commodities): On Nov 24–25, 2026, MOFCOM extended its pause on US-targeted gallium, germanium, antimony, superhard-material, and graphite curbs until January 27, 2027, aligning with a January 10, 2027 rare-earth cliff and triggering a sell-off in Western critical-mineral equities.",
   "current": {
@@ -21,9 +21,10 @@
         "china-mofcom-rare-earth-controls"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "note_2026-12-01": "60-day US pause (Announcement No. 59) active through 2027-01-27; Thai-Myanmar mine-halt deadlock keeps Thailand's Nov 30 rare-earth chemical ban in force (REMX $45.91, +1.08%).",
-      "note_2026-12-02": "UNCHANGED: 60-day US pause (Announcement No. 59) active through 2027-01-27; REMX rallied +4.53% to $47.99 on ex-China Dy/Tb milestones and Thailand's active Myanmar chemical ban."
+      "note_2026-12-02": "UNCHANGED: 60-day US pause (Announcement No. 59) active through 2027-01-27; REMX rallied +4.53% to $47.99 on ex-China Dy/Tb milestones and Thailand's active Myanmar chemical ban.",
+      "note_2026-12-03": "UNCHANGED (WATCHING): 60-day US pause (Announcement No. 59) active through 2027-01-27; no new MOFCOM circulars in 36h; REMX rose +1.56% to $48.74 (+11.46% 1W)."
     }
   ],
   "top_edges": [
@@ -48,7 +49,7 @@
     {
       "to": "thailand-myanmar-hree-chemical-ban",
       "type": "upstream_vulnerability",
-      "weight": 5.0,
+      "weight": 4.92,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,
@@ -57,7 +58,7 @@
     {
       "to": "china-robotics-export-controls-no63",
       "type": "dual_use_perimeter_expansion",
-      "weight": 4.92,
+      "weight": 4.84,
       "directness": 1,
       "last_activated": "2026-12-01",
       "activation_count": 2,
@@ -86,24 +87,13 @@
         "MOFCOM No. 63 (2026-11-30)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-11-30",
-      "headline": "Thailand banned rare-earth mining chemical exports to Myanmar's Shan State (eff Nov 30), squeezing China's upstream HREE pipeline as SMM reported broad ex-China rare-earth price gains.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Bangkok Post (2026-11-30)",
-        "SMM (2026-11-30)",
-        "Mining.com (2026-11-30)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "On Nov 24–25, 2026, MOFCOM extended its pause on US-targeted gallium, germanium, antimony, superhard-material, and graphite curbs until January 27, 2027, aligning with a January 10, 2027 rare-earth cliff and triggering a sell-off in Western",
-      "signal_count": 4
+      "signal_count": 5
     }
   ]
 }

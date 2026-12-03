@@ -5,8 +5,8 @@
   "camp_b": "17.2% youth unemployment across 12.7M graduates, sub-8M births, wage compression, and cascading elite purges erode quiet legitimacy and cadre initiative",
   "current_lean": "leaning_b",
   "confidence": "medium",
-  "last_updated": "2026-12-02",
-  "summary": "Beijing tightened behavioral, administrative, and elite-cadre controls on Dec 2—ordering an 8-point NRTA micro-drama overhaul, gazetting immediate Hong Kong civil-service pay-forfeiture rules, and sentencing former Guangxi head Lan Tianli to life without parole—with no organized domestic challenge.",
+  "last_updated": "2026-12-03",
+  "summary": "Beijing intensified pre-2027 elite-cadre discipline on Dec 2—detaining former Hunan/Hainan chief Shen Xiaoming just 26 days after his NPC transfer and sentencing former Inner Mongolia chair Wang Lixia to life (with leniency for implicating peers)—while Xi pitched 'CPC certainty' to foreign delegates in Guangzhou.",
   "evidence_for_a": [
     {
       "date": "2026-11-25",
@@ -108,6 +108,16 @@
         "China Daily / SCMP (2026-12-02)",
         "HKSAR Gazette / The Standard (2026-12-02)",
         "Xinhua / Caixin (2026-11-27/12-01)"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "CCDI detained former Hunan/Hainan Party chief Shen Xiaoming 26 days after his NPC transfer and a court gave former Inner Mongolia chair Wang Lixia life (with leniency for implicating other officials), while Xi pitched 'CPC certainty' in Guangzhou.",
+      "sources": [
+        "Caixin Global (2026-12-02/03)",
+        "Xinhua (2026-12-02)",
+        "FMPRC (2026-12-02)"
       ]
     }
   ],

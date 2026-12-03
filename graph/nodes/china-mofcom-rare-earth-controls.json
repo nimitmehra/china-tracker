@@ -4,7 +4,7 @@
   "type": "commodity_chokepoint",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "plain_english_explainer": "MOFCOM is China's central trade ministry that administers export licenses and dual-use technology controls across global supply chains. Because China controls roughly 90% of global rare-earth refining and supplies ~85% of India's permanent magnets, MOFCOM licensing decisions directly dictate production risk for Indian EV, wind, and defense manufacturers.",
   "summary": "Nov 2026 baseline (07-india-china-direct): As of November 2026, MOFCOM extended its temporary suspension of secondary rare-earth export curbs by only two months to January 10, 2027, while maintaining strict export licensing on heavy rare earths vital for permanent magnets.",
   "current": {
@@ -21,10 +21,11 @@
         "india-dgtr-igcr-trade-remedies"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "note_2026-11-30": "Jan 10, 2027 rare-earth cliff and Nov 18 TBM dual-use curbs unchanged; no new MOFCOM circulars in 36h window.",
       "note_2026-12-01": "Jan 10, 2027 rare-earth suspension cliff unchanged; no new India-specific MOFCOM circulars in 36h window; REMX +1.08% to $45.91.",
-      "note_2026-12-02": "UNCHANGED: Jan 10, 2027 rare-earth suspension cliff intact; no new India-specific MOFCOM circulars in 36h; REMX jumped +4.53% to $47.99 on ex-China processing milestones."
+      "note_2026-12-02": "UNCHANGED: Jan 10, 2027 rare-earth suspension cliff intact; no new India-specific MOFCOM circulars in 36h; REMX jumped +4.53% to $47.99 on ex-China processing milestones.",
+      "note_2026-12-03": "UNCHANGED (WATCHING): Jan 10, 2027 rare-earth suspension cliff intact; no new India-specific MOFCOM circulars in 36h; REMX rose +1.56% to $48.74 (+11.46% 1W)."
     }
   ],
   "top_edges": [
@@ -40,7 +41,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "export_control_escalation",
-      "weight": 4.68,
+      "weight": 4.6,
       "directness": 1,
       "last_activated": "2026-11-28",
       "activation_count": 2,

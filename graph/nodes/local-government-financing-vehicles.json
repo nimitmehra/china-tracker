@@ -15,7 +15,7 @@
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "yield_compression",
-      "weight": 9.05,
+      "weight": 8.9,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,

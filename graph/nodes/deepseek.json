@@ -4,7 +4,7 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "plain_english_explainer": "DeepSeek is a Hangzhou frontier AI laboratory spun out of a quantitative hedge fund that specializes in ultra-low-cost, open-weight Mixture-of-Experts and reasoning models. It matters because its aggressive open releases and low API pricing repeatedly compress global AI monetization margins while demonstrating China's ability to train near-frontier models despite US GPU export controls.",
   "summary": "DeepSeek open-sourced DeepInfer (Apache 2.0) on Dec 2—production inference code powering live DeepSeek-V4.1-Flash traffic on Huawei Ascend 950DT (277 ms median TTFT, ~138 tok/s)—proving domestic inference viability, though full V4 open weights and an independent Ascend pre-training cost-parity audit remain unverified.",
   "current": {
@@ -22,9 +22,10 @@
         "alibaba-qwen-cloud"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "note_2026-12-01": "No new full open-weight release or independent Huawei Ascend pre-training cost-parity audit for V4 in 36h window; Bloomberg/Quartz reported DeepSeek hiring for enterprise office AI agents.",
-      "note_2026-12-02": "MATERIAL DELTA (STILL WATCHING): DeepSeek open-sourced DeepInfer inference code for Huawei Ascend 950DT (DeepSeek-V4.1-Flash, 277 ms TTFT / 138 tok/s) Dec 2, but full V4 open weights and an independent Ascend pre-training cost-parity audit remain unverified."
+      "note_2026-12-02": "MATERIAL DELTA (STILL WATCHING): DeepSeek open-sourced DeepInfer inference code for Huawei Ascend 950DT (DeepSeek-V4.1-Flash, 277 ms TTFT / 138 tok/s) Dec 2, but full V4 open weights and an independent Ascend pre-training cost-parity audit remain unverified.",
+      "note_2026-12-03": "UNCHANGED (WATCHING): No new release since Dec 2's DeepInfer Ascend 950DT code; full V4 open weights and independent Ascend pre-training cost-parity audit remain unverified."
     }
   ],
   "top_edges": [
@@ -40,7 +41,7 @@
     {
       "to": "alibaba-qwen-cloud",
       "type": "open_weight_competition",
-      "weight": 9.05,
+      "weight": 8.9,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -49,7 +50,7 @@
     {
       "to": "huawei-ascend-ecosystem",
       "type": "native_inference_stack",
-      "weight": 5.0,
+      "weight": 4.92,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,

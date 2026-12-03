@@ -4,9 +4,9 @@
   "type": "corridor_zone",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "plain_english_explainer": "This corridor encompasses US Commerce Department (BIS) export controls governing Nvidia's AI chips—from banned flagship Blackwell processors to contested H20/H200 licenses and overseas cloud rentals—and their spillover onto global partners like TSMC and ASML. It matters because every tightening or loophole in this policy corridor directly dictates both Chinese frontier AI compute access and the pace of Beijing's irreversible pivot to domestic silicon.",
-  "summary": "Nvidia CEO Jensen Huang admitted in a 12-hour closed-door US House hearing (Dec 1) that restricted AI chips were diverted to China as the DOJ subpoenaed Nvidia as a witness in Megaspeed/Supermicro smuggling probes; Reuters reported Dec 2 that Tencent, Alibaba, and ByteDance are shifting 2027 Nvidia budgets toward domestic silicon.",
+  "summary": "Nvidia General Counsel Tim Teter's 9+ hour Dec 2 House deposition contradicted CEO Jensen Huang on Megaspeed compliance ahead of Huang's Dec 3 Senate hearing (NVDA -3.16% to $151.72, -24.91% 1M), while China grey-market 8-GPU B300 servers hit RMB 22M ($3M, 2.5x–6x US price) and labs networked export-compliant RTX Pro 5500 desktop GPUs.",
   "current": {
     "status": "NVDA $156.67 (+2.70% 1D, -23.44% 1M); Huang admitted China chip diversion to House panels; DOJ witness subpoena active; Chinese hyperscalers weighing 2027 budget shift."
   },
@@ -24,7 +24,7 @@
     {
       "to": "smic",
       "type": "duv_servicing_risk",
-      "weight": 4.68,
+      "weight": 4.6,
       "directness": 1,
       "last_activated": "2026-11-28",
       "activation_count": 2,
@@ -33,7 +33,7 @@
     {
       "to": "megaspeed-international",
       "type": "export_control_leakage",
-      "weight": 2.42,
+      "weight": 2.38,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -41,6 +41,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-03",
+      "headline": "Nvidia GC Tim Teter contradicted Jensen Huang in a 9+ hr House deposition on Megaspeed (NVDA -3.16% to $151.72), as China grey-market B300 servers hit RMB 22M ($3M) and labs built desktop-GPU clusters.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-02/03)",
+        "CNBC / CBS News (2026-12-02)",
+        "Korea JoongAng Daily (2026-12-03)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-02",
       "headline": "Tencent, Alibaba, and ByteDance are reportedly redirecting portions of 2027 Nvidia budgets (up to half of Tencent's $4.2B plan) to Huawei, T-Head, Cambricon, and Enflame after US remote-cloud curbs.",
@@ -82,24 +93,13 @@
         "Yahoo Finance (2026-11-30)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "Treasury Sec. Scott Bessent criticized Commerce's Megaspeed blacklisting stall yet stated no further H200 curbs are needed after the Nov 19 remote-cloud ban, as bipartisan lawmakers pushed statutory bills (AI OVERWATCH, MATCH, Chip Security Acts).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "PBS (2026-11-29)",
-        "Newsweek (2026-11-29)",
-        "Tom's Hardware (2026-11-28)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "Nvidia's board unanimously reinstated CEO Jensen Huang on 2026-11-23 after President Trump's intervention and a 2026-11-25 WSJ report finding no Beijing espionage direction, yet Congress is advancing three stricter NDAA chip-control bills a",
-      "signal_count": 4
+      "signal_count": 5
     }
   ]
 }

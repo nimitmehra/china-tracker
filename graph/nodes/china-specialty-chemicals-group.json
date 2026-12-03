@@ -1,0 +1,49 @@
+{
+  "id": "china-specialty-chemicals-group",
+  "name": "China Specialty Chemicals Group",
+  "type": "soe_champion",
+  "cluster": "economy",
+  "created": "2026-12-03",
+  "last_updated": "2026-12-03",
+  "plain_english_explainer": "China's 101st central state-owned enterprise (SOE), launched by SASAC (the cabinet body overseeing central state firms) in December 2026 to consolidate high-end specialty chemicals. It is designed to forge a national champion that accelerates import substitution in advanced materials for semiconductors, aerospace, and defense, shielding Chinese manufacturing from Western export curbs.",
+  "summary": "With State Council approval, SASAC established China Specialty Chemicals Group Co., Ltd. on Dec 2 as the 101st central SOE (ranked No. 10 on SASAC's roster) to consolidate state capital in high-end specialty chemicals for aerospace, defense, semiconductors, and advanced materials.",
+  "current": {
+    "status": "Launched 2026-12-02 as 101st central SOE (SASAC No. 10).",
+    "mandate": "Import substitution in aerospace, defense, semiconductor, and advanced-materials specialty chemicals."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "fifteenth-five-year-plan",
+      "type": "industrial_self_reliance",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-03",
+      "activation_count": 1,
+      "context": "SASAC launched China's 101st central SOE on Dec 2 to consolidate high-end specialty chemicals."
+    },
+    {
+      "to": "smic",
+      "type": "upstream_semiconductor_materials",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-03",
+      "activation_count": 1,
+      "context": "Targets import substitution for semiconductor-grade specialty chemicals."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-02",
+      "headline": "SASAC launched China Specialty Chemicals Group as China's 101st central SOE (ranked No. 10) to consolidate aerospace, defense, and semiconductor specialty chemicals.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "China Daily / SASAC (2026-12-02)",
+        "Caixin Global (2026-12-02)",
+        "Lianhe Zaobao (2026-12-02)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

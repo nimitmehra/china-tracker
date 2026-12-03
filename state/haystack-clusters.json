@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -73,6 +73,13 @@
           "epistemic": "ALLEGED_NARRATIVE_OP",
           "detail": "Viral AI-synthesized audio deepfake layered onto Nov 25 Colombo Security Conclave footage falsely depicted Indian NSA Ajit Doval praising China–Pakistan space ties and attacking US tariffs (debunked by BOOM Nov 30, Factly Dec 1; attribution unconfirmed).",
           "source": "BOOM / Factly / Desk 07 & 08 (2026-12-01)"
+        },
+        {
+          "date": "2026-12-03",
+          "channel": "State Media / Social Fact-Check",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "detail": "Global Times (Dec 2) amplified a viral Indian rickshaw video falsely captioned as China, while DFRAC (Dec 3) flagged a deepfake video of the EU Ambassador making fabricated anti-India remarks (attribution unverified).",
+          "source": "Global Times / DFRAC / Desk 07 & 08 (2026-12-02/03)"
         }
       ],
       "falsifier": "Independent attribution showing campaigns are purely commercial click-farms unrelated to CCP United Front / MPS networks."
@@ -121,6 +128,13 @@
           "epistemic": "CONFIRMED_ACTION",
           "detail": "Tan Suo Er Hao entered Day 7 inside the Philippine EEZ off Ilocos Norte (Dec 2), while AFP dismissed PLA Southern Theater Command's Nov 29 Scarborough Shoal 'combat-readiness patrol' claim as disinformation (ALLEGED_NARRATIVE_OP).",
           "source": "ABS-CBN News / The Defense Post / Desk 05 (2026-12-01/02)"
+        },
+        {
+          "date": "2026-12-02",
+          "channel": "Maritime Forum Narrative Dispute",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "detail": "At Taguig's CSCAP forum (Dec 2), Chinese maritime scholar Dr. Yan Yan alleged PCG WPS transparency videos are edited to hide Philippine ramming; PCG's Tarriela rebutted citing independent embedded journalists.",
+          "source": "ABS-CBN / Inquirer.net / Desk 05 (2026-12-02)"
         }
       ],
       "falsifier": "No official MFA/CCG echo and absence of CMM/CCG patrol expansion north of Luzon over next 90 days."
@@ -258,6 +272,13 @@
           "epistemic": "ALLEGED_NARRATIVE_OP",
           "detail": "Unverified claims in NYT/Congressional questioning linked former Megaspeed executive Alice Huang to Chinese intelligence (no public indictment or declassified proof; Huang denied she is a spy).",
           "source": "NYT / CBS News / Desk 03 (2026-12-01/02)"
+        },
+        {
+          "date": "2026-12-03",
+          "channel": "US Congressional Deposition / Press",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "detail": "Lawmakers and NYT continued citing unverified claims linking former Megaspeed executive Alice Huang to China's MSS during Nvidia GC Tim Teter's Dec 2 deposition (no public indictment or declassified proof).",
+          "source": "SCMP / CBS News / Desk 03 (2026-12-02/03)"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

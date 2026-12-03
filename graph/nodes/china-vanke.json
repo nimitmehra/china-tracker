@@ -4,12 +4,12 @@
   "type": "company_champion",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "plain_english_explainer": "One of China's largest and historically most financially conservative property developers, backed by state-owned Shenzhen Metro Group. Because markets long viewed Vanke as a bellwether for surviving state-affiliated developers, its recurring debt extensions signal how deeply the property slump continues to drain sector liquidity.",
-  "summary": "China Vanke (2202.HK) jumped +12.47% to HK$2.03 (-7.31% 1M) on Dec 1 in a developer short-covering rally after narrower 11M sales declines, yet its Dec 8 creditor vote on paying 5% cash upfront and deferring 95% of its RMB 1.2B Dec 15 onshore bond by three years remains unresolved.",
+  "summary": "China Vanke (2202.HK) slid -3.37% to HK$1.865 (-15.99% 1M) on Dec 3 ahead of its Dec 8 creditor vote on paying 5% upfront and deferring 95% of its Dec 15 RMB 1.2B onshore bond by three years.",
   "current": {
-    "status": "2202.HK fell -4.93% to HK$1.93 (-11.87% 1M) on Dec 2 ahead of the Dec 8 creditor vote on its 5% upfront / 95% 3-year deferral for the Dec 15 RMB 1.2B onshore bond.",
-    "hk_price": "HK$2.03 (+12.47% 1D, -7.31% 1M)"
+    "status": "2202.HK fell -3.37% to HK$1.865 (-15.99% 1M) on Dec 3 ahead of Dec 8 creditor vote on Dec 15 RMB 1.2B bond extension.",
+    "hk_price": "HK$1.865 (-3.37% 1D, -15.99% 1M)"
   },
   "active_triggers": [
     {
@@ -22,10 +22,11 @@
         "peoples-bank-of-china"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "note_2026-11-30": "2202.HK at HK$1.805 (-0.28% 1D, -16.24% 1M) on Nov 30; 5% upfront / 95% 3-year deferral awaits Dec 8 creditor vote ahead of Dec 15 maturity.",
       "note_2026-12-01": "2202.HK jumped +12.47% to HK$2.03 (-7.31% 1M) on Dec 1 in developer rotation, but the Dec 8 creditor vote on its 5% upfront / 95% 3-year deferral for the Dec 15 RMB 1.2B bond remains unresolved.",
-      "note_2026-12-02": "2202.HK fell -4.93% to HK$1.93 (-11.87% 1M) on Dec 2; Dec 8 creditor vote on the Dec 15 RMB 1.2B onshore bond extension remains pending."
+      "note_2026-12-02": "2202.HK fell -4.93% to HK$1.93 (-11.87% 1M) on Dec 2; Dec 8 creditor vote on the Dec 15 RMB 1.2B onshore bond extension remains pending.",
+      "note_2026-12-03": "ACTIVE: 2202.HK fell -3.37% to HK$1.865 (-15.99% 1M) on Dec 3; Dec 8 creditor vote on the Dec 15 RMB 1.2B onshore bond extension remains pending."
     }
   ],
   "top_edges": [
@@ -34,12 +35,22 @@
       "type": "property_credit_stress",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-12-01",
-      "activation_count": 8,
-      "context": "Vanke bounced +12.47% to HK$2.03 on Dec 1, but Dec 8 creditor vote on 5%/95% deferral remains unresolved as 10Y CGB slips to 1.58%-1.59%."
+      "last_activated": "2026-12-03",
+      "activation_count": 9,
+      "context": "Vanke fell -3.37% to HK$1.865 on Dec 3 as 10Y CGB held at 1.57%–1.58% (~-350 bps vs US 10Y)."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-03",
+      "headline": "China Vanke (2202.HK) fell -3.37% to HK$1.865 (-15.99% 1M) ahead of its Dec 8 creditor vote on the Dec 15 RMB 1.2B onshore bond extension.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Market Data Snapshot (2026-12-03)",
+        "The Standard (2026-12-03)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-02",
       "headline": "China Vanke (2202.HK) dropped -4.93% to HK$1.93 (-11.87% 1M) ahead of its Dec 8 creditor vote on the Dec 15 RMB 1.2B onshore bond extension.",
@@ -78,25 +89,13 @@
         "market-data.json (2026-11-29)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-11-28",
-      "headline": "Vanke formally tabled second-extension terms for its RMB 1.2B Dec 15 onshore bond—5% cash upfront and 95% deferred 3 years to Dec 2029—with creditor vote set for Dec 8; HK shares bounced +4.02% 1D to HK$1.81 (-17.73% 1M) on State Council liquidity pledge.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "The Edge Malaysia (2026-11-27)",
-        "Economic Times (2026-11-27)",
-        "Caixin Global (2026-11-27)",
-        "market-data.json (2026-11-28)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "Reportedly negotiating a three-year principal extension on an onshore RMB 1.2 billion (~$180 million) bond maturing December 15, 2026, with proposed upfront cash repayments falling well below half of the 40% offered in January.",
-      "signal_count": 3
+      "signal_count": 4
     }
   ]
 }

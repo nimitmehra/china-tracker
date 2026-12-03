@@ -5,8 +5,8 @@
   "camp_b": "Fourth-year property collapse (-21.6%), stalled retail (+0.4%), and 1.62% 10Y CGB yields lock China into a prolonged balance-sheet deflation trap",
   "current_lean": "leaning_b",
   "confidence": "high",
-  "last_updated": "2026-12-02",
-  "summary": "China's K-shaped Japanification split deepened on Dec 2: onshore LGFV bond issuance plunged to a 9-year low (RMB 70.6B) after Zhuhai Huafa's overdue trust payments, 10Y CGB yields fell to 1.57%–1.58% (~-348 bps vs US 10Y), and BYD (-6.93%) revealed ~6% YoY domestic retail contraction despite record exports and a record 35.8 Caixin New Economy Index.",
+  "last_updated": "2026-12-03",
+  "summary": "China's K-shaped Japanification split persisted on Dec 3: 10Y CGB held at 1.57%–1.58% (~-350 bps vs US 10Y), RatingDog Services PMI beat at 51.4 yet logged its first job cuts in 7 months and 3rd straight month of falling prices, Vanke slid -3.37% to HK$1.865, and NIO's operating loss doubled—offsetting NDRC/NEA's national VPP rules and >11.4M bpd Nov crude imports.",
   "evidence_for_a": [
     {
       "date": "2026-11-26",
@@ -64,6 +64,16 @@
       "evidence": "Caixin BBD New Economy Index hit a record 35.8 in Nov (+0.4 MoM), while Chery opened a $319M Vietnam NEV plant (120k–200k/yr) with companion chip/robotics facilities.",
       "sources": [
         "Caixin Global (2026-12-01/02)"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "NDRC/NEA issued national Virtual Power Plant (VPP) electricity-market trading rules (20.43 GW base toward 50+ GW by 2030), RatingDog Services PMI rose to 51.4, and Nov crude imports rebounded >11.4M bpd alongside physical copper re-routing to China.",
+      "sources": [
+        "pv magazine Global (2026-12-03)",
+        "TradingEconomics (2026-12-03)",
+        "Mining.com / Newsquawk (2026-12-02/03)"
       ]
     }
   ],
@@ -127,6 +137,16 @@
         "Lianhe Zaobao / Caixin (2026-12-01)",
         "Market Data Snapshot (2026-12-02)",
         "Yicai / SCMP (2026-12-02)"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "10Y CGB stayed pinned at 1.57%–1.58% (~-350 bps vs US 10Y 5.076%), RatingDog Services PMI showed first job cuts in 7 months and 3rd straight month of falling prices, Vanke fell -3.37% to HK$1.865, and NIO's Q3 operating loss doubled to RMB 750.2M.",
+      "sources": [
+        "Market Data Snapshot (2026-12-03)",
+        "TradingEconomics (2026-12-03)",
+        "NIO Q3 Filing (2026-12-02)"
       ]
     }
   ],

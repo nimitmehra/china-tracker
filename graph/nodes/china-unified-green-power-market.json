@@ -4,9 +4,9 @@
   "type": "policy",
   "cluster": "economy",
   "created": "2026-11-29",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-03",
   "plain_english_explainer": "China's unified green electricity trading system merges inter- and intra-provincial power grids so wind and solar from western provinces can be sold directly to eastern industrial hubs under market-clearing prices. It matters because it cuts renewable curtailment and lowers power costs for AI data centers and export factories, while exposing overbuilt solar/wind developers to spot-price competition.",
-  "summary": "On Nov 26, State Grid completed China's first unified inter-/intra-provincial green electricity trade (6.2B kWh across 1,615 participants, including 1.9B kWh via UHV lines from Northwest to East China), paired with draft NPC Renewable Energy Law revisions ending fixed tariffs and imposing 5-10x GEC quota fines.",
+  "summary": "NDRC and NEA issued national Virtual Power Plant (VPP) electricity-market trading guidelines (reported Dec 3), granting VPPs independent market-entity status (>=10 MW aggregation) across intra-/inter-provincial energy and ancillary-services markets, building on 592 projects (20.43 GW) toward a 50+ GW 2030 target.",
   "current": {
     "status": "Inaugural 6.2B kWh unified green-power trade cleared Nov 26; NPC draft Renewable Energy Law and Jan 2027 NDRC spot-power rules shifting renewables from subsidies to market dispatch."
   },
@@ -15,7 +15,7 @@
     {
       "to": "anti-involution-campaign",
       "type": "subsidy_discipline",
-      "weight": 2.85,
+      "weight": 2.81,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-03",
+      "headline": "NDRC & NEA issued national Virtual Power Plant (VPP) trading guidelines granting independent market-entity status (building on 20.43 GW toward 50+ GW by 2030).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "pv magazine Global (2026-12-03)",
+        "SXCoal / NDRC-NEA (2026-12-03)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-29",
       "headline": "State Grid cleared China's first unified cross-regional green-electricity trade (6.2B kWh, 1,615 participants) on Nov 26 alongside draft NPC Renewable Energy Law amendments ending guaranteed tariffs and setting 5-10x GEC fines.",

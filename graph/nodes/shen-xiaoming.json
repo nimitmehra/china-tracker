@@ -1,0 +1,59 @@
+{
+  "id": "shen-xiaoming",
+  "name": "Shen Xiaoming",
+  "type": "official",
+  "cluster": "ccp",
+  "created": "2026-12-03",
+  "last_updated": "2026-12-03",
+  "plain_english_explainer": "A pediatrician-turned-technocrat and full 20th Central Committee member who previously served as Shanghai Vice Mayor, Pudong Party Chief, and Party Secretary of Hainan and Hunan provinces. His sudden anti-corruption detention just 26 days after moving to a ceremonial National People's Congress post shatters the norm that age-63 legislative transfers guarantee a safe retirement ahead of the 2027 21st Party Congress.",
+  "summary": "On Dec 2, China's CCDI placed former Hunan and Hainan Party Secretary Shen Xiaoming (63) under investigation for 'serious violations of party discipline and the law'—just 26 days after his 'soft retirement' to the NPC Social Development Affairs Committee and nine days after Shanghai chief Chen Jining's purge.",
+  "current": {
+    "status": "Under CCDI investigation (announced 2026-12-02); Hunan Party Committee pledged loyalty to Beijing's decision.",
+    "role": "Vice-Chairman, NPC Social Development Affairs Committee (former Hunan & Hainan Party Secretary)"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "ccdi",
+      "type": "anti_graft_investigation",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-03",
+      "activation_count": 1,
+      "context": "CCDI placed former Hunan/Hainan Party Secretary Shen Xiaoming under investigation Dec 2, 26 days after his NPC transfer."
+    },
+    {
+      "to": "xi-jinping",
+      "type": "pre_congress_cadre_vetting",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-03",
+      "activation_count": 1,
+      "context": "Eliminates safe-harbor NPC retirement norm ahead of the 2027 21st Party Congress."
+    },
+    {
+      "to": "chen-jining",
+      "type": "shanghai_cadre_purge_wave",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-03",
+      "activation_count": 1,
+      "context": "Detained 9 days after Shanghai chief Chen Jining, hitting another senior official with Shanghai roots."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-02",
+      "headline": "CCDI placed former Hunan and Hainan Party Secretary Shen Xiaoming (63) under investigation just 26 days after his NPC vice-chairmanship transfer.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Caixin Global (2026-12-02)",
+        "SCMP (2026-12-03)",
+        "China Daily (2026-12-02)",
+        "Lianhe Zaobao (2026-12-03)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

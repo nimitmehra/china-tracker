@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,10 +13,10 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-02",
-      "brief_appearances_14d": 5,
+      "last_seen": "2026-12-03",
+      "brief_appearances_14d": 6,
       "urgency": "high",
-      "summary": "Taiwan's Interior Ministry extended its Xiaohongshu (RedNote) block indefinitely (citing a 77.2% fraud drop and 15 failed security checks), drawing a TAO rebuke; Taiwan MND confirmed no signs of large-scale PLA drills post-election.",
+      "summary": "KMT Chairwoman Cheng Li-wun apologized Dec 2 for Nov 28 local election losses (15→11 seats, losing Taichung; DPP doubled 5→10) but refused to resign amid an 'anti-Cheng' lawmaker revolt; PLA held routine tempo (7 aircraft, 8 PLAN ships).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race."
     },
     {
@@ -24,10 +24,10 @@
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-02",
-      "brief_appearances_14d": 5,
+      "last_seen": "2026-12-03",
+      "brief_appearances_14d": 6,
       "urgency": "high",
-      "summary": "Brent rebounded +1.33% to $96.05/bbl as US blockade enforcement squeezed Chinese teapot refineries' direct Iranian crude imports and Hormuz disruptions choked Middle East sulphur flows (~75% of Indonesian nickel-processing needs feeding China).",
+      "summary": "Brent crude slid -3.77% to $91.74/bbl on EIA builds and recovering Hormuz transits as Nov data showed China's crude imports rebounded >11.4M bpd on teapot dip-buying, even as China largely halted direct Iranian crude under the US blockade.",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions."
     },
     {
@@ -46,10 +46,10 @@
       "title": "Kim Jong-un First Formal State Visit to China (Nov 30–Dec 3)",
       "status": "event_section",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-02",
-      "brief_appearances_14d": 4,
+      "last_seen": "2026-12-03",
+      "brief_appearances_14d": 5,
       "urgency": "high",
-      "summary": "On Day 2 of Kim Jong-un's Beijing state visit (Dec 2), Xi hosted Kim at Zhongnanhai, announcing 'important' agreements and expanded inter-party ties while Kim called China ties North Korea's 'first strategic task.'",
+      "summary": "Kim Jong-un wrapped up his 3-day China state visit in Tianjin (with Wang Huning) and departed late Dec 2; Seoul denied Beijing accepted DPRK nuclear status as a senior DPRK official left for Russia.",
       "china_angle": "Tests Beijing's effort to reassert diplomatic leverage over Pyongyang amid deepening DPRK-Russia alignment ahead of 2027 US-China talks."
     },
     {
@@ -117,6 +117,28 @@
       "urgency": "high",
       "summary": "On Dec 2, the Pentagon formally confirmed China tested an orbiting kinetic anti-satellite (ASAT) weapon in low-Earth orbit in late October 2026 without creating a debris field; Trump touted US Space Force tests ahead of Miami Trump–Xi talks.",
       "china_angle": "Compresses warning times against US/allied LEO constellations (Starlink/Starshield) and escalates orbital deterrence days before the Miami G20 summit."
+    },
+    {
+      "id": "hong-kong-interpol-94th-assembly",
+      "title": "Hong Kong 94th INTERPOL General Assembly & Meng Hongwei Scrutiny",
+      "status": "watching",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Hong Kong closed its first-ever INTERPOL General Assembly on Dec 3 (~740 police chiefs from ~160 countries voting on fugitive-tracking tools), overshadowed by Grace Meng's AP-reported appeal demanding proof of life for jailed former INTERPOL president Meng Hongwei.",
+      "china_angle": "Tests Beijing's push to cast Hong Kong as a global policing hub against transnational-repression scrutiny."
+    },
+    {
+      "id": "china-global-climate-ocean-diplomacy",
+      "title": "UN High Seas Treaty (BBNJ) Secretariat Contest & Post-COP31 Climate Friction",
+      "status": "watching",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Chile and Belgium presented a US-backed joint bid (Valparaíso–Brussels) for the UN High Seas Treaty secretariat on Dec 2 against China's Xiamen bid, while Chinese climate envoy Li Gao blamed US absence for COP31's collapse.",
+      "china_angle": "Highlights Beijing's bid to anchor multilateral environmental institutions as Washington retreats, and Western-LatAm coordination to block it."
     }
   ]
 }

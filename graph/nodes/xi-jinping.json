@@ -4,9 +4,9 @@
   "type": "person",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-03",
   "plain_english_explainer": "General Secretary of the Chinese Communist Party, President of China, and Chairman of the Central Military Commission, serving as China's paramount leader since 2012. His governance relies on centralized ideological discipline and relentless anti-corruption purges that increasingly target even senior technocrats and military officers he personally promoted.",
-  "summary": "Nov 2026 baseline (01-ccp-politics-society): Using the Fifth Plenum discipline mandate and sweeping CCDI investigations—including Chen Jining's November 2026 ouster—to enforce loyalty and tighten delegate vetting ahead of an expected fourth term at the late-2027 21st Party Congress.",
+  "summary": "Xi Jinping's pre-2027 purge wave deepened on Dec 2 as CCDI detained former Hunan/Hainan chief Shen Xiaoming just 26 days after his NPC transfer and a court gave former Inner Mongolia chairwoman Wang Lixia life (with leniency for implicating others), even as Xi sent a 'CPC certainty' letter to foreign delegates in Guangzhou.",
   "current": {
     "status": "Using the Fifth Plenum discipline mandate and sweeping CCDI investigations—including Chen Jining's November 2026 ouster—to enforce loyalty and tighten delegate vetting ahead of an expected fourth term at the late-2027 21st Party Congress."
   },
@@ -33,7 +33,7 @@
     {
       "to": "fifteenth-five-year-plan",
       "type": "strategic_direction",
-      "weight": 9.05,
+      "weight": 8.9,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -42,7 +42,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "cross_strait_coercion",
-      "weight": 4.76,
+      "weight": 4.68,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -50,6 +50,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-02",
+      "headline": "CCDI probed former Hunan/Hainan chief Shen Xiaoming 26 days after his NPC transfer and Wang Lixia received life (with leniency for implicating peers), while Xi pitched 'CPC certainty' to foreign delegates in Guangzhou.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Caixin Global (2026-12-02)",
+        "Xinhua (2026-12-02)",
+        "FMPRC (2026-12-02)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-01",
       "headline": "Renewed CCP anti-corruption austerity sweep shut or bulldozed 18+ golf courses nationwide (Beijing, Shanghai, Shenzhen, Hainan), while Hong Kong's High Court reserved judgment up to 6 months on Jimmy Lai's HK$123M+ NSL asset-forfeiture bid amid the 94th INTERPOL General Assembly.",
@@ -72,44 +83,13 @@
         "europa.eu / gov.mo (2026-11-26/27)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "NPC Standing Committee advanced draft cross-border anti-corruption law as NDRC positioned China National Data Group for 15th FYP; Hong Kong hit by >1.8M-record data breach wave amid Tai Po fire anniversary warnings, while 12345 hotline overload and teacher maternity-leave backlash exposed grassroots governance strain.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SCMP (2026-11-29)",
-        "Caixin (2026-11-26)",
-        "CGTN (2026-11)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "Hong Kong 'patriots-only' Election Committee posted ~99% turnout (Nov 22) and HKMAO warned against exploiting the Tai Po fire anniversary (Nov 24), even as UK Home Office confirmed 57,040 Hong Kongers gained UK permanent residence via BN(O) in the year to Sept 2026; domestic WeChat readers rebutted Zhejiang Xuanchuan on 'consumption downgrade'.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SCMP / UK Home Office (2026-11-27)",
-        "China Digital Times (2026-11-26)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-11-28",
-      "headline": "State Secrets Protection publisher Gold Wall Press publicized a death sentence for former central official 'Ma' over espionage (Nov 23 release, Nov 26–27 coverage), reinforcing Xi's cadre security campaign.",
-      "epistemic": "REPORTED",
-      "sources": [
-        "The Guardian (2026-11-26)",
-        "CBS News (2026-11-26)"
-      ],
-      "significance": "low"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "Using the Fifth Plenum discipline mandate and sweeping CCDI investigations—including Chen Jining's November 2026 ouster—to enforce loyalty and tighten delegate vetting ahead of an expected fourth term at the late-2027 21st Party Congress.",
-      "signal_count": 1
+      "signal_count": 4
     },
     "2026-11-26: Using the Fifth Plenum discipline mandate and sweeping CCDI investigations—including Chen Jining's November 2026 ouster—to enforce loyalty and tight"
   ]

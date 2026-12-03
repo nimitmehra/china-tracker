@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "plain_english_explainer": "CMEC is China's strategic corridor linking landlocked Yunnan province to the Bay of Bengal via oil-gas pipelines, planned railways, and the Kyaukphyu deep-sea port and Special Economic Zone in Myanmar's Rakhine State. It gives Beijing vital Indian Ocean access bypassing the Malacca Strait, making Myanmar's civil war a direct threat to Chinese energy security.",
   "summary": "Nov 2026 baseline (08-pakistan-sasia-influence): In early Nov 2026, Chinese Foreign Minister Wang Yi pressed junta Investment Minister Aung Kyaw Hoe to accelerate CMEC and protect Chinese assets even as the Arakan Army encircles Kyaukphyu.",
   "current": {
@@ -21,17 +21,18 @@
         "chinese-ior-dual-use-survey-fleet"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "note_2026-11-30": "No port/pipeline breach; Arakan Army offensives persist in Rakhine while junta holds Kyaukphyu via airstrikes and naval reinforcements.",
       "note_2026-12-01": "No Arakan Army port/pipeline breach at Kyaukphyu; Myanmar junta reportedly rebuffed China-hosted KIO peace talks in Yunnan (Nov 30).",
-      "note_2026-12-02": "UNCHANGED: No Arakan Army breach of Kyaukphyu port or China–Myanmar oil/gas pipelines in 36h window."
+      "note_2026-12-02": "UNCHANGED: No Arakan Army breach of Kyaukphyu port or China–Myanmar oil/gas pipelines in 36h window.",
+      "note_2026-12-03": "UNCHANGED (WATCHING): No Arakan Army breach of Kyaukphyu port or China–Myanmar pipelines in 36h (junta claimed 3 villages in Ponnagyun; Chinese-owned Spring Moon Garment exited Yangon)."
     }
   ],
   "top_edges": [
     {
       "to": "cpec-2-0",
       "type": "malacca_bypass_pair",
-      "weight": 9.05,
+      "weight": 8.9,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -39,6 +40,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-02",
+      "headline": "Chinese-owned Spring Moon Garment announced its Yangon factory closure amid blackouts and FX controls, joining foreign business exits from Myanmar.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "The Irrawaddy (2026-12-02)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-02",
       "headline": "Thai PBS trade data (Dec 2) showed China was Myanmar's top 2015–2025 mining-chemical exporter (now squeezed by Thailand's Nov 30 ban), while Myanmar's junta reportedly received Russian T-90S battle tanks.",
@@ -79,22 +89,13 @@
         "DD News (2026-11-28)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "In early Nov 2026, Chinese Foreign Minister Wang Yi pressed junta Investment Minister Aung Kyaw Hoe to accelerate CMEC and protect Chinese assets even as the Arakan Army encircles Kyaukphyu.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 08-pakistan-sasia-influence (2026-11-26)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "In early Nov 2026, Chinese Foreign Minister Wang Yi pressed junta Investment Minister Aung Kyaw Hoe to accelerate CMEC and protect Chinese assets even as the Arakan Army encircles Kyaukphyu.",
-      "signal_count": 1
+      "signal_count": 2
     }
   ]
 }

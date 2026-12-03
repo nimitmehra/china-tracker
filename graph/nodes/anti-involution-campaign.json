@@ -4,9 +4,9 @@
   "type": "macro_pillar",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-03",
   "plain_english_explainer": "Beijing's cross-ministerial policy campaign aimed at halting destructive, zero-sum price wars ('involution' or neijuan) driven by chronic overcapacity across Chinese manufacturing and internet platforms. Its success or failure determines whether Chinese firms restore domestic profitability and reduce the export dumping fueling U.S. and European tariff retaliation.",
-  "summary": "Nov 2026 baseline (02-domestic-economy-sectors): Active across solar, EVs, steel, and digital delivery platforms in November 2026 via SAMR/MIIT cost-accounting standards and subsidy curbs, yet major solar manufacturers still booked heavy Q3 2026 losses and auto margins remain compressed.",
+  "summary": "Beijing's anti-involution drive faces acute industrial resistance: Caixin reported Dec 3 that Chinese battery makers announced ~100 expansion projects totaling 2,608.5 GWh in Jan–Jul 2026 (~1.5x 2025 output), while NIO's Q3 operating loss more than doubled to RMB 750.2M on chip/material inflation and price wars.",
   "current": {
     "status": "Active across solar, EVs, steel, and digital delivery platforms in November 2026 via SAMR/MIIT cost-accounting standards and subsidy curbs, yet major solar manufacturers still booked heavy Q3 2026 losses and auto margins remain compressed."
   },
@@ -33,7 +33,7 @@
     {
       "to": "byd",
       "type": "margin_pressure",
-      "weight": 9.05,
+      "weight": 8.9,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -42,7 +42,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "dumping_countermeasure",
-      "weight": 9.05,
+      "weight": 8.9,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -51,7 +51,7 @@
     {
       "to": "catl",
       "type": "overcapacity_adjustment",
-      "weight": 6.79,
+      "weight": 6.67,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -59,6 +59,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-03",
+      "headline": "Caixin reported 2,608.5 GWh of planned battery capacity announced Jan–Jul 2026 testing Beijing's capacity freeze, while NIO's Q3 operating loss doubled to RMB 750.2M on component inflation.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "Caixin Global (2026-12-03)",
+        "NIO Q3 2026 Filing (2026-12-02)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-29",
       "headline": "S&P Global/Mysteel confirm 'new infrastructure' steel demand cannot offset -24.4% YoY Jan-Oct housing starts (<12% Chinese steel mills profitable, ~156Mt port iron ore); consumer trade-down deepens (Reuters Nov 28 puffer-jacket resistance; LV China CEO exit REPORTED Nov 29).",

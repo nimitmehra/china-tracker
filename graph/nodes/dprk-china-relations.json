@@ -4,9 +4,9 @@
   "type": "arena",
   "cluster": "wider_world",
   "created": "2026-11-30",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "plain_english_explainer": "China is North Korea's economic lifeline and sole treaty ally, but Pyongyang's deepening military partnership with Russia has strained Beijing's leverage. High-level summits between Xi Jinping and Kim Jong-un matter because they signal whether Beijing is reasserting diplomatic influence over the Korean Peninsula ahead of major US–China talks.",
-  "summary": "On Day 2 of Kim Jong-un's formal Beijing state visit (Dec 2), Xi Jinping hosted Kim at Zhongnanhai, announcing 'important' agreements and expanded inter-party and cross-border infrastructure ties while Kim called China ties North Korea's 'first strategic task.'",
+  "summary": "Kim Jong-un wrapped up his 3-day formal state visit to China on Dec 2–3 by touring Tianjin with CCP No. 4 Wang Huning before departing by train; Seoul pushed back Dec 3 that Beijing has not accepted DPRK nuclear status, while a senior DPRK official departed for Russia concurrently.",
   "current": {
     "status": "Day 2 of Kim Jong-un Beijing state visit (Dec 2): Zhongnanhai tea chat with Xi, 'important' agreements announced ahead of Miami G20 Trump–Xi talks."
   },
@@ -15,7 +15,7 @@
     {
       "to": "xi-jinping",
       "type": "bilateral_summit_leverage",
-      "weight": 2.42,
+      "weight": 2.38,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -23,6 +23,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-03",
+      "headline": "Kim Jong-un concluded his 3-day China visit in Tianjin (with Wang Huning) and departed late Dec 2; Seoul denied Beijing accepted DPRK nuclear status as a senior DPRK official left for Russia.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-03)",
+        "Japan Times / Yonhap (2026-12-03)",
+        "NK News (2026-12-03)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-02",
       "headline": "Xi Jinping hosted Kim Jong-un at Zhongnanhai (Dec 2), announcing 'important' agreements and expanded inter-party/infrastructure ties; KCNA quoted Kim calling China ties Pyongyang's 'first strategic task.'",

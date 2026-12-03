@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-03",
+  "edition": "daily",
+  "status": "FLAG",
+  "claims_checked": 72,
+  "critical_issues": [],
+  "minor_issues": [
+    "Section I (Kim Jong-un State Visit): Fixed pronoun slip 'his first China state visit since 1982' -> 'North Korea's first China state visit since 1982' (Stage 1 specifies North Korea's first formal state visit since 1982, not Kim Jong-un personally).",
+    "Section I (Iran\u2013US Conflict & Energy): Clarified timeline between Dec 3 Brent drop ($91.74/bbl) and November crude import volumes (>11.4M bpd) so Dec 3's US inventory build is not read as causing November's imports.",
+    "Section I (Domestic Economy \u2014 Deflation): Added 'Caixin reported' attribution to '2,608.5 GWh in planned battery capacity' to match Stage-1's REPORTED epistemic tag.",
+    "Section III (China Rate Stack & CATL rows): Replaced unescaped '|' separators inside the China Rate Stack 'Level' cell with '\u00b7' so the 5-column Markdown table renders without breaking into 7 columns, and glossed 'anti-involution' as 'anti-price-war'.",
+    "Section IV (State Media vs. Independent Mirror): Added brief gloss 'industry ministry' before 'MIIT'."
+  ],
+  "unexplained_china_jargon": [
+    "anti-involution (Section III, CATL row \u2014 replaced with 'anti-price-war')",
+    "MIIT (Section IV \u2014 glossed as 'industry ministry MIIT')"
+  ],
+  "tone_score": 9,
+  "word_count": 1780,
+  "render_stats": {
+    "total_words": 1778,
+    "total_points": 14,
+    "max_point_words": 73,
+    "market_rows": 10,
+    "critical_lint_count": 0,
+    "warning_lint_count": 0
+  },
+  "elapsed_s": 625.1
+}

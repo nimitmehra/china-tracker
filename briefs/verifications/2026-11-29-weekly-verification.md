@@ -1,46 +1,41 @@
-# Red-Team Verification Report — 2026-11-29 Weekly Brief
+# Red-Team Verification Report — 2026-11-29 (Weekly)
 
-**Verdict:** `FAIL`  
-**Claims Checked:** 142 | **Critical Issues:** 5 (2 Python Lint Gate + 3 Factual/Provenance) | **Minor Issues:** 5 | **Tone Score:** 7.8/10
+**Verdict:** `FAIL` (V1 Python Linter Gate triggered on total word count: **3,871 words** vs. 3,300 hard cap / 3,630 +10% overflow ceiling).
+**Claims Checked:** 96 | **Corrections Applied Inline:** 0 (blocked on `FAIL`; surgical JSON trim blueprint returned for Stage-2 rewrite) | **Tone Score:** 8.8/10
 
 ---
 
 ## Check-by-Check Audit (V1–V6)
 
 ### V1 — Python Linter Gate: **FAIL**
-- **Point cap exceeded:** `22` story points rendered vs. `20` weekly hard cap (the Writer over-split 4 of Stage-1's 18 curated points).
-- **Word cap exceeded:** `3,815` total words vs. `3,300` hard cap (`3,630` +10% overflow ceiling).
-- **Passed sub-checks:** `max_point_words` = `84` (≤100w cap), `market_rows` = `14`, zero `core_story` >32w violations, zero glue-word warnings.
-- **Required JSON action:** Merge 3 over-split pairs back to `19` story points (`Elite Purges` 2→1; `Indo-Pacific maritime/PLA` 2→1; `AI export controls/ASML` 2→1), tighten remaining points to ~58–66w, strip duplicated `Taken together, ` prefixes, and trim ~120 words across Sections III–VII to land at ~3,100–3,250 words.
+- `critical_lint_errors` is non-empty:
+  - `Total rendered brief is 3871 words (hard cap 3300, +10% overflow ceiling 3630) — trim lower-priority points.`
+- Per-point word cap passed (`max_point_words: 84` ≤ 100), 0 warnings, 0 glue-word violations.
+- **Action Required:** Cut ~580–650 words in Stage-2 JSON per the surgical blueprint in `critical_issues` so the brief lands at ~3,150–3,280 words.
 
-### V2 — Factual & Numeric Provenance: **FAIL**
-- **Verified Clean:** All 14 rows of Section V (`Markets, Bonds & Commodity Chokepoints`) match `market_data_compact` and Stage-1 verbatim (including ASHR `$30.75 / +4.24% 1W / -10.32% 3M`, CNXT `$35.40 / +10.45% 1W / -27.44% 3M`, 3033.HK `HK$3.564 / +3.66% 1W`, SMIC `HK$53.40 / +16.39% 1D / +18.77% 1M`, Vanke `HK$1.81 / -17.73% 1M`, ICBC `HK$7.625 / -2.74% 1D`, CATL `RMB 215.89 / -44.34% 3M`, Brent `$90.84 / -21.23% 1M`, Gold `$3,668.50 / +3.75% 1D`, REMX `$45.42 / -41.33% 3M`, NVDA `$150.49 / -30.13% 1M`, USD/CNY `6.6541`, 10Y CGB `1.6038%` vs US 10Y `4.936%` = `~333 bps`). All Taiwan seat tallies, nuclear vote counts (~7.4M / ~62%), China Telecom `285B / 8,192 Ascend 910C`, Tianwan `~9.1 GW`, GFEX `CNY 69,600 / -7.2% / CNY 5.33B`, India `₹11,000-crore / ₹7,280-crore / ₹16,690-crore`, CPEC `$6.717B`, and MV Star Line `405 tonnes` match Stage-1 verbatim.
-- **Critical V2 Failures Caught:**
-  1. **Ungrounded model version (`Qwen3.8`) in Section VII:** Does not appear in Stage-1 or `market_data_compact`. Replace with grounded Stage-1 model `China Telecom Xing4.1`.
-  2. **Overstated outcome (`espionage execution`) in Section III:** Stage-1 reports an `espionage death sentence` for former central official `Ma`, not a confirmed execution. Also fix `China Resources Land's CEO exit` → `president exit` (Xu Rong was President).
-  3. **Misattributed Africa exports in Section II:** `"BYD entered exclusive talks for INEOS's Hambach, France plant as 9-month Africa exports jumped ~24.5%"` reads as BYD's Africa exports rather than China's overall 9-month goods exports to Africa (`~$203B`).
-- **Minor V2 Precision Fixes:** Distinguish State Grid's `6.2B kWh` total unified inter- and intra-provincial session from the `1.9B kWh` cross-provincial UHV transfer; avoid calling the Nov 26 Senkaku Coast Guard confrontation a `clash`; accurately describe US bills (`AI OVERWATCH, MATCH, Chip Security`) as covering both chip-tracking and allied export alignment.
+### V2 — Factual & Numeric Provenance: **PASS**
+- All 96 checked claims—including all 15 market rows (`USD/CNY 6.6541`, `10Y CGB 1.6038%`, `ASHR $30.75 +4.24%`, `CNXT $35.40 +11.43%`, `3033.HK HK$3.564 +6.26%`, `SMIC HK$53.40 +16.39%`, `Alibaba HK$88.30 +7.03%`, `BYD HK$59.00 +3.69%/-5.37% 1W`, `Vanke HK$1.81 -17.73% 1M`, `ICBC HK$7.625 -2.74%`, `Brent $90.84 -21.23% 1M`, `Gold $3,668.50 +3.75%`, `REMX $45.42 -41.33% 3M`, `LIT $55.27 -11.84% 1M`, `NVDA $150.49 -30.13% 1M`), macro figures (`+20.1%` Oct industrial profits, `-24.4%` housing starts, `<12%` profitable steel mills, `6.2B kWh` / `1,615` participants, `CNY 69,600/t` `-7.2%` GFEX debut, `$1,105/t` spodumene, `405 tonnes` sodium perchlorate), political/electoral tallies (`DPP 10/22`, `KMT 14->11`, `~7.4M` / `62%` nuclear vote, `4th Politburo member`, `5 of 7 CMC seats`), and India–South Asia numbers (`Rs 11,000-cr`, `Rs 7,280-cr`, `$6.717B` Q1 deficit, `57,040` UK BN(O), `>1.8M` HK cyber breach)—match Stage-1 and `market_data_compact` verbatim.
 
 ### V3 — Causal & Economic Logic Sanity Check: **PASS**
-- **Hormuz Crude-to-Stockpile Causality:** Correctly states *resumed Strait of Hormuz tanker transits* (restored seaborne supply) pulled Brent crude down `21.23%` to `$90.84/bbl`, letting China rebuild crude stockpiles while keeping diesel/gasoline exports tight. (Minor wording tweak: `"curbing its own fuel exports to Asia"` rather than `"curbing Asian fuel exports"`.)
-- **Lithium Futures & Battery Glut:** Correctly links battery-chain oversupply to GFEX's `-7.2%` debut drop, lower Brazilian ore prices (`$1,105/t`), and weak CATL/BYD 3M returns.
-- **Critical Minerals Pause:** Correctly explains why Beijing's pause on US-targeted mineral curbs pressured Western rival mineral stocks (`REMX`).
-- **Equities vs. Bonds/Banks:** Correctly contrasts Premier Li's Central Huijin equity liquidity push against flat LPRs, pinned `1.6038%` 10Y yields, and falling state-bank shares (`ICBC -2.74%`).
+- **Hormuz / Oil:** Correctly attributes Brent's `-21.23%` 1M drop to resumed Middle East tanker supply, which enabled China's crude import rebound (`7.12M -> 9.88M bpd`) for stockpiling while domestic refined-fuel export curbs tightened regional Asian diesel/gasoline supply.
+- **Stocks vs. Bonds / Banks:** Correctly distinguishes policy-driven equity rebound (Li Qiang / Central Huijin + AI-electronics profits) from deflationary bond signals (`1.6038%` 10Y CGB) and bank net-interest-margin squeeze (`ICBC -2.74%`).
+- **Lithium & Green Power:** Correctly links overcapacity to falling GFEX lithium prices (`-7.2%`) and overseas miner margin compression, and links cross-regional UHV green-power trading + end of fixed tariffs to cheaper eastern industrial power vs. spot-market pressure on subsidy-dependent generators.
+- **Mineral Pause & Taiwan Nuclear:** Both causal chains (Beijing's US mineral pause pressuring rival miners; Taiwan's nuclear repeal blunting imported-fuel blockade leverage) are economically sound.
 
-### V4 — Epistemic Tag Discipline: **PASS (with 1 minor/V2 fix)**
-- Zero `ALLEGED_NARRATIVE_OP` rumors leaked into the brief (California GPU buyers, South Korea NIS–China swap, Batanes/cable-sabotage intent, distant-water fishing military tasking, and Pyongyang censorship/Arunachal cognitive-op framing were all cleanly quarantined).
-- `CORROBORATED_PATTERN` on Taiwan's `Borderless` AI disinformation network is properly tagged in Section IV.
-- `REPORTED` qualifiers on Moonshot Kimi K4 / Zhipu GLM-5.5 delays and Xu Rong's Caixin-reported questioning are respected in Section II (add `reported` to Xu Rong in Section IV and to China's Africa export/deficit context in Section II).
+### V4 — Epistemic Tag Discipline: **PASS**
+- All 6 quarantined `ALLEGED_NARRATIVE_OP` items (Newser California GPU buyers, TV Chosun NIS swap, NK News censorship, Batanes commentary / Luzon cable-sabotage allegation, 57,000-vessel distant-water fleet tasking, GoLaxy clips) are strictly excluded.
+- `REPORTED` items included in secondary/context slots (Moonshot/Zhipu cloud delays; CR Land President Xu Rong official questioning) are explicitly hedged with `reportedly` / `reported`.
+- `CORROBORATED_PATTERN` item (BBC Verify / Borderless 500+ deepfakes) is properly attributed.
 
-### V5 — Busy Executive Clarity & Backstory: **FLAG (minor fixes required)**
-- Evergreen glosses (`6-APA penicillin chemicals`, `halo-butyl rubber`) are accurate and properly retained.
-- **Gaps to fix on retry:**
-  - All 7 section takeaways suffer a duplicated `*Taken together:* Taken together, ...` prefix.
-  - Lithium point omits China's `>65%` global refining share (needed to explain *why* Guangzhou futures hand Beijing pricing power over overseas ore miners).
-  - Unexplained jargon/acronyms: `12345 hotline`, `1992 Consensus`, `IREL`, `REPM`, `Tiangong`.
-  - Double-period typo in Taiwan Point 3 (`'1992 Consensus.'.`).
+### V5 — Busy Executive Clarity & Backstory: **PASS (with minor polish)**
+- Strong `core_story` headlines, clear winners/losers, and effective glosses for `United Front`, `1992 Consensus`, `6-APA`, `Kyaukphyu`, `sodium perchlorate`, `URBTIX`, and `BN(O)`.
+- Minor items to clean up during the Stage-2 rewrite:
+  1. Fix `The Week in 4 Lines` having 5 bullets.
+  2. Avoid conflating PLA Scarborough Shoal patrols with the CAS `Tan Suo Er Hao` survey near Luzon in Top Line 4.
+  3. Remove dangling `foreign luxury brands` reference in Vanke/steel Impact (or add retail/luxury trade-down to the bullet body).
+  4. Decouple Nov 25 deepfake report chronology from Nov 29 MAC rebuttal in Taiwan Point 3.
+  5. Briefly gloss `'Zangnan'`, `ML-1 rail`, `CIMCE 27`, and `Track-2 talks`.
 
 ### V6 — Edition Scope, Weekly 7-Day Balance & Domain Coverage: **PASS**
-- Well balanced across Nov 23–29 (early-week Megaspeed/Ma/Chen Jining; mid-week India localization/Colombo Security Conclave/GFEX/State Grid/Dutch ASML; late-week Premier Li rally/Tianwan/Fujian bridge; weekend Taiwan elections/nuclear vote/China Telecom 285B/Scarborough Shoal/MV Star Line).
-- All 7 structural theses covered in Section III, India–China & South Asia Pulse thoroughly represented, non-US theaters covered (Europe, Russia, Middle East, Africa, Brazil, Japan, Philippines, Indonesia, South Asia), and zero stock-picking advice.
-
+- **7-Day Balance:** 30% early week (Nov 23–25: 6/20 points), 35% mid-week (Nov 26–27: 7/20), 35% late week (Nov 28–29: 7/20). No single day dominates >45%.
+- **Coverage:** All 7 competing theses included with matching leans and falsifiers; India–China & South Asia covered cleanly; strong non-US theater spread (Taiwan, Iran/Hormuz/UAE, EU/France/Netherlands, Russia, Brazil, Philippines/Japan, South Asia, Indonesia); zero stock-picking advice.

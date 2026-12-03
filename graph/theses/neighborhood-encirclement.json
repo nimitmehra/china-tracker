@@ -5,8 +5,8 @@
   "camp_b": "Local sovereignty politics, IMF debt guardrails, active civil war in Myanmar, and Indian counter-diplomacy sharply cap Beijing's durable control",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-12-02",
-  "summary": "Beijing reinforced diplomatic leverage with Pyongyang (Xi–Kim 'important' agreements) and 49 visa-free partners, while facing hardened cross-strait digital decoupling (Taiwan's indefinite Xiaohongshu ban), Indian Navy 230-ship counter-build, and EU CBAM/SAF trade friction.",
+  "last_updated": "2026-12-03",
+  "summary": "Beijing projected regional leverage on Dec 2–3 via Kim Jong-un's Tianjin tour and PLA East China Sea patrols naming Japan, but faced pushback as KMT Chair Cheng Li-wun's refusal to quit deepened post-election infighting, Seoul denied PRC nuclear acceptance of DPRK, and Tokyo rejected Beijing's 'provocations' claim.",
   "evidence_for_a": [
     {
       "date": "2026-11-26",
@@ -56,6 +56,15 @@
       "sources": [
         "SCMP / France 24 / Yonhap (2026-12-02)",
         "Nikkei Asia (2026-12-01)"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Kim Jong-un wrapped up his 3-day China state visit in Tianjin (with Wang Huning) and PLA Eastern Theater Command staged East China Sea air patrols explicitly naming Japan.",
+      "sources": [
+        "SCMP (2026-12-02/03)",
+        "Japan Times / Yonhap (2026-12-03)"
       ]
     }
   ],
@@ -117,6 +126,16 @@
       "sources": [
         "Lianhe Zaobao / Focus Taiwan (2026-12-01/02)",
         "Hindustan Times (2026-12-02)"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "KMT Chairwoman Cheng Li-wun apologized for Nov 28 local election losses (15→11 seats, losing Taichung) amid lawmaker revolt, Seoul denied Beijing accepted DPRK nuclear status, and Tokyo rejected Beijing's East China Sea 'provocations' claim.",
+      "sources": [
+        "Focus Taiwan (2026-12-02)",
+        "Japan Times / Yonhap (2026-12-03)",
+        "Japan Today (2026-12-03)"
       ]
     }
   ],

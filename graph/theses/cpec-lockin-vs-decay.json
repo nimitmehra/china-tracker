@@ -5,8 +5,8 @@
   "camp_b": "Balochistan insurgent attacks, circular power debt, and stalled Gwadar/ML-1 projects turn CPEC into an unviable financial sinkhole",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-12-02",
-  "summary": "Incremental CPEC 2.0 facilitation (Dec 2 Khunjerab agricultural 'Green Channel' and Tiangong space-sample handover) continued alongside active Pakistani hedging as PM Sharif and Army Chief Munir signed ~16 Moscow deals ($5B 2030 trade target) while ML-1 rail financing remains unsigned.",
+  "last_updated": "2026-12-03",
+  "summary": "Pakistan widened multi-vector hedging on Dec 2–3—PM Sharif flew to Tehran for the ECO Summit while FinMin Aurangzeb met US Treasury Sec. Bessent and US FinCEN targeted UBL's UAE branches—as CPEC ML-1 rail financing remains unsigned.",
   "evidence_for_a": [
     {
       "date": "2026-11-25",
@@ -104,6 +104,14 @@
       "evidence": "PM Shehbaz Sharif and Army Chief Asim Munir signed ~16 trade, energy, AI, and space MoUs in Moscow targeting $5B bilateral trade by 2030 while CPEC's ML-1 rail loan remained unsigned.",
       "sources": [
         "Dawn (2026-12-02)"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "PM Sharif flew to Tehran for the ECO Summit while FinMin Aurangzeb met US Treasury Sec. Bessent in Washington and US FinCEN proposed cutting off UBL's UAE branches over Iran links, while CPEC ML-1 remains unsigned.",
+      "sources": [
+        "Dawn (2026-12-03)"
       ]
     }
   ],

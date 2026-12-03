@@ -5,8 +5,8 @@
   "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-02",
-  "summary": "DeepSeek's open-source DeepInfer release (Dec 2) proved commercial inference viability on Huawei Ascend 950DT just as Jensen Huang admitted China chip diversion to US House panels and the DOJ subpoenaed Nvidia—accelerating domestic cloud migration even as SMIC fab ceilings (~93%+ utilization) and HBM lags preserve Nvidia's pre-training moat.",
+  "last_updated": "2026-12-03",
+  "summary": "Nvidia dependence and domestic integration pulled in opposite directions on Dec 3: China grey-market 8-GPU B300 servers hit RMB 22M ($3M) and labs networked desktop GPUs even as Nvidia GC Tim Teter contradicted Jensen Huang on Megaspeed, while CXMT took a 20% stake in ASR's edge-AI ASIC unit, MIIT touted an RMB 1.2T core AI sector, and USTC ran a thorium-229 nuclear clock for 30 hours.",
   "evidence_for_a": [
     {
       "date": "2026-11-24",
@@ -73,6 +73,16 @@
       "sources": [
         "GitHub deepseek-ai/DeepInfer (2026-12-02)",
         "NucNet (2026-12-02)"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "CXMT committed RMB 900M ($135M) for 20% of ASR's edge-AI ASIC unit, MIIT reported China's core AI sector topped RMB 1.2T (>6,600 firms), and USTC ran a solid-state thorium-229 nuclear clock for 30 hours.",
+      "sources": [
+        "SCMP (2026-12-03)",
+        "Gov.cn (2026-12-03)",
+        "PRL / Xinhua (2026-12-02)"
       ]
     }
   ],
@@ -141,6 +151,16 @@
       "evidence": "Nvidia CEO Jensen Huang admitted China chip diversion in a 12-hour US House hearing (Dec 1) as the DOJ subpoenaed Nvidia as a witness in Megaspeed smuggling probes, locking in stricter ASEAN cloud-access enforcement.",
       "sources": [
         "US House Committees / CBS News / SCMP (2026-12-01/02)"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "China grey-market 8-GPU Nvidia B300 servers hit RMB 22M ($3M, 2.5x–6x US prices) and labs networked export-compliant RTX Pro 5500 desktop GPUs, while Nvidia GC Tim Teter contradicted CEO Jensen Huang on Megaspeed compliance.",
+      "sources": [
+        "SCMP (2026-12-02/03)",
+        "Korea JoongAng Daily (2026-12-03)",
+        "CNBC / CBS News (2026-12-02)"
       ]
     }
   ],

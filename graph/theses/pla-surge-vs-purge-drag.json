@@ -5,8 +5,8 @@
   "camp_b": "Hollowing the 7-seat CMC down to just Xi and anti-graft commissar Zhang Shengmin paralyzes joint-command trust and raises caution against high-risk kinetic war",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-12-02",
-  "summary": "PLA hardware R&D and gray-zone tempo remained resilient on Dec 2—highlighted by Pentagon confirmation of a debris-free October orbiting kinetic ASAT test and Tan Suo Er Hao's Day 7 PH EEZ survey—even as 5 of 7 CMC seats remain vacant and Manila dismissed Beijing's Scarborough Shoal patrol claim as disinformation.",
+  "last_updated": "2026-12-03",
+  "summary": "PLA operational tempo stayed assertive on Dec 2–3 despite 5 of 7 CMC seats remaining vacant: Eastern Theater Command mounted East China Sea air patrols explicitly naming Japan (Y-9, TB-001, H-6 ~150 km from Japan) and AFP logged 66 Chinese ships across four WPS features in November alongside Beijing's 3rd Scarborough ecological report.",
   "evidence_for_a": [
     {
       "date": "2026-10-30",
@@ -64,6 +64,16 @@
       "sources": [
         "The Guardian / AP / SCMP (2026-12-02)",
         "ABS-CBN News (2026-12-02)"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "PLA Eastern Theater Command mounted East China Sea air patrols naming Japan (Y-9, TB-001, H-6 ~150 km from Japan) and AFP logged 66 Chinese ships in WPS in Nov (22 at Scarborough) alongside MEE's 3rd ecological report.",
+      "sources": [
+        "SCMP (2026-12-02/03)",
+        "Japan Today / Reuters (2026-12-02/03)",
+        "Cebu Daily News (2026-12-03)"
       ]
     }
   ],

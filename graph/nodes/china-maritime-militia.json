@@ -4,9 +4,9 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
-  "summary": "Nov 2026 baseline (05-pla-cmc-maritime): In November 2026, the CMM sustained 240+ daily average hulls in the South China Sea—contributing to a post-ASEAN rebound to 48 Chinese maritime/naval vessels in the West Philippine Sea—while expanding gray-zone patrols near Taiwan's eastern and southwestern coasts.",
+  "summary": "Beijing paired maritime presence with environmental lawfare on Dec 3: MEE issued its 3rd annual Scarborough Shoal ecological report as the Philippine military (AFP) logged 66 Chinese ships across four WPS features in November (22 at Scarborough), while Tan Suo Er Hao remained inside the PH EEZ.",
   "current": {
     "status": "In November 2026, the CMM sustained 240+ daily average hulls in the South China Sea—contributing to a post-ASEAN rebound to 48 Chinese maritime/naval vessels in the West Philippine Sea—while expanding gray-zone patrols near Taiwan's eastern and southwestern coasts."
   },
@@ -21,10 +21,11 @@
         "type-076-sichuan"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "note_2026-11-30": "Watch elevated (no fatal collision/blockade/cable cut): PCG condemned Nov 29 Scarborough Shoal patrols as intimidation and tracked Tan Suo Er Hao ~87 nm west of Ilocos Norte (4th unauthorized PH EEZ entry since 2025).",
       "note_2026-12-01": "Watch elevated (no kinetic red-line crossed): Tan Suo Er Hao remained inside PH EEZ (~94 nm NW of Ilocos Norte) on Day 6 of unauthorized seabed survey (Dec 1); USS George Washington CSG entered SCS Nov 30 (REPORTED).",
-      "note_2026-12-02": "ELEVATED WATCH (no kinetic red-line): Tan Suo Er Hao entered Day 7 inside PH EEZ off Ilocos Norte (Dec 2) while AFP dismissed PLA's Nov 29 Scarborough Shoal 'combat patrol' claim as disinformation."
+      "note_2026-12-02": "ELEVATED WATCH (no kinetic red-line): Tan Suo Er Hao entered Day 7 inside PH EEZ off Ilocos Norte (Dec 2) while AFP dismissed PLA's Nov 29 Scarborough Shoal 'combat patrol' claim as disinformation.",
+      "note_2026-12-03": "UNCHANGED on kinetic red-line: No fatal collision, blockade, or cable cut; MEE issued 3rd Scarborough ecological report (Dec 3) as AFP logged 66 Chinese ships in WPS in Nov (22 at Scarborough)."
     }
   ],
   "top_edges": [
@@ -39,6 +40,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-03",
+      "headline": "MEE issued its 3rd Scarborough Shoal ecological report as AFP logged 66 Chinese ships across four WPS features in November (22 at Scarborough: 7 PLAN, 15 CCG).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-03)",
+        "Cebu Daily News / GMA Network (2026-12-03)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-02",
       "headline": "Philippine military (AFP) dismissed PLA Southern Theater Command's Nov 29 Scarborough Shoal 'combat-readiness patrol' claim as disinformation, while CAS mothership Tan Suo Er Hao entered Day 7 inside the Philippine EEZ off Ilocos Norte.",
@@ -59,46 +70,13 @@
         "USNI News (2026-11-30)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-11-30",
-      "headline": "PCG condemned China's Nov 29 Scarborough Shoal patrols as intimidation and tracked deep-sea ship Tan Suo Er Hao ~87 nm west of Ilocos Norte (4th unauthorized PH EEZ entry since 2025).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "ABS-CBN (2026-11-30)",
-        "Inquirer.net (2026-11-29)",
-        "Global Times (2026-11-29)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "PLA Southern Theater Command and CCG conducted joint Scarborough Shoal combat-readiness patrols (Nov 29) releasing JL-10 intercept footage, a day after PCG challenged unauthorized CAS submersible mothership Tan Suo Er Hao 49 nm off northern Luzon.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "PRC MND (2026-11-29)",
-        "Global Times (2026-11-29)",
-        "ABS-CBN (2026-11-28)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "Gray-zone pressure elevated without crossing kinetic red-line: PCG challenged CAS deep-sea mothership Tan Suo Er Hao 49 nm off Burgos, Ilocos Norte (Nov 28); 240+ CMM vessels across SCS; 5th 2026 CCG confrontation with Japanese fishing boat near Senkaku (Nov 26).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "ABS-CBN News (2026-11-28)",
-        "Philippine Daily Inquirer (2026-11-28)",
-        "Free Malaysia Today / JCG (2026-11-26)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "In November 2026, the CMM sustained 240+ daily average hulls in the South China Sea—contributing to a post-ASEAN rebound to 48 Chinese maritime/naval vessels in the West Philippine Sea—while expanding gray-zone patrols near Taiwan's eastern",
-      "signal_count": 3
+      "signal_count": 6
     }
   ]
 }

@@ -4,7 +4,7 @@
   "type": "policy_regime",
   "cluster": "hardtech_space",
   "created": "2026-12-01",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "plain_english_explainer": "A joint Ministry of Commerce (MOFCOM) and Customs export-control circular placing high-performance legged/wheel-legged robots, high-torque integrated joints, dexterous hands, and embodied-AI training/OS software under dual-use export licensing effective December 29, 2026. It matters because Beijing is extending its export-control weaponization from critical minerals into physical AI hardware where Chinese firms dominate global supply.",
   "summary": "Issued Nov 30, 2026 (effective Dec 29, 2026), Announcement No. 63 requires individual MOFCOM licenses for heavy legged/wheel-legged robots (>=80 kg, >=20-25 km/h, extreme-temp/comms specs), core actuator joints, dexterous hands, and embodied-AI software—knocking export-exposed Unitree Robotics down 8%-9% intraday.",
   "current": {
@@ -22,16 +22,17 @@
         "mofcom-critical-mineral-controls"
       ],
       "added": "2026-12-01",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "note_2026-12-01": "Announcement No. 63 issued Nov 30 (eff. Dec 29); Unitree (-8%-9%) evaluating material impact on ~44% overseas revenue.",
-      "note_2026-12-02": "MINOR DELTA (STILL WATCHING): Xpeng executives announced Dec 2 that a compliance review confirmed its Iron humanoid meets MOFCOM No. 63 and complete-unit H2 2027 exports are unaffected; Dec 29 effective date pending."
+      "note_2026-12-02": "MINOR DELTA (STILL WATCHING): Xpeng executives announced Dec 2 that a compliance review confirmed its Iron humanoid meets MOFCOM No. 63 and complete-unit H2 2027 exports are unaffected; Dec 29 effective date pending.",
+      "note_2026-12-03": "UNCHANGED (WATCHING): No new MOFCOM circulars or OEM compliance updates beyond Xpeng's Dec 2 confirmation; Dec 29 effective date pending."
     }
   ],
   "top_edges": [
     {
       "to": "unitree-robotics",
       "type": "export_licensing_drag",
-      "weight": 4.92,
+      "weight": 4.84,
       "directness": 1,
       "last_activated": "2026-12-01",
       "activation_count": 2,
