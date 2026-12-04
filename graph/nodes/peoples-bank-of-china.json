@@ -4,11 +4,11 @@
   "type": "institution",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "plain_english_explainer": "China's central bank, which sets monetary policy, manages banking-system liquidity, oversees interest-rate benchmarks like the Loan Prime Rate (LPR), and guides the renminbi exchange rate. Its policy calibration determines whether credit flows revive domestic demand or stay constrained to protect commercial banks' thin net interest margins.",
   "summary": "At a Dec 3 PBOC–IMF conference, Governor Pan Gongsheng warned that overseas AI infrastructure debt and shadow banking pose cross-border spillover risks, contrasting them with China's equity-funded AI firms while reaffirming a 'moderately loose' monetary stance and expanded tech-innovation financing.",
   "current": {
-    "status": "1Y/5Y LPR frozen at 3.00%/3.50% (18th month) under 1.25% overnight reverse-repo anchor; targeted equity liquidity favored over broad rate cuts.",
+    "status": "Net RMB 300B 3-month outright reverse repo injection on Dec 4 (LPRs frozen at 3.00%/3.50%); favors targeted liquidity plumbing over broad rate cuts.",
     "interbank_deposit_rate": "1.25% (eff Dec 1)",
     "lpr_1y_5y": "3.00% / 3.50%",
     "overnight_repo_anchor": "1.25%"
@@ -27,7 +27,7 @@
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "funding_cost_compression",
-      "weight": 2.38,
+      "weight": 2.34,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -35,6 +35,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-04",
+      "headline": "PBOC executed RMB 800B in 3-month outright reverse repos on Dec 4 (rolling over RMB 500B maturing for a net RMB 300B liquidity injection) to offset heavy government bond supply and year-end funding stress without cutting policy rates.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SunSirs / PBOC notice (2026-12-04)",
+        "BigGo Finance (2026-12-04)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-03",
       "headline": "PBOC Governor Pan Gongsheng warned at a PBOC–IMF forum of overseas AI debt/shadow-banking spillovers while pledging moderately loose policy and tech financing.",

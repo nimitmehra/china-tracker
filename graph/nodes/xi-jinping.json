@@ -4,9 +4,9 @@
   "type": "person",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "plain_english_explainer": "General Secretary of the Chinese Communist Party, President of China, and Chairman of the Central Military Commission, serving as China's paramount leader since 2012. His governance relies on centralized ideological discipline and relentless anti-corruption purges that increasingly target even senior technocrats and military officers he personally promoted.",
-  "summary": "Xi Jinping's pre-2027 purge wave deepened on Dec 2 as CCDI detained former Hunan/Hainan chief Shen Xiaoming just 26 days after his NPC transfer and a court gave former Inner Mongolia chairwoman Wang Lixia life (with leniency for implicating others), even as Xi sent a 'CPC certainty' letter to foreign delegates in Guangzhou.",
+  "summary": "Xi's pre-2027 governance combines tightened legal/ideological control—moving US scholar Min Zin to criminal detention in Yunnan, cracking down on AI microdramas, and purging former Hunan/Hainan chief Shen Xiaoming—with a Dec 4 CPC/State Council 2030 education-expansion blueprint to cushion middle-class pressure.",
   "current": {
     "status": "Using the Fifth Plenum discipline mandate and sweeping CCDI investigations—including Chen Jining's November 2026 ouster—to enforce loyalty and tighten delegate vetting ahead of an expected fourth term at the late-2027 21st Party Congress."
   },
@@ -33,7 +33,7 @@
     {
       "to": "fifteenth-five-year-plan",
       "type": "strategic_direction",
-      "weight": 8.9,
+      "weight": 8.75,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -42,7 +42,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "cross_strait_coercion",
-      "weight": 4.68,
+      "weight": 4.6,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -50,6 +50,18 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-04",
+      "headline": "Beijing moved US citizen/Myanmar scholar Min Zin from secretive RSDL to formal criminal detention in Yunnan (likely prosecution ahead of Miami Trump–Xi talks); separately, CPC/State Council issued a 2030 free-education/high-school blueprint while NRTA launched an AI microdrama crackdown.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Reuters (2026-12-04)",
+        "HKFP (2026-12-04)",
+        "gov.cn / Caixin (2026-12-04)",
+        "The Guardian (2026-12-03)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-02",
       "headline": "CCDI probed former Hunan/Hainan chief Shen Xiaoming 26 days after his NPC transfer and Wang Lixia received life (with leniency for implicating peers), while Xi pitched 'CPC certainty' to foreign delegates in Guangzhou.",

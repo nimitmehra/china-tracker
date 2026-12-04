@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-04",
   "plain_english_explainer": "DGTR is the investigative arm of India's Ministry of Commerce that recommends anti-dumping and anti-subsidy duties to protect domestic industry from underpriced imports, paired with Customs origin-verification rules (IGCR). As India's China trade deficit passed $105.93B in 9M 2026, DGTR has become New Delhi's primary legal shield against Chinese industrial overcapacity dumping.",
   "summary": "Nov 2026 baseline (07-india-china-direct): Throughout 2026, DGTR stepped up anti-dumping and countervailing probes on Chinese chemicals, copper tubes, optical lenses, titanium dioxide, and PCB tools, reinforced by Customs Notification No. 28/2026 enforcing strict IGCR and origin rules.",
   "current": {
@@ -13,6 +13,16 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-04",
+      "headline": "JSW Motors launched its Chery-licensed 'JSW Combat' PHEV SUV (₹40.99–42.99 lakh) in Mumbai on Dec 3–4, demonstrating how Indian conglomerates use platform licensing and Chinese parts to bypass Press Note 3 equity curbs.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Times of India / Business Standard (2026-12-04)",
+        "CarNewsChina (2026-12-04)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-02",
       "headline": "China extended 30-day visa-free entry for 49 countries through 2028 while excluding India, as centralized embassy-only visa intake collapsed eastern India passenger loads (~35%) and forced IndiGo to withdraw its daily Kolkata–Guangzhou flight.",

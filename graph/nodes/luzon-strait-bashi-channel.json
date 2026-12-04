@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-04",
   "plain_english_explainer": "The Luzon Strait and its northern Bashi Channel form the critical deep-water maritime chokepoint separating Taiwan from the northern Philippines. It is the primary transit route for Chinese naval task forces and submarines breaking out into the Philippine Sea, as well as a vital hub for trans-Pacific undersea telecom cables.",
   "summary": "Nov 2026 baseline (05-pla-cmc-maritime): In late November 2026, Philippine forces deployed warships and a BrahMos missile battery to the Luzon Strait (Nov 24–27 drills) to deter Taiwan-contingency spillover just as Chinese academic circles floated provocative claims regarding nearby Batanes Islands.",
   "current": {
@@ -13,6 +13,16 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-04",
+      "headline": "CAS research ship Tan Suo Er Hao gained CCG 4304 and militia transport Yue Zhan Yu Yun 28007 escorts off Burgos, Ilocos Norte near Luzon Strait undersea cable corridors, challenged by PCG flagship BRP Teresa Magbanua.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "ABS-CBN News (2026-12-04)",
+        "Philippine Daily Inquirer (2026-12-04)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-29",
       "headline": "Philippine DND (Nov 29) rejected China's Nov 26 rebuke of Japan's JPY 4.3B OSA radar/drone transfer as PCG challenged Tan Suo Er Hao 49 nm off Ilocos Norte near subsea cables and Taiwan commissioned its 12th/final Tuo Chiang missile corvette.",

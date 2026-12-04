@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-04",
+  "edition": "daily",
+  "status": "FLAG",
+  "claims_checked": 48,
+  "critical_issues": [],
+  "minor_issues": [
+    "Bottom Line (Geopolitics & Trade): 'Washington pressed India over ASEAN-routed Chinese goods' slightly compressed who flagged ASEAN-routed goods (India) vs. what Washington's Section 301 probe targets (India's upstream reliance on Chinese inputs); clarified inline.",
+    "MiniMax bullet: Stage-1 specifies Hong Kong shares surged 'up to +42%'; tightened 'a 42% stock surge' to 'an up-to-42% stock surge'.",
+    "Humanoid robotics & China Vanke bold headlines: Both body sentences properly hedged the REPORTED sub-claims ('Caixin reported', 'disclosed reported terms'), but the bold headlines omitted 'reportedly'; added 'reportedly' inline for airtight epistemic discipline.",
+    "Jensen Huang Impact sentence: 'SMIC (-4.51%) and Hang Seng Tech (-2.54%) fell, raising compliance risks...' read syntactically as if the stock drop caused compliance risks; tightened to 'fell as the legislative push raised compliance risks'.",
+    "Watching next: Expanded 'CMC' to 'Central Military Commission (CMC)' for busy-executive clarity."
+  ],
+  "unexplained_china_jargon": [
+    "CMC (in Watching next \u2014 expanded inline to Central Military Commission (CMC))",
+    "CSRC (in Section III CATL row \u2014 minor acronym for China Securities Regulatory Commission)"
+  ],
+  "tone_score": 9.2,
+  "word_count": 1753,
+  "render_stats": {
+    "total_words": 1742,
+    "total_points": 12,
+    "max_point_words": 82,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 0
+  },
+  "elapsed_s": 558.8
+}

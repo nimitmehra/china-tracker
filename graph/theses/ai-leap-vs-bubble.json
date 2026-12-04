@@ -5,8 +5,8 @@
   "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-03",
-  "summary": "Nvidia dependence and domestic integration pulled in opposite directions on Dec 3: China grey-market 8-GPU B300 servers hit RMB 22M ($3M) and labs networked desktop GPUs even as Nvidia GC Tim Teter contradicted Jensen Huang on Megaspeed, while CXMT took a 20% stake in ASR's edge-AI ASIC unit, MIIT touted an RMB 1.2T core AI sector, and USTC ran a thorium-229 nuclear clock for 30 hours.",
+  "last_updated": "2026-12-04",
+  "summary": "Domestic silicon co-design and US export-control escalation collided on Dec 4: MiniMax's 2.74T M4 (built for Ascend 950DT/Zhenwu M890) and Alibaba's Qwen4-35B-A3B showed rapid domestic adaptation, while Jensen Huang's Senate smuggling admission, a 3-bill NDAA curb push, DeepSeek's closed-source safety pivot, and a humanoid-robot IPO slowdown pressured valuations.",
   "evidence_for_a": [
     {
       "date": "2026-11-24",
@@ -84,7 +84,8 @@
         "Gov.cn (2026-12-03)",
         "PRL / Xinhua (2026-12-02)"
       ]
-    }
+    },
+    "2026-12-04: MiniMax launched 2.74T M4 natively for Huawei Ascend 950DT & Alibaba Zhenwu M890 (+42% HK surge); Alibaba dropped open-weight Qwen4-35B-A3B; AZSPACE launched private orbital-station prototype DEAR-6/11; Zhejiang Univ. DeepAxtiv BCI posted 100% depression response."
   ],
   "evidence_for_b": [
     {
@@ -162,7 +163,8 @@
         "Korea JoongAng Daily (2026-12-03)",
         "CNBC / CBS News (2026-12-02)"
       ]
-    }
+    },
+    "2026-12-04: Jensen Huang admitted China chip smuggling under oath as Senate backed 3-bill NDAA curbs & subpoenaed Lutnick; DeepSeek 3-tier safety policy signaled closed-source frontier shift; SMIC (-4.51%) & Baidu (-3.81%) fell; Unitree slid ~55% amid informal humanoid-IPO slowdown & MIIT ethics rules."
   ],
   "falsifiers": {
     "favors_a_if": [

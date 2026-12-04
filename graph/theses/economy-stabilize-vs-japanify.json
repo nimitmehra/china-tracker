@@ -5,8 +5,8 @@
   "camp_b": "Fourth-year property collapse (-21.6%), stalled retail (+0.4%), and 1.62% 10Y CGB yields lock China into a prolonged balance-sheet deflation trap",
   "current_lean": "leaning_b",
   "confidence": "high",
-  "last_updated": "2026-12-03",
-  "summary": "China's K-shaped Japanification split persisted on Dec 3: 10Y CGB held at 1.57%–1.58% (~-350 bps vs US 10Y), RatingDog Services PMI beat at 51.4 yet logged its first job cuts in 7 months and 3rd straight month of falling prices, Vanke slid -3.37% to HK$1.865, and NIO's operating loss doubled—offsetting NDRC/NEA's national VPP rules and >11.4M bpd Nov crude imports.",
+  "last_updated": "2026-12-04",
+  "summary": "Deflationary bond pricing and credit stress deepened on Dec 4: 10Y CGB fell to 1.54%–1.56% after record RMB 117B Nov bond-ETF outflows from Zhuhai Huafa misses, Vanke slid -3.75% ahead of its Dec 8 >90% bond-extension vote, and copper anode RCs hit record lows—offsetting CSRC's margin-debt boost (>RMB 2.2T) and 57% electric heavy-truck penetration.",
   "evidence_for_a": [
     {
       "date": "2026-11-26",
@@ -75,7 +75,8 @@
         "TradingEconomics (2026-12-03)",
         "Mining.com / Newsquawk (2026-12-02/03)"
       ]
-    }
+    },
+    "2026-12-04: CSRC margin-ratio cut (100%→80%) lifted A-share margin debt above RMB 2.2T; electric heavy-duty trucks hit 57% penetration; San'ao-2 Hualong One nuclear reactor reached first criticality."
   ],
   "evidence_for_b": [
     {
@@ -148,7 +149,8 @@
         "TradingEconomics (2026-12-03)",
         "NIO Q3 Filing (2026-12-02)"
       ]
-    }
+    },
+    "2026-12-04: 10Y CGB slipped to 1.54%–1.56% (~-352 bps vs US 10Y) amid record RMB 117B Nov bond-ETF outflows from Zhuhai Huafa trust misses; PBOC injected net RMB 300B via outright repos; Vanke fell -3.75% to HK$1.795 ahead of Dec 8 vote; copper anode RCs hit record lows; CATL fell -3.13%."
   ],
   "falsifiers": {
     "favors_a_if": [

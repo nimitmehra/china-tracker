@@ -4,24 +4,21 @@
   "type": "institution",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "plain_english_explainer": "The PBOC is China's central bank, which manages the onshore yuan through the China Foreign Exchange Trade System (CFETS) by setting a daily midpoint fixing with a strict plus-or-minus 2% trading band. Monitoring the gap between the daily fix, onshore CNY, and freely traded offshore CNH reveals whether Beijing is absorbing capital-flight pressure or actively steering currency expectations.",
-  "summary": "PBOC set its Dec 3 USD/CNY midpoint fix at 6.7052 (27 pips stronger than 6.7079), still ~472 pips weaker than onshore spot (6.658) and offshore CNH (6.655), capping yuan appreciation to shield exporters despite DXY at 104.97.",
+  "summary": "PBOC fixed USD/CNY at 6.7050 on Dec 4—~361 pips weaker than 6.6689 onshore spot and 6.666 CNH as DXY reached 105.17—actively leaning against rapid yuan appreciation to protect exporters.",
   "current": {
-    "status": "USD/CNY 6.6489 (-0.23% 1D), USD/CNH 6.6555 (~66-pip gap); PBOC midpoint fix 6.7079 (~590 pips weaker than spot); Argentina downplayed $5B PBOC swap.",
-    "usd_cny_fix": "6.7080 (2026-11-30)",
-    "usd_cny_spot": "6.658 (-0.08% 1D)",
-    "usd_cnh": "6.6465 (-0.02% 1D)",
-    "usd_cny": "6.6443 (-0.30% 1D); PBOC fix 6.7080 (~637 pips weaker)",
-    "usd_cnh_futures": "6.655 (-0.05% 1D)",
-    "pboc_fix": "6.7052 (~472 pips weaker than spot)"
+    "usdcny_fix": "6.7050 (2026-12-04)",
+    "usdcny_spot": "6.6689 (+0.12% 1D)",
+    "usdcnh_offshore": "6.666 (+0.15% 1D)",
+    "dxy": "105.17 (+0.12% 1D)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "tariff_fx_tension",
-      "weight": 4.0,
+      "weight": 3.94,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -29,6 +26,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-04",
+      "headline": "PBOC fixed USD/CNY at 6.7050 on Dec 4 (strongest since July 2022, ~361 pips weaker than 6.6689 onshore spot and 6.666 offshore CNH) as DXY hit 105.17, capping export-hurting yuan gains.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Market-data-china.py (2026-12-04)",
+        "FXStreet / Economic Times (2026-12-04)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-03",
       "headline": "PBOC fixed USD/CNY at 6.7052 (~472 pips weaker than 6.658 spot / 6.655 CNH), leaning against yuan strength despite DXY at 104.97.",

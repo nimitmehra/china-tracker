@@ -15,7 +15,7 @@
     {
       "to": "chinese-ior-dual-use-survey-fleet",
       "type": "ior_maritime_synergy",
-      "weight": 8.9,
+      "weight": 8.75,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,

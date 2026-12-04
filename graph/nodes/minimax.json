@@ -1,0 +1,47 @@
+{
+  "id": "minimax",
+  "name": "MiniMax (Shanghai AI Lab)",
+  "type": "tech_lab",
+  "cluster": "ai_semis",
+  "created": "2026-12-04",
+  "last_updated": "2026-12-04",
+  "plain_english_explainer": "MiniMax is a Hong Kong-listed Shanghai frontier AI lab and one of China's leading 'AI Tigers' competing with DeepSeek and Alibaba Qwen. It matters because its new 2.74T-parameter M4 model is co-designed natively for Huawei Ascend and Alibaba Zhenwu chips, showing Chinese labs can work around US HBM and Nvidia curbs via software-hardware co-design.",
+  "summary": "Shanghai AI lab MiniMax debuted its 2.74T-parameter multimodal MoE model M4 on Dec 4 (66B active, 1M context, $0.80/M input), engineered natively for Huawei Ascend 950DT and Alibaba Zhenwu M890 chips using sparse attention (MSA2) and SSD KV-cache offloading (MFlashKV), sending HK shares up to +42%.",
+  "current": {
+    "status": "M4 launched Dec 4; HK shares surged up to +42%; open weights pending safety review."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "alibaba-qwen-cloud",
+      "type": "native_silicon_codesign",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-04",
+      "activation_count": 1,
+      "context": "MiniMax M4 runs natively on Alibaba T-Head Zhenwu M890 chips while competing in China's LLM market."
+    },
+    {
+      "to": "huawei-ascend-ecosystem",
+      "type": "native_silicon_codesign",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-04",
+      "activation_count": 1,
+      "context": "MiniMax M4 (2.74T MoE) engineered natively for Huawei Ascend 950DT via MSA2 and MFlashKV SSD offloading."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-04",
+      "headline": "MiniMax launched 2.74T-parameter M4 multimodal MoE model (66B active, 1M context) engineered for Huawei Ascend 950DT and Alibaba Zhenwu M890 via MSA2 sparse attention and MFlashKV SSD offloading; HK shares surged up to +42%.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-04)",
+        "TechNode (2026-12-04)",
+        "Global Times (2026-12-04)"
+      ],
+      "significance": "high"
+    }
+  ]
+}

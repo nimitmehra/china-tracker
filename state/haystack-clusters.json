@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -80,6 +80,12 @@
           "epistemic": "ALLEGED_NARRATIVE_OP",
           "detail": "Global Times (Dec 2) amplified a viral Indian rickshaw video falsely captioned as China, while DFRAC (Dec 3) flagged a deepfake video of the EU Ambassador making fabricated anti-India remarks (attribution unverified).",
           "source": "Global Times / DFRAC / Desk 07 & 08 (2026-12-02/03)"
+        },
+        {
+          "date": "2026-12-04",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "summary": "BOOM (Dec 3) debunked an EU envoy deepfake targeting Indians; Organiser (Dec 4) alleged uncorroborated Chinese satellite aid to Pakistan over IAF bases; Lokmat Times (Dec 3) alleged an unverified ISI/ISPR disinfo campaign ahead of 2027 polls."
         }
       ],
       "falsifier": "Independent attribution showing campaigns are purely commercial click-farms unrelated to CCP United Front / MPS networks."
@@ -135,6 +141,12 @@
           "epistemic": "ALLEGED_NARRATIVE_OP",
           "detail": "At Taguig's CSCAP forum (Dec 2), Chinese maritime scholar Dr. Yan Yan alleged PCG WPS transparency videos are edited to hide Philippine ramming; PCG's Tarriela rebutted citing independent embedded journalists.",
           "source": "ABS-CBN / Inquirer.net / Desk 05 (2026-12-02)"
+        },
+        {
+          "date": "2026-12-04",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "summary": "VERA Files (Dec 4) debunked viral posts claiming a recent CCG collision with a Philippine supply boat (AI-generated image + recycled Oct 2023 MV Unaiza May 2 clash)."
         }
       ],
       "falsifier": "No official MFA/CCG echo and absence of CMM/CCG patrol expansion north of Luzon over next 90 days."
@@ -279,6 +291,12 @@
           "epistemic": "ALLEGED_NARRATIVE_OP",
           "detail": "Lawmakers and NYT continued citing unverified claims linking former Megaspeed executive Alice Huang to China's MSS during Nvidia GC Tim Teter's Dec 2 deposition (no public indictment or declassified proof).",
           "source": "SCMP / CBS News / Desk 03 (2026-12-02/03)"
+        },
+        {
+          "date": "2026-12-04",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "summary": "Doublethink Lab/Watchout (Dec 4) exposed 243 AI-driven fake Threads accounts (25M+ views) removed by Meta in a suspected PRC Taiwan-election op (Meta takedown confirmed; PRC state attribution remains unverified)."
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

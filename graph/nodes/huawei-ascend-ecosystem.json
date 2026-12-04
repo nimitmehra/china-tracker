@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-04",
   "plain_english_explainer": "Huawei's Ascend processor line and CloudMatrix super-clusters form China's primary domestic alternative to Nvidia's restricted AI graphics chips, backed by Huawei semiconductor chief He Tingbo's Tau Scaling Law (optimizing signal delay and 3D packaging rather than shrinking transistors). It matters because Huawei anchors Beijing's effort to build an end-to-end, sanctions-proof AI hardware and software stack spanning EDA tools, accelerators, and optical interconnects.",
   "summary": "Nov 2026 baseline (03-ai-compute-semis): On 2026-11-24, Huawei and Hangzhou partner Phlexing Technology announced domestic EDA chip-design breakthroughs built around Huawei's Tau Scaling Law as UBS projected domestic AI accelerators could capture 88% of China's market by 2028.",
   "current": {
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-04",
+      "headline": "MiniMax debuted 2.74T-parameter M4 engineered natively for Huawei Ascend 950DT using MSA2 sparse attention and MFlashKV SSD KV-cache offloading, reinforcing China's software-hardware co-design around HBM limits.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-04)",
+        "TechNode (2026-12-04)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-02",
       "headline": "DeepSeek's Apache 2.0 DeepInfer release validated commercial inference on Huawei Ascend 950DT (CANN 9.3/HCCL), while Reuters reported Tencent, Alibaba, and ByteDance are shifting 2027 Nvidia budgets toward domestic chips despite SMIC ~93%+ fab utilization and HBM ceilings.",

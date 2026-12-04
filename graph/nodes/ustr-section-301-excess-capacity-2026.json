@@ -4,7 +4,7 @@
   "type": "macro_pillar",
   "cluster": "wider_world",
   "created": "2026-11-26",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-04",
   "plain_english_explainer": "A formal US Trade Representative investigation conducted under Section 301 of the US Trade Act of 1974 targeting foreign industrial subsidies and chronic manufacturing overproduction. Unlike emergency tariffs that face court challenges, Section 301 provides durable statutory authority for Washington to levy stacked punitive duties on China and transshipment-exposed trading partners.",
   "summary": "Nov 2026 baseline (06-china-wider-world): Unveiled in late November 2026 days after APEC Shenzhen, proposing an additional 20% tariff on Chinese goods stacked atop existing ~25% Section 301 duties while also citing 13–15 other economies.",
   "current": {
@@ -13,6 +13,17 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-04",
+      "headline": "USTR Jamieson Greer said Dec 3–4 at Harvard that India and partners flagged subsidized Chinese inputs routed via Vietnam and Indonesia, even as USTR Section 301 probes target India's own reliance on Chinese chemical, pharma, and tech inputs.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Business Standard (2026-12-04)",
+        "ANI / Deccan Chronicle (2026-12-04)",
+        "Hindustan Times (2026-12-03)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-29",
       "headline": "USTR's 14-economy Section 301 overcapacity tariff proposal (20% baseline on China, 15%-20% EU, 10% Brazil Embraer) drew parallel pushback from MOFCOM (Nov 26), Brasilia, and Brussels, even as Xiamen Airlines ordered 50 Boeing 737-8s ($7.4B list, Nov 25).",

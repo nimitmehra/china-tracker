@@ -4,15 +4,26 @@
   "type": "company_champion",
   "cluster": "hardtech_space",
   "created": "2026-11-26",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-04",
   "plain_english_explainer": "Unitree Robotics is a Hangzhou-based robotics firm that popularized low-cost quadruped and bipedal humanoid robots for research, education, and commercial markets. Its 2026 IPO on Shanghai's STAR Market made it a bellwether public benchmark for China's domestic robotics hardware dominance.",
-  "summary": "Nov 2026 baseline (04-hardtech-robotics-space): Publicly traded on Shanghai's STAR Market since its 2026-08-19 IPO debut under ticker 688836, shipping tens of thousands of lower-cost bipedal and quadruped units globally.",
+  "summary": "Unitree Robotics has slid ~55% from its post-IPO peak as CSRC informally slowed humanoid-robot IPOs and MIIT unveiled draft mandatory consumer-humanoid ethics rules (Dec 3–4) requiring machine-identity reminders and a one-click emotional shutdown switch.",
   "current": {
     "status": "Publicly traded on Shanghai's STAR Market since its 2026-08-19 IPO debut under ticker 688836, shipping tens of thousands of lower-cost bipedal and quadruped units globally."
   },
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-04",
+      "headline": "China's humanoid-robot sector faced an informal CSRC IPO slowdown over local-government-subsidized revenue after Unitree slid ~55% from its post-IPO peak, while MIIT unveiled draft mandatory ethics rules requiring an 'emotional shutdown' kill switch.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Caixin Global (2026-12-04)",
+        "BBC (2026-12-04)",
+        "China Daily (2026-12-03)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-01",
       "headline": "Unitree Robotics dropped 8%–9% intraday after MOFCOM/GACC Announcement No. 63 (Nov 30, eff. Dec 29) placed heavy legged/wheel-legged robots (hitting B2/B2-W), dexterous hands, high-torque joints, and embodied-AI software under dual-use export licensing.",

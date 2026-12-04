@@ -5,8 +5,8 @@
   "camp_b": "Commercial interdependence keeps trade flowing ($105.93B 9M-2026 deficit) while tactical border/flight normalization stabilizes bilateral business",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-03",
-  "summary": "Consular friction remained live on Dec 2–3 as China's Kolkata Consul General pledged to restore local visa services after the October shutdown disrupted eastern India links (while India stays off China's 49-nation visa-free list), even as Global Times warned New Delhi during US–India BTA talks.",
+  "last_updated": "2026-12-04",
+  "summary": "New Delhi faced a two-front supply-chain squeeze on Dec 3–4—caught between ASEAN-routed Chinese inputs and US Section 301 rules-of-origin pressure—even as IREL launched Vietnam rare-earth pilot trials and JSW's Chery-licensed SUV showed private commercial workarounds persisting.",
   "evidence_for_a": [
     {
       "date": "2026-11-26",
@@ -57,7 +57,8 @@
         "The Print (2026-12-02)",
         "Global Times / PIB India (2026-12-02)"
       ]
-    }
+    },
+    "2026-12-04: USTR Jamieson Greer said India and partners flagged subsidized Chinese inputs routed via Vietnam and Indonesia even as US Section 301 probes target India's own reliance on Chinese chemical, pharma, and tech inputs."
   ],
   "evidence_for_b": [
     {
@@ -108,7 +109,8 @@
         "Energy Fuels / Mining.com (2026-12-01/02)",
         "Thai PBS World (2026-12-02)"
       ]
-    }
+    },
+    "2026-12-04: State-owned IREL launched Vietnam rare-earth concentrate pilot trials ahead of China's Jan 10, 2027 export-control cliff; JSW Motors launched its Chery-licensed PHEV SUV in Mumbai, showing non-equity licensing workarounds persist."
   ],
   "falsifiers": {
     "favors_a_if": [

@@ -4,7 +4,7 @@
   "type": "commodity_chokepoint",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-12-04",
   "plain_english_explainer": "The REPM scheme and accompanying coastal Rare Earth Corridors in Odisha, Kerala, and Tamil Nadu represent New Delhi's flagship industrial policy to build domestic rare-earth separation and magnet-manufacturing capacity. It directly targets India's acute midstream vulnerability to Chinese magnet export controls across EVs, renewables, and defense systems.",
   "summary": "Nov 2026 baseline (07-india-china-direct): In late November 2026, five Indian corporate challengers—Coal India, ReNew, Midwest Energy, Prozeal Green Energy, and GMDC (with NMDC)—alongside state-run IREL advanced domestic rare-earth permanent magnet initiatives to chip away at China's ~85% import share.",
   "current": {
@@ -13,6 +13,16 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-04",
+      "headline": "State-owned IREL announced Dec 3 plans to procure Vietnamese rare-earth concentrates under its May 2026 ITRRE MoU for pilot processing trials supporting India's ₹7,280-crore REPM magnet scheme.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "PSU Watch (2026-12-03)",
+        "NDTV Profit (2026-12-03)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-26",
       "headline": "In late November 2026, five Indian corporate challengers—Coal India, ReNew, Midwest Energy, Prozeal Green Energy, and GMDC (with NMDC)—alongside state-run IREL advanced domestic rare-earth permanent magnet initiatives to chip away at China's ~85% import share.",

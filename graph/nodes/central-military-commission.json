@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "plain_english_explainer": "The Central Military Commission is the Chinese Communist Party's supreme command organ that directly controls the People's Liberation Army, meaning the armed forces answer to the Party rather than the state. Watching CMC vacancies and PLA Daily loyalty editorials is the primary barometer of Xi Jinping's trust in his senior generals and Beijing's appetite for high-risk military operations.",
   "summary": "Nov 2026 baseline (05-pla-cmc-maritime): As of November 2026, the seven-seat body installed in 2022 remains hollowed out to just two active members—Xi Jinping and Zhang Shengmin—following the January 2026 purges of Zhang Youxia and Liu Zhenli and no operational replacements at October's Fifth Plenum.",
   "current": {
@@ -22,18 +22,17 @@
         "type-003-fujian"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-03",
-      "note_2026-11-30": "No new CMC appointments (5 of 7 seats still vacant); Zhuhai Airshow adds first-ever PLAN warship tours & Z-20F debut, while CSIS Peace Disease report flags scripted drills, corruption & dual-command readiness drag.",
-      "note_2026-12-01": "5 of 7 CMC seats remain vacant with no new uniformed appointments in 36h window; Zhuhai Airshow 2026 (Dec 7–13) preparations proceeded on schedule.",
+      "last_checked": "2026-12-04",
       "note_2026-12-02": "UNCHANGED: 5 of 7 CMC seats remain vacant with no new uniformed appointments in 36h window (CMC General Office issued political-rectification opinions; Xi spoke at Zhu De's 140th birth anniversary).",
-      "note_2026-12-03": "UNCHANGED (WATCHING): 5 of 7 CMC seats remain vacant with no new uniformed appointments in 36h; CMC issued political-rectification personnel selection measures."
+      "note_2026-12-03": "UNCHANGED (WATCHING): 5 of 7 CMC seats remain vacant with no new uniformed appointments in 36h; CMC issued political-rectification personnel selection measures.",
+      "note_2026-12-04": "UNCHANGED (WATCHING): 5 of 7 CMC seats remain vacant with no new uniformed appointments in 36h; CMC Logistic Support suspended SF Express from military procurement."
     }
   ],
   "top_edges": [
     {
       "to": "pla-rocket-force",
       "type": "purge_vs_expansion",
-      "weight": 8.9,
+      "weight": 8.75,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -42,7 +41,7 @@
     {
       "to": "pla-tibetan-xinjiang-lac-infrastructure",
       "type": "frontier_modernization",
-      "weight": 8.9,
+      "weight": 8.75,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -51,7 +50,7 @@
     {
       "to": "type-003-fujian",
       "type": "modernization_continuity",
-      "weight": 8.9,
+      "weight": 8.75,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -60,7 +59,7 @@
     {
       "to": "china-maritime-militia",
       "type": "low_risk_coercion",
-      "weight": 5.34,
+      "weight": 5.25,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -69,6 +68,17 @@
   ],
   "recent_signals": [
     {
+      "date": "2026-12-04",
+      "headline": "PLA overhauled its official Junyu military lexicon (>80% rewritten, first since 2011) for machine-readable AI joint warfare and AVIC unveiled the LDMF crewed/uncrewed stealth fighter concept ahead of Zhuhai; separately, CMC Logistic Support Dept suspended SF Express from military procurement.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-04)",
+        "The War Zone (2026-12-03)",
+        "Lianhe Zaobao (2026-12-04)"
+      ],
+      "significance": "high"
+    },
+    {
       "date": "2026-11-30",
       "headline": "Zhuhai Airshow (Dec 7-13) expands to first-ever PLAN warship tours (Type 055/075/054A) & Z-20F ASW heli debut, while CSIS Peace Disease report warns scripted drills, corruption & dual command still limit PLA readiness.",
       "epistemic": "CONFIRMED_ACTION",
@@ -76,25 +86,6 @@
         "SCMP (2026-11-29/30)",
         "China Daily (2026-11-29)",
         "CSIS / Fortune (2026-11-30)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "No new uniformed appointments; CMC remains hollowed to Xi + Zhang Shengmin (5 of 7 seats vacant), yet theater-level PLA tempo showed zero slowdown (33 aircraft + 8 warships around Taiwan on Nov 28 election day; 8-barge 800m floating bridge rehearsal at Dacheng Bay, Fujian).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Taiwan News / MND (2026-11-28)",
-        "CSIS / MERICS (2026-11-26)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "As of November 2026, the seven-seat body installed in 2022 remains hollowed out to just two active members—Xi Jinping and Zhang Shengmin—following the January 2026 purges of Zhang Youxia and Liu Zhenli and no operational replacements at October's Fifth Plenum.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 05-pla-cmc-maritime (2026-11-26)"
       ],
       "significance": "high"
     }

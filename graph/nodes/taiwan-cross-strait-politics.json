@@ -4,9 +4,9 @@
   "type": "arena",
   "cluster": "wider_world",
   "created": "2026-11-29",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "plain_english_explainer": "Taiwan's domestic electoral balance between the independence-leaning Democratic Progressive Party (DPP) and the Beijing-friendly Kuomintang (KMT) directly shapes Beijing's cross-strait coercion versus United Front outreach. It matters because local mayoral races serve as a mid-term referendum ahead of the 2028 presidential election, while energy votes determine Taiwan's resilience against a potential PLA blockade.",
-  "summary": "KMT Chairwoman Cheng Li-wun apologized Dec 2 for the Nov 28 local election setback (KMT fell 15→11 seats, losing Taichung; DPP doubled 5→10) but refused to resign amid an 'anti-Cheng' lawmaker revolt; PLA maintained routine daily gray-zone tempo (7 aircraft, 8 PLAN ships) with no Joint Sword indicators.",
+  "summary": "Taiwan's executive-legislative deadlock deepened Dec 4 as Premier Cho refused to countersign the KMT's NT$20,000 handout bill and advanced a foreign-agent registry, while MAC slammed Beijing's selective Taitung fruit approvals and researchers exposed 243 AI-driven fake Threads accounts.",
   "current": {
     "status": "Post-election cross-strait standoff: DPP doubled local seats (10) and voters revived nuclear power; Beijing's TAO rejected political shift while Taipei's MAC demanded precondition-free dialogue."
   },
@@ -14,18 +14,17 @@
     {
       "condition": "Beijing announces new cross-strait trade/ECFA tariff suspensions or large-scale Joint Sword encirclement drills explicitly tied to Taiwan's post-election political trajectory",
       "status": "watching",
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "note": "No new ECFA tariff cuts or Joint Sword drill; CCG Zhujiajian patrolled east of Taiwan (Nov 30) while PLA air sorties dropped near zero (0 Nov 29; 3 Nov 30).",
-      "note_2026-12-01": "No new ECFA tariff cuts or Joint Sword drills; TAO hosted KMT/Kinmen delegation drawing MAC rebuke, while MND logged 6 PLA aircraft + 7 PLAN ships (Dec 1) with no large-scale exercise indicators.",
-      "note_2026-12-02": "UNCHANGED on ECFA/kinetic red-lines: Taiwan MND confirmed no signs of large-scale Joint Sword drills post-election; Taipei extended Xiaohongshu ban indefinitely (Dec 1–2) drawing TAO rebuke.",
-      "note_2026-12-03": "UNCHANGED on ECFA/kinetic red-lines: No ECFA suspensions or Joint Sword drill indicators; KMT Chair Cheng Li-wun apologized Dec 2 for Nov 28 losses but refused to resign amid lawmaker revolt."
+      "note_2026-12-03": "UNCHANGED on ECFA/kinetic red-lines: No ECFA suspensions or Joint Sword drill indicators; KMT Chair Cheng Li-wun apologized Dec 2 for Nov 28 losses but refused to resign amid lawmaker revolt.",
+      "note_2026-12-04": "UNCHANGED ON ECFA/KINETIC RED-LINES: No ECFA suspensions or Joint Sword drills (11 PLA aircraft, 7 PLAN ships Dec 4); Beijing used selective Taitung fruit approvals as Taipei's executive-legislative deadlock deepened."
     }
   ],
   "top_edges": [
     {
       "to": "luzon-strait-bashi-channel",
       "type": "blockade_resilience",
-      "weight": 2.81,
+      "weight": 2.76,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -34,7 +33,7 @@
     {
       "to": "china-maritime-militia",
       "type": "gray_zone_quarantine",
-      "weight": 2.38,
+      "weight": 2.34,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -42,6 +41,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-04",
+      "headline": "Taiwan Premier Cho Jung-tai refused Dec 4 to countersign the KMT's NT$20,000 handout bill while drafting a foreign-agent registry and slamming Beijing's post-election Taitung fruit approvals; Doublethink Lab exposed 243 AI-driven fake Threads accounts (25M+ views) removed by Meta.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Focus Taiwan (2026-12-04)",
+        "Taipei Times (2026-12-04)",
+        "RTI (2026-12-04)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-02",
       "headline": "KMT Chairwoman Cheng Li-wun apologized for Nov 28 local election losses (15→11 seats, losing Taichung) but refused to quit amid lawmaker revolt; PLA held routine tempo (7 aircraft, 8 ships).",
@@ -63,28 +73,6 @@
         "Taipei Times (2026-12-01)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "TAO chief Song Tao told visiting KMT Vice Chair Chang Jung-kung and Kinmen magistrate-elect Chen Yu-jen unification is 'unstoppable' (Nov 30), while KMT readout omitted unification and MAC rebuked optics; Taiwan MND logged 6 PLA aircraft + 7 PLAN ships (Dec 1) with no large-scale drill indicators.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "CGTN (2026-11-30)",
-        "Taipei Times (2026-12-01)",
-        "Focus Taiwan (2026-12-01)",
-        "Taiwan News (2026-12-01)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-11-30",
-      "headline": "Taiwan prosecutors detailed a CCP-linked operation that built ~20,000 fake Facebook accounts using stolen passerby photos and AI-generated faces ahead of Nov 28 local elections.",
-      "epistemic": "REPORTED",
-      "sources": [
-        "The Tribune / ANI (2026-11-29)",
-        "Focus Taiwan (2026-11-29)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [

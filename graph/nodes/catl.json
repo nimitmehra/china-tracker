@@ -4,18 +4,19 @@
   "type": "company_champion",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "plain_english_explainer": "CATL is the world's largest electric-vehicle and grid energy-storage battery manufacturer, anchoring China's global dominance across lithium refining and cell production. Its equity performance and production schedules act as a leading indicator for global EV demand, battery-chemical pricing, and industrial overcapacity pressure.",
   "summary": "CATL (300750.SZ, -0.54% 1D, -16.30% 1M) sued a Fuzhou used-car dealer for RMB 100M+ over patents in used EVs carrying rival Sunwoda batteries (Caixin Dec 2), signaling downstream IP enforcement amid a 2,608.5 GWh industry battery-expansion pipeline.",
   "current": {
-    "status": "300750.SZ RMB 212.80 (-3.27% 1D, -14.65% 1M, -42.95% 3M), sliding in sympathy with BYD's EV target miss and EU hybrid-cap friction."
+    "status": "300750.SZ RMB 212.80 (-3.27% 1D, -14.65% 1M, -42.95% 3M), sliding in sympathy with BYD's EV target miss and EU hybrid-cap friction.",
+    "equity_300750_sz": "RMB 205.02 (-3.13% 1D, -22.36% 1M, -43.61% 3M, 2026-12-04)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "catl-debrecen",
       "type": "eu_localization",
-      "weight": 8.9,
+      "weight": 8.75,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -23,6 +24,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-04",
+      "headline": "CATL (300750.SZ) fell -3.13% to RMB 205.02 (-22.36% 1M, -43.61% 3M) on Dec 4 amid Q4 battery margin concerns and broader offshore/EV tech selling, even as domestic lithium carbonate rebounded +4.7% weekly.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Market-data-china.py / SZSE (2026-12-04)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-02",
       "headline": "CATL sued a Fuzhou used-car dealer for RMB 100M+ over patents in used EVs with rival Sunwoda batteries, as CATL shares sat -16.30% 1M amid battery overcapacity.",

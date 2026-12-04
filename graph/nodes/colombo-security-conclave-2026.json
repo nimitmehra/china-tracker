@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "sasia_influence",
   "created": "2026-11-29",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-04",
   "plain_english_explainer": "The Colombo Security Conclave is an India-anchored Indian Ocean security grouping bringing together the National Security Advisers of India, the Maldives, Sri Lanka, Bangladesh, and Mauritius. It matters because its new 2026-2027 maritime and cybersecurity roadmap creates a formal regional counterweight to China's dual-use ports, survey vessels, and illicit maritime corridors across the Indian Ocean.",
   "summary": "At its 8th NSA-level meeting in Male on Nov 25, the Colombo Security Conclave adopted a 2026-2027 Roadmap covering maritime security, cyber defense, and HADR—underscoring regional alignment days before Indonesia disclosed seizing China-origin MV Star Line carrying 405 tonnes of rocket-fuel oxidizer listed for Bangladesh.",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "china-merchants-port-holdings",
       "type": "ior_counterweight",
-      "weight": 4.68,
+      "weight": 4.6,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -24,7 +24,7 @@
     {
       "to": "chinese-ior-dual-use-survey-fleet",
       "type": "maritime_domain_awareness",
-      "weight": 2.81,
+      "weight": 2.76,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -32,6 +32,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-04",
+      "headline": "China signed an RMB 300M ($45M) interest-free loan with Malé (Dec 3–4) for 504 social housing units, sustaining Beijing's political leverage with President Muizzu despite 2026 debt strain and India's Nov 25 CSC alignment.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Sun.mv (2026-12-03)",
+        "Corporate Maldives (2026-12-03)",
+        "ET Realty (2026-12-04)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-29",
       "headline": "India, Maldives, Sri Lanka, and Bangladesh adopted the 2026-2027 Colombo Security Conclave maritime and cyber roadmap in Male (Nov 25), days before Indonesia revealed seizing China-origin MV Star Line carrying 405t sodium perchlorate listed for Mongla, Bangladesh.",

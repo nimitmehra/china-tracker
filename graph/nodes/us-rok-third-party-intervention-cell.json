@@ -1,0 +1,46 @@
+{
+  "id": "us-rok-third-party-intervention-cell",
+  "name": "US–ROK Third-Party Intervention Cell",
+  "type": "alliance_mechanism",
+  "cluster": "wider_world",
+  "created": "2026-12-04",
+  "last_updated": "2026-12-04",
+  "plain_english_explainer": "The US–ROK Third-Party Intervention Cell is a combined American and South Korean military planning unit disclosed in December 2026 that activates during major peninsula war games. It matters because it explicitly institutionalizes allied operational planning to deter or block Chinese and Russian entry into a Korean Peninsula conflict, hardening Northeast Asian bloc lines.",
+  "summary": "USFK Commander Gen. Xavier Brunson disclosed on Dec 4 in Seoul that the US and South Korea established a combined 'third-party intervention cell' activating during Freedom Shield and Ulchi Freedom Shield drills to counter potential Chinese and Russian war entry, landing hours after Kim Jong-un returned from China.",
+  "current": {
+    "status": "Active within US–ROK combined exercise architecture (Freedom Shield / Ulchi Freedom Shield)."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "china-rok-fta-phase-2",
+      "type": "security_economic_friction",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-04",
+      "activation_count": 1,
+      "context": "Explicit US–ROK anti-China war-planning complicates Seoul's economic engagement with Beijing."
+    },
+    {
+      "to": "dprk-china-relations",
+      "type": "alliance_counter_planning",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-04",
+      "activation_count": 1,
+      "context": "Disclosed Dec 4 hours after Kim Jong-un's China visit to deter Chinese/Russian entry in a peninsula war."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-04",
+      "headline": "USFK Commander Gen. Xavier Brunson disclosed in Seoul a combined US–ROK 'third-party intervention cell' activating during major drills to block Chinese and Russian entry into a Korean Peninsula war.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "The Korea Herald (2026-12-04)",
+        "NK News (2026-12-04)"
+      ],
+      "significance": "high"
+    }
+  ]
+}

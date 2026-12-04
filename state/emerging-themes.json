@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,10 +13,10 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-03",
-      "brief_appearances_14d": 6,
+      "last_seen": "2026-12-04",
+      "brief_appearances_14d": 7,
       "urgency": "high",
-      "summary": "KMT Chairwoman Cheng Li-wun apologized Dec 2 for Nov 28 local election losses (15→11 seats, losing Taichung; DPP doubled 5→10) but refused to resign amid an 'anti-Cheng' lawmaker revolt; PLA held routine tempo (7 aircraft, 8 PLAN ships).",
+      "summary": "Premier Cho refused Dec 4 to countersign the KMT's NT$20,000 handout bill and advanced a foreign-agent registry, while MAC slammed Beijing's selective Taitung fruit approvals and Doublethink Lab exposed 243 AI-driven fake Threads accounts.",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race."
     },
     {
@@ -24,10 +24,10 @@
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-03",
-      "brief_appearances_14d": 6,
+      "last_seen": "2026-12-04",
+      "brief_appearances_14d": 7,
       "urgency": "high",
-      "summary": "Brent crude slid -3.77% to $91.74/bbl on EIA builds and recovering Hormuz transits as Nov data showed China's crude imports rebounded >11.4M bpd on teapot dip-buying, even as China largely halted direct Iranian crude under the US blockade.",
+      "summary": "CNBC/FT/Tesari investigations (Dec 3–4) linked Chang Guang Satellite's Nvidia A800-trained AI model (CG EarthEye) to an Iranian IRGC satellite targeting US bases in Saudi Arabia and Jordan (Beijing MFA denied); Brent dipped -1.46% to $91.58/bbl.",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions."
     },
     {
@@ -46,10 +46,10 @@
       "title": "Kim Jong-un First Formal State Visit to China (Nov 30–Dec 3)",
       "status": "event_section",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-03",
-      "brief_appearances_14d": 5,
+      "last_seen": "2026-12-04",
+      "brief_appearances_14d": 6,
       "urgency": "high",
-      "summary": "Kim Jong-un wrapped up his 3-day China state visit in Tianjin (with Wang Huning) and departed late Dec 2; Seoul denied Beijing accepted DPRK nuclear status as a senior DPRK official left for Russia.",
+      "summary": "Hours after Kim Jong-un returned to North Korea from China, USFK Commander Gen. Xavier Brunson disclosed a combined US–ROK 'third-party intervention cell' (Dec 4) to block Chinese and Russian entry into a peninsula war.",
       "china_angle": "Tests Beijing's effort to reassert diplomatic leverage over Pyongyang amid deepening DPRK-Russia alignment ahead of 2027 US-China talks."
     },
     {
@@ -139,6 +139,28 @@
       "urgency": "medium",
       "summary": "Chile and Belgium presented a US-backed joint bid (Valparaíso–Brussels) for the UN High Seas Treaty secretariat on Dec 2 against China's Xiamen bid, while Chinese climate envoy Li Gao blamed US absence for COP31's collapse.",
       "china_angle": "Highlights Beijing's bid to anchor multilateral environmental institutions as Washington retreats, and Western-LatAm coordination to block it."
+    },
+    {
+      "id": "min-zin-criminal-detention-leverage",
+      "title": "US Scholar Min Zin Moved to Formal Criminal Detention in Yunnan",
+      "status": "watching",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "China moved detained US citizen and Myanmar scholar Min Zin from 6-month secretive RSDL holding to formal criminal detention in Yunnan (confirmed Dec 3–4 by US State Dept and family), signaling likely prosecution ahead of mid-December Trump–Xi Miami talks.",
+      "china_angle": "Highlights Beijing's use of national-security detentions of foreign scholars as diplomatic leverage."
+    },
+    {
+      "id": "pentagon-jan2027-china-mineral-ban",
+      "title": "Pentagon Jan 1, 2027 China Mineral Ban Colliding with MOFCOM Cliffs",
+      "status": "watching",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "The Pentagon's statutory Jan 1, 2027 ban barring US defense contractors from Chinese rare-earth magnets, tungsten, and tantalum takes effect in under four weeks, colliding with MOFCOM's Jan 10 and Jan 27 export-control cliffs (REMX +12.17% 1W).",
+      "china_angle": "Maximizes Beijing's Q1 2027 critical-mineral leverage over Western defense supply chains."
     }
   ]
 }

@@ -15,7 +15,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "aerospace_ecosystem",
-      "weight": 4.0,
+      "weight": 3.94,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,

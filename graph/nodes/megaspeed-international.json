@@ -4,7 +4,7 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "plain_english_explainer": "Megaspeed International is a Singapore-based data-center operator and Nvidia hardware partner investigated by US authorities as a potential conduit for diverting restricted AI GPUs into China. It matters because its blacklisting—and CEO Jensen Huang's ties to former Megaspeed executive Alice Huang—became the flashpoint triggering bipartisan US congressional legislation to mandate chip location-verification and seal Southeast Asian smuggling routes.",
   "summary": "House committee chairs stated Nvidia General Counsel Tim Teter's 9+ hour Dec 2 deposition contradicted CEO Jensen Huang on export-control due diligence and whether Megaspeed was on internal 'no-sell lists', raising statutory liability risk ahead of Huang's Dec 3 Senate Banking hearing.",
   "current": {
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-04",
+      "headline": "At a Dec 3 Senate Banking hearing, Nvidia CEO Jensen Huang admitted chips are smuggled into China while denying knowing diversion via Entity-Listed Megaspeed; Sen. Warren floated a DOJ referral.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "BBC (2026-12-04)",
+        "CBS News (2026-12-03)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-02",
       "headline": "Nvidia GC Tim Teter contradicted CEO Jensen Huang in a 9+ hr House deposition over Megaspeed due diligence and internal 'no-sell lists'.",
