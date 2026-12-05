@@ -4,18 +4,20 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-12-02",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-05",
   "plain_english_explainer": "China's orbiting kinetic anti-satellite (ASAT) weapon is a space-based spacecraft designed to physically strike or disable another satellite in low-Earth orbit using a projectile rather than a ground-launched missile. It matters because an orbital platform compresses warning times against US and allied reconnaissance, navigation, and broadband constellations (like Starlink/Starshield) while avoiding the international backlash of a debris-generating 2007-style ground-launched test.",
-  "summary": "On Dec 2, 2026, the Pentagon formally confirmed China tested an orbiting kinetic ASAT weapon in low-Earth orbit in late October without creating a debris field; President Trump responded by touting US Space Force orbital tests ahead of Miami Trump–Xi talks.",
+  "summary": "Pentagon and commercial trackers (LeoLabs, Vantor) confirmed on Dec 4–5, 2026 that China's SUV-sized Shiyan-33 satellite maneuvered in LEO on Oct 31 and fired a kinetic projectile at an ascending suborbital missile from Taiyuan with no lasting debris—the first publicly known space-based anti-missile interceptor test.",
   "current": {
-    "status": "Pentagon-confirmed late-October 2026 debris-free LEO orbiting kinetic ASAT test; Beijing's Washington embassy issued a boilerplate 'peaceful use' denial."
+    "status": "Pentagon-confirmed late-October 2026 debris-free LEO orbiting kinetic ASAT test; Beijing's Washington embassy issued a boilerplate 'peaceful use' denial.",
+    "latest_test": "Shiyan-33 orbital kinetic anti-missile interceptor test (Oct 31, 2026; disclosed Dec 4-5)",
+    "debris": "No lasting orbital debris field"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "central-military-commission",
       "type": "strategic_capability",
-      "weight": 4.84,
+      "weight": 4.76,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,
@@ -24,7 +26,7 @@
     {
       "to": "qianfan-guowang-constellations",
       "type": "orbital_domain_synergy",
-      "weight": 1.45,
+      "weight": 1.43,
       "directness": 2,
       "last_activated": "2026-12-02",
       "activation_count": 1,
@@ -42,6 +44,17 @@
         "SCMP (2026-12-02)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-05",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "detail": "Pentagon and LeoLabs/Vantor confirmed China's Shiyan-33 satellite conducted a space-to-atmosphere kinetic interceptor test on Oct 31 against an ascending Taiyuan missile, fueling US Golden Dome urgency.",
+      "sources": [
+        "Reuters (2026-12-04)",
+        "Breaking Defense (2026-12-04)",
+        "SpaceNews (2026-12-05)"
+      ]
     }
   ],
   "historical_summaries": []

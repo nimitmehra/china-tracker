@@ -5,8 +5,8 @@
   "camp_b": "17.2% youth unemployment across 12.7M graduates, sub-8M births, wage compression, and cascading elite purges erode quiet legitimacy and cadre initiative",
   "current_lean": "leaning_b",
   "confidence": "medium",
-  "last_updated": "2026-12-04",
-  "summary": "Beijing paired structural welfare cushioning with tighter ideological and legal discipline on Dec 4: issuing a 2030 free-education and high-school expansion blueprint while moving US scholar Min Zin to criminal detention, cracking down on AI microdramas, and shutting 18+ golf clubs.",
+  "last_updated": "2026-12-05",
+  "summary": "Public-safety shocks and ideological/anti-graft tightening converged on Dec 4-5: a Fujian expressway tunnel fire killed 26 triggering a State Council probe and online anger, UFWD vice-minister Chen Ruifeng warned of foreign interference citing Article 63 extraterritorial reach, and former Beijing Jiaotong Univ. president Yu Zujun surrendered to CCDI.",
   "evidence_for_a": [
     {
       "date": "2026-11-25",
@@ -121,7 +121,8 @@
         "FMPRC (2026-12-02)"
       ]
     },
-    "2026-12-04: Beijing moved US scholar Min Zin from RSDL to criminal detention in Yunnan; NRTA launched a sweeping crackdown on AI microdramas and addiction algorithms; authorities shut 18+ golf clubs over land-use and anti-graft optics."
+    "2026-12-04: Beijing moved US scholar Min Zin from RSDL to criminal detention in Yunnan; NRTA launched a sweeping crackdown on AI microdramas and addiction algorithms; authorities shut 18+ golf clubs over land-use and anti-graft optics.",
+    "2026-12-05: Fujian Jikeng tunnel fire killed 26 sparking a State Council probe and Weibo backlash; UFWD vice-minister Chen Ruifeng warned of foreign interference under Article 63; former Beijing Jiaotong Univ. president Yu Zujun surrendered to CCDI (CONFIRMED_ACTION)."
   ],
   "falsifiers": {
     "favors_a_if": [

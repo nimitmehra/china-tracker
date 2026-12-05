@@ -1,0 +1,32 @@
+{
+  "id": "india-s5-ssbn-deterrent",
+  "name": "India S-5 Next-Gen SSBN Deterrent Program",
+  "type": "defense_program",
+  "cluster": "india_direct",
+  "created": "2026-12-05",
+  "last_updated": "2026-12-05",
+  "plain_english_explainer": "The S-5 is India's next-generation nuclear-powered ballistic missile submarine (SSBN), more than double the size of its current Arihant-class boats. Designed to carry up to 12 long-range multiple-warhead missiles, it lets India maintain a survivable sea-based nuclear deterrent over China directly from the Indian Ocean without transiting choke points.",
+  "summary": "Indian Navy Chief Adm. Krishna Swaminathan publicly confirmed the S-5 SSBN program for the first time on Dec 4, 2026 (2 hulls under construction at Visakhapatnam, 13,500–17,000t, 190–200 MW BARC reactor, up to 12 K-5/K-6 MIRV SLBMs), explicitly framed against expanding PLAN Indian Ocean deployments and Pakistan's Chinese-built Hangor-class submarines.",
+  "current": {
+    "status": "Confirmed; first 2 hulls under construction at SBC Visakhapatnam",
+    "displacement_tonnes": "13,500-17,000",
+    "reactor_mw": "190-200 MW BARC compact LWR",
+    "armament": "Up to 12 K-5/K-6 MIRV SLBMs"
+  },
+  "active_triggers": [],
+  "top_edges": [],
+  "recent_signals": [
+    {
+      "date": "2026-12-04",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "detail": "CNS Adm. Krishna Swaminathan publicly confirmed the S-5 SSBN program ahead of Navy Day as a major leap over Arihant-class boats amid PLAN IOR forays and Pakistan's Hangor-class inductions.",
+      "sources": [
+        "Hindustan Times (2026-12-04)",
+        "The Tribune (2026-12-04)",
+        "Meta-Defense (2026-12-04)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

@@ -5,8 +5,8 @@
   "camp_b": "Hollowing the 7-seat CMC down to just Xi and anti-graft commissar Zhang Shengmin paralyzes joint-command trust and raises caution against high-risk kinetic war",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-12-04",
-  "summary": "PLA operational and doctrinal tempo stayed high on Dec 3–4 despite 5 of 7 CMC seats remaining vacant: Beijing formed a 3-ship survey/CCG/militia group off Ilocos Norte, rewrote >80% of its Junyu lexicon for AI-networked warfare, and unveiled the LDMF stealth concept, while CMC Logistic Support's reported SF Express suspension signaled widening procurement drag.",
+  "last_updated": "2026-12-05",
+  "summary": "PLA orbital, maritime, and defense-robotics tempo surged on Dec 4-5 despite 5 of 7 CMC seats remaining vacant: Pentagon/LeoLabs confirmed China's Shiyan-33 space-based anti-missile interceptor test, CCG-4304 fired a water cannon at BRP Teresa Magbanua off Ilocos Norte, and Zhuhai debuted NORINCO's military humanoid robot and J-20A—even as the CMC overhauled vetting against 'two-faced cadres'.",
   "evidence_for_a": [
     {
       "date": "2026-10-30",
@@ -76,7 +76,8 @@
         "Cebu Daily News (2026-12-03)"
       ]
     },
-    "2026-12-04: China escalated its Ilocos Norte seabed survey into a 3-ship formation (Tan Suo Er Hao + CCG 4304 + militia transport) challenged by PCG flagship BRP Teresa Magbanua; PLA overhauled >80% of its Junyu military lexicon for AI joint warfare; AVIC unveiled the LDMF stealth fighter concept."
+    "2026-12-04: China escalated its Ilocos Norte seabed survey into a 3-ship formation (Tan Suo Er Hao + CCG 4304 + militia transport) challenged by PCG flagship BRP Teresa Magbanua; PLA overhauled >80% of its Junyu military lexicon for AI joint warfare; AVIC unveiled the LDMF stealth fighter concept.",
+    "2026-12-05: Pentagon and LeoLabs confirmed China's Shiyan-33 space-based anti-missile interceptor test; CCG-4304 fired a water cannon at BRP Teresa Magbanua off Ilocos Norte; Zhuhai debuted NORINCO's military humanoid robot, J-20A, and active PLAN warships (CONFIRMED_ACTION)."
   ],
   "evidence_for_b": [
     {
@@ -110,7 +111,8 @@
       "sources": [
         "CSIS / Fortune / Desk 05 (2026-11-30)"
       ]
-    }
+    },
+    "2026-12-05: With 5 of 7 CMC seats still vacant, the CMC issued new officer-appointment vetting rules targeting 'two-faced cadres' (Dec 4 PLA Daily), signaling ongoing political-loyalty drag (CONFIRMED_ACTION)."
   ],
   "falsifiers": {
     "favors_a_if": [

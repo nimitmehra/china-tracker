@@ -4,12 +4,13 @@
   "type": "company_champion",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "plain_english_explainer": "One of China's largest and historically most financially conservative property developers, backed by state-owned Shenzhen Metro Group. Because markets long viewed Vanke as a bellwether for surviving state-affiliated developers, its recurring debt extensions signal how deeply the property slump continues to drain sector liquidity.",
   "summary": "China Vanke faces a live Dec 8 creditor vote (>90% approval bar) on its second extension bid for RMB 1.1988B bond 22 Vanke MTN004 (5% upfront, 95% deferred 3 years), with 2202.HK sliding -3.75% to HK$1.795 (-21.62% 1M) on Dec 4.",
   "current": {
     "equity_2202_hk": "HK$1.795 (-3.75% 1D, -21.62% 1M, 2026-12-04)",
-    "next_catalyst": "Dec 8 creditor vote (>90% bar) on 5% upfront / 95% 3-yr deferral of Dec 15 RMB 1.1988B bond"
+    "next_catalyst": "Dec 8 creditor vote (>90% bar) on 5% upfront / 95% 3-yr deferral of Dec 15 RMB 1.1988B bond",
+    "hk_price": "HK$1.795 (-3.75% 1D, -21.62% 1M)"
   },
   "active_triggers": [
     {
@@ -23,11 +24,8 @@
       ],
       "added": "2026-11-26",
       "last_checked": "2026-12-04",
-      "note_2026-11-30": "2202.HK at HK$1.805 (-0.28% 1D, -16.24% 1M) on Nov 30; 5% upfront / 95% 3-year deferral awaits Dec 8 creditor vote ahead of Dec 15 maturity.",
-      "note_2026-12-01": "2202.HK jumped +12.47% to HK$2.03 (-7.31% 1M) on Dec 1 in developer rotation, but the Dec 8 creditor vote on its 5% upfront / 95% 3-year deferral for the Dec 15 RMB 1.2B bond remains unresolved.",
-      "note_2026-12-02": "2202.HK fell -4.93% to HK$1.93 (-11.87% 1M) on Dec 2; Dec 8 creditor vote on the Dec 15 RMB 1.2B onshore bond extension remains pending.",
-      "note_2026-12-03": "ACTIVE: 2202.HK fell -3.37% to HK$1.865 (-15.99% 1M) on Dec 3; Dec 8 creditor vote on the Dec 15 RMB 1.2B onshore bond extension remains pending.",
-      "note_2026-12-04": "ACTIVE (MATERIAL UPDATE): 2202.HK fell -3.75% to HK$1.795 (-21.62% 1M) on Dec 4; Dec 3 convener filing set 5% upfront / 95% 3-year deferral terms with >90% approval bar for Dec 8 vote."
+      "note_2026-12-04": "ACTIVE (MATERIAL UPDATE): 2202.HK fell -3.75% to HK$1.795 (-21.62% 1M) on Dec 4; Dec 3 convener filing set 5% upfront / 95% 3-year deferral terms with >90% approval bar for Dec 8 vote.",
+      "note_2026-12-05": "UNCHANGED (ACTIVE): 2202.HK at HK$1.795 (-3.75% 1D, -21.62% 1M); no new filings in 36h ahead of Dec 8 creditor vote (>90% bar for 5% upfront / 95% 3-year deferral of RMB 1.2B MTN004)."
     }
   ],
   "top_edges": [

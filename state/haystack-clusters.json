@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -147,6 +147,13 @@
           "epistemic": "ALLEGED_NARRATIVE_OP",
           "weight": 0.0,
           "summary": "VERA Files (Dec 4) debunked viral posts claiming a recent CCG collision with a Philippine supply boat (AI-generated image + recycled Oct 2023 MV Unaiza May 2 clash)."
+        },
+        {
+          "date": "2026-12-05",
+          "channel": "Philippine Coast Guard / Maritime Domain Awareness",
+          "epistemic": "CONFIRMED_ACTION",
+          "detail": "CCG-4304 crossed PCG flagship BRP Teresa Magbanua's bow at ~73m and fired a water cannon inside the Philippine EEZ (>100 nm NW of Burgos, Ilocos Norte) shielding Tan Suo Er Hao (Day 9 near Luzon Strait subsea cables).",
+          "source": "Inquirer.net / Manila Times / Desk 05 (2026-12-05)"
         }
       ],
       "falsifier": "No official MFA/CCG echo and absence of CMM/CCG patrol expansion north of Luzon over next 90 days."
@@ -297,6 +304,14 @@
           "epistemic": "ALLEGED_NARRATIVE_OP",
           "weight": 0.0,
           "summary": "Doublethink Lab/Watchout (Dec 4) exposed 243 AI-driven fake Threads accounts (25M+ views) removed by Meta in a suspected PRC Taiwan-election op (Meta takedown confirmed; PRC state attribution remains unverified)."
+        },
+        {
+          "date": "2026-12-05",
+          "channel": "Media-Influence Investigation (RSF)",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "RSF (2026-12-04) investigation documented PRC state-media content-sharing and local-media co-optation in Germany (logged at 0.0 weight).",
+          "source": "RSF / Desk 08 (2026-12-04)"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

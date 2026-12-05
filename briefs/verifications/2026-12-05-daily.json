@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "edition": "daily",
+  "status": "FLAG",
+  "claims_checked": 48,
+  "critical_issues": [],
+  "minor_issues": [
+    "Total rendered word count (1,912 words) slightly exceeds the 1,850-word soft cap (Python warning).",
+    "EU tariffs Impact phrasing ('unless Beijing retaliates after Wadephul departs') implied retaliation would restore Western outlets; polished to 'as Beijing weighs retaliation after Wadephul departs.'",
+    "Section III Brent Crude row stated US\u2013Iran blockade rerouting of China\u2013Iran cargo onto Central Asian corridors without noting it is REPORTED (RFE/RL, Dec 4); added 'reported' hedge.",
+    "Several China/Taiwan institutional acronyms (MOFCOM, TAO, MAC, DPP, CSRC, CEWC, NBS, CGB) appeared without first-use expansions; expanded concisely inline."
+  ],
+  "unexplained_china_jargon": [
+    "MOFCOM (expanded to China's Commerce Ministry)",
+    "TAO / MAC / DPP (expanded to Taiwan Affairs Office, Mainland Affairs Council, Democratic Progressive Party)",
+    "CSRC (expanded to China's securities regulator)",
+    "CEWC / NBS (expanded to Central Economic Work Conference / stats)",
+    "CGB (expanded to China Bond)"
+  ],
+  "tone_score": 9.2,
+  "word_count": 1937,
+  "render_stats": {
+    "total_words": 1912,
+    "total_points": 14,
+    "max_point_words": 83,
+    "market_rows": 9,
+    "critical_lint_count": 0,
+    "warning_lint_count": 1
+  },
+  "elapsed_s": 350.5
+}

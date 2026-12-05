@@ -15,11 +15,20 @@
     {
       "to": "chinese-ior-dual-use-survey-fleet",
       "type": "ior_maritime_synergy",
-      "weight": 8.75,
+      "weight": 8.61,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
       "context": "Chinese bathymetric mapping in IOR plus Pakistani AIP submarines tighten maritime pressure in the North Arabian Sea."
+    },
+    {
+      "to": "india-s5-ssbn-deterrent",
+      "type": "deterrence_response",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-05",
+      "activation_count": 1,
+      "context": "India publicly confirmed S-5 SSBN program citing PLAN IOR expansion and Pakistan's Chinese-built Hangor-class subs."
     }
   ],
   "recent_signals": [

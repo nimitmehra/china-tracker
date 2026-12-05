@@ -4,11 +4,13 @@
   "type": "commodity_chokepoint",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "plain_english_explainer": "China's Ministry of Commerce (MOFCOM) administers dual-use export licensing and bans over critical minerals—including rare earths, gallium, germanium, antimony, and graphite—where China dominates global refining and processing. By alternating between tight restrictions and short tactical pauses, MOFCOM uses supply-chain chokepoints as bilateral bargaining leverage while destabilizing the financing economics of rival Western mining projects.",
   "summary": "Nov 2026 baseline (09-quant-markets-commodities): On Nov 24–25, 2026, MOFCOM extended its pause on US-targeted gallium, germanium, antimony, superhard-material, and graphite curbs until January 27, 2027, aligning with a January 10, 2027 rare-earth cliff and triggering a sell-off in Western critical-mineral equities.",
   "current": {
-    "status": "On Nov 24–25, 2026, MOFCOM extended its pause on US-targeted gallium, germanium, antimony, superhard-material, and graphite curbs until January 27, 2027, aligning with a January 10, 2027 rare-earth cliff and triggering a sell-off in Western critical-mineral equities."
+    "status": "On Nov 24–25, 2026, MOFCOM extended its pause on US-targeted gallium, germanium, antimony, superhard-material, and graphite curbs until January 27, 2027, aligning with a January 10, 2027 rare-earth cliff and triggering a sell-off in Western critical-mineral equities.",
+    "remx_price": "$46.78 (-4.78% 1D, -38.17% 3M)",
+    "pentagon_jan1_ban": "Case-by-case waivers announced Dec 4-5"
   },
   "active_triggers": [
     {
@@ -22,7 +24,8 @@
       ],
       "added": "2026-11-26",
       "last_checked": "2026-12-04",
-      "note_2026-12-04": "UNCHANGED (WATCHING): 60-day US pause (No. 59) active through 2027-01-27 with no new MOFCOM circulars in 36h; Pentagon's Jan 1, 2027 defense mineral ban now <4 weeks away (REMX +0.80% to $49.13)."
+      "note_2026-12-04": "UNCHANGED (WATCHING): 60-day US pause (No. 59) active through 2027-01-27 with no new MOFCOM circulars in 36h; Pentagon's Jan 1, 2027 defense mineral ban now <4 weeks away (REMX +0.80% to $49.13).",
+      "note_2026-12-05": "MATERIAL DELTA (WATCHING): MOFCOM's Jan 27, 2027 pause remains intact with no new circulars, but Pentagon announced case-by-case waivers past the Jan 1 US defense mineral ban (REMX -4.78% to $46.78)."
     }
   ],
   "top_edges": [
@@ -31,9 +34,9 @@
       "type": "shared_export_regime",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-11-26",
-      "activation_count": 5,
-      "context": "MOFCOM manages both US-targeted critical minerals (Jan 27 cliff) and global/India rare-earth magnet licensing (Jan 10 cliff)."
+      "last_activated": "2026-12-05",
+      "activation_count": 6,
+      "context": "Pentagon granted case-by-case waivers past Jan 1, 2027 ban (REMX -4.78%), validating Beijing's processing leverage."
     },
     {
       "to": "ustr-section-301-excess-capacity-2026",
@@ -47,7 +50,7 @@
     {
       "to": "thailand-myanmar-hree-chemical-ban",
       "type": "upstream_vulnerability",
-      "weight": 4.84,
+      "weight": 4.76,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,
@@ -56,7 +59,7 @@
     {
       "to": "china-robotics-export-controls-no63",
       "type": "dual_use_perimeter_expansion",
-      "weight": 4.76,
+      "weight": 4.68,
       "directness": 1,
       "last_activated": "2026-12-01",
       "activation_count": 2,
@@ -64,17 +67,6 @@
     }
   ],
   "recent_signals": [
-    {
-      "date": "2026-12-04",
-      "headline": "Pentagon's statutory Jan 1, 2027 China mineral ban (rare-earth magnets, tungsten, tantalum) collides with MOFCOM's Jan 10/Jan 27 cliffs (REMX +0.80% to $49.13, +12.17% 1W); separately, Nikkei reported Chinese carbide cutting-tool exports to Japan doubled amid Beijing's tungsten curbs.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SCMP (2026-12-03)",
-        "S&P Global (2026-12-03)",
-        "Nikkei Asia (2026-12-04)"
-      ],
-      "significance": "high"
-    },
     {
       "date": "2026-12-02",
       "headline": "REMX (+4.53% to $47.99) and TAN (+4.25% to $38.80) rallied on ex-China heavy rare-earth milestones (Energy Fuels Utah Gd/Tb validation; Phoenix Tailings/St George Brazil pact) as Thai PBS data showed China topped 2015–2025 mining-chemical exports to Myanmar.",
@@ -85,6 +77,16 @@
         "Market Data Snapshot (2026-12-01)"
       ],
       "significance": "medium"
+    },
+    {
+      "date": "2026-12-05",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "detail": "Pentagon told US defense primes it will grant case-by-case waivers for Chinese critical minerals past Trump's Jan 1, 2027 ban, sending REMX down -4.78% ($46.78) and validating Beijing's processing leverage.",
+      "sources": [
+        "Mining.com (2026-12-05)",
+        "TradingView (2026-12-04)"
+      ]
     }
   ],
   "historical_summaries": [

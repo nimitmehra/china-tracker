@@ -4,7 +4,7 @@
   "type": "arena",
   "cluster": "wider_world",
   "created": "2026-11-29",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "plain_english_explainer": "Taiwan's domestic electoral balance between the independence-leaning Democratic Progressive Party (DPP) and the Beijing-friendly Kuomintang (KMT) directly shapes Beijing's cross-strait coercion versus United Front outreach. It matters because local mayoral races serve as a mid-term referendum ahead of the 2028 presidential election, while energy votes determine Taiwan's resilience against a potential PLA blockade.",
   "summary": "Taiwan's executive-legislative deadlock deepened Dec 4 as Premier Cho refused to countersign the KMT's NT$20,000 handout bill and advanced a foreign-agent registry, while MAC slammed Beijing's selective Taitung fruit approvals and researchers exposed 243 AI-driven fake Threads accounts.",
   "current": {
@@ -16,15 +16,15 @@
       "status": "watching",
       "last_checked": "2026-12-04",
       "note": "No new ECFA tariff cuts or Joint Sword drill; CCG Zhujiajian patrolled east of Taiwan (Nov 30) while PLA air sorties dropped near zero (0 Nov 29; 3 Nov 30).",
-      "note_2026-12-03": "UNCHANGED on ECFA/kinetic red-lines: No ECFA suspensions or Joint Sword drill indicators; KMT Chair Cheng Li-wun apologized Dec 2 for Nov 28 losses but refused to resign amid lawmaker revolt.",
-      "note_2026-12-04": "UNCHANGED ON ECFA/KINETIC RED-LINES: No ECFA suspensions or Joint Sword drills (11 PLA aircraft, 7 PLAN ships Dec 4); Beijing used selective Taitung fruit approvals as Taipei's executive-legislative deadlock deepened."
+      "note_2026-12-04": "UNCHANGED ON ECFA/KINETIC RED-LINES: No ECFA suspensions or Joint Sword drills (11 PLA aircraft, 7 PLAN ships Dec 4); Beijing used selective Taitung fruit approvals as Taipei's executive-legislative deadlock deepened.",
+      "note_2026-12-05": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills (11 PLA aircraft, 7 PLAN ships Dec 5); TAO courted Kinmen magistrate-elect Chen Yu-jen as Taipei's NT$20,000 payout standoff deepened."
     }
   ],
   "top_edges": [
     {
       "to": "luzon-strait-bashi-channel",
       "type": "blockade_resilience",
-      "weight": 2.76,
+      "weight": 2.71,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -33,7 +33,7 @@
     {
       "to": "china-maritime-militia",
       "type": "gray_zone_quarantine",
-      "weight": 2.34,
+      "weight": 2.3,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -73,6 +73,17 @@
         "Taipei Times (2026-12-01)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-05",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "detail": "KMT Kinmen Magistrate-elect Chen Yu-jen bypassed travel review to meet TAO chief Song Tao in Beijing on '1992 consensus' terms; Premier Cho refused Dec 4 to countersign KMT's NT$20,000 handout bill amid Lai's >NT$1T 2027 defense budget push.",
+      "sources": [
+        "Focus Taiwan (2026-12-04/05)",
+        "SCMP (2026-12-05)",
+        "Taipei Times (2026-12-04)"
+      ]
     }
   ],
   "historical_summaries": [

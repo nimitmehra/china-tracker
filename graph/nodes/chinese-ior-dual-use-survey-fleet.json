@@ -15,11 +15,20 @@
     {
       "to": "pla-tibetan-xinjiang-lac-infrastructure",
       "type": "two_front_maritime_land",
-      "weight": 3.94,
+      "weight": 3.87,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
       "context": "Sustained IOR seabed/telemetry sweeps (pivoting to Maldives) complement permanent northern border hardening."
+    },
+    {
+      "to": "india-s5-ssbn-deterrent",
+      "type": "deterrence_response",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-05",
+      "activation_count": 1,
+      "context": "Growing PLAN IOR deployments accelerated India's sea-based second-strike S-5 SSBN confirmation."
     }
   ],
   "recent_signals": [

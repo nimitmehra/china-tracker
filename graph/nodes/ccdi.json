@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-05",
   "plain_english_explainer": "The Chinese Communist Party's powerful internal anti-corruption and political-loyalty watchdog, operating outside the regular court system to detain and investigate Party officials. Its standard phrase—\"suspected serious violations of discipline and law\"—serves as the definitive public signal that a senior official's political career is over.",
   "summary": "CCDI escalated pre-21st Party Congress vetting on Dec 2, placing former Hunan/Hainan Party Secretary Shen Xiaoming under investigation 26 days after his NPC move, while former Inner Mongolia Chairwoman Wang Lixia received life imprisonment (avoiding life without parole via 'major meritorious service' by implicating other officials).",
   "current": {
@@ -74,6 +74,16 @@
         "Baseline Backfill Desk 01-ccp-politics-society (2026-11-26)"
       ],
       "significance": "medium"
+    },
+    {
+      "date": "2026-12-03",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "MEDIUM",
+      "detail": "Former Beijing Jiaotong University president and high-speed rail control specialist Yu Zujun surrendered to CCDI/NCS for serious violations of Party discipline and law.",
+      "sources": [
+        "Lianhe Zaobao (2026-12-04)",
+        "Caixin Global (2026-12-04)"
+      ]
     }
   ],
   "historical_summaries": [

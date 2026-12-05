@@ -1,0 +1,41 @@
+{
+  "id": "cmrg-iron-ore-leverage",
+  "name": "China Mineral Resources Group (CMRG) Iron-Ore Leverage",
+  "type": "state_entity",
+  "cluster": "markets_commodities",
+  "created": "2026-12-05",
+  "last_updated": "2026-12-05",
+  "plain_english_explainer": "China Mineral Resources Group (CMRG) is Beijing's centralized state-owned iron-ore buyer, created to pool Chinese steelmakers' purchasing power against global mining giants like BHP, Rio Tinto, and Fortescue. When CMRG freezes purchases from a miner, it uses China's ~70% share of seaborne iron-ore demand to force price concessions and shift contracts toward yuan settlement.",
+  "summary": "CMRG's 5-month purchase freeze on Australian miner Fortescue's Super Special Fines swelled Chinese port stocks to 16.94M tonnes (+460% YoY, near 8-year high) by Dec 4–5, keeping CFR China iron ore capped at $90–$92/t and weighing on dry-bulk shipping (BDRY -2.31%) amid weak property-steel demand.",
+  "current": {
+    "fortescue_port_stocks_mt": 16.94,
+    "total_port_iron_ore_mt": "155-167",
+    "cfr_iron_ore_usd_t": "90-92",
+    "bdry_1d": "-2.31% ($13.93)"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "china-cgb-lgfv-debt-complex",
+      "type": "deflation_demand_proxy",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-05",
+      "activation_count": 1,
+      "context": "CMRG's 5-month Fortescue freeze swelled port stocks to 16.94M t amid weak property-steel demand."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-04",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "detail": "CMRG's 5-month freeze pushed Fortescue port stocks to 16.94M tonnes (+460% YoY), holding CFR iron ore at $90–$92/t and rebar at CNY 3,010–3,050/t as BDRY fell -2.31%.",
+      "sources": [
+        "Mining.com (2026-12-04)",
+        "SMM (2026-12-05)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

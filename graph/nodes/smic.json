@@ -4,12 +4,12 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "plain_english_explainer": "SMIC is China's largest state-backed contract semiconductor foundry, responsible for fabricating advanced logic chips for domestic designers cut off from Taiwan's TSMC. It matters because SMIC's ability to squeeze 5nm-class output out of older Deep Ultraviolet (DUV) lithography machines sets the physical volume ceiling for China's domestic AI accelerators.",
   "summary": "Nov 2026 baseline (03-ai-compute-semis): SMIC has pushed into pilot and early production on 5nm-class (N+3) processors for domestic clients like Huawei via DUV multi-patterning, trading high fabrication costs and lower yields for strategic self-reliance.",
   "current": {
     "status": "0981.HK surged +16.39% 1D (+18.77% 1M) to HK$53.40 on domestic-chip policy tailwinds and Dutch ASML servicing pushback.",
-    "hk_price": "HK$53.30 (-4.31% 1D, +22.19% 1M)",
+    "hk_price": "HK$50.85 (-4.51% 1D, +7.05% 1M)",
     "equity_0981_hk": "HK$50.85 (-4.51% 1D, -4.78% 1W, -24.33% 3M, 2026-12-04)"
   },
   "active_triggers": [],
@@ -25,27 +25,6 @@
     }
   ],
   "recent_signals": [
-    {
-      "date": "2026-12-04",
-      "headline": "SMIC (0981.HK) dropped -4.51% to HK$50.85 (-24.33% 3M) on Dec 4 as US Senate momentum for a 3-bill NDAA chip-curb package (AI OVERWATCH, Chip Security, MATCH) triggered offshore China semiconductor selling.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Market-data-china.py / HKEX (2026-12-04)",
-        "BBC / SCMP (2026-12-04)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "SMIC (0981.HK) fell -4.31% to HK$53.30 (+22.19% 1M) on Dec 1 amid HK tech selloff following Washington's joint China Business Advisory; meanwhile, the EU's Nov 30 firewall against the US MATCH Act shields servicing for ~350 ASML DUV scanners in China.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "market-data.json (2026-12-01)",
-        "SCMP (2026-11-30)",
-        "France 24 (2026-12-01)"
-      ],
-      "significance": "high"
-    },
     {
       "date": "2026-11-30",
       "headline": "SMIC (0981.HK) climbed +4.31% to HK$55.70 (+29.60% 1M), leading mainland/HK chip-localization rotation during Beijing's equity rescue.",
@@ -94,6 +73,16 @@
         "Baseline Backfill Desk 03-ai-compute-semis (2026-11-26)"
       ],
       "significance": "medium"
+    },
+    {
+      "date": "2026-12-04",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "MEDIUM",
+      "detail": "SMIC fell -4.51% (CNXT -4.45%) amid Nvidia's SEC 10-Q delay selloff, while TSMC broke ground on Phoenix Fab 5 (clarifying its US pledge remains $265B).",
+      "sources": [
+        "market-data-summary.md (2026-12-05)",
+        "Focus Taiwan (2026-12-04)"
+      ]
     }
   ],
   "historical_summaries": [

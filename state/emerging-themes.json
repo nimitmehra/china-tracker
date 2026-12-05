@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,10 +13,10 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-04",
-      "brief_appearances_14d": 7,
+      "last_seen": "2026-12-05",
+      "brief_appearances_14d": 8,
       "urgency": "high",
-      "summary": "Premier Cho refused Dec 4 to countersign the KMT's NT$20,000 handout bill and advanced a foreign-agent registry, while MAC slammed Beijing's selective Taitung fruit approvals and Doublethink Lab exposed 243 AI-driven fake Threads accounts.",
+      "summary": "KMT Kinmen Magistrate-elect Chen Yu-jen bypassed travel review to meet TAO chief Song Tao in Beijing on '1992 consensus' terms, while Premier Cho refused Dec 4 to countersign KMT's NT$20,000 handout bill amid Lai's >NT$1T 2027 defense budget push.",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race."
     },
     {
@@ -24,10 +24,10 @@
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-04",
-      "brief_appearances_14d": 7,
+      "last_seen": "2026-12-05",
+      "brief_appearances_14d": 8,
       "urgency": "high",
-      "summary": "CNBC/FT/Tesari investigations (Dec 3–4) linked Chang Guang Satellite's Nvidia A800-trained AI model (CG EarthEye) to an Iranian IRGC satellite targeting US bases in Saudi Arabia and Jordan (Beijing MFA denied); Brent dipped -1.46% to $91.58/bbl.",
+      "summary": "Iran-US maritime blockades forced China-Iran cargo overland via Central Asia (Uzbekistan Railways container lines and 40-km Kazakhstan-Uzbekistan truck queues, RFE/RL Dec 4, REPORTED), while Brent eased -1.41% to $91.63/bbl.",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions."
     },
     {
@@ -35,10 +35,10 @@
       "title": "China Legal & Antitrust Enforcement Against Foreign Multinationals",
       "status": "watching",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-29",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-05",
+      "brief_appearances_14d": 2,
       "urgency": "medium",
-      "summary": "China's Supreme People's Court ordered Tetra Pak to pay a record ¥492M (~$74M) in civil antitrust damages to domestic rivals.",
+      "summary": "Following the SPC's ¥492M Tetra Pak antitrust ruling, Shanghai No. 1 Intermediate People's Court (SPC-reviewed, Dec 4) cited data sovereignty and MOFCOM export controls to block UiPath's US$70M US arbitration award against Shanghai AI startup Encoo.",
       "china_angle": "Signals escalating judicial leverage protecting domestic champions against foreign incumbents."
     },
     {
@@ -66,12 +66,12 @@
     {
       "id": "eu-green-tech-trade-wall-spain-shift",
       "title": "EU Green-Tech Trade Wall (SAF Probe) & Spain's Right-Wing Shift",
-      "status": "watching",
+      "status": "event_section",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-02",
-      "brief_appearances_14d": 2,
-      "urgency": "medium",
-      "summary": "MOFCOM opened a Dec 2 discrimination probe into the EU's Carbon Border Adjustment Mechanism (CBAM) through Dec 31, while the European Biodiesel Board backed Brussels' anti-dumping probe into Chinese/Singaporean SAF.",
+      "last_seen": "2026-12-05",
+      "brief_appearances_14d": 3,
+      "urgency": "high",
+      "summary": "Promoted to event_section (3 appearances in 14d): On Dec 4, the EU enacted 5-year anti-subsidy duties on Chinese tyres (23.89%-24.01%) and thermal paper (28.8%-70.5%), moved to curb scrap-metal exports, and prepared its Feb 18, 2027 Digital Battery Passport.",
       "china_angle": "Widens EU trade walls beyond EVs/hybrids into biofuels while stripping Beijing of its warmest major EU Council backer."
     },
     {
@@ -112,10 +112,10 @@
       "title": "Pentagon-Confirmed China Orbiting Kinetic ASAT Weapon Test",
       "status": "event_section",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-05",
+      "brief_appearances_14d": 2,
       "urgency": "high",
-      "summary": "On Dec 2, the Pentagon formally confirmed China tested an orbiting kinetic anti-satellite (ASAT) weapon in low-Earth orbit in late October 2026 without creating a debris field; Trump touted US Space Force tests ahead of Miami Trump–Xi talks.",
+      "summary": "Pentagon and commercial trackers (LeoLabs, Vantor) confirmed Dec 4-5 that China's SUV-sized Shiyan-33 satellite maneuvered in LEO on Oct 31 and fired a kinetic projectile at an ascending Taiyuan missile with no lasting debris—the first publicly known space-based anti-missile interceptor test.",
       "china_angle": "Compresses warning times against US/allied LEO constellations (Starlink/Starshield) and escalates orbital deterrence days before the Miami G20 summit."
     },
     {
@@ -156,11 +156,22 @@
       "title": "Pentagon Jan 1, 2027 China Mineral Ban Colliding with MOFCOM Cliffs",
       "status": "watching",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
+      "brief_appearances_14d": 2,
+      "urgency": "medium",
+      "summary": "Pentagon told US defense primes it will grant case-by-case waivers for Chinese critical minerals past Trump's Jan 1, 2027 ban, sending REMX down -4.78% ($46.78) and validating Beijing's processing leverage ahead of MOFCOM's Jan 10/Jan 27 cliffs.",
+      "china_angle": "Maximizes Beijing's Q1 2027 critical-mineral leverage over Western defense supply chains."
+    },
+    {
+      "id": "china-ai-cyber-artex",
+      "title": "China-Linked Hackers Reportedly Using Autonomous AI Tool 'Artex' Against US Agencies",
+      "status": "watching",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
       "brief_appearances_14d": 1,
       "urgency": "medium",
-      "summary": "The Pentagon's statutory Jan 1, 2027 ban barring US defense contractors from Chinese rare-earth magnets, tungsten, and tantalum takes effect in under four weeks, colliding with MOFCOM's Jan 10 and Jan 27 export-control cliffs (REMX +12.17% 1W).",
-      "china_angle": "Maximizes Beijing's Q1 2027 critical-mineral leverage over Western defense supply chains."
+      "summary": "NYT/Reuters (Dec 5, REPORTED) disclosed US officials linked China-tied hackers (Salt/Crystal Typhoon) using open-source LLM-driven tool 'Artex' to sub-3-hour breaches of unclassified CIA, FBI, and USDA networks; Beijing denied.",
+      "china_angle": "Operationalizing agentic AI for cyber espionage accelerates bipartisan Washington pressure for AI-software and compute sanctions."
     }
   ]
 }

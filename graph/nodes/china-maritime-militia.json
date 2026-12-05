@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
   "summary": "China escalated its unauthorized seabed survey inside the Philippine EEZ off Ilocos Norte into a 3-ship formation on Dec 3–4 (Tan Suo Er Hao escorted by CCG 4304 and militia ship Yue Zhan Yu Yun 28007), prompting Manila to deploy flagship BRP Teresa Magbanua near Luzon undersea cable corridors.",
   "current": {
@@ -22,11 +22,8 @@
       ],
       "added": "2026-11-26",
       "last_checked": "2026-12-04",
-      "note_2026-11-30": "Watch elevated (no fatal collision/blockade/cable cut): PCG condemned Nov 29 Scarborough Shoal patrols as intimidation and tracked Tan Suo Er Hao ~87 nm west of Ilocos Norte (4th unauthorized PH EEZ entry since 2025).",
-      "note_2026-12-01": "Watch elevated (no kinetic red-line crossed): Tan Suo Er Hao remained inside PH EEZ (~94 nm NW of Ilocos Norte) on Day 6 of unauthorized seabed survey (Dec 1); USS George Washington CSG entered SCS Nov 30 (REPORTED).",
-      "note_2026-12-02": "ELEVATED WATCH (no kinetic red-line): Tan Suo Er Hao entered Day 7 inside PH EEZ off Ilocos Norte (Dec 2) while AFP dismissed PLA's Nov 29 Scarborough Shoal 'combat patrol' claim as disinformation.",
-      "note_2026-12-03": "UNCHANGED on kinetic red-line: No fatal collision, blockade, or cable cut; MEE issued 3rd Scarborough ecological report (Dec 3) as AFP logged 66 Chinese ships in WPS in Nov (22 at Scarborough).",
-      "note_2026-12-04": "UNCHANGED ON KINETIC RED-LINE (ESCALATED GRAY-ZONE): No fatal collision, blockade, or cable cut, but Ilocos Norte escalated to a 3-ship formation (Tan Suo Er Hao + CCG 4304 + militia transport) challenged by PCG flagship BRP Teresa Magbanua."
+      "note_2026-12-04": "UNCHANGED ON KINETIC RED-LINE (ESCALATED GRAY-ZONE): No fatal collision, blockade, or cable cut, but Ilocos Norte escalated to a 3-ship formation (Tan Suo Er Hao + CCG 4304 + militia transport) challenged by PCG flagship BRP Teresa Magbanua.",
+      "note_2026-12-05": "ELEVATED GRAY-ZONE (UNCHANGED ON KINETIC RED-LINE): CCG-4304 fired water cannon and crossed BRP Teresa Magbanua's bow at 73m off Ilocos Norte shielding Tan Suo Er Hao (Day 9); no fatal collision, blockade, or cable cut."
     }
   ],
   "top_edges": [
@@ -35,9 +32,9 @@
       "type": "gray_zone_coercion",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-12-04",
-      "activation_count": 9,
-      "context": "Ilocos Norte escalated Dec 3–4 to 3-ship convergence (Tan Suo Er Hao + CCG 4304 + militia ship) near Luzon cables."
+      "last_activated": "2026-12-05",
+      "activation_count": 10,
+      "context": "CCG-4304 fired water cannon at BRP Teresa Magbanua off Ilocos Norte shielding Tan Suo Er Hao (Day 9)."
     }
   ],
   "recent_signals": [
@@ -82,6 +79,17 @@
         "USNI News (2026-11-30)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-05",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "detail": "CCG-4304 crossed Philippine flagship BRP Teresa Magbanua's bow at ~73m and fired a water cannon inside the Philippine EEZ (>100 nm NW of Burgos, Ilocos Norte) to shield Tan Suo Er Hao (Day 9 near Luzon Strait cables).",
+      "sources": [
+        "Inquirer.net / PCG (2026-12-05)",
+        "Manila Times (2026-12-05)",
+        "ABS-CBN (2026-12-05)"
+      ]
     }
   ],
   "historical_summaries": [

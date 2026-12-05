@@ -4,12 +4,13 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "plain_english_explainer": "Alibaba Cloud is China's largest cloud infrastructure provider, and its Qwen research team produces one of the world's most widely adopted families of open-weight large language models. It matters because Alibaba sits at the intersection of China's global open-source AI influence and the severe capital-allocation strain of funding massive power-intensive data centers amid a brutal domestic token price war.",
   "summary": "Nov 2026 baseline (03-ai-compute-semis): On 2026-11-26, Alibaba sold $482M in ZTO Express shares—its second major divestment in two months—to sharpen capital focus on its Qwen3.8 model family, proprietary Zhenwu V900 silicon, and 20 GW global data-center buildout.",
   "current": {
     "status": "On 2026-11-26, Alibaba sold $482M in ZTO Express shares—its second major divestment in two months—to sharpen capital focus on its Qwen3.8 model family, proprietary Zhenwu V900 silicon, and 20 GW global data-center buildout.",
-    "equity_9988_hk": "HK$83.75 (-2.84% 1D, -23.24% 1M, 2026-12-04)"
+    "equity_9988_hk": "HK$83.75 (-2.84% 1D, -23.24% 1M, 2026-12-04)",
+    "hk_price": "HK$83.75 (-2.84% 1D, -23.24% 1M)"
   },
   "active_triggers": [],
   "top_edges": [],
@@ -54,6 +55,16 @@
         "Baseline Backfill Desk 03-ai-compute-semis (2026-11-26)"
       ],
       "significance": "medium"
+    },
+    {
+      "date": "2026-12-04",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "MEDIUM",
+      "detail": "Alibaba opened Qwen-powered BermudaScope scientific AI platform globally (exposing reasoning steps, beating benchmarks on 105 MIPLIB problems); 9988.HK fell -2.84% in tech selloff.",
+      "sources": [
+        "SCMP (2026-12-04)",
+        "Lianhe Zaobao (2026-12-04)"
+      ]
     }
   ],
   "historical_summaries": [

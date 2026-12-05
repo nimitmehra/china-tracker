@@ -4,7 +4,7 @@
   "type": "person",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "plain_english_explainer": "General Secretary of the Chinese Communist Party, President of China, and Chairman of the Central Military Commission, serving as China's paramount leader since 2012. His governance relies on centralized ideological discipline and relentless anti-corruption purges that increasingly target even senior technocrats and military officers he personally promoted.",
   "summary": "Xi's pre-2027 governance combines tightened legal/ideological control—moving US scholar Min Zin to criminal detention in Yunnan, cracking down on AI microdramas, and purging former Hunan/Hainan chief Shen Xiaoming—with a Dec 4 CPC/State Council 2030 education-expansion blueprint to cushion middle-class pressure.",
   "current": {
@@ -33,7 +33,7 @@
     {
       "to": "fifteenth-five-year-plan",
       "type": "strategic_direction",
-      "weight": 8.75,
+      "weight": 8.61,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -42,7 +42,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "cross_strait_coercion",
-      "weight": 4.6,
+      "weight": 4.52,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -95,6 +95,16 @@
         "europa.eu / gov.mo (2026-11-26/27)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-04",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "MEDIUM",
+      "detail": "State Council launched a direct probe into the Fujian Jikeng tunnel fire (26 dead), while UFWD vice-minister Chen Ruifeng warned in Study Times of foreign interference over ethnic issues citing Article 63 extraterritorial reach.",
+      "sources": [
+        "BBC (2026-12-05)",
+        "SCMP (2026-12-04)"
+      ]
     }
   ],
   "historical_summaries": [

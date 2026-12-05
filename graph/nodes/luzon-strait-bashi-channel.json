@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "plain_english_explainer": "The Luzon Strait and its northern Bashi Channel form the critical deep-water maritime chokepoint separating Taiwan from the northern Philippines. It is the primary transit route for Chinese naval task forces and submarines breaking out into the Philippine Sea, as well as a vital hub for trans-Pacific undersea telecom cables.",
   "summary": "Nov 2026 baseline (05-pla-cmc-maritime): In late November 2026, Philippine forces deployed warships and a BrahMos missile battery to the Luzon Strait (Nov 24–27 drills) to deter Taiwan-contingency spillover just as Chinese academic circles floated provocative claims regarding nearby Batanes Islands.",
   "current": {
@@ -53,6 +53,16 @@
         "Baseline Backfill Desk 05-pla-cmc-maritime (2026-11-26)"
       ],
       "significance": "medium"
+    },
+    {
+      "date": "2026-12-05",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "detail": "Tan Suo Er Hao entered Day 9 of unauthorized seabed surveying near Luzon Strait subsea cables as CCG-4304 fired a water cannon at PCG flagship BRP Teresa Magbanua.",
+      "sources": [
+        "Inquirer.net (2026-12-05)",
+        "Manila Times (2026-12-05)"
+      ]
     }
   ],
   "historical_summaries": [

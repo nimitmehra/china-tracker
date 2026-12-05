@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "plain_english_explainer": "CPEC is China's flagship Belt and Road overland corridor connecting Xinjiang to Pakistan's Arabian Sea port of Gwadar via highways, energy grids, and planned railways. Its \"CPEC 2.0\" rebrand shifts focus from debt-heavy infrastructure toward agriculture, IT, and Balochistan minerals, but it remains critical as a strategic bypass of the Malacca Strait and a barometer of Beijing's debt exposure in Islamabad.",
   "summary": "Pakistan widened multi-vector hedging on Dec 2–3—PM Sharif flew to Tehran for the ECO Summit while Finance Minister Aurangzeb met US Treasury Sec. Bessent and US FinCEN targeted UBL's UAE branches—even as CPEC ML-1 rail financing remains unsigned.",
   "current": {
@@ -22,18 +22,15 @@
       ],
       "added": "2026-11-26",
       "last_checked": "2026-12-04",
-      "note_2026-11-30": "No insurgent halt or ML-1 financing close; Planning Minister Ahsan Iqbal pitched a DRC-PIDE export study in Beijing (Nov 29) with no new credit lines signed.",
-      "note_2026-12-01": "No insurgent halt or ML-1 railway financing close in 36h window (PM Shehbaz Sharif on 4-day Moscow visit); China-built PEACE cable under repair through Dec 10.",
-      "note_2026-12-02": "UNCHANGED: No CPEC workforce halt or ML-1 rail financing close; Khunjerab agricultural 'Green Channel' opened Dec 2 while PM Sharif signed 16 Moscow deals.",
-      "note_2026-12-03": "UNCHANGED (WATCHING): No CPEC workforce halt or ML-1 rail financing close in 36h; PM Sharif flew to Tehran (ECO Summit) while FinMin Aurangzeb met US Treasury Sec. Bessent.",
-      "note_2026-12-04": "UNCHANGED (WATCHING): No confirmed CPEC workforce halt or ML-1 rail financing close in 36h (Indian media alleged Gwadar management shift to Karachi, unconfirmed by Islamabad/COPHC); Sharif advanced a 5-yr Roscosmos space deal."
+      "note_2026-12-04": "UNCHANGED (WATCHING): No confirmed CPEC workforce halt or ML-1 rail financing close in 36h (Indian media alleged Gwadar management shift to Karachi, unconfirmed by Islamabad/COPHC); Sharif advanced a 5-yr Roscosmos space deal.",
+      "note_2026-12-05": "UNCHANGED (WATCHING): No insurgent workforce halt or ML-1 rail financing close in 36h; Islamabad prepped a $1.1B KKH loan pitch (REPORTED) while German FM Wadephul visited Islamabad en route to Beijing."
     }
   ],
   "top_edges": [
     {
       "to": "hangor-class-submarines",
       "type": "iron_brother_security",
-      "weight": 8.75,
+      "weight": 8.61,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -42,7 +39,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "space_diplomacy",
-      "weight": 8.75,
+      "weight": 8.61,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -90,6 +87,17 @@
         "Global Times (2026-12-01)"
       ],
       "significance": "medium"
+    },
+    {
+      "date": "2026-12-05",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "MEDIUM",
+      "detail": "German FM Wadephul visited Islamabad (Dec 5-6) en route to Beijing pressing both on Ukraine as PM Sharif offered US-Iran mediation; separately (REPORTED) Islamabad prepped a $1.1B China Exim Bank KKH loan pitch and China Mobile 10 Tbps fiber expansion.",
+      "sources": [
+        "Arab News (2026-12-05)",
+        "Xinhua (2026-12-05)",
+        "Pakistan Today (Dec 2026)"
+      ]
     }
   ],
   "historical_summaries": [

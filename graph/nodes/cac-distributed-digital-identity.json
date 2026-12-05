@@ -15,7 +15,7 @@
     {
       "to": "peoples-bank-of-china",
       "type": "ecny_infrastructure_integration",
-      "weight": 2.34,
+      "weight": 2.3,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
