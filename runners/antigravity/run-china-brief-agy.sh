@@ -10,9 +10,9 @@
 #   Step 2  (Python + Neon Low):Single-mutator graph/thesis/haystack update via
 #                               graph_ops.py + validate + budgets + viewer +
 #                               compact_packet.py
-#   Step 3-4 (Workflow):        CoS Reconcile [flash_lite] -> Economist v2.1
-#                               Brief [Neon Medium] -> Red-Team Verifier [flash]
-#                               (+ up to 2 surgical self-correction loops)
+#   Step 3-4 (Workflow v4.0):   Story Selector [inherit] -> Card Writer [inherit]
+#                               -> Python Renderer/Linter (0x) -> Reasoning Verifier
+#                               [inherit] (+ up to 2 surgical JSON self-correction loops)
 #   Step 5  (Gated Publish):    Verifier-gated git commit/push + Telegram
 #
 # Usage:
@@ -115,6 +115,7 @@ DESK_WORD_CAP="1,400"
 if [ "$EDITION" = "weekly" ] || [ "$EDITION" = "sunday" ]; then
   HOURS="168"
   DESK_WORD_CAP="2,200"
+  BRIEF_TIMEOUT="${AGY_BRIEF_TIMEOUT:-2400s}"
 fi
 
 cd "$DIR" || { echo "FATAL: cannot cd to $DIR" >&2; exit 1; }
@@ -138,7 +139,7 @@ DRY RUN — China-Tracker Antigravity Pipeline
   STAGING        : $STAGING
   LOG            : $LOG
   MODELS         : desk=${DESK_MODEL:-effort:$DESK_EFFORT} | graph=${GRAPH_MODEL:-effort:$GRAPH_EFFORT} | writer=${WRITER_CLI_MODEL:-effort:$WRITER_EFFORT}
-  WORKFLOW STACK : cos=flash_lite | writer=$WRITER_WORKFLOW_MODEL | verifier=flash (max_rewrites=$MAX_REWRITES)
+  WORKFLOW STACK : selector=inherit | writer=$WRITER_WORKFLOW_MODEL | verifier=inherit (v4.0, max_rewrites=$MAX_REWRITES)
   FLAGS          : skip_preflight=$SKIP_PREFLIGHT skip_intel=$SKIP_INTEL skip_graph=$SKIP_GRAPH
   PUBLISH/NOTIFY : publish=$DO_PUBLISH allow_flag_publish=$ALLOW_FLAG_PUBLISH notify=$DO_NOTIFY
 EOF
@@ -171,7 +172,7 @@ run_agy_stage() {
 
 log "======================================================================"
 log "=== China-Tracker Antigravity Pipeline — $DATE ($EDITION, ${HOURS}h) ==="
-log "=== Stack: desks=${DESK_MODEL:-$DESK_EFFORT} | graph=${GRAPH_MODEL:-$GRAPH_EFFORT} | cos=flash_lite | writer=${WRITER_CLI_MODEL:-$WRITER_EFFORT}/$WRITER_WORKFLOW_MODEL | verify=flash ==="
+log "=== Stack: desks=${DESK_MODEL:-$DESK_EFFORT} | graph=${GRAPH_MODEL:-$GRAPH_EFFORT} | workflow(v4.0)=${WRITER_CLI_MODEL:-$WRITER_EFFORT}/$WRITER_WORKFLOW_MODEL (selector/writer/verify=inherit) ==="
 log "======================================================================"
 
 # ============================================================================
@@ -197,9 +198,14 @@ fi
 
 # ============================================================================
 # Step 1: 9 Parallel Blind Intel Desks (7-of-9 tolerance)
-# Smart Weekly Mode: if EDITION=weekly and >=3 daily briefs exist in last 7d,
-# synthesize from those daily briefs + today's daily desks without re-running
-# 9 full desks. If <3 daily briefs exist, run full independent 168h sweep!
+# Smart Weekly Mode:
+#   - If EDITION=weekly and >=3 Daily Briefs exist in past 7 days:
+#       Run ONE targeted Weekly Gap-Check agent (00-weekly-gap-check.md)
+#       searching specifically for major China/neighbor/global-flashpoint
+#       stories ABSENT from Mon-Sat's Daily Briefs + slow-burn weekly essays.
+#       Do NOT copy all 9 raw Saturday desks (prevents Saturday recency bias).
+#   - If EDITION=weekly and <3 Daily Briefs exist:
+#       Automatically fall back to full independent 168h 9-desk sweep!
 # ============================================================================
 if [ "$EDITION" = "weekly" ] && [ "$SKIP_INTEL" != "1" ]; then
   WEEK_DAILY_COUNT=$("$PYTHON" -c "
@@ -212,11 +218,13 @@ cnt = sum(1 for i in range(7) if (root / 'briefs' / f'{(ref - timedelta(days=i))
 print(cnt)
 " "$DATE" "$DIR")
   if [ "$WEEK_DAILY_COUNT" -ge 3 ]; then
-    log "--- Step 1 (Smart Weekly): Found $WEEK_DAILY_COUNT daily briefs in past 7 days — synthesizing from daily briefs + graph (skipping redundant 9-desk sweep) ---"
+    log "--- Step 1 (Smart Weekly Gap-Check): Found $WEEK_DAILY_COUNT daily briefs in past 7 days — running targeted 7-day Gap-Check agent (preventing Saturday desk overweighting) ---"
     SKIP_INTEL=1
-    if [ -d "$DIR/staging/$DATE-daily/desks" ] && [ -n "$(ls -A "$DIR/staging/$DATE-daily/desks" 2>/dev/null)" ]; then
-      cp -f "$DIR/staging/$DATE-daily/desks/"*.md "$DESKS_DIR/" 2>/dev/null || true
-    fi
+    GAP_LOG="$DIR/logs/agy-china-$DATE-$EDITION-00-weekly-gap-check.log"
+    GAP_PROMPT="You are the China-Tracker Weekly Gap-Check Editor for the 7-day week ending $DATE. Read skills/_shared-contract.md, $STAGING/pre-sweep-feeds.md (especially 00-open-horizon-social), and all published Daily Briefs from the past 7 days in briefs/*-daily.md. Your ONLY job is to run targeted open-web searches across the FULL 7-day week to catch: (1) major China, Taiwan, neighbor-country, legal/antitrust, energy/climate, or global-flashpoint (Iran-US, Russia-Ukraine, DPRK) stories that were MISSED by the Mon-Sat Daily Briefs, and (2) slow-burn weekly reporting (Caixin deep pieces, Qiushi/Party journals, weekly Weibo/Reddit mood). Enforce the 4-Tier Epistemic Ladder, exact YYYY-MM-DD dates, and full plain-English backstory + names + impact for each item. Do NOT repeat stories already covered in the Daily Briefs unless there is a major multi-day shift. Stay <=1,800 words and write to $DESKS_DIR/00-weekly-gap-check.md. Do NOT edit graph/, state/, or briefs/."
+    run_agy_stage "$DESK_MODEL" "$DESK_EFFORT" "$DESK_TIMEOUT" "$GAP_LOG" "$GAP_PROMPT" \
+      && log "  ✓ Weekly Gap-Check done ($(wc -w < "$DESKS_DIR/00-weekly-gap-check.md" 2>/dev/null | tr -d ' ') words)" \
+      || log "  WARN: Weekly Gap-Check failed (non-fatal; proceeding with Daily Briefs + 7-day graph signals)"
   else
     log "--- Step 1 (Weekly Fallback): Only $WEEK_DAILY_COUNT daily brief(s) found in past 7 days (<3) — running FULL independent 168h 9-desk check ---"
   fi
@@ -308,9 +316,9 @@ if [ ! -s "$STAGING/substance-packet.json" ]; then
 fi
 
 # ============================================================================
-# Steps 3-4: CoS [flash_lite] -> Brief v2.1 [Neon Medium] -> Verifier [flash]
+# Steps 3-4: v4.0 Structured Cards Workflow (Selector -> Writer -> Linter -> Verifier)
 # ============================================================================
-log "--- Steps 3-4: CoS + Economist Brief v2.1 + Red-Team Verifier Workflow (host=$WRITER_CLI_MODEL, writer=$WRITER_WORKFLOW_MODEL) ---"
+log "--- Steps 3-4: v4.0 Structured Cards Workflow (host=$WRITER_CLI_MODEL, writer=$WRITER_WORKFLOW_MODEL, timeout=$BRIEF_TIMEOUT) ---"
 LOG_3="$DIR/logs/agy-china-$DATE-$EDITION-3-brief-workflow.log"
 
 PROMPT_3="Run the \`run_workflow\` tool with ScriptPath=\"$DIR/runners/antigravity/agy-china-brief-workflow.py\", Description=\"China-Tracker CoS + Economist Brief + Red-Team Verifier ($DATE $EDITION)\", and Args={\"date\": \"$DATE\", \"edition\": \"$EDITION\", \"mode\": \"production\", \"writer_model\": \"$WRITER_WORKFLOW_MODEL\", \"max_rewrites\": $MAX_REWRITES}. Wait for the workflow to finish, then report final STATUS, word count, tone score, and file paths. Do not run shell commands or publish."

@@ -1,14 +1,14 @@
 {
-  "schema_version": "1.0",
-  "last_updated": "2026-11-26",
+  "schema_version": "2.0",
+  "last_updated": "2026-11-30",
   "active_runner": "antigravity",
   "schedule_ist": {
     "daily_time": "14:30",
-    "sunday_synthesis_time": "14:30",
+    "weekly_time": "19:00 (Saturday)",
     "timezone": "Asia/Kolkata",
-    "note": "14:30 IST captures same-day Shanghai (12:30 IST) and Hong Kong (13:30 IST) market closes plus overnight US/EU/LatAm moves."
+    "note": "Daily runs Mon-Sun at 14:30 IST (post-Shanghai/HK close). Weekly runs Saturday at 19:00 IST so it is ready for Sunday morning reading/recording."
   },
-  "calibration_status": "empirically_locked_2026-11-26",
+  "calibration_status": "v4_structured_cards_2026-11-30",
   "eval_report": "evals/2026-11-26-pareto-eval/EVAL_REPORT.md",
   "empirical_summary": {
     "step1b_cos_reconcile": "flash_lite: 5/5 (100%) in 6.1s vs flash 31.3s & Neon Medium 28.9s",
@@ -29,11 +29,11 @@
       "rationale": "High live-search recall across 8+1 parallel desks without flagship-tier latency/cost overhead."
     },
     "step1b_cos_reconcile": {
-      "logical_tier": "fast_structured",
-      "antigravity_model": "flash_lite",
-      "claude_code_model": "haiku",
-      "generic_fallback": "fast-json",
-      "rationale": "Structured cross-desk conflict/mirror-delta extraction; benchmarked at 100% recall in HiveMind eval (re-verified in China eval)."
+      "logical_tier": "reasoning_selector",
+      "antigravity_model": "inherit",
+      "claude_code_model": "sonnet",
+      "generic_fallback": "editorial-strong",
+      "rationale": "Upgraded from flash_lite to inherit (v4.0): selects distinct story points, verifies explicit Cause -> Effect chains, rescues orphan pointers, and slices a lean ~25 KB shortlist so downstream Writer/Verifier never drown in 196 KB noise."
     },
     "step2_graph_update": {
       "logical_tier": "structured_analytical",
@@ -50,12 +50,12 @@
       "rationale": "Economist World-in-Brief v2 prose + mandatory Plain-English Context grounding; benchmarked head-to-head in Phase 4 eval."
     },
     "step4_red_team_verifier": {
-      "logical_tier": "adversarial_audit",
-      "antigravity_model": "flash",
+      "logical_tier": "adversarial_reasoning_audit",
+      "antigravity_model": "inherit",
       "escalate_on_second_fail": "inherit",
       "claude_code_model": "sonnet",
-      "generic_fallback": "mid-audit",
-      "rationale": "Independent adversarial audit of factual accuracy, tag drift, unexplained China jargon, and number provenance."
+      "generic_fallback": "editorial-strong",
+      "rationale": "Upgraded from flash to inherit (v4.0): pairs deterministic Python linting (render_brief.py) with strong reasoning audit of factual provenance, epistemic tags, and causal economics (supply/demand direction)."
     },
     "step5_on_demand_deep_dive": {
       "logical_tier": "deep_synthesis",

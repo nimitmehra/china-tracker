@@ -88,20 +88,40 @@ def main() -> int:
     desk_digests = {}
     raw_bytes = 0
     if desks_dir.exists():
-        cap = 4000 if args.edition == "daily" else 5200
+        # In weekly mode, cap single-day desk digests tighter so Saturday's raw dump
+        # NEVER drowns out Monday-Friday's daily briefs and 7-day graph signals!
+        cap = 4000 if args.edition == "daily" else 2200
         for fp in sorted(desks_dir.glob("*.md")):
             raw_bytes += fp.stat().st_size
             desk_digests[fp.stem] = compact_desk(fp, max_chars=cap)
 
-    # For weekly edition, also collect the past 7 days' published daily briefs as primary weekly source
+    # For weekly edition, build a balanced 7-day timeline from:
+    # (1) past 7 days' published Daily Briefs AND
+    # (2) all verified graph node signals dated within the past 7 days (grouped Mon->Sun)
     weekly_daily_briefs = {}
+    weekly_graph_signals_by_day: dict[str, list[dict]] = {}
     if args.edition == "weekly":
         ref_dt = date.fromisoformat(args.date)
+        cutoff_7d = (ref_dt - timedelta(days=6)).isoformat()
         for offset in range(6, -1, -1):
             d_str = (ref_dt - timedelta(days=offset)).isoformat()
             bf = ROOT / "briefs" / f"{d_str}-daily.md"
             if bf.exists():
                 weekly_daily_briefs[d_str] = read_opt(bf, max_chars=9000)
+
+        for fp in sorted((ROOT / "graph" / "nodes").glob("*.json")):
+            n = json.loads(fp.read_text(encoding="utf-8"))
+            for sig in n.get("recent_signals", []):
+                sd = (sig.get("date") or "")[:10]
+                if cutoff_7d <= sd <= args.date:
+                    weekly_graph_signals_by_day.setdefault(sd, []).append({
+                        "node": n.get("name"),
+                        "cluster": n.get("cluster"),
+                        "epistemic": sig.get("epistemic"),
+                        "significance": sig.get("significance"),
+                        "headline": sig.get("headline"),
+                    })
+        weekly_graph_signals_by_day = dict(sorted(weekly_graph_signals_by_day.items()))
 
     cos_text = read_opt(staging / "cos-reconciliation.md", max_chars=14000)
     changelog_path = staging / "graph-changelog.md"
@@ -168,13 +188,16 @@ def main() -> int:
     }
     if weekly_daily_briefs:
         packet["weekly_daily_briefs"] = weekly_daily_briefs
+    if weekly_graph_signals_by_day:
+        packet["weekly_graph_signals_by_day"] = weekly_graph_signals_by_day
     if cos_text:
         packet["cos_reconciliation"] = cos_text
 
     out = staging / "substance-packet.json"
     out.write_text(json.dumps(packet, indent=2, ensure_ascii=False), encoding="utf-8")
     out_bytes = out.stat().st_size
-    print(f"Built {out} ({out_bytes/1024:.1f} KB from {raw_bytes/1024:.1f} KB raw desks | desks={len(desk_digests)}, daily_briefs={len(weekly_daily_briefs)}, explainers={len(explainers)}, emerging={len(packet['emerging_themes'])})")
+    sig_days = len(weekly_graph_signals_by_day)
+    print(f"Built {out} ({out_bytes/1024:.1f} KB from {raw_bytes/1024:.1f} KB raw desks | desks={len(desk_digests)}, daily_briefs={len(weekly_daily_briefs)}, graph_signal_days={sig_days}, explainers={len(explainers)}, emerging={len(packet['emerging_themes'])})")
     return 0
 
 
