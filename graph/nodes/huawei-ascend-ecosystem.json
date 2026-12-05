@@ -4,11 +4,12 @@
   "type": "capability",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "plain_english_explainer": "Huawei's Ascend processor line and CloudMatrix super-clusters form China's primary domestic alternative to Nvidia's restricted AI graphics chips, backed by Huawei semiconductor chief He Tingbo's Tau Scaling Law (optimizing signal delay and 3D packaging rather than shrinking transistors). It matters because Huawei anchors Beijing's effort to build an end-to-end, sanctions-proof AI hardware and software stack spanning EDA tools, accelerators, and optical interconnects.",
-  "summary": "Nov 2026 baseline (03-ai-compute-semis): On 2026-11-24, Huawei and Hangzhou partner Phlexing Technology announced domestic EDA chip-design breakthroughs built around Huawei's Tau Scaling Law as UBS projected domestic AI accelerators could capture 88% of China's market by 2028.",
+  "summary": "Huawei's domestic tech stack accelerated on two fronts in early Dec 2026: HarmonyOS (5/6/7) crossed 100M+ active devices (103M+, Dec 4) confirming consumer-OS decoupling from Android, while DeepSeek DeepInfer and MiniMax M4 validated native inference on Ascend 950DT despite HBM/CANN ceilings.",
   "current": {
-    "status": "Domestic silicon crossed into 8,192-chip Ascend 910C pre-training (China Telecom 285B Xing4.1-Preview), colliding with US 10-count felony conviction and HBM/CANN yield ceilings."
+    "status": "Domestic silicon crossed into 8,192-chip Ascend 910C pre-training (China Telecom 285B Xing4.1-Preview), colliding with US 10-count felony conviction and HBM/CANN yield ceilings.",
+    "harmonyos_active_devices": "103M+ (HarmonyOS 5/6/7, Dec 4, 2026)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -23,6 +24,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-04",
+      "headline": "Huawei's independent, non-Android HarmonyOS (versions 5, 6, and 7) surpassed 100 million active devices (103M+), marked by a Dongguan ceremony honoring 71,000+ internal and partner R&D staff.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Caixin Global (2026-12-04)",
+        "Huawei (2026-12-04)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-04",
       "headline": "MiniMax debuted 2.74T-parameter M4 engineered natively for Huawei Ascend 950DT using MSA2 sparse attention and MFlashKV SSD KV-cache offloading, reinforcing China's software-hardware co-design around HBM limits.",
@@ -74,18 +85,14 @@
         "Tech in Asia (2026-11-27)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "On 2026-11-24, Huawei and Hangzhou partner Phlexing Technology announced domestic EDA chip-design breakthroughs built around Huawei's Tau Scaling Law as UBS projected domestic AI accelerators could capture 88% of China's market by 2028.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 03-ai-compute-semis (2026-11-26)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "On 2026-11-24, Huawei and Hangzhou partner Phlexing Technology announced domestic EDA chip-design breakthroughs built around Huawei's Tau Scaling Law as UBS projected domestic AI accelerators could capture 88% of China's market by 2028.",
+      "signal_count": 1
+    },
     {
       "period": "2026-11",
       "summary": "On 2026-11-24, Huawei and Hangzhou partner Phlexing Technology announced domestic EDA chip-design breakthroughs built around Huawei's Tau Scaling Law as UBS projected domestic AI accelerators could capture 88% of China's market by 2028.",

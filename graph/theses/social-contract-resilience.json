@@ -6,7 +6,7 @@
   "current_lean": "leaning_b",
   "confidence": "medium",
   "last_updated": "2026-12-05",
-  "summary": "Public-safety shocks and ideological/anti-graft tightening converged on Dec 4-5: a Fujian expressway tunnel fire killed 26 triggering a State Council probe and online anger, UFWD vice-minister Chen Ruifeng warned of foreign interference citing Article 63 extraterritorial reach, and former Beijing Jiaotong Univ. president Yu Zujun surrendered to CCDI.",
+  "summary": "Weekly audit (Dec 5) maintains leaning_b: Dec 4 education-reform pledges face local fiscal strain, while NRTA's 500,000-microdrama purge under Xi's Qiushi mandate, the Fujian tunnel fire (26 dead), and persistent 'downgraded consumption' sentiment underscore social-contract friction.",
   "evidence_for_a": [
     {
       "date": "2026-11-25",
@@ -49,7 +49,8 @@
         "Philstar (2026-12-01)"
       ]
     },
-    "2026-12-04: CPC Central Committee & State Council issued a 2030 basic-education blueprint expanding free education and public high-school places ahead of the 2029 enrollment peak."
+    "2026-12-04: CPC Central Committee & State Council issued a 2030 basic-education blueprint expanding free education and public high-school places ahead of the 2029 enrollment peak.",
+    "2026-12-05 (Weekly Audit, CONFIRMED_ACTION): CCP Central Committee and State Council issued Dec 4 basic-education guidelines directing local governments to expand free preschool/senior high-school education and ease zhongkao bottlenecks."
   ],
   "evidence_for_b": [
     {
@@ -122,7 +123,8 @@
       ]
     },
     "2026-12-04: Beijing moved US scholar Min Zin from RSDL to criminal detention in Yunnan; NRTA launched a sweeping crackdown on AI microdramas and addiction algorithms; authorities shut 18+ golf clubs over land-use and anti-graft optics.",
-    "2026-12-05: Fujian Jikeng tunnel fire killed 26 sparking a State Council probe and Weibo backlash; UFWD vice-minister Chen Ruifeng warned of foreign interference under Article 63; former Beijing Jiaotong Univ. president Yu Zujun surrendered to CCDI (CONFIRMED_ACTION)."
+    "2026-12-05: Fujian Jikeng tunnel fire killed 26 sparking a State Council probe and Weibo backlash; UFWD vice-minister Chen Ruifeng warned of foreign interference under Article 63; former Beijing Jiaotong Univ. president Yu Zujun surrendered to CCDI (CONFIRMED_ACTION).",
+    "2026-12-05 (Weekly Audit, CONFIRMED_ACTION): NRTA scrubbed nearly 500,000 'harmful, vulgar' AI microdramas (>90% AI-generated) operationalizing Xi's Dec 1 Qiushi cyberspace-control mandate, while online 'downgraded consumption' pushback persisted."
   ],
   "falsifiers": {
     "favors_a_if": [

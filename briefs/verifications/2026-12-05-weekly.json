@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-05",
+  "edition": "weekly",
+  "status": "FLAG",
+  "claims_checked": 68,
+  "critical_issues": [],
+  "minor_issues": [
+    "The Week in 4 Lines (bullet 1): Reordered clauses so the US\u2013ROK counter-intervention war-planning cell clearly follows Kim Jong-un's Beijing state visit rather than heavy robotics export licensing.",
+    "The Week in 4 Lines (bullet 4), Section II (Pre-2027 CCP Discipline Wave point 1), and Section VI (One Big Idea): Added 'reportedly' and changed 'froze/freezing' to 'paused/pausing' for the Shanghai AI IPO pause (tagged REPORTED via Reuters in Stage-1 shortlist) to maintain strict epistemic discipline.",
+    "Section I (Shiyan-33): Changed 'intercepted' to 'targeted' and noted that direct-hit confirmation remains unverified per the Stage-1 shortlist.",
+    "Section I (EU Trade Wall): Expanded 'CBAM' to 'Carbon Border Adjustment Mechanism (CBAM)' on first use.",
+    "Section II (AI Compute point 3): Added 'reportedly' to the headline reference to CSRC slowing mainland humanoid IPOs (tagged REPORTED via Caixin).",
+    "Section IV (Press & Social Pulse): Expanded 'TAO' to 'Taiwan Affairs Office' and glossed 'zhongkao' as '(high-school entrance exam)'.",
+    "Section V (Markets Scorecard): Updated column header from 'Move (1D / 1M)' to 'Move (1D / 1W or 1M)' so it accurately reflects the 1D / 1W figures shown in rows 3\u201312.",
+    "Python lint warnings (non-critical): Two points in Section II were slightly over the 85-word soft target (87w and 88w, both well below the 100w hard cap)."
+  ],
+  "unexplained_china_jargon": [
+    "LGFV (Local Government Financing Vehicle)",
+    "CGB (Chinese Government Bond)",
+    "LPRs (Loan Prime Rates)",
+    "CCDI (Central Commission for Discipline Inspection)",
+    "HBM (High-Bandwidth Memory)",
+    "TAO (expanded inline to Taiwan Affairs Office)",
+    "zhongkao (glossed inline as high-school entrance exam)",
+    "CBAM (expanded inline to Carbon Border Adjustment Mechanism)"
+  ],
+  "tone_score": 9,
+  "word_count": 2932,
+  "render_stats": {
+    "total_words": 2913,
+    "total_points": 16,
+    "max_point_words": 88,
+    "market_rows": 12,
+    "critical_lint_count": 0,
+    "warning_lint_count": 2
+  },
+  "elapsed_s": 378.9
+}

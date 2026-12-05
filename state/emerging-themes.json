@@ -134,10 +134,10 @@
       "title": "UN High Seas Treaty (BBNJ) Secretariat Contest & Post-COP31 Climate Friction",
       "status": "watching",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-05",
+      "brief_appearances_14d": 2,
       "urgency": "medium",
-      "summary": "Chile and Belgium presented a US-backed joint bid (Valparaíso–Brussels) for the UN High Seas Treaty secretariat on Dec 2 against China's Xiamen bid, while Chinese climate envoy Li Gao blamed US absence for COP31's collapse.",
+      "summary": "COP31 concluded in Antalya without an overarching cover agreement as Chinese envoys Liu Zhenmin and Li Gao blamed US absence while defending fossil-fuel backstops; simultaneously, China's installed nuclear capacity passed ~63–64 GW, surpassing France for #2 globally.",
       "china_angle": "Highlights Beijing's bid to anchor multilateral environmental institutions as Washington retreats, and Western-LatAm coordination to block it."
     },
     {
@@ -172,6 +172,17 @@
       "urgency": "medium",
       "summary": "NYT/Reuters (Dec 5, REPORTED) disclosed US officials linked China-tied hackers (Salt/Crystal Typhoon) using open-source LLM-driven tool 'Artex' to sub-3-hour breaches of unclassified CIA, FBI, and USDA networks; Beijing denied.",
       "china_angle": "Operationalizing agentic AI for cyber espionage accelerates bipartisan Washington pressure for AI-software and compute sanctions."
+    },
+    {
+      "id": "china-ai-content-governance-microdramas",
+      "title": "NRTA Purge of ~500,000 AI Microdramas & Xi's Qiushi Cyberspace Mandate",
+      "status": "watching",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "NRTA scrubbed nearly 500,000 'harmful, vulgar' microdramas (>90% of 2026 releases AI-generated) from Douyin, Tencent, Kuaishou, and Hongguo, operationalizing Xi Jinping's Dec 1 Qiushi Issue No. 23 article framing internet ideological control as a core national-security pillar.",
+      "china_angle": "Shows how rapidly generative-video AI flooded China's consumer internet and how aggressively Beijing is policing AI content and deepfake likenesses."
     }
   ]
 }

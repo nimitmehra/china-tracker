@@ -4,12 +4,13 @@
   "type": "soe_champion",
   "cluster": "economy",
   "created": "2026-12-03",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-05",
   "plain_english_explainer": "China's 101st central state-owned enterprise (SOE), launched by SASAC (the cabinet body overseeing central state firms) in December 2026 to consolidate high-end specialty chemicals. It is designed to forge a national champion that accelerates import substitution in advanced materials for semiconductors, aerospace, and defense, shielding Chinese manufacturing from Western export curbs.",
-  "summary": "With State Council approval, SASAC established China Specialty Chemicals Group Co., Ltd. on Dec 2 as the 101st central SOE (ranked No. 10 on SASAC's roster) to consolidate state capital in high-end specialty chemicals for aerospace, defense, semiconductors, and advanced materials.",
+  "summary": "With State Council approval, SASAC established China Specialty Chemicals Group Co., Ltd. on Dec 2 as the 101st central SOE (No. 10 on SASAC's roster), taking controlling stakes in Anhui Jiangnan Chemical Industry and North Chemical Industries to break foreign monopolies in semiconductor, aerospace, and defense specialty chemicals.",
   "current": {
     "status": "Launched 2026-12-02 as 101st central SOE (SASAC No. 10).",
-    "mandate": "Import substitution in aerospace, defense, semiconductor, and advanced-materials specialty chemicals."
+    "mandate": "Import substitution in aerospace, defense, semiconductor, and advanced-materials specialty chemicals.",
+    "initial_subsidiaries": "Controlling stakes in Anhui Jiangnan Chemical Industry (industrial explosives/renewables) and North Chemical Industries (nitrocellulose/coatings)."
   },
   "active_triggers": [],
   "top_edges": [

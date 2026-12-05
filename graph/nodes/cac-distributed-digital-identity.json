@@ -4,9 +4,9 @@
   "type": "policy",
   "cluster": "ccp",
   "created": "2026-11-30",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-05",
   "plain_english_explainer": "The Cyberspace Administration of China (CAC)—Beijing's powerful internet regulator—and 10 ministries including the central bank (PBOC) and police (MPS) are building a state-backed blockchain digital ID system. It matters because it curbs private tech giants' data hoarding while centralizing verifiable identity and digital yuan (e-CNY) rails under state oversight.",
-  "summary": "CAC and 10 ministries finalized binding Distributed Digital Identity (DID) rules (effective March 1, 2027) establishing a national blockchain 'Identity Chain' integrated with the digital yuan (e-CNY) across finance, tax, and customs while banning commercial cross-platform ad profiling.",
+  "summary": "Beijing tightened sovereign internet and AI-content governance in early Dec 2026: NRTA scrubbed nearly 500,000 'harmful, vulgar' AI microdramas (>90% of 2026 releases) operationalizing Xi's Dec 1 Qiushi cyberspace-control article, alongside CAC's finalized Distributed Digital Identity rules (eff Mar 1, 2027).",
   "current": {
     "status": "Rules finalized (Nov 27); takes effect March 1, 2027 across China's National Blockchain Network."
   },
@@ -23,6 +23,18 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-05",
+      "headline": "NRTA removed nearly 500,000 'harmful, vulgar' AI microdramas (>90% of 2026 releases were AI-generated) from Douyin, Tencent, Kuaishou, and Hongguo, operationalizing Xi Jinping's Dec 1 Qiushi Issue No. 23 cyberspace-ideology mandate.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "The Guardian (2026-12-04)",
+        "The Hollywood Reporter (2026-12-05)",
+        "Global Times (2026-12-04)",
+        "Qiushi No. 23 (2026-12-01)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-30",
       "headline": "CAC and 10 ministries (incl. PBOC, MPS) finalized binding Distributed Digital Identity (DID) 'Identity Chain' rules effective March 1, 2027, integrating e-CNY while banning cross-platform ad profiling.",

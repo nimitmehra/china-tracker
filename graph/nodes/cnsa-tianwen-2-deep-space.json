@@ -1,0 +1,29 @@
+{
+  "id": "cnsa-tianwen-2-deep-space",
+  "name": "CNSA Tianwen-2 Asteroid & Comet Sample-Return Mission",
+  "type": "capability",
+  "cluster": "hardtech",
+  "created": "2026-12-05",
+  "last_updated": "2026-12-05",
+  "plain_english_explainer": "Tianwen-2 is China's flagship civilian deep-space probe run by the China National Space Administration (CNSA) to collect rock samples from near-Earth asteroid 2016 HO3 (Kamoʻoalewa) and later visit main-belt comet 311P. It matters because China is only the third nation after the US and Japan to sample an asteroid, and the autonomous proximity-operations software proven on a fast-spinning target directly strengthens China's broader orbital-maneuvering stack.",
+  "summary": "On Dec 5, 2026, CNSA confirmed Tianwen-2 completed its first autonomous surface sampling of fast-spinning near-Earth asteroid 2016 HO3 from 30m altitude using a brush-and-gas excitation sampler; departure is set for April 2027 with Earth capsule return in late 2027.",
+  "current": {
+    "status": "Completed first autonomous asteroid surface sampling on 2016 HO3 (2026-12-05); scheduled to depart April 2027 for late-2027 Earth sample return and onward comet 311P rendezvous."
+  },
+  "active_triggers": [],
+  "top_edges": [],
+  "recent_signals": [
+    {
+      "date": "2026-12-05",
+      "headline": "CNSA confirmed Tianwen-2 completed its first autonomous surface sampling of near-Earth asteroid 2016 HO3 (Kamoʻoalewa) using a brush-and-gas excitation sampler from 30m altitude, making China the third nation to sample an asteroid.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "CNSA / SCMP (2026-12-05)",
+        "CGTN (2026-12-05)",
+        "gov.cn (2026-12-05)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

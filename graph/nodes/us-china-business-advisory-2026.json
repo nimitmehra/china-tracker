@@ -4,7 +4,7 @@
   "type": "macro_pillar",
   "cluster": "wider_world",
   "created": "2026-12-01",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-05",
   "plain_english_explainer": "A formal joint warning issued by the US State Department, Department of Homeland Security (DHS), and Office of the US Trade Representative (USTR) alerting American companies to a 'significant deterioration' in China's investment climate. It matters because it flags Chinese State Council Decrees 834, 835, and 837—which expose foreign executives to asset freezes, prosecution, and exit bans for complying with US sanctions or relocating supply chains.",
   "summary": "Issued Nov 30–Dec 1, 2026 two weeks before the expected Trump–Xi Miami summit, the joint US advisory warns of an acute dual-compliance trap under China's Decrees 834/835/837, triggering an immediate Hong Kong tech/semiconductor selloff (SMIC -4.31%, Meituan -4.20%, Tencent -2.56%).",
   "current": {
@@ -32,6 +32,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-05",
+      "headline": "US District Judge Anthony Trenga ordered the immediate release of Princeton Chinese neuroscience PhD student Eva Yi Xie (detained by ICE Nov 19 over a pending asylum case), drawing wide attention among Chinese academics in the US.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-04/05)",
+        "Princeton University (2026-12-04/05)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-01",
       "headline": "US State Dept, DHS, and USTR issued a joint China Business Advisory warning of 'significant deterioration' under Chinese State Council Decrees 834, 835, and 837 (compliance retaliation, exit bans), sparking a Dec 1 HK tech selloff.",

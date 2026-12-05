@@ -4,11 +4,11 @@
   "type": "macro_pillar",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-12-05",
   "plain_english_explainer": "China's overarching five-year economic and social blueprint—drafted at the late-2025 Fourth Plenum and implemented starting in 2026—designed to pivot growth from real estate toward high-tech \"new quality productive forces\" and supply-chain security. Its political success hinges on whether industrial upgrading can absorb millions of unemployed graduates and shore up a strained domestic social contract.",
-  "summary": "Nov 2026 baseline (01-ccp-politics-society): Actively promoted across November 2026 issues of Qiushi and People's Daily alongside APEC Shenzhen messaging, even as Beijing think tank CF40 warns tech gains have yet to lift household consumption.",
+  "summary": "Alongside industrial self-reliance drives (101st central SOE China Specialty Chemicals Group), the CCP Central Committee and State Council issued Dec 4 basic-education guidelines directing local governments to expand free preschool/senior high-school education and ease zhongkao bottlenecks—targeting demographic anxiety despite tight local budgets.",
   "current": {
-    "status": "Actively promoted across November 2026 issues of Qiushi and People's Daily alongside APEC Shenzhen messaging, even as Beijing think tank CF40 warns tech gains have yet to lift household consumption."
+    "status": "Active 15th FYP rollout: industrial consolidation paired with Dec 4 basic-education expansion guidelines amid local fiscal strain."
   },
   "active_triggers": [],
   "top_edges": [
@@ -68,6 +68,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-04",
+      "headline": "CCP Central Committee and State Council issued basic-education reform guidelines directing local governments to explore extending compulsory education beyond 9 years, expand free preschool and senior high school, and ease zhongkao exam bottlenecks.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Xinhua (2026-12-04)",
+        "Caixin Global (2026-12-04)",
+        "Lianhe Zaobao (2026-12-04)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-26",
       "headline": "Actively promoted across November 2026 issues of Qiushi and People's Daily alongside APEC Shenzhen messaging, even as Beijing think tank CF40 warns tech gains have yet to lift household consumption.",

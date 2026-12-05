@@ -26,12 +26,12 @@ This is a personal strategic research tool, not investment advice.
 | Metric | Value |
 |---|---|
 | Last updated | 2026-12-05 |
-| Graph nodes | 86 |
+| Graph nodes | 87 |
 | Graph edges | 111 |
 | Competing theses | 7 |
 | Haystack shadow clusters | 5 |
 | Open watches / triggers | 14 |
-| Briefs published | 11 |
+| Briefs published | 12 |
 | Deep dives completed | 0 |
 <!-- AUTO-STATS-END -->
 
