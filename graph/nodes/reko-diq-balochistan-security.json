@@ -1,0 +1,41 @@
+{
+  "id": "reko-diq-balochistan-security",
+  "name": "Reko Diq & Chagai Balochistan Mineral-Corridor Security Flashpoint",
+  "type": "flashpoint",
+  "cluster": "sasia_influence",
+  "created": "2026-12-06",
+  "last_updated": "2026-12-06",
+  "plain_english_explainer": "Reko Diq is Pakistan's flagship Western-backed copper-gold mine in Chagai, Balochistan, operated by Canada's Barrick Mining right next to China's long-running Saindak mine. When Baloch separatist militants breach a heavily guarded foreign mining camp in Chagai, it exposes acute security fragility across the entire province and raises immediate kinetic risk for nearby Chinese CPEC personnel and Belt and Road financing.",
+  "summary": "On Dec 4-5, 2026, seven Balochistan Liberation Front (BLF) militants breached Barrick Mining's Reko Diq camp in Chagai via vehicle bomb, killing 8 (including 3 foreigners) and forcing >1,000 evacuations and an operational halt next to China's Saindak mine ahead of the late-December 15th CPEC JCC.",
+  "current": {
+    "status": "Operations halted by Barrick Mining following Dec 4-5 BLF raid (8 killed, 7 attackers killed by SSG)",
+    "china_exposure": "Adjacent to China's Saindak copper-gold mine in Chagai; elevates security risk ahead of late-Dec CPEC JCC"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "cpec-2-0",
+      "type": "security_spillover",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-06",
+      "activation_count": 1,
+      "context": "Dec 4-5 BLF raid on Barrick's Reko Diq camp next to China's Saindak mine elevates Chagai security risk ahead of late-Dec CPEC JCC."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-06",
+      "headline": "BLF militants raided Barrick Mining's Reko Diq camp in Chagai (Dec 4-5), killing 8 (3 foreigners) and halting operations next to China's Saindak mine.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Dawn Pakistan (2026-12-06)",
+        "Al Jazeera (2026-12-05)",
+        "CNN (2026-12-05)",
+        "The Guardian (2026-12-05)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

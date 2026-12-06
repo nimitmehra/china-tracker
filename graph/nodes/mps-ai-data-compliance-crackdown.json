@@ -1,0 +1,48 @@
+{
+  "id": "mps-ai-data-compliance-crackdown",
+  "name": "MPS Nationwide AI Training-Data & Dengbao Crackdown",
+  "type": "policy",
+  "cluster": "ai_semis",
+  "created": "2026-12-06",
+  "last_updated": "2026-12-06",
+  "plain_english_explainer": "China's Ministry of Public Security (MPS)—the national police force that enforces domestic cybersecurity laws alongside cyberspace regulator CAC—has expanded AI oversight from chatbot censorship to end-to-end training-data sourcing and mandatory server security grading ('dengbao'). Finding violations at over 60% of audited firms raises compliance costs for smaller AI startups and data-labeling vendors while favoring heavily capitalized or state-backed labs.",
+  "summary": "In early December 2026, China's MPS cybersecurity bureau reported that nationwide AI inspections found training-data sourcing, labeling, or usage violations at >60% of audited firms and mandatory 'dengbao' cybersecurity-filing failures across >200 AI services, warning API-wrapper app builders they cannot offload liability onto base-model makers.",
+  "current": {
+    "status": "Active nationwide MPS enforcement audit (>60% firm violation rate; >200 non-compliant AI services)",
+    "scope": "Training-data provenance, outsourced labeling oversight, and classified cybersecurity grading (dengbao)"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "alibaba-qwen-cloud",
+      "type": "regulatory_constraint",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-06",
+      "activation_count": 1,
+      "context": "MPS audits favor large cloud-backed foundation-model platforms over smaller API-wrapper startups."
+    },
+    {
+      "to": "deepseek",
+      "type": "regulatory_constraint",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-06",
+      "activation_count": 1,
+      "context": "MPS >60% AI data-compliance failure rate & >200 dengbao gaps raise compliance overhead across China's AI stack."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-06",
+      "headline": "MPS cybersecurity bureau reported >60% of inspected AI firms violated training-data rules and >200 AI services failed mandatory dengbao filings, warning downstream API apps carry independent liability.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Lianhe Zaobao (2026-12-06)",
+        "The Edge Malaysia (2026-12-06)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "plain_english_explainer": "China's central bank, which sets monetary policy, manages banking-system liquidity, oversees interest-rate benchmarks like the Loan Prime Rate (LPR), and guides the renminbi exchange rate. Its policy calibration determines whether credit flows revive domestic demand or stay constrained to protect commercial banks' thin net interest margins.",
   "summary": "At a Dec 3 PBOC–IMF conference, Governor Pan Gongsheng warned that overseas AI infrastructure debt and shadow banking pose cross-border spillover risks, contrasting them with China's equity-funded AI firms while reaffirming a 'moderately loose' monetary stance and expanded tech-innovation financing.",
   "current": {
@@ -27,7 +27,7 @@
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "funding_cost_compression",
-      "weight": 2.3,
+      "weight": 2.26,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -35,6 +35,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-05",
+      "headline": "PBOC Deputy Governor Xuan Changneng pledged domestic-demand and structural-tool support for the 15th FYP at the Dec 5 IMF Shanghai keynote; ICBC Singapore completed a local bond repo using PBOC offshore RMB bills.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Lianhe Zaobao (2026-12-05)",
+        "The Asian Banker (2026-12-05)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-03",
       "headline": "PBOC Governor Pan Gongsheng warned at a PBOC–IMF forum of overseas AI debt/shadow-banking spillovers while pledging moderately loose policy and tech financing.",
@@ -85,22 +95,17 @@
         "Baseline Backfill Desk 02-domestic-economy-sectors (2026-11-26)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-12-04",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "detail": "PBOC Gov. Pan Gongsheng pledged 'supportive' monetary policy and expanded AI credit backing at a PBOC-IMF conference ahead of mid-Dec CEWC; PBOC held 1.25% O/N reverse repo and 3.00%/3.50% LPRs.",
-      "sources": [
-        "Reuters (2026-12-04)",
-        "Caixin Global (2026-12-04)"
-      ]
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "Held the 1-year LPR at 3.0% (18th straight month) and 5-year LPR at 3.5% on November 20, 2026, while dropping near-term easing language in its Q3 report and piloting DR001-linked floating loan benchmarks.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "PBOC Gov. Pan Gongsheng pledged 'supportive' monetary policy and expanded AI credit backing at a PBOC-IMF conference ahead of mid-Dec CEWC; PBOC held 1.25% O/N reverse repo and 3.0",
       "signal_count": 1
     }
   ]

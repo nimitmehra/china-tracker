@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "plain_english_explainer": "The Central Military Commission is the Chinese Communist Party's supreme command organ that directly controls the People's Liberation Army, meaning the armed forces answer to the Party rather than the state. Watching CMC vacancies and PLA Daily loyalty editorials is the primary barometer of Xi Jinping's trust in his senior generals and Beijing's appetite for high-risk military operations.",
   "summary": "Nov 2026 baseline (05-pla-cmc-maritime): As of November 2026, the seven-seat body installed in 2022 remains hollowed out to just two active members—Xi Jinping and Zhang Shengmin—following the January 2026 purges of Zhang Youxia and Liu Zhenli and no operational replacements at October's Fifth Plenum.",
   "current": {
@@ -23,15 +23,15 @@
       ],
       "added": "2026-11-26",
       "last_checked": "2026-12-04",
-      "note_2026-12-04": "UNCHANGED (WATCHING): 5 of 7 CMC seats remain vacant with no new uniformed appointments in 36h; CMC Logistic Support suspended SF Express from military procurement.",
-      "note_2026-12-05": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; CMC overhauled officer-vetting rules against 'two-faced cadres' (Dec 4 PLA Daily)."
+      "note_2026-12-05": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; CMC overhauled officer-vetting rules against 'two-faced cadres' (Dec 4 PLA Daily).",
+      "note_2026-12-06": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; PLAN named 11th Type 055 destroyer Zhuhai (Hull 183) on Dec 6 ahead of Airshow China."
     }
   ],
   "top_edges": [
     {
       "to": "pla-rocket-force",
       "type": "purge_vs_expansion",
-      "weight": 8.61,
+      "weight": 8.46,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -40,7 +40,7 @@
     {
       "to": "pla-tibetan-xinjiang-lac-infrastructure",
       "type": "frontier_modernization",
-      "weight": 8.61,
+      "weight": 8.46,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -49,7 +49,7 @@
     {
       "to": "type-003-fujian",
       "type": "modernization_continuity",
-      "weight": 8.61,
+      "weight": 8.46,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -58,7 +58,7 @@
     {
       "to": "china-maritime-militia",
       "type": "low_risk_coercion",
-      "weight": 5.16,
+      "weight": 5.08,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -66,6 +66,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-06",
+      "headline": "PLAN named its 11th Type 055 guided-missile destroyer Zhuhai (Hull 183) at Gaolan Port ahead of Airshow China (Dec 7-13) alongside Type 075 Hubei, while 5 of 7 CMC seats remain vacant.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "China MND / Global Times (2026-12-06)",
+        "Lianhe Zaobao (2026-12-06)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-04",
       "headline": "PLA overhauled its official Junyu military lexicon (>80% rewritten, first since 2011) for machine-readable AI joint warfare and AVIC unveiled the LDMF crewed/uncrewed stealth fighter concept ahead of Zhuhai; separately, CMC Logistic Support Dept suspended SF Express from military procurement.",

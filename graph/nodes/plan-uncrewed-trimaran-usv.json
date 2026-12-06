@@ -1,0 +1,49 @@
+{
+  "id": "plan-uncrewed-trimaran-usv",
+  "name": "PLAN Stealthy Uncrewed Trimaran 'Arsenal Ship' (Jiangnan Shipyard)",
+  "type": "capability",
+  "cluster": "pla_maritime",
+  "created": "2026-12-06",
+  "last_updated": "2026-12-06",
+  "plain_english_explainer": "A stealthy, three-hulled uncrewed surface vessel (USV) spotted at Shanghai's Jiangnan Shipyard is designed as a robotic 'arsenal ship' capable of carrying containerized vertical-launch missile cells and drone-swarm bays without a human crew. Pairing low-cost robotic missile carriers with crewed warships lets the Chinese navy distribute firepower across the Western Pacific and force allied navies to burn expensive interceptors.",
+  "summary": "Late-November 2026 satellite imagery (analyzed Dec 5 by H.I. Sutton, TWZ, and SCMP) revealed a ~55-56m radar-evading uncrewed trimaran at Jiangnan Shipyard with no conventional bridge, likely configured for containerized VLS missile cells and drone-swarm bays.",
+  "current": {
+    "status": "Observed in late-Nov 2026 commercial satellite imagery at Jiangnan Shipyard; unacknowledged by Beijing",
+    "dimensions": "~55-56m length x 15m beam, stealth trimaran hull"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "central-military-commission",
+      "type": "strategic_capability",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-06",
+      "activation_count": 1,
+      "context": "Jiangnan Shipyard 55-56m stealth uncrewed trimaran USV underscores PLA naval innovation despite CMC vacancies."
+    },
+    {
+      "to": "type-076-sichuan",
+      "type": "operational_synergy",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-06",
+      "activation_count": 1,
+      "context": "Robotic VLS/drone trimaran complements PLAN's drone-carrier amphibious architecture."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-05",
+      "headline": "Commercial satellite imagery revealed a 55-56m stealthy uncrewed trimaran 'arsenal ship' at Jiangnan Shipyard built for containerized VLS cells and drone-swarm bays.",
+      "epistemic": "CORROBORATED_PATTERN",
+      "sources": [
+        "SCMP (2026-12-05)",
+        "The War Zone / H.I. Sutton (2026-12-05)",
+        "Jiangnan Shipyard satellite imagery (Nov 2026)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

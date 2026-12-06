@@ -4,7 +4,7 @@
   "type": "arena",
   "cluster": "wider_world",
   "created": "2026-11-29",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "plain_english_explainer": "Taiwan's domestic electoral balance between the independence-leaning Democratic Progressive Party (DPP) and the Beijing-friendly Kuomintang (KMT) directly shapes Beijing's cross-strait coercion versus United Front outreach. It matters because local mayoral races serve as a mid-term referendum ahead of the 2028 presidential election, while energy votes determine Taiwan's resilience against a potential PLA blockade.",
   "summary": "Cross-strait friction combined political deadlock with silicon-supply-chain realignment on Dec 4–5: TSMC pledged an additional $100B in Phoenix ($265B total) with President Trump, KMT Kinmen magistrate-elect Chen Yu-jen met TAO chief Song Tao in Beijing, and Premier Cho refused to countersign KMT's NT$20,000 handout bill.",
   "current": {
@@ -16,15 +16,15 @@
       "status": "watching",
       "last_checked": "2026-12-05",
       "note": "No new ECFA tariff cuts or Joint Sword drill; CCG Zhujiajian patrolled east of Taiwan (Nov 30) while PLA air sorties dropped near zero (0 Nov 29; 3 Nov 30).",
-      "note_2026-12-04": "UNCHANGED ON ECFA/KINETIC RED-LINES: No ECFA suspensions or Joint Sword drills (11 PLA aircraft, 7 PLAN ships Dec 4); Beijing used selective Taitung fruit approvals as Taipei's executive-legislative deadlock deepened.",
-      "note_2026-12-05": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills (11 PLA aircraft, 7 PLAN ships Dec 5); TAO courted Kinmen magistrate-elect Chen Yu-jen as Taipei's NT$20,000 payout standoff deepened."
+      "note_2026-12-05": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills (11 PLA aircraft, 7 PLAN ships Dec 5); TAO courted Kinmen magistrate-elect Chen Yu-jen as Taipei's NT$20,000 payout standoff deepened.",
+      "note_2026-12-06": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills (2 PLA aircraft, 8 ships Dec 6); friction shifted to KMT-TPP 2028 deadlock and undated $14B US arms sale."
     }
   ],
   "top_edges": [
     {
       "to": "luzon-strait-bashi-channel",
       "type": "blockade_resilience",
-      "weight": 2.71,
+      "weight": 2.67,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -33,7 +33,7 @@
     {
       "to": "china-maritime-militia",
       "type": "gray_zone_quarantine",
-      "weight": 2.3,
+      "weight": 2.26,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -41,6 +41,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-06",
+      "headline": "TPP Chair Huang Kuo-chang said Dec 6 the party received zero KMT outreach on 2028 cooperation, President Lai defended defense spending Dec 5, Trump left a $14B US arms sale undated, and Germany's Taipei envoy said Taiwan ties are 'not Beijing's call'.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Focus Taiwan (2026-12-06)",
+        "Taipei Times (2026-12-05)",
+        "SCMP (2026-12-06)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-05",
       "headline": "TSMC pledged an additional $100B in US fab expansion at a Phoenix groundbreaking with President Trump and CEO C.C. Wei, clarifying cumulative Arizona investment to $265B and intensifying domestic 'silicon shield' debate.",
@@ -63,17 +74,6 @@
         "RTI (2026-12-04)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-05",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "detail": "KMT Kinmen Magistrate-elect Chen Yu-jen bypassed travel review to meet TAO chief Song Tao in Beijing on '1992 consensus' terms; Premier Cho refused Dec 4 to countersign KMT's NT$20,000 handout bill amid Lai's >NT$1T 2027 defense budget push.",
-      "sources": [
-        "Focus Taiwan (2026-12-04/05)",
-        "SCMP (2026-12-05)",
-        "Taipei Times (2026-12-04)"
-      ]
     }
   ],
   "historical_summaries": [

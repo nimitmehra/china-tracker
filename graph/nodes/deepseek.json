@@ -4,7 +4,7 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "plain_english_explainer": "DeepSeek is a Hangzhou frontier AI laboratory spun out of a quantitative hedge fund that specializes in ultra-low-cost, open-weight Mixture-of-Experts and reasoning models. It matters because its aggressive open releases and low API pricing repeatedly compress global AI monetization margins while demonstrating China's ability to train near-frontier models despite US GPU export controls.",
   "summary": "DeepSeek published a 3-tier safety framework on Dec 3 signaling future frontier L3 models may stay closed-source via controlled APIs, days after open-sourcing DeepInfer for Huawei Ascend 950DT; full V4 open weights and independent pre-training cost-parity audits remain unpublished.",
   "current": {
@@ -24,7 +24,8 @@
       "added": "2026-11-26",
       "last_checked": "2026-12-04",
       "note_2026-12-04": "MATERIAL DELTA (STILL WATCHING): Dec 3 3-tier safety policy raises a closed-source barrier for frontier L3 models; full V4 open weights and independent Ascend pre-training cost-parity audit remain unpublished.",
-      "note_2026-12-05": "UNCHANGED (WATCHING): No full V4 open weights or independent Huawei Ascend pre-training cost-parity audit published in 36h."
+      "note_2026-12-05": "UNCHANGED (WATCHING): No full V4 open weights or independent Huawei Ascend pre-training cost-parity audit published in 36h.",
+      "note_2026-12-06": "UNCHANGED (WATCHING): No full V4 open weights or independent Huawei Ascend pre-training cost-parity audit published in 36h."
     }
   ],
   "top_edges": [
@@ -40,7 +41,7 @@
     {
       "to": "alibaba-qwen-cloud",
       "type": "open_weight_competition",
-      "weight": 8.61,
+      "weight": 8.46,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -49,7 +50,7 @@
     {
       "to": "huawei-ascend-ecosystem",
       "type": "native_inference_stack",
-      "weight": 4.76,
+      "weight": 4.68,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,

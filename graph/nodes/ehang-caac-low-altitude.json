@@ -4,7 +4,7 @@
   "type": "macro_pillar",
   "cluster": "hardtech_space",
   "created": "2026-11-26",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-06",
   "plain_english_explainer": "EHang is a Guangzhou-based pioneer of pilotless passenger air taxis (eVTOLs) and the only firm globally holding a full triad of type, production, and commercial operator approvals from the Civil Aviation Administration of China (CAAC). Together with China's 2026 Civil Aviation Law, it anchors Beijing's push to turn airspace below 300 meters into a regulated national pillar industry.",
   "summary": "Nov 2026 baseline (04-hardtech-robotics-space): Operating under China's revised Civil Aviation Law enacted 2026-07-01, EHang runs ticketed EH216-S tourist flights in Guangzhou and Hefei while inner-city urban commuting remains tightly gated by CAAC safety sequencing.",
   "current": {
@@ -13,6 +13,15 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-06",
+      "headline": "Volant Aerotech's VE25-100 completed China's first piloted full-transition eVTOL traffic-pattern flight (Dec 1, Zigong), advancing CAAC passenger airworthiness momentum.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "PR Newswire / Volant Aerotech (2026-12-01)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-29",
       "headline": "Despite holding CAAC's full 'four certificates', EHang's pilotless EH216-S remains confined to scenic park flights in Hefei and Guangdong due to slow local airspace approvals and sparse vertiports, even as AutoFlight flew a 5-eVTOL formation in Kunshan.",

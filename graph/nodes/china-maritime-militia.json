@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
   "summary": "China escalated its unauthorized seabed survey inside the Philippine EEZ off Ilocos Norte into a 3-ship formation on Dec 3–4 (Tan Suo Er Hao escorted by CCG 4304 and militia ship Yue Zhan Yu Yun 28007), prompting Manila to deploy flagship BRP Teresa Magbanua near Luzon undersea cable corridors.",
   "current": {
@@ -22,8 +22,8 @@
       ],
       "added": "2026-11-26",
       "last_checked": "2026-12-04",
-      "note_2026-12-04": "UNCHANGED ON KINETIC RED-LINE (ESCALATED GRAY-ZONE): No fatal collision, blockade, or cable cut, but Ilocos Norte escalated to a 3-ship formation (Tan Suo Er Hao + CCG 4304 + militia transport) challenged by PCG flagship BRP Teresa Magbanua.",
-      "note_2026-12-05": "ELEVATED GRAY-ZONE (UNCHANGED ON KINETIC RED-LINE): CCG-4304 fired water cannon and crossed BRP Teresa Magbanua's bow at 73m off Ilocos Norte shielding Tan Suo Er Hao (Day 9); no fatal collision, blockade, or cable cut."
+      "note_2026-12-05": "ELEVATED GRAY-ZONE (UNCHANGED ON KINETIC RED-LINE): CCG-4304 fired water cannon and crossed BRP Teresa Magbanua's bow at 73m off Ilocos Norte shielding Tan Suo Er Hao (Day 9); no fatal collision, blockade, or cable cut.",
+      "note_2026-12-06": "ELEVATED GRAY-ZONE (UNCHANGED ON KINETIC RED-LINE): US Amb. Lipton condemned CCG-4304's Dec 5 double water-cannon clash off Ilocos Norte; no fatal collision, blockade, or cable cut."
     }
   ],
   "top_edges": [
@@ -38,6 +38,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-06",
+      "headline": "US Amb. Lee Lipton condemned (Dec 6) CCG-4304's Dec 5 double water-cannon attack and bow crossing on BRP Teresa Magbanua off Ilocos Norte shielding unauthorized survey ship Tan Suo Er Hao.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "US Embassy Manila (2026-12-06)",
+        "Inquirer / GMA News (2026-12-06)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-04",
       "headline": "China escalated its unauthorized seabed survey off Ilocos Norte (Philippine EEZ) into a 3-ship formation—adding CCG 4304 (Dec 3) and maritime militia transport Yue Zhan Yu Yun 28007 (Dec 4) to escort Tan Suo Er Hao—prompting Manila to deploy flagship BRP Teresa Magbanua.",
@@ -68,28 +78,6 @@
         "ABS-CBN News (2026-12-02)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "CAS deep-sea mothership Tan Suo Er Hao remained inside Philippine EEZ (~94 nm NW of Burgos, Ilocos Norte, ~2.5 knots) on Day 6 of unauthorized seabed survey (Dec 1); separately, USS George Washington CSG entered SCS Nov 30 (REPORTED) amid PLA Southern Theater Scarborough Shoal review.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "ABS-CBN News (2026-12-01)",
-        "GMA News (2026-12-01)",
-        "USNI News (2026-11-30)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-05",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "detail": "CCG-4304 crossed Philippine flagship BRP Teresa Magbanua's bow at ~73m and fired a water cannon inside the Philippine EEZ (>100 nm NW of Burgos, Ilocos Norte) to shield Tan Suo Er Hao (Day 9 near Luzon Strait cables).",
-      "sources": [
-        "Inquirer.net / PCG (2026-12-05)",
-        "Manila Times (2026-12-05)",
-        "ABS-CBN (2026-12-05)"
-      ]
     }
   ],
   "historical_summaries": [
@@ -97,6 +85,11 @@
       "period": "2026-11",
       "summary": "In November 2026, the CMM sustained 240+ daily average hulls in the South China Sea—contributing to a post-ASEAN rebound to 48 Chinese maritime/naval vessels in the West Philippine Sea—while expanding gray-zone patrols near Taiwan's eastern",
       "signal_count": 6
+    },
+    {
+      "period": "2026-12",
+      "summary": "CAS deep-sea mothership Tan Suo Er Hao remained inside Philippine EEZ (~94 nm NW of Burgos, Ilocos Norte, ~2.5 knots) on Day 6 of unauthoriz",
+      "signal_count": 2
     }
   ]
 }

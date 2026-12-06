@@ -15,7 +15,7 @@
     {
       "to": "alibaba-qwen-cloud",
       "type": "native_silicon_codesign",
-      "weight": 2.46,
+      "weight": 2.42,
       "directness": 1,
       "last_activated": "2026-12-04",
       "activation_count": 1,
@@ -24,7 +24,7 @@
     {
       "to": "huawei-ascend-ecosystem",
       "type": "native_silicon_codesign",
-      "weight": 2.46,
+      "weight": 2.42,
       "directness": 1,
       "last_activated": "2026-12-04",
       "activation_count": 1,

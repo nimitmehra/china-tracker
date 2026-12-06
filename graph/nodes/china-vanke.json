@@ -4,7 +4,7 @@
   "type": "company_champion",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "plain_english_explainer": "One of China's largest and historically most financially conservative property developers, backed by state-owned Shenzhen Metro Group. Because markets long viewed Vanke as a bellwether for surviving state-affiliated developers, its recurring debt extensions signal how deeply the property slump continues to drain sector liquidity.",
   "summary": "China Vanke faces a live Dec 8 creditor vote (>90% approval bar) on its second extension bid for RMB 1.1988B bond 22 Vanke MTN004 (5% upfront, 95% deferred 3 years), with 2202.HK sliding -3.75% to HK$1.795 (-21.62% 1M) on Dec 4.",
   "current": {
@@ -25,7 +25,8 @@
       "added": "2026-11-26",
       "last_checked": "2026-12-04",
       "note_2026-12-04": "ACTIVE (MATERIAL UPDATE): 2202.HK fell -3.75% to HK$1.795 (-21.62% 1M) on Dec 4; Dec 3 convener filing set 5% upfront / 95% 3-year deferral terms with >90% approval bar for Dec 8 vote.",
-      "note_2026-12-05": "UNCHANGED (ACTIVE): 2202.HK at HK$1.795 (-3.75% 1D, -21.62% 1M); no new filings in 36h ahead of Dec 8 creditor vote (>90% bar for 5% upfront / 95% 3-year deferral of RMB 1.2B MTN004)."
+      "note_2026-12-05": "UNCHANGED (ACTIVE): 2202.HK at HK$1.795 (-3.75% 1D, -21.62% 1M); no new filings in 36h ahead of Dec 8 creditor vote (>90% bar for 5% upfront / 95% 3-year deferral of RMB 1.2B MTN004).",
+      "note_2026-12-06": "UNCHANGED (ACTIVE): Weekend hold at HK$1.795 (-3.75% Fri) ahead of Dec 8 creditor vote (>90% bar for 5% upfront / 95% 3-year deferral of RMB 1.2B MTN004)."
     }
   ],
   "top_edges": [

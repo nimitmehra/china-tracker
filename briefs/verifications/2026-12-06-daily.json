@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-06",
+  "edition": "daily",
+  "status": "FLAG",
+  "claims_checked": 68,
+  "critical_issues": [],
+  "minor_issues": [
+    "PLA Unconventional Naval Surge & Bottom Line: Changed 'shipyards unveiled' to 'satellite imagery revealed' because the Jiangnan uncrewed trimaran was identified via commercial satellite imagery and remains unacknowledged by Beijing.",
+    "Macro Stabilization Point 1: Fixed a dangling participial clause ('Onshore USD/CNY held at 6.6693..., lifting Kweichow Moutai') so Moutai/ICBC gains are properly attributed to onshore defensive rotation rather than yuan stability.",
+    "India\u2013China & Neighborhood Pulse Point 3: Added 'reportedly' to Islamabad's $1.1B Karakoram Highway Exim Bank pitch to match its REPORTED epistemic tag.",
+    "Unexplained jargon: Expanded 'CMC' to 'Central Military Commission (CMC)' and '15th-FYP' to '15th Five-Year Plan' on first mention, and clarified 'Press Note 3' as 'India's Press Note 3 equity limits'.",
+    "Soft length warning from Python linter: rendered brief is 1,952 words vs. 1,850 soft target (non-critical)."
+  ],
+  "unexplained_china_jargon": [
+    "CMC (Central Military Commission \u2014 expanded inline)",
+    "15th-FYP (15th Five-Year Plan \u2014 expanded inline)",
+    "Press Note 3 (India's Chinese-equity screening rule \u2014 clarified inline)"
+  ],
+  "tone_score": 9,
+  "word_count": 1972,
+  "render_stats": {
+    "total_words": 1952,
+    "total_points": 14,
+    "max_point_words": 83,
+    "market_rows": 9,
+    "critical_lint_count": 0,
+    "warning_lint_count": 1
+  },
+  "elapsed_s": 388.2
+}

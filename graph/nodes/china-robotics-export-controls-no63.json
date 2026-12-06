@@ -4,7 +4,7 @@
   "type": "policy_regime",
   "cluster": "hardtech_space",
   "created": "2026-12-01",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "plain_english_explainer": "A joint Ministry of Commerce (MOFCOM) and Customs export-control circular placing high-performance legged/wheel-legged robots, high-torque integrated joints, dexterous hands, and embodied-AI training/OS software under dual-use export licensing effective December 29, 2026. It matters because Beijing is extending its export-control weaponization from critical minerals into physical AI hardware where Chinese firms dominate global supply.",
   "summary": "Issued Nov 30, 2026 (effective Dec 29, 2026), Announcement No. 63 requires individual MOFCOM licenses for heavy legged/wheel-legged robots (>=80 kg, >=20-25 km/h, extreme-temp/comms specs), core actuator joints, dexterous hands, and embodied-AI software—knocking export-exposed Unitree Robotics down 8%-9% intraday.",
   "current": {
@@ -24,14 +24,15 @@
       "added": "2026-12-01",
       "last_checked": "2026-12-04",
       "note_2026-12-04": "UNCHANGED (WATCHING): No new MOFCOM circulars or OEM compliance updates in 36h; Dec 29, 2026 effective date pending (MIIT separately issued domestic humanoid ethics draft).",
-      "note_2026-12-05": "UNCHANGED (WATCHING): No new MOFCOM circulars or OEM shipment blocks in 36h; Dec 29, 2026 dual-use licensing effective date pending (NORINCO debuted military humanoid prototype at Zhuhai)."
+      "note_2026-12-05": "UNCHANGED (WATCHING): No new MOFCOM circulars or OEM shipment blocks in 36h; Dec 29, 2026 dual-use licensing effective date pending (NORINCO debuted military humanoid prototype at Zhuhai).",
+      "note_2026-12-06": "UNCHANGED (WATCHING): No new MOFCOM circulars or OEM shipment blocks in 36h; Dec 29, 2026 dual-use licensing effective date pending."
     }
   ],
   "top_edges": [
     {
       "to": "unitree-robotics",
       "type": "export_licensing_drag",
-      "weight": 4.68,
+      "weight": 4.6,
       "directness": 1,
       "last_activated": "2026-12-01",
       "activation_count": 2,

@@ -4,7 +4,7 @@
   "type": "company_champion",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-06",
   "plain_english_explainer": "BYD is China's largest electric-vehicle and plug-in hybrid automaker, vertically integrated from battery cells to finished cars. Its pricing behavior and overseas factory acquisitions serve as a real-time diagnostic of China's domestic auto price war and Beijing's strategy for routing industrial exports around Western tariff barriers.",
   "summary": "BYD (1211.HK) plunged -6.93% to HK$55.75 (-22.94% 1M, -34.60% 3M) on Dec 2 after November sales (500,170; ~4.12M YTD) put its 5.0M–5.5M annual target out of reach and revealed a ~6% YoY domestic China retail contraction offset only by +31% YoY exports (172,834 units).",
   "current": {
@@ -16,7 +16,7 @@
     {
       "to": "byd-global-factories",
       "type": "tariff_bypass_expansion",
-      "weight": 8.61,
+      "weight": 8.46,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -25,7 +25,7 @@
     {
       "to": "eu-hybrid-safeguard-2026-2614",
       "type": "export_friction",
-      "weight": 4.76,
+      "weight": 4.68,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,
@@ -33,6 +33,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-06",
+      "headline": "BYD Energy Storage's 'Magic Cube' sodium-ion grid battery passed UL 9540A-2026 fire-propagation test (zero spread over 22h >1,300°C burn, Dec 4), unlocking export bankability under China's 2026-2028 tax exemption; 1211.HK at HK$54.75 (-27.68% 1M).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "CnEVPost (2026-12-04)",
+        "Automotive World (2026-12-04)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-02",
       "headline": "BYD (1211.HK) fell -6.93% to HK$55.75 (-22.94% 1M) after Nov deliveries (500,170; 4.12M YTD) signaled an annual target miss and ~6% YoY domestic China retail decline masked by +31% YoY exports.",

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,10 +13,10 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-05",
-      "brief_appearances_14d": 8,
+      "last_seen": "2026-12-06",
+      "brief_appearances_14d": 9,
       "urgency": "high",
-      "summary": "KMT Kinmen Magistrate-elect Chen Yu-jen bypassed travel review to meet TAO chief Song Tao in Beijing on '1992 consensus' terms, while Premier Cho refused Dec 4 to countersign KMT's NT$20,000 handout bill amid Lai's >NT$1T 2027 defense budget push.",
+      "summary": "TPP Chair Huang Kuo-chang said Dec 6 the party received zero KMT outreach on 2028 cooperation, President Lai defended defense spending Dec 5, Trump left a $14B US arms sale undated, and Germany's Taipei envoy said Taiwan ties are 'not Beijing's call'.",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race."
     },
     {
@@ -24,10 +24,10 @@
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-05",
-      "brief_appearances_14d": 8,
+      "last_seen": "2026-12-06",
+      "brief_appearances_14d": 9,
       "urgency": "high",
-      "summary": "Iran-US maritime blockades forced China-Iran cargo overland via Central Asia (Uzbekistan Railways container lines and 40-km Kazakhstan-Uzbekistan truck queues, RFE/RL Dec 4, REPORTED), while Brent eased -1.41% to $91.63/bbl.",
+      "summary": "SCMP (Dec 5, REPORTED) detailed Chinese ships flying PRC flags and broadcasting 'All crew are Chinese' on AIS to clear Iranian patrols in Hormuz, keeping Brent contained at $91.63/bbl even as Qatari LNG bottlenecks hold Asian spot gas near $28/mmBtu.",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions."
     },
     {
@@ -46,10 +46,10 @@
       "title": "Kim Jong-un First Formal State Visit to China (Nov 30–Dec 3)",
       "status": "event_section",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-04",
-      "brief_appearances_14d": 6,
+      "last_seen": "2026-12-06",
+      "brief_appearances_14d": 7,
       "urgency": "high",
-      "summary": "Hours after Kim Jong-un returned to North Korea from China, USFK Commander Gen. Xavier Brunson disclosed a combined US–ROK 'third-party intervention cell' (Dec 4) to block Chinese and Russian entry into a peninsula war.",
+      "summary": "KCNA/Rodong Sinmun (Dec 6, CONFIRMED_ACTION) hailed Kim Jong-un's Dec 1-3 Beijing summit with Xi Jinping as concluding 'the most significant year' in DPRK-China ties.",
       "china_angle": "Tests Beijing's effort to reassert diplomatic leverage over Pyongyang amid deepening DPRK-Russia alignment ahead of 2027 US-China talks."
     },
     {
@@ -112,10 +112,10 @@
       "title": "Pentagon-Confirmed China Orbiting Kinetic ASAT Weapon Test",
       "status": "event_section",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-05",
-      "brief_appearances_14d": 2,
+      "last_seen": "2026-12-06",
+      "brief_appearances_14d": 3,
       "urgency": "high",
-      "summary": "Pentagon and commercial trackers (LeoLabs, Vantor) confirmed Dec 4-5 that China's SUV-sized Shiyan-33 satellite maneuvered in LEO on Oct 31 and fired a kinetic projectile at an ascending Taiyuan missile with no lasting debris—the first publicly known space-based anti-missile interceptor test.",
+      "summary": "USINDOPACOM chief Adm. Samuel Paparo confirmed Shiyan-33's late-Oct orbital interceptor test on the record (Dec 5-6, CONFIRMED_ACTION), calling it 'brazen' and revealing a simultaneous surface-launched missile 'smokescreen'.",
       "china_angle": "Compresses warning times against US/allied LEO constellations (Starlink/Starshield) and escalates orbital deterrence days before the Miami G20 summit."
     },
     {
@@ -123,10 +123,10 @@
       "title": "Hong Kong 94th INTERPOL General Assembly & Meng Hongwei Scrutiny",
       "status": "watching",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-06",
+      "brief_appearances_14d": 2,
       "urgency": "medium",
-      "summary": "Hong Kong closed its first-ever INTERPOL General Assembly on Dec 3 (~740 police chiefs from ~160 countries voting on fugitive-tracking tools), overshadowed by Grace Meng's AP-reported appeal demanding proof of life for jailed former INTERPOL president Meng Hongwei.",
+      "summary": "Post-INTERPOL, the US Marshals Service told SCMP (Dec 5, REPORTED) it remains committed to pragmatic transnational-crime cooperation with Hong Kong police despite NSL tensions.",
       "china_angle": "Tests Beijing's push to cast Hong Kong as a global policing hub against transnational-repression scrutiny."
     },
     {
@@ -183,6 +183,28 @@
       "urgency": "medium",
       "summary": "NRTA scrubbed nearly 500,000 'harmful, vulgar' microdramas (>90% of 2026 releases AI-generated) from Douyin, Tencent, Kuaishou, and Hongguo, operationalizing Xi Jinping's Dec 1 Qiushi Issue No. 23 article framing internet ideological control as a core national-security pillar.",
       "china_angle": "Shows how rapidly generative-video AI flooded China's consumer internet and how aggressively Beijing is policing AI content and deepfake likenesses."
+    },
+    {
+      "id": "reko-diq-balochistan-corridor-risk",
+      "title": "BLF Reko Diq Siege & Balochistan Mineral-Corridor Security Spillover",
+      "status": "event_section",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "brief_appearances_14d": 1,
+      "urgency": "high",
+      "summary": "BLF militants raided Barrick Mining's Reko Diq copper-gold camp in Chagai (Dec 4-5, CONFIRMED_ACTION), killing 8 (3 foreigners) and halting operations next to China's Saindak mine ahead of the late-Dec 15th CPEC JCC.",
+      "china_angle": "Exposes acute Chagai kinetic fragility next to China's Saindak mine and elevates security conditions on CPEC Phase-II financing."
+    },
+    {
+      "id": "russia-china-far-eastern-gas-route",
+      "title": "Russia–China Far Eastern Gas Pipeline Launch (Jan 2027)",
+      "status": "watching",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Gazprom reported the 828-km Belogorsk-Khabarovsk Far Eastern pipeline is 98.5% complete ahead of Jan 2027 flows (+12 bcm/yr, lifting Russian pipeline gas to China toward 56 bcm/yr while Power of Siberia 2 stays stalled; REPORTED).",
+      "china_angle": "Secures a second overland, sanctions-proof Russian gas artery without Beijing conceding to Moscow on Power of Siberia 2."
     }
   ]
 }

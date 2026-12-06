@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "plain_english_explainer": "This corridor encompasses US Commerce Department (BIS) export controls governing Nvidia's AI chips—from banned flagship Blackwell processors to contested H20/H200 licenses and overseas cloud rentals—and their spillover onto global partners like TSMC and ASML. It matters because every tightening or loophole in this policy corridor directly dictates both Chinese frontier AI compute access and the pace of Beijing's irreversible pivot to domestic silicon.",
   "summary": "US export-control pressure escalated sharply Dec 3–4 as Jensen Huang admitted under oath that Nvidia chips are smuggled into China, senators backed a 3-bill NDAA curb package and subpoenaed Sec. Lutnick, banks paused ByteDance's $1.2B Brazil data-center loan, and leaked files linked A800-trained Chinese satellite AI to Iranian strikes on US bases.",
   "current": {
@@ -26,7 +26,7 @@
     {
       "to": "megaspeed-international",
       "type": "export_control_leakage",
-      "weight": 5.0,
+      "weight": 4.92,
       "directness": 1,
       "last_activated": "2026-12-05",
       "activation_count": 2,
@@ -35,7 +35,7 @@
     {
       "to": "smic",
       "type": "duv_servicing_risk",
-      "weight": 4.45,
+      "weight": 4.38,
       "directness": 1,
       "last_activated": "2026-11-28",
       "activation_count": 2,
@@ -43,6 +43,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-06",
+      "headline": "Unsealed Congressional transcripts (Dec 5-6) showed Trump demanded 50% of Nvidia's China H200 sales before settling on 25%; separately, BIS remote-access rules threaten Nscale's ~$3B leases to ByteDance and Tencent (REPORTED); NVDA at $138.81 (-7.81% 1D, -30.64% 1M).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Business Insider (2026-12-05)",
+        "CBS News (2026-12-05)",
+        "NBC News (2026-12-06)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-02",
       "headline": "Tencent, Alibaba, and ByteDance are reportedly redirecting portions of 2027 Nvidia budgets (up to half of Tencent's $4.2B plan) to Huawei, T-Head, Cambricon, and Enflame after US remote-cloud curbs.",

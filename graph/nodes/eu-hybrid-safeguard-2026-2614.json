@@ -4,7 +4,7 @@
   "type": "macro_pillar",
   "cluster": "wider_world",
   "created": "2026-11-26",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "plain_english_explainer": "This European Commission trade regulation imposes strict quantitative border caps on imported hybrid vehicles (HEVs, PHEVs, and MHEVs) entering the EU under WTO safeguard rules. It matters because it closes the major tariff loophole Chinese automakers used after Brussels levied up to 45% anti-subsidy duties on pure electric cars, blocking excess units outright rather than merely taxing them.",
   "summary": "EU Commission Implementing Regulation 2026/2614 took effect December 1, 2026, imposing a hard 191,780-unit 200-day quota on China-built hybrid cars (through June 18, 2027); MOFCOM has reserved WTO rights without yet imposing retaliatory duties.",
   "current": {
@@ -23,8 +23,8 @@
       ],
       "added": "2026-11-26",
       "last_checked": "2026-12-04",
-      "note_2026-12-04": "UNCHANGED (ACTIVE): 191,780-unit cap live since Dec 1; no Beijing auto-tariff retaliation in 36h—CCCME is administering export quota certificates while MOFCOM holds WTO rights in reserve.",
-      "note_2026-12-05": "UNCHANGED (ACTIVE): Dec 1 191,780-unit hybrid cap live with no MOFCOM retaliation in 36h; EU added Dec 4 anti-subsidy duties on Chinese tyres and thermal paper ahead of German FM Wadephul's Dec 7-9 Beijing visit."
+      "note_2026-12-05": "UNCHANGED (ACTIVE): Dec 1 191,780-unit hybrid cap live with no MOFCOM retaliation in 36h; EU added Dec 4 anti-subsidy duties on Chinese tyres and thermal paper ahead of German FM Wadephul's Dec 7-9 Beijing visit.",
+      "note_2026-12-06": "UNCHANGED (ACTIVE): Dec 1 191,780-unit hybrid cap and Dec 4 tyre/thermal-paper duties live with no MOFCOM retaliation in 36h; He Lifeng held Dec 5 stabilization talks with French FM Lescure ahead of Wadephul's Dec 7-9 visit."
     }
   ],
   "top_edges": [
@@ -39,6 +39,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-05",
+      "headline": "Vice Premier He Lifeng held Dec 5 videolink talks with French FM Roland Lescure (at Paris's request) and Ding Xuexiang addressed the Zhengzhou-Luxembourg Air Silk Road Forum, signaling bilateral stabilization ahead of German FM Wadephul's Dec 7-9 Beijing visit.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Xinhua (2026-12-05)",
+        "Lianhe Zaobao (2026-12-05)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-01",
       "headline": "EU Commission Regulation 2026/2614 took effect Dec 1, 2026 (191,780-unit 200-day hard quota on China-built hybrids); MOFCOM reserved WTO dispute/compensation rights without immediate retaliatory duties.",
@@ -71,43 +81,18 @@
         "Caixin Global (2026-11-25)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-11-28",
-      "headline": "Ahead of Dec 1 enforcement, MOFCOM spokesperson He Yadong voiced dissatisfaction and reserved WTO rights but withheld retaliatory duties; BYD pursues INEOS Hambach, France plant.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Caixin Global (2026-11-27)",
-        "SCMP (2026-11-28)",
-        "Global Times (2026-11-27)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Takes effect December 1, 2026 for an initial 200-day safeguard window capping Chinese hybrid exports at 191,780 units across three phased tranches.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 06-china-wider-world (2026-11-26)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-04",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "detail": "EU enacted 5-year anti-subsidy duties on Chinese tyres (23.89%-24.01%) and thermal paper (28.8%-70.5%) on Dec 4 and moved to curb scrap-metal exports; MOFCOM held fire ahead of German FM Wadephul's Dec 7-9 Beijing visit.",
-      "sources": [
-        "European Commission / Reuters (2026-12-04)",
-        "POLITICO.eu (2026-12-04)"
-      ]
     }
   ],
   "historical_summaries": [
     {
-      "period": "2026-11",
-      "summary": "Takes effect December 1, 2026 for an initial 200-day safeguard window capping Chinese hybrid exports at 191,780 units across three phased tranches.",
+      "period": "2026-12",
+      "summary": "EU enacted 5-year anti-subsidy duties on Chinese tyres (23.89%-24.01%) and thermal paper (28.8%-70.5%) on Dec 4 and moved to curb scrap-metal exports; MOFCOM held fire ahead of Ger",
       "signal_count": 1
+    },
+    {
+      "period": "2026-11",
+      "summary": "Ahead of Dec 1 enforcement, MOFCOM spokesperson He Yadong voiced dissatisfaction and reserved WTO rights but withheld retaliatory duties; BY",
+      "signal_count": 2
     }
   ]
 }

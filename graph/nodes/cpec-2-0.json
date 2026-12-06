@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "plain_english_explainer": "CPEC is China's flagship Belt and Road overland corridor connecting Xinjiang to Pakistan's Arabian Sea port of Gwadar via highways, energy grids, and planned railways. Its \"CPEC 2.0\" rebrand shifts focus from debt-heavy infrastructure toward agriculture, IT, and Balochistan minerals, but it remains critical as a strategic bypass of the Malacca Strait and a barometer of Beijing's debt exposure in Islamabad.",
   "summary": "Pakistan widened multi-vector hedging on Dec 2–3—PM Sharif flew to Tehran for the ECO Summit while Finance Minister Aurangzeb met US Treasury Sec. Bessent and US FinCEN targeted UBL's UAE branches—even as CPEC ML-1 rail financing remains unsigned.",
   "current": {
@@ -22,15 +22,15 @@
       ],
       "added": "2026-11-26",
       "last_checked": "2026-12-04",
-      "note_2026-12-04": "UNCHANGED (WATCHING): No confirmed CPEC workforce halt or ML-1 rail financing close in 36h (Indian media alleged Gwadar management shift to Karachi, unconfirmed by Islamabad/COPHC); Sharif advanced a 5-yr Roscosmos space deal.",
-      "note_2026-12-05": "UNCHANGED (WATCHING): No insurgent workforce halt or ML-1 rail financing close in 36h; Islamabad prepped a $1.1B KKH loan pitch (REPORTED) while German FM Wadephul visited Islamabad en route to Beijing."
+      "note_2026-12-05": "UNCHANGED (WATCHING): No insurgent workforce halt or ML-1 rail financing close in 36h; Islamabad prepped a $1.1B KKH loan pitch (REPORTED) while German FM Wadephul visited Islamabad en route to Beijing.",
+      "note_2026-12-06": "UNCHANGED (WATCHING): No insurgent halt of Chinese CPEC workforces and no ML-1 rail financing close in 36h (Dec 4-5 BLF raid hit Canadian-run Reko Diq camp next to China's Saindak mine); German FM Wadephul visited Islamabad Dec 6."
     }
   ],
   "top_edges": [
     {
       "to": "hangor-class-submarines",
       "type": "iron_brother_security",
-      "weight": 8.61,
+      "weight": 8.46,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -39,7 +39,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "space_diplomacy",
-      "weight": 8.61,
+      "weight": 8.46,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -47,6 +47,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-06",
+      "headline": "German FM Wadephul met Pakistani DPM Ishaq Dar in Islamabad (Dec 6) backing E4-R4 coordination alongside ADB agrifood TA; China MOFA met Pakistan's envoy ahead of late-Dec 15th CPEC JCC ($1.1B KKH loan pending, REPORTED).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Dawn Pakistan (2026-12-06)",
+        "China MOFA (2026-12-05)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-04",
       "headline": "Pakistan advanced a 5-year Roscosmos space/AI-satellite framework during PM Sharif's Russia trip before flying to Tehran's ECO Summit; separately, Indian media alleged Chinese firms shifted Gwadar management to Karachi (unconfirmed by Islamabad/COPHC).",
@@ -76,28 +86,6 @@
         "Dawn (2026-12-02)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "Pakistan's China-built PEACE submarine cable suffered a shunt fault under repair through Dec 10 (PTA/Dawn), while China and Pakistan reportedly handed over Tiangong cyanobacteria space-biology samples to scientists (Global Times, Dec 1).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Dawn (2026-12-01)",
-        "Pakistan Today (2026-12-01)",
-        "Global Times (2026-12-01)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-05",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "MEDIUM",
-      "detail": "German FM Wadephul visited Islamabad (Dec 5-6) en route to Beijing pressing both on Ukraine as PM Sharif offered US-Iran mediation; separately (REPORTED) Islamabad prepped a $1.1B China Exim Bank KKH loan pitch and China Mobile 10 Tbps fiber expansion.",
-      "sources": [
-        "Arab News (2026-12-05)",
-        "Xinhua (2026-12-05)",
-        "Pakistan Today (Dec 2026)"
-      ]
     }
   ],
   "historical_summaries": [
@@ -105,6 +93,11 @@
       "period": "2026-11",
       "summary": "In Nov 2026, Beijing rolled over $4 billion in Pakistani loans to maintain liquidity while Gwadar underutilization, ML-1 financing delays, and Balochistan insurgent threats keep physical expansion stalled.",
       "signal_count": 4
+    },
+    {
+      "period": "2026-12",
+      "summary": "Pakistan's China-built PEACE submarine cable suffered a shunt fault under repair through Dec 10 (PTA/Dawn), while China and Pakistan reporte",
+      "signal_count": 2
     }
   ]
 }

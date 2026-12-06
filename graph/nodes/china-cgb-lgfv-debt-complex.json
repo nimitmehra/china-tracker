@@ -4,7 +4,7 @@
   "type": "macro_pillar",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "plain_english_explainer": "Chinese Government Bonds are Beijing's sovereign debt benchmarks and serve as the cleanest real-time gauge of domestic deflation expectations, while Local Government Financing Vehicles (LGFVs) are off-balance-sheet municipal borrowing arms used to fund infrastructure. Beijing's multi-year program swapping opaque LGFV debt into official municipal bonds lowers systemic default risk but channels cautious banks and insurers heavily into long-dated sovereign bonds.",
   "summary": "China's 10Y CGB yield edged closer to the 1.50% Japanification red-line at 1.54%–1.56% on Dec 4 (~-352 bps below US 10Y), even as a record RMB 117B November bond-ETF outflow triggered by Zhuhai Huafa trust misses forced PBOC outright reverse repo support.",
   "current": {
@@ -29,11 +29,22 @@
       "added": "2026-11-26",
       "last_checked": "2026-12-05",
       "note_2026-12-04": "WATCHING (CLOSING IN): 10Y CGB slipped to 1.54%–1.56% (30Y 2.04%–2.05%) vs US 10Y 5.076% (~-352 bps spread) amid record RMB 117B Nov bond-ETF outflows; <1.50% trigger not yet breached.",
-      "note_2026-12-05": "UNCHANGED (WATCHING): 10Y CGB held at 1.55%-1.58% (30Y 2.04%-2.06%) vs US 10Y 5.022% (~-345 bps spread); <1.50% trigger not breached."
+      "note_2026-12-05": "UNCHANGED (WATCHING): 10Y CGB held at 1.55%-1.58% (30Y 2.04%-2.06%) vs US 10Y 5.022% (~-345 bps spread); <1.50% trigger not breached.",
+      "note_2026-12-06": "UNCHANGED (WATCHING): Weekend close; 10Y CGB held at 1.55%-1.58% (~-345 bps vs US 10Y 5.022%); <1.50% Japanification trigger not breached."
     }
   ],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-06",
+      "headline": "Weekend hold: 10Y CGB at 1.55%-1.58% (~-345 bps vs US 10Y 5.022%), 62% Fe iron ore steady at $91-$92.50/t (BDRY +10.47% 1M), lithium carbonate pinned at CNY 85k-91k/t, defensive rotation into Moutai (600519.SS +16.43% 3M) and ICBC.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "market-data.json (2026-12-06)",
+        "Trading Economics / SunSirs (2026-12-05)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-03",
       "headline": "Onshore margin-financing balances reportedly crossed RMB 2.2 trillion after CSRC cut margin collateral requirements from 100% to 80%, highlighting rising retail equity leverage that CGB yields (1.55%–1.58%) still reject.",

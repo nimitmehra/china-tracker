@@ -15,7 +15,7 @@
     {
       "to": "china-rok-fta-phase-2",
       "type": "security_economic_friction",
-      "weight": 2.46,
+      "weight": 2.42,
       "directness": 1,
       "last_activated": "2026-12-04",
       "activation_count": 1,
@@ -24,7 +24,7 @@
     {
       "to": "dprk-china-relations",
       "type": "alliance_counter_planning",
-      "weight": 2.46,
+      "weight": 2.42,
       "directness": 1,
       "last_activated": "2026-12-04",
       "activation_count": 1,

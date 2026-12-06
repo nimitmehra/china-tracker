@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -86,6 +86,14 @@
           "epistemic": "ALLEGED_NARRATIVE_OP",
           "weight": 0.0,
           "summary": "BOOM (Dec 3) debunked an EU envoy deepfake targeting Indians; Organiser (Dec 4) alleged uncorroborated Chinese satellite aid to Pakistan over IAF bases; Lokmat Times (Dec 3) alleged an unverified ISI/ISPR disinfo campaign ahead of 2027 polls."
+        },
+        {
+          "date": "2026-12-06",
+          "channel": "Regional Press (Secondary Pickup)",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "Free Press Journal (Dec 5) amplified an earlier BBC Hindi report quoting Upper Subansiri (Arunachal) villagers alleging PLA grazing-land encroachment; Arunachal CM/Home Minister rejected claims and no satellite confirmation exists.",
+          "source": "Free Press Journal / The Hindu / Desk 07 (2026-12-05)"
         }
       ],
       "falsifier": "Independent attribution showing campaigns are purely commercial click-farms unrelated to CCP United Front / MPS networks."
@@ -312,6 +320,14 @@
           "weight": 0.0,
           "detail": "RSF (2026-12-04) investigation documented PRC state-media content-sharing and local-media co-optation in Germany (logged at 0.0 weight).",
           "source": "RSF / Desk 08 (2026-12-04)"
+        },
+        {
+          "date": "2026-12-06",
+          "channel": "Philippine Legislative / Media Dispute",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "Philippine HR 1653 accused SeaLight's Ray Powell and Defense Sec. Teodoro of 'China-tagging' Chinese-Filipino schools; Powell rebutted in Philstar (Dec 5) alleging UFWD/PCERC 'one-China'/BRI curriculum embedding.",
+          "source": "The Philippine Star / Desk 08 (2026-12-05)"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."
