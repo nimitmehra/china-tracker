@@ -45,27 +45,34 @@ def _truncate_clean(text: str, limit: int) -> str:
 def build_summary(brief_text: str, date_str: str, edition: str) -> str:
     title = f"China Observatory Brief — {date_str} ({edition.title()})"
     m_bl = re.search(
-        r"(?:\*\*Bottom Line:\*\*|##\s+(?:1\.\s+)?The Week in China|\*\*The Week in China:?\*\*)\s*\n([\s\S]+?)(?=\n---|\n##)",
+        r"(?:##\s+(?:The Week in 4 Takeaways|Today's Takeaways|(?:1\.\s+)?The Week in China)|\*\*The Week in 4 Lines:?\*\*|\*\*The Week in China:?\*\*|\*\*Bottom Line:?\*\*)\s*\n+([\s\S]+?)(?=\n---|\n##\s)",
         brief_text,
     )
     bottom_line = m_bl.group(1).strip() if m_bl else ""
-    m_ind = re.search(r"## II\. India[–-]China[^\n]*\n+([\s\S]+?)(?=\n---|\n##)", brief_text)
-    ind_pulse = m_ind.group(1).strip() if m_ind else ""
+    m_ind = re.search(
+        r"##+ (?:II\.\s+)?India[,–-]\s*China[^\n]*\n+([\s\S]+?)(?=\n---|\n##\s|\n###\s)",
+        brief_text,
+    )
+    ind_raw = m_ind.group(1).strip() if m_ind else ""
+    # For v5.0 4-part story cards, extract crisp headlines for Telegram summary so it stays scannable
+    ind_headlines = re.findall(r"^####\s+(.+)$", ind_raw, flags=re.M)
+    ind_pulse = "\n".join(f"- {h.strip()}" for h in ind_headlines) if ind_headlines else ind_raw
+
     m_sig = re.search(r"\*\*The Signal You Might Miss:[^\n]*\*\*\s*\n+([\s\S]+?)(?=\n\*\*|\n---|\Z)", brief_text)
     sig = m_sig.group(1).strip() if m_sig else ""
 
     parts = [title, ""]
     if bottom_line:
-        label = "THE WEEK IN CHINA:" if edition in ("weekly", "sunday") else "BOTTOM LINE:"
-        parts.extend([label, _truncate_clean(re.sub(r"\*\*", "", bottom_line), 1300), ""])
+        label = "THE WEEK IN 4 TAKEAWAYS:" if edition in ("weekly", "sunday") else "TODAY'S TAKEAWAYS:"
+        parts.extend([label, _truncate_clean(re.sub(r"\*\*", "", bottom_line), 1700), ""])
     if ind_pulse:
-        parts.extend(["INDIA-CHINA PULSE:", _truncate_clean(re.sub(r"\*\*", "", ind_pulse), 1400), ""])
+        parts.extend(["INDIA, CHINA & SOUTH ASIA:", _truncate_clean(re.sub(r"\*\*", "", ind_pulse), 900), ""])
     if sig:
         parts.extend(["SIGNAL YOU MIGHT MISS:", _truncate_clean(re.sub(r"\*\*", "", sig), 700), ""])
     github_url = GITHUB_BRIEF_URL_TEMPLATE.format(date=date_str, edition=edition)
     parts.append(f"Full brief (GitHub): {github_url}")
     parts.append(f"Graph viewer: {GITHUB_VIEWER_URL}")
-    parts.append("Full Economist brief attached (.md).")
+    parts.append("Full plain-English brief attached (.md).")
     return _truncate_clean("\n".join(parts), 3900)
 
 

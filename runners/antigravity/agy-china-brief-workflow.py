@@ -1,19 +1,22 @@
 """
-agy-china-brief-workflow.py — China-Tracker Antigravity Workflow Runner (v4.0 Structured Cards).
+agy-china-brief-workflow.py — China-Tracker Antigravity Workflow Runner (v5.0 Plain-English 4-Part Cards).
 
-3-Stage Modular Architecture (zero free-form markdown bloat, zero 196 KB Writer overload):
-  - Phase 0 (Python, 0x):      Load untruncated `substance-packet.json` & canonical specs
-  - Phase 1 (Selector/CoS):    Select distinct Story Points with explicit `cause_to_effect`,
-                               real names, backstory & Winners/Losers -> lean ~20-25 KB JSON shortlist
-  - Phase 2 (Card Writer):     Reads ONLY the ~20-25 KB shortlist + market data -> strict JSON Story Cards
-  - Phase 2B (Python, 0x):     Deterministic `render_brief.py` renders clean Markdown & runs hard mechanical
-                               linter (point <=100w, core <=32w, zero glue words, exact word counts)
+3-Stage Modular Architecture (zero walls of text, zero unexplained jargon):
+  - Phase 0 (Python, 0x):      Load untruncated `substance-packet.json` & canonical v5.0 specs
+  - Phase 1 (Selector/CoS):    Select distinct stories with explicit `cause_to_effect`,
+                               real names, plain-English `backstory`, `winners_losers`, and
+                               concrete `what_happens_next` -> lean ~25-35 KB JSON shortlist
+  - Phase 2 (Card Writer):     Reads ONLY the shortlist + market data -> strict 4-Part Story Cards
+                               ({headline, backstory, what_happened, why_it_matters, what_happens_next})
+  - Phase 2B (Python, 0x):     Deterministic `render_brief.py` renders clean plain-English Markdown &
+                               runs mechanical linter (all 4 parts present, zero "Leaning A/B",
+                               zero glue words, comfortable Daily/Weekly pacing caps)
   - Phase 3 (Verifier):        Strong reasoning audit of factual provenance, epistemic tags,
-                               causal economics (supply/demand), and backstory (+ up to 2 JSON retries)
+                               causal economics, AND plain-English readability/zero jargon (+ up to 2 JSON retries)
 
 Usage via Antigravity `run_workflow`:
     Args: {
-        "date": "2026-11-29",
+        "date": "2026-12-07",
         "edition": "daily",
         "mode": "production",
         "max_rewrites": 2
@@ -136,6 +139,7 @@ SELECTOR_SCHEMA = {
                     "verified_facts_and_names": {"type": "string"},
                     "backstory": {"type": "string"},
                     "winners_losers": {"type": "string"},
+                    "what_happens_next": {"type": "string"},
                 },
                 "required": [
                     "placement",
@@ -146,10 +150,18 @@ SELECTOR_SCHEMA = {
                     "verified_facts_and_names",
                     "backstory",
                     "winners_losers",
+                    "what_happens_next",
                 ],
             },
         },
-        "watching_next": {"type": "string"},
+        "watching_next": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {"when": {"type": "string"}, "detail": {"type": "string"}},
+                "required": ["when", "detail"],
+            },
+        },
         "media_and_social_notes": {"type": "array", "items": {"type": "string"}},
         "quarantined_rumors": {"type": "array", "items": {"type": "string"}},
         "rescued_orphan_pointers": {"type": "array", "items": {"type": "string"}},
@@ -181,12 +193,12 @@ DATE: {run_date} | EDITION: {edition}
 FULL UNTRUNCATED STAGED GROUND-TRUTH PACKET:
 {packet_raw}
 
-Select the exact distinct story points for this `{edition}` brief.
+Select the exact distinct story cards for this `{edition}` brief.
 CRITICAL RULES:
-1. Split multi-part events into SEPARATE entries in `selected_story_points` (e.g., Taiwan local election results, Taiwan nuclear vote, and Beijing TAO vs. Taipei MAC = 3 separate points under theme_heading "Taiwan Local Elections & Nuclear Reversal"; Hormuz oil supply/stockpiling vs. Hong Kong shadow-banking sanctions = 2 separate points).
-2. Respect the edition point budget strictly: select {"13–16 high-impact points (STRICT MAX 17) balanced across early/mid/late week" if edition in ("weekly", "sunday") else "10–14 sharp points (STRICT MAX 16) from the last 24–36h"} and 3–4 crisp `media_and_social_notes`.
-3. Double-check `cause_to_effect` on every single point so economic/causal direction is 100% sound (e.g., resumed Hormuz tanker transits restored supply -> pulled Brent down AND enabled China's crude imports to rebound; never invert supply and demand!).
-4. Keep all concrete names, numbers, dates, plain-English backstory, and both sides of any material clash inside `verified_facts_and_names` and `backstory` so the downstream Writer needs ONLY this shortlist.""",
+1. Split multi-part events into SEPARATE entries in `selected_story_points` (e.g., Kim Jong-un's Beijing visit vs. the US–South Korea counter-intervention planning cell = 2 separate cards under one theme_heading).
+2. Respect the edition point budget: select {"12–17 high-impact stories (STRICT MAX 18) balanced across early/mid/late week so readers who missed daily briefs catch everything important" if edition in ("weekly", "sunday") else "7–12 sharp stories (STRICT MAX 14) from the last 24–36h"} and 3–4 clear `media_and_social_notes`.
+3. Double-check `cause_to_effect` on every single story so economic/causal direction is 100% sound (never invert supply and demand or bond prices vs. yields!).
+4. Fill `backstory` in plain English assuming the reader has NOT read previous briefs, AND fill `what_happens_next` with concrete upcoming dates, deadlines, votes, or likely next steps from the desks so the downstream Writer never has to guess.""",
     schema=SELECTOR_SCHEMA,
     role=f"Story Selector ({cos_model})",
     model=cos_model,
@@ -213,11 +225,13 @@ log(f"Selector done: {len(selector_res['selected_story_points'])} distinct point
 POINT_SCHEMA = {
     "type": "object",
     "properties": {
-        "core_story": {"type": "string"},
-        "details_and_names": {"type": "string"},
-        "impact": {"type": "string"},
+        "headline": {"type": "string"},
+        "backstory": {"type": "string"},
+        "what_happened": {"type": "string"},
+        "why_it_matters": {"type": "string"},
+        "what_happens_next": {"type": "string"},
     },
-    "required": ["core_story", "details_and_names", "impact"],
+    "required": ["headline", "backstory", "what_happened", "why_it_matters", "what_happens_next"],
 }
 
 BRIEF_DATA_SCHEMA = {
@@ -260,7 +274,14 @@ BRIEF_DATA_SCHEMA = {
         "india_south_asia_pulse": {"type": "array", "items": POINT_SCHEMA},
         "india_taken_together": {"type": "string"},
         "also_making_news": {"type": "array", "items": POINT_SCHEMA},
-        "watching_next": {"type": "string"},
+        "watching_next": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {"when": {"type": "string"}, "detail": {"type": "string"}},
+                "required": ["when", "detail"],
+            },
+        },
         "market_rows": {
             "type": "array",
             "items": {
@@ -377,13 +398,13 @@ COMPACT MARKET & COMMODITY DATA (FOR `market_rows`):
 {weekly_extra_inputs}
 {fb_block}
 
-Fill the structured JSON Story Card schema cleanly:
-- Hard point budget: at most {"17 (target 13–16)" if edition in ("weekly", "sunday") else "16 (target 10–14)"} total story points across all sections (event_watches + themes + india_south_asia_pulse + also_making_news) — stay close to the Stage-1 curated points instead of over-splitting!
-- Section budgets: {"EXACTLY 4 bullets in `bottom_line`; 8–12 rows in `market_rows` (hard cap 12, `driver` <=18w); 3–4 crisp bullets in `media_and_social`; all 7 `theses_scorecard` rows kept concise (`moved_this_week` <=25w, `falsifier` <=15w); `big_idea_decoded` 130–170w. Target total brief 2,400–2,900w (hard cap 3,300w)." if edition in ("weekly", "sunday") else "3–4 bullets in `bottom_line`; 6–10 rows in `market_rows` (hard cap 11, `driver` <=18w); 3–4 crisp bullets in `media_and_social`. Target total brief 1,200–1,650w (hard cap 1,850w)."}
-- Keep EVERY point concise (core_story <=25w, details_and_names <=50w, impact <=28w; total <=85w, hard fail >100w).
-- NEVER combine 2 events into one point or use 'Simultaneously', 'Meanwhile', or 'Separately' inside a point — put each distinct point in its own element of `points[]`.
-- Do NOT include "Event Watch:" inside event `title` or "Taken together:" inside `taken_together` (Python adds those labels automatically).
-- Keep all real names/numbers/backstory cleanly in `details_and_names` without bolding them (Python handles formatting).
+Fill the structured JSON 4-Part Story Card schema in simple, jargon-free English:
+- Hard story budget: at most {"18 (target 12–17)" if edition in ("weekly", "sunday") else "14 (target 7–12)"} total story cards across all sections (event_watches + themes + india_south_asia_pulse + also_making_news).
+- Section budgets: {"EXACTLY 4 plain-English takeaways in `bottom_line`; 8–12 rows in `market_rows` (explain what each move means in plain English, 18–45w in `driver`); 3–4 clear items in `media_and_social`; all 7 `theses_scorecard` rows using PLAIN-ENGLISH `lean` labels (NEVER write 'Leaning A' or 'Leaning B'!); `big_idea_decoded` 140–220w split into 2–3 short paragraphs; 4–6 dated items in `watching_next`; 3–4 plain-English `deep_dive_queue` pitches. Target total brief 3,500–5,500w (hard cap 6,500w)." if edition in ("weekly", "sunday") else "3–4 plain-English takeaways in `bottom_line`; 6–10 rows in `market_rows` (explain what each move means in plain English, 15–35w in `driver`); 2–4 clear items in `media_and_social`; 2–5 dated items in `watching_next`. Target total brief 1,600–2,600w (hard cap 3,200w)."}
+- Card pacing: {"150–250w per card (hard cap 340w; headline <=22w, backstory 35–65w, what_happened 45–90w, why_it_matters 35–65w, what_happens_next 20–45w)." if edition in ("weekly", "sunday") else "Tight & punchy for a quick daily read: 95–160w per card (hard cap 220w; headline <=20w, backstory 20–40w, what_happened 30–60w, why_it_matters 20–40w, what_happens_next 15–30w)."}
+- PLAIN ENGLISH FIRST: Replace specialist acronyms (LGFV, CGB, LPR, PBOC, CCDI, CMC, CSRC, MOFCOM, PLAAF, EEZ, NRTA, etc.) with plain English words—or explain any technical term clearly on first use. Ban opaque wire jargon ('asymmetric leverage', 'deflation gravity', 'inference moat', 'bifurcated state', etc.).
+- NEVER combine 2 unrelated events into one card or use 'Simultaneously', 'Meanwhile', or 'Separately' inside `what_happened`.
+- Do NOT include "Event Watch:", "The backstory:", "What happened:", "Why it matters:", or "What happens next:" prefixes inside JSON values (Python adds all labels and bolding automatically).
 - Follow each story's verified `cause_to_effect` arrow strictly.""",
         schema=BRIEF_DATA_SCHEMA,
         role=f"Card Writer v{attempt} ({writer_model})",
@@ -427,16 +448,22 @@ COMPACT MARKET DATA (GROUND TRUTH FOR NUMBERS):
 {market_compact_str}
 {weekly_extra_inputs}
 
-Execute all 6 checks (V1–V6). Be ruthless on causal economics (supply/demand direction), factual/numeric accuracy, epistemic tags, missing backstory/dangling clashes, and Python critical lint errors. Do NOT strip true evergreen explanatory glosses. If PASS or FLAG (only allowed when Python `critical_lint_errors` is EMPTY), apply minor inline polish into `corrected_brief_markdown` and append the canonical verification footer line. If FAIL, list exact surgical fixes for the Card Writer in `critical_issues`.""",
+Execute all 6 checks (V1–V6). Be ruthless on causal economics (supply/demand direction, bond prices vs. yields), factual/numeric provenance, epistemic tags, Python critical lint errors, AND plain-English readability (reject >=3 unexplained acronyms or opaque analyst buzzwords, vague 'What happens next', or missing backstory for a cold reader). Do NOT strip true evergreen plain-English explanations! If PASS or FLAG (only allowed when Python `critical_lint_errors` is EMPTY and `unexplained_china_jargon` has <3 items), apply minor inline polish into `corrected_brief_markdown` and append the canonical verification footer line. If FAIL, list exact surgical fixes for the Card Writer in `critical_issues`.""",
         schema=VERIFY_SCHEMA,
         role=f"Reasoning Verifier v{attempt} ({verifier_model})",
         model=verifier_model,
     )
 
-    # Hard code gate: never allow PASS/FLAG if Python deterministic linter found critical layout/word violations
+    # Hard code gates: never allow PASS/FLAG if Python linter failed OR >=3 unexplained jargon items remained
+    jargon_items = list(ver_res.get("unexplained_china_jargon") or [])
     if crit_lint and ver_res["status"] in ("PASS", "FLAG"):
         ver_res["status"] = "FAIL"
         ver_res["critical_issues"] = list(crit_lint) + list(ver_res.get("critical_issues") or [])
+    if len(jargon_items) >= 3 and ver_res["status"] in ("PASS", "FLAG"):
+        ver_res["status"] = "FAIL"
+        ver_res["critical_issues"] = list(ver_res.get("critical_issues") or []) + [
+            f"Plain-English gate failed: {len(jargon_items)} unexplained acronyms/jargon terms found ({', '.join(jargon_items[:6])}). Replace with plain English or explain clearly on first use."
+        ]
 
     final_verify = ver_res
     log(
