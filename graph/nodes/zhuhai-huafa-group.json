@@ -15,7 +15,7 @@
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "spread_widening",
-      "weight": 4.68,
+      "weight": 4.6,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,
@@ -24,7 +24,7 @@
     {
       "to": "local-government-financing-vehicles",
       "type": "credit_contagion",
-      "weight": 4.68,
+      "weight": 4.6,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,

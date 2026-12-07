@@ -4,9 +4,9 @@
   "type": "arena",
   "cluster": "wider_world",
   "created": "2026-11-29",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "plain_english_explainer": "Taiwan's domestic electoral balance between the independence-leaning Democratic Progressive Party (DPP) and the Beijing-friendly Kuomintang (KMT) directly shapes Beijing's cross-strait coercion versus United Front outreach. It matters because local mayoral races serve as a mid-term referendum ahead of the 2028 presidential election, while energy votes determine Taiwan's resilience against a potential PLA blockade.",
-  "summary": "Cross-strait friction combined political deadlock with silicon-supply-chain realignment on Dec 4–5: TSMC pledged an additional $100B in Phoenix ($265B total) with President Trump, KMT Kinmen magistrate-elect Chen Yu-jen met TAO chief Song Tao in Beijing, and Premier Cho refused to countersign KMT's NT$20,000 handout bill.",
+  "summary": "2026-12-07: Taiwan's MOEA joined US authorities in probing illicit AI-server transshipments to China, while US Sen. Ruben Gallego called the KMT 'the biggest hindrance' to Taiwan's defense at the Reagan National Defense Forum; Taiwan Strait PLA sorties remained low tempo (3 aircraft, 6 ships).",
   "current": {
     "status": "Post-election cross-strait standoff: DPP doubled local seats (10) and voters revived nuclear power; Beijing's TAO rejected political shift while Taipei's MAC demanded precondition-free dialogue."
   },
@@ -16,15 +16,24 @@
       "status": "watching",
       "last_checked": "2026-12-05",
       "note": "No new ECFA tariff cuts or Joint Sword drill; CCG Zhujiajian patrolled east of Taiwan (Nov 30) while PLA air sorties dropped near zero (0 Nov 29; 3 Nov 30).",
-      "note_2026-12-05": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills (11 PLA aircraft, 7 PLAN ships Dec 5); TAO courted Kinmen magistrate-elect Chen Yu-jen as Taipei's NT$20,000 payout standoff deepened.",
-      "note_2026-12-06": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills (2 PLA aircraft, 8 ships Dec 6); friction shifted to KMT-TPP 2028 deadlock and undated $14B US arms sale."
+      "note_2026-12-06": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills (2 PLA aircraft, 8 ships Dec 6); friction shifted to KMT-TPP 2028 deadlock and undated $14B US arms sale.",
+      "note_2026-12-07": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills (3 PLA aircraft, 6 PLAN ships Dec 7); friction focused on MOEA–US server probe and KMT defense budget."
     }
   ],
   "top_edges": [
     {
+      "to": "nvidia-china-corridor",
+      "type": "enforces",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-07",
+      "activation_count": 2,
+      "context": "Taiwan MOEA confirmed joint US–Taiwan probe into illegal third-country AI-server transshipment to China (Dec 7)."
+    },
+    {
       "to": "luzon-strait-bashi-channel",
       "type": "blockade_resilience",
-      "weight": 2.67,
+      "weight": 2.63,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -33,7 +42,7 @@
     {
       "to": "china-maritime-militia",
       "type": "gray_zone_quarantine",
-      "weight": 2.26,
+      "weight": 2.22,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -41,6 +50,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-07",
+      "headline": "Taiwan MOEA joined US AI-server transshipment probe (judicial cases underway), while US Sen. Gallego called KMT 'the biggest hindrance' to Taiwan's defense.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Reuters (2026-12-07)",
+        "Taipei Times / Taiwan News (2026-12-06/07)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-06",
       "headline": "TPP Chair Huang Kuo-chang said Dec 6 the party received zero KMT outreach on 2028 cooperation, President Lai defended defense spending Dec 5, Trump left a $14B US arms sale undated, and Germany's Taipei envoy said Taiwan ties are 'not Beijing's call'.",
@@ -61,17 +80,6 @@
         "Al Jazeera (2026-12-04)",
         "Focus Taiwan (2026-12-05)",
         "SCMP (2026-12-05)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "Taiwan Premier Cho Jung-tai refused Dec 4 to countersign the KMT's NT$20,000 handout bill while drafting a foreign-agent registry and slamming Beijing's post-election Taitung fruit approvals; Doublethink Lab exposed 243 AI-driven fake Threads accounts (25M+ views) removed by Meta.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Focus Taiwan (2026-12-04)",
-        "Taipei Times (2026-12-04)",
-        "RTI (2026-12-04)"
       ],
       "significance": "high"
     }

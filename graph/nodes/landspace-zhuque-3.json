@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "hardtech_space",
   "created": "2026-11-26",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-07",
   "plain_english_explainer": "Zhuque-3 is a stainless-steel, liquid methane-fueled reusable launch vehicle built by Beijing-based private space company LandSpace and designed for up to 20 first-stage reuses. It represents China's closest commercial counterpart to SpaceX's Falcon 9 and is critical to lowering launch costs for China's satellite mega-constellations.",
   "summary": "Nov 2026 baseline (04-hardtech-robotics-space): Completed China's first powered vertical land recovery of an orbital-class first-stage booster during the Zhuque-3 Y2 mission on 2026-08-19, with booster reflight cadence now the critical 2027 watch.",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "qianfan-guowang-constellations",
       "type": "launch_cadence_enabler",
-      "weight": 8.46,
+      "weight": 8.32,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-07",
+      "headline": "CNSA released China's first Reusable Launch Vehicle Standard System (v1.0, 10 sections/65 branches) at Airshow China Dec 7 alongside CASC's 30-engine Long March-9B first-stage display.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Global Times (2026-12-07)",
+        "SCMP (2026-12-07)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-29",
       "headline": "Commercial space divergence: Shenzhen startup tested QY-11 150t methane gas-generator (Nov 28) and InterstellOr picked WeLight QH-1 (Nov 26), but rival i-Space pushed reusable Hyperbola-3 debut to 2027 amid tighter STAR Market IPO reusability rules.",

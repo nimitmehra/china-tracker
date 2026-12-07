@@ -4,7 +4,7 @@
   "type": "company_champion",
   "cluster": "hardtech_space",
   "created": "2026-11-26",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-07",
   "plain_english_explainer": "Unitree Robotics is a Hangzhou-based robotics firm that popularized low-cost quadruped and bipedal humanoid robots for research, education, and commercial markets. Its 2026 IPO on Shanghai's STAR Market made it a bellwether public benchmark for China's domestic robotics hardware dominance.",
   "summary": "Unitree Robotics has slid ~55% from its post-IPO peak as CSRC informally slowed humanoid-robot IPOs and MIIT unveiled draft mandatory consumer-humanoid ethics rules (Dec 3–4) requiring machine-identity reminders and a one-click emotional shutdown switch.",
   "current": {
@@ -13,6 +13,15 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-07",
+      "headline": "Caixin (Dec 7) reported humanoid-robotics VC pullback deepening (>40% monthly drop from summer peaks, state funds pausing reviews over subsidized-order valuation padding) after Unitree's ~55% post-IPO slide.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "Caixin Global (2026-12-07)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-04",
       "headline": "China's humanoid-robot sector faced an informal CSRC IPO slowdown over local-government-subsidized revenue after Unitree slid ~55% from its post-IPO peak, while MIIT unveiled draft mandatory ethics rules requiring an 'emotional shutdown' kill switch.",

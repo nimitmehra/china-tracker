@@ -5,7 +5,7 @@
   "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "summary": "Weekly audit (Dec 5) maintains leaning_a: Huawei's 100M+ HarmonyOS milestone, DeepSeek/MiniMax Ascend runs, and Tianwen-2 autonomous sampling reinforce domestic stack resilience, offset by Nvidia's SEC 10-Q delay (NVDA -7.81%) and TSMC's $100B/$265B Phoenix expansion.",
   "evidence_for_a": [
     {
@@ -88,7 +88,8 @@
     "2026-12-04: MiniMax launched 2.74T M4 natively for Huawei Ascend 950DT & Alibaba Zhenwu M890 (+42% HK surge); Alibaba dropped open-weight Qwen4-35B-A3B; AZSPACE launched private orbital-station prototype DEAR-6/11; Zhejiang Univ. DeepAxtiv BCI posted 100% depression response.",
     "2026-12-05: Alibaba opened Qwen-powered BermudaScope scientific AI platform globally, beating published benchmarks on 105 MIPLIB optimization problems (CONFIRMED_ACTION).",
     "2026-12-05 (Weekly Audit, CONFIRMED_ACTION): Huawei HarmonyOS (5/6/7) crossed 100M+ active devices (103M+) confirming mainland consumer-OS decoupling from Android, while CNSA's Tianwen-2 completed autonomous surface sampling on fast-spinning asteroid 2016 HO3.",
-    "2026-12-06 [CORROBORATED_PATTERN]: Global AI HBM crunch opened a mobile DRAM window for CXMT (24Gb LPDDR5X / 32Gb DDR5 on DUV), while BYD's sodium-ion grid battery passed UL 9540A-2026 fire testing (CONFIRMED_ACTION)."
+    "2026-12-06 [CORROBORATED_PATTERN]: Global AI HBM crunch opened a mobile DRAM window for CXMT (24Gb LPDDR5X / 32Gb DDR5 on DUV), while BYD's sodium-ion grid battery passed UL 9540A-2026 fire testing (CONFIRMED_ACTION).",
+    "2026-12-07 [CONFIRMED_ACTION]: Moore Threads powered on a 20,000-GPU MTT S5000 AI cluster (+9.3% despite lock-up expiry), CNSA issued China's first reusable-rocket standards (v1.0) alongside CASC's 30-engine LM-9B, and AZSpace launched DEAR-6/11 orbital lab."
   ],
   "evidence_for_b": [
     {
@@ -170,7 +171,8 @@
     "2026-12-04: Jensen Huang admitted China chip smuggling under oath as Senate backed 3-bill NDAA curbs & subpoenaed Lutnick; DeepSeek 3-tier safety policy signaled closed-source frontier shift; SMIC (-4.51%) & Baidu (-3.81%) fell; Unitree slid ~55% amid informal humanoid-IPO slowdown & MIIT ethics rules.",
     "2026-12-05: Nvidia delayed its SEC Form 10-Q citing material weaknesses in Taiwan-to-China chip controls (NVDA -7.81%, SMIC -4.51%, CNXT -4.45%), while TSMC broke ground on Phoenix Fab 5 (CONFIRMED_ACTION).",
     "2026-12-05 (Weekly Audit, CONFIRMED_ACTION): TSMC pledged an additional $100B in US fab expansion ($265B cumulative Phoenix commitment) alongside President Trump, accelerating leading-edge AI silicon onshoring outside the Taiwan Strait.",
-    "2026-12-06 [CONFIRMED_ACTION]: China's MPS cybersecurity bureau found training-data compliance violations at >60% of audited AI firms and dengbao failures at >200 services, raising regulatory drag on downstream startups."
+    "2026-12-06 [CONFIRMED_ACTION]: China's MPS cybersecurity bureau found training-data compliance violations at >60% of audited AI firms and dengbao failures at >200 services, raising regulatory drag on downstream startups.",
+    "2026-12-07 [CONFIRMED_ACTION]: Taiwan MOEA confirmed a joint US–Taiwan probe into illegal AI-server transshipment to China (NVDA -7.81% Fri), while US COINS Act biotech curbs (Dec 7 comment close) froze cross-border pharma VC/JV deals."
   ],
   "falsifiers": {
     "favors_a_if": [

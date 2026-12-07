@@ -4,7 +4,7 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "plain_english_explainer": "CXMT is China's national champion in DRAM memory manufacturing, now holding roughly 8% of global DRAM market share and spearheading China's domestic High-Bandwidth Memory (HBM) program. It matters because HBM is the single most critical memory bottleneck preventing domestic AI accelerators like Huawei's Ascend from matching Nvidia's cluster performance at scale.",
   "summary": "CXMT committed RMB 900M ($135M) on Dec 3 for a 20% stake in ASR Microelectronics' custom edge-AI chip unit (ASR Chuangxin, valued at ~RMB 3.5B), vertically integrating domestic DRAM memory with low-power on-device AI ASICs outside EUV bottlenecks.",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "huawei-ascend-ecosystem",
       "type": "hbm_bottleneck",
-      "weight": 8.46,
+      "weight": 8.32,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -23,6 +23,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-07",
+      "headline": "Reportedly moving from HBM3E samples to initial production on DUV/TSV stacking, though yields remain estimated at 25%–40% vs. SK hynix >70%.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "DigiTimes / CryptoBriefing (2026-12-07)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-06",
       "headline": "Global AI HBM memory crunch (Micron pivot) opened a mobile DRAM window for CXMT scaling 24Gb LPDDR5X and 32Gb DDR5 on DUV multi-patterning, even as HBM3/3E bottlenecks drove 20%-50% Huawei Ascend 910C/950DT price hikes.",

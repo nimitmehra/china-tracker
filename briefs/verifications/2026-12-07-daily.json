@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-07",
+  "edition": "daily",
+  "status": "FLAG",
+  "claims_checked": 64,
+  "critical_issues": [],
+  "minor_issues": [
+    "Section III (Markets & Economy table): Rows 2\u20139 contained an unescaped pipe (`|`) between the 1D and 1M moves inside the `Move (1D / 1M)` column, breaking the 4-column Markdown table into 5 columns; replaced with ` / ` inline.",
+    "Section II (India Bengal water project): Added parenthetical plain-number equivalents (`110.8-billion-rupee` and `342,000 hectares`) alongside the verified Indian `crore`/`lakh` figures so general international readers immediately grasp the scale."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9,
+  "word_count": 2975,
+  "render_stats": {
+    "total_words": 2965,
+    "total_points": 12,
+    "max_point_words": 160,
+    "market_rows": 9,
+    "critical_lint_count": 0,
+    "warning_lint_count": 0
+  },
+  "elapsed_s": 581.8
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,10 +13,10 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-06",
-      "brief_appearances_14d": 9,
+      "last_seen": "2026-12-07",
+      "brief_appearances_14d": 10,
       "urgency": "high",
-      "summary": "TPP Chair Huang Kuo-chang said Dec 6 the party received zero KMT outreach on 2028 cooperation, President Lai defended defense spending Dec 5, Trump left a $14B US arms sale undated, and Germany's Taipei envoy said Taiwan ties are 'not Beijing's call'.",
+      "summary": "Taiwan MOEA confirmed a joint US–Taiwan probe into illicit AI-server transshipments to China (Dec 7, CONFIRMED_ACTION), while US Sen. Ruben Gallego called the KMT 'the biggest hindrance' to Taiwan's defense.",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race."
     },
     {
@@ -24,10 +24,10 @@
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-06",
-      "brief_appearances_14d": 9,
+      "last_seen": "2026-12-07",
+      "brief_appearances_14d": 10,
       "urgency": "high",
-      "summary": "SCMP (Dec 5, REPORTED) detailed Chinese ships flying PRC flags and broadcasting 'All crew are Chinese' on AIS to clear Iranian patrols in Hormuz, keeping Brent contained at $91.63/bbl even as Qatari LNG bottlenecks hold Asian spot gas near $28/mmBtu.",
+      "summary": "Fresh IRGC/maritime tanker/mine incidents near Hormuz/Fujairah and CIA Director Ratcliffe's naval-blockade remarks lifted Brent +1.79% to $93.27/bbl (Dec 7, CONFIRMED_ACTION), keeping Chinese refiner costs elevated.",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions."
     },
     {
@@ -46,10 +46,10 @@
       "title": "Kim Jong-un First Formal State Visit to China (Nov 30–Dec 3)",
       "status": "event_section",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-06",
-      "brief_appearances_14d": 7,
+      "last_seen": "2026-12-07",
+      "brief_appearances_14d": 8,
       "urgency": "high",
-      "summary": "KCNA/Rodong Sinmun (Dec 6, CONFIRMED_ACTION) hailed Kim Jong-un's Dec 1-3 Beijing summit with Xi Jinping as concluding 'the most significant year' in DPRK-China ties.",
+      "summary": "Third consecutive Xi–Kim readout omission of 'denuclearization' after Kim's Dec 1–3 Beijing visit prompted South Korea's presidential office (Dec 6, CONFIRMED_ACTION) to warn prolonged silence sends the 'wrong signal'.",
       "china_angle": "Tests Beijing's effort to reassert diplomatic leverage over Pyongyang amid deepening DPRK-Russia alignment ahead of 2027 US-China talks."
     },
     {
@@ -132,12 +132,12 @@
     {
       "id": "china-global-climate-ocean-diplomacy",
       "title": "UN High Seas Treaty (BBNJ) Secretariat Contest & Post-COP31 Climate Friction",
-      "status": "watching",
+      "status": "event_section",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05",
-      "brief_appearances_14d": 2,
-      "urgency": "medium",
-      "summary": "COP31 concluded in Antalya without an overarching cover agreement as Chinese envoys Liu Zhenmin and Li Gao blamed US absence while defending fossil-fuel backstops; simultaneously, China's installed nuclear capacity passed ~63–64 GW, surpassing France for #2 globally.",
+      "last_seen": "2026-12-07",
+      "brief_appearances_14d": 3,
+      "urgency": "high",
+      "summary": "Promoted to event_section (3 appearances in 14d): Ahead of UN High Seas Treaty (BBNJ) COP1, Beijing attacked a US-backed merged Chile–Belgium secretariat bid as an 'unauthorized backroom deal' while lobbying for Xiamen (Dec 6, CONFIRMED_ACTION).",
       "china_angle": "Highlights Beijing's bid to anchor multilateral environmental institutions as Washington retreats, and Western-LatAm coordination to block it."
     },
     {
@@ -205,6 +205,39 @@
       "urgency": "medium",
       "summary": "Gazprom reported the 828-km Belogorsk-Khabarovsk Far Eastern pipeline is 98.5% complete ahead of Jan 2027 flows (+12 bcm/yr, lifting Russian pipeline gas to China toward 56 bcm/yr while Power of Siberia 2 stays stalled; REPORTED).",
       "china_angle": "Secures a second overland, sanctions-proof Russian gas artery without Beijing conceding to Moscow on Power of Siberia 2."
+    },
+    {
+      "id": "us-china-biotech-coins-curbs",
+      "title": "US COINS Act Biotech Curbs & Beijing Biopharma Export Controls",
+      "status": "watching",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Public comments closed Dec 7 on US Treasury COINS Act draft rules restricting US VC/equity/JV investment in Chinese biotech (final rules ~March 2027); paired with Beijing's proposed biopharma export controls, US VCs and global pharmas paused deals and pivoted to in-licensing.",
+      "china_angle": "Severs US-China biotech equity/JV bridges and forces Western pharmas into pure in-licensing models."
+    },
+    {
+      "id": "eu-china-ukraine-diplomacy",
+      "title": "EU Dual Visits to Beijing (Tusk & Wadephul) Linking Trade to Ukraine",
+      "status": "watching",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Polish PM Donald Tusk (with ~40 executives) and German FM Johann Wadephul arrived in Beijing Dec 7–9 pressing China to use its Russia leverage for Ukraine peace amid EU–China tariff friction.",
+      "china_angle": "Tests whether Beijing can wedge European capitals bilaterally while withholding MOFCOM tariff retaliation."
+    },
+    {
+      "id": "china-transnational-repression-un",
+      "title": "UN Pushback on China's Extraterritorial Ethnic Unity Law",
+      "status": "watching",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "The US and 12 nations issued a joint UNGA Third Committee statement condemning extraterritorial penal clauses in China's July 1 Ethnic Unity Law, drawing an 89-nation Chinese counter-statement and HKSAR rebuttal (Dec 7, CONFIRMED_ACTION).",
+      "china_angle": "Formalizes Beijing's domestic legal toolkit for pressuring overseas Uyghur, Tibetan, and Mongol diaspora communities."
     }
   ]
 }

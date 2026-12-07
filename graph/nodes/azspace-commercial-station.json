@@ -4,9 +4,9 @@
   "type": "tech_capability",
   "cluster": "hardtech_space",
   "created": "2026-12-04",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-07",
   "plain_english_explainer": "AZSPACE is a Beijing private aerospace startup building China's first commercial orbital space station as a low-cost alternative to the state-run Tiangong station. It matters because its linked DEAR-6/DEAR-11 microgravity lab and orbital-docking testbed opens a cheaper pipeline for space-based pharma and semiconductor materials ahead of the ISS's ~2030 retirement.",
-  "summary": "Beijing startup AZSPACE launched DEAR-6 and DEAR-11 (~600 kg linked private orbital-station prototype) into 360 km LEO on a Kuaizhou-11 rocket (reported Dec 3–4) to run 76 commercial microgravity experiments for ~1 year and test automated orbital rendezvous and docking at >60% lower cost than Tiangong.",
+  "summary": "2026-12-07: Private Beijing startup AZSpace launched its dual-module DEAR-6 / DEAR-11 uncrewed commercial space-station prototype via Kuaizhou-11 Y10 (~600 kg, 76 payloads), including Northwestern Polytechnical University's first wireless 32-channel EEG brain-implant experiment on mice in orbit.",
   "current": {
     "status": "DEAR-6/DEAR-11 in ~360 km LEO; 1-year microgravity lab and automated docking test underway."
   },
@@ -15,7 +15,7 @@
     {
       "to": "landspace-zhuque-3",
       "type": "commercial_space_ecosystem",
-      "weight": 2.42,
+      "weight": 2.38,
       "directness": 1,
       "last_activated": "2026-12-04",
       "activation_count": 1,
@@ -24,7 +24,7 @@
     {
       "to": "pla-asat-orbital-weapons",
       "type": "dual_use_rendezvous_overlap",
-      "weight": 1.45,
+      "weight": 1.43,
       "directness": 2,
       "last_activated": "2026-12-04",
       "activation_count": 1,
@@ -32,6 +32,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-07",
+      "headline": "Launched dual-module DEAR-6 / DEAR-11 uncrewed commercial space-station prototype carrying 76 payloads including China's first wireless 32-channel BCI mice experiment in orbit.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-07)",
+        "Futurism (2026-12-06)",
+        "The Star (2026-12-07)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-04",
       "headline": "AZSPACE launched DEAR-6 and DEAR-11 (~600 kg private orbital-station prototype) into 360 km LEO on a Kuaizhou-11 rocket to host 76 microgravity experiments and test automated orbital rendezvous/docking.",

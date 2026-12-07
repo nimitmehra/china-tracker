@@ -4,7 +4,7 @@
   "type": "macro_pillar",
   "cluster": "wider_world",
   "created": "2026-11-26",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "plain_english_explainer": "This European Commission trade regulation imposes strict quantitative border caps on imported hybrid vehicles (HEVs, PHEVs, and MHEVs) entering the EU under WTO safeguard rules. It matters because it closes the major tariff loophole Chinese automakers used after Brussels levied up to 45% anti-subsidy duties on pure electric cars, blocking excess units outright rather than merely taxing them.",
   "summary": "EU Commission Implementing Regulation 2026/2614 took effect December 1, 2026, imposing a hard 191,780-unit 200-day quota on China-built hybrid cars (through June 18, 2027); MOFCOM has reserved WTO rights without yet imposing retaliatory duties.",
   "current": {
@@ -24,7 +24,8 @@
       "added": "2026-11-26",
       "last_checked": "2026-12-04",
       "note_2026-12-05": "UNCHANGED (ACTIVE): Dec 1 191,780-unit hybrid cap live with no MOFCOM retaliation in 36h; EU added Dec 4 anti-subsidy duties on Chinese tyres and thermal paper ahead of German FM Wadephul's Dec 7-9 Beijing visit.",
-      "note_2026-12-06": "UNCHANGED (ACTIVE): Dec 1 191,780-unit hybrid cap and Dec 4 tyre/thermal-paper duties live with no MOFCOM retaliation in 36h; He Lifeng held Dec 5 stabilization talks with French FM Lescure ahead of Wadephul's Dec 7-9 visit."
+      "note_2026-12-06": "UNCHANGED (ACTIVE): Dec 1 191,780-unit hybrid cap and Dec 4 tyre/thermal-paper duties live with no MOFCOM retaliation in 36h; He Lifeng held Dec 5 stabilization talks with French FM Lescure ahead of Wadephul's Dec 7-9 visit.",
+      "note_2026-12-07": "UNCHANGED (ACTIVE): Dec 1 hybrid cap and Dec 4 tyre/thermal-paper duties live with no MOFCOM retaliation; Polish PM Tusk and German FM Wadephul in Beijing Dec 7–9."
     }
   ],
   "top_edges": [
@@ -39,6 +40,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-07",
+      "headline": "Polish PM Donald Tusk and German FM Johann Wadephul arrived in Beijing (Dec 7–9) linking EU–China trade/tariffs to Ukraine peace leverage; no MOFCOM retaliation to Dec 1 hybrid cap or Dec 4 tyre duties.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "FMPRC (2026-12-07)",
+        "Bloomberg (2026-12-07)",
+        "Lianhe Zaobao (2026-12-07)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-05",
       "headline": "Vice Premier He Lifeng held Dec 5 videolink talks with French FM Roland Lescure (at Paris's request) and Ding Xuexiang addressed the Zhengzhou-Luxembourg Air Silk Road Forum, signaling bilateral stabilization ahead of German FM Wadephul's Dec 7-9 Beijing visit.",

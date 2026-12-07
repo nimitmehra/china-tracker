@@ -4,13 +4,13 @@
   "type": "company_champion",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "plain_english_explainer": "One of China's largest and historically most financially conservative property developers, backed by state-owned Shenzhen Metro Group. Because markets long viewed Vanke as a bellwether for surviving state-affiliated developers, its recurring debt extensions signal how deeply the property slump continues to drain sector liquidity.",
-  "summary": "China Vanke faces a live Dec 8 creditor vote (>90% approval bar) on its second extension bid for RMB 1.1988B bond 22 Vanke MTN004 (5% upfront, 95% deferred 3 years), with 2202.HK sliding -3.75% to HK$1.795 (-21.62% 1M) on Dec 4.",
+  "summary": "2026-12-07: HK shares (2202.HK) rallied +5.01% to HK$1.885 (+11% intraday) on the Dec 7 Politburo property-stabilization pledge, one day ahead of the Dec 8 bondholder vote (>90% bar for 5% upfront / 95% 3-year deferral of RMB 1.2B 22 Vanke MTN004 due Dec 15).",
   "current": {
     "equity_2202_hk": "HK$1.795 (-3.75% 1D, -21.62% 1M, 2026-12-04)",
     "next_catalyst": "Dec 8 creditor vote (>90% bar) on 5% upfront / 95% 3-yr deferral of Dec 15 RMB 1.1988B bond",
-    "hk_price": "HK$1.795 (-3.75% 1D, -21.62% 1M)"
+    "hk_price": "HK$1.885 (+5.01% 1D, -14.90% 1M on 2026-12-07)"
   },
   "active_triggers": [
     {
@@ -26,7 +26,8 @@
       "last_checked": "2026-12-04",
       "note_2026-12-04": "ACTIVE (MATERIAL UPDATE): 2202.HK fell -3.75% to HK$1.795 (-21.62% 1M) on Dec 4; Dec 3 convener filing set 5% upfront / 95% 3-year deferral terms with >90% approval bar for Dec 8 vote.",
       "note_2026-12-05": "UNCHANGED (ACTIVE): 2202.HK at HK$1.795 (-3.75% 1D, -21.62% 1M); no new filings in 36h ahead of Dec 8 creditor vote (>90% bar for 5% upfront / 95% 3-year deferral of RMB 1.2B MTN004).",
-      "note_2026-12-06": "UNCHANGED (ACTIVE): Weekend hold at HK$1.795 (-3.75% Fri) ahead of Dec 8 creditor vote (>90% bar for 5% upfront / 95% 3-year deferral of RMB 1.2B MTN004)."
+      "note_2026-12-06": "UNCHANGED (ACTIVE): Weekend hold at HK$1.795 (-3.75% Fri) ahead of Dec 8 creditor vote (>90% bar for 5% upfront / 95% 3-year deferral of RMB 1.2B MTN004).",
+      "note_2026-12-07": "ACTIVE (UPDATED): HK shares jumped +5.01% to HK$1.885 on Dec 7 Politburo property pledge ahead of Dec 8 creditor vote (>90% bar for RMB 1.2B MTN004 due Dec 15)."
     }
   ],
   "top_edges": [
@@ -41,6 +42,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-07",
+      "headline": "China Vanke (2202.HK) jumped +5.01% to HK$1.885 on Dec 7 Politburo property pledge ahead of Dec 8 bondholder vote on RMB 1.2B MTN004.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "market-data.json (2026-12-07)",
+        "SCMP (2026-12-07)",
+        "Investing.com (2026-12-07)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-04",
       "headline": "2202.HK fell -3.75% to HK$1.795 (-21.62% 1M) on Dec 4 after convener SPD Bank disclosed Dec 3 extension terms for 22 Vanke MTN004 (RMB 1.1988B): 5% upfront, 95% deferred 3 years to Dec 2029 at 3.00%, requiring >90% creditor approval on Dec 8.",
@@ -88,17 +100,6 @@
         "market-data.json (2026-11-30)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "Vanke formally tabled 5% upfront / 95% 3-year deferral terms on its RMB 1.2B bond maturing Dec 15 (creditor vote Dec 8), while peer state-backed CR Land President Xu Rong resigned amid reported scrutiny; Vanke HK (2202.HK) closed HK$1.81 (+4.02% 1D, -17.73% 1M, -27.31% 3M).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "The Standard (2026-11-27)",
-        "Economic Times (2026-11-27)",
-        "market-data.json (2026-11-29)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [

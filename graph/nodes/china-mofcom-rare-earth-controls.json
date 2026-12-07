@@ -4,7 +4,7 @@
   "type": "commodity_chokepoint",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "plain_english_explainer": "MOFCOM is China's central trade ministry that administers export licenses and dual-use technology controls across global supply chains. Because China controls roughly 90% of global rare-earth refining and supplies ~85% of India's permanent magnets, MOFCOM licensing decisions directly dictate production risk for Indian EV, wind, and defense manufacturers.",
   "summary": "Nov 2026 baseline (07-india-china-direct): As of November 2026, MOFCOM extended its temporary suspension of secondary rare-earth export curbs by only two months to January 10, 2027, while maintaining strict export licensing on heavy rare earths vital for permanent magnets.",
   "current": {
@@ -24,7 +24,8 @@
       "last_checked": "2026-12-04",
       "note_2026-12-04": "UNCHANGED (WATCHING): Jan 10, 2027 secondary rare-earth suspension cliff intact with no new India-specific MOFCOM circulars in 36h; India's IREL launched Vietnam concentrate pilot trials.",
       "note_2026-12-05": "UNCHANGED (WATCHING): Jan 10, 2027 secondary rare-earth suspension cliff intact with no new India-specific MOFCOM circulars in 36h; Pentagon waivers past Jan 1 softened US cliff.",
-      "note_2026-12-06": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circulars in 36h; Jan 10, 2027 secondary-curb suspension cliff intact."
+      "note_2026-12-06": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circulars in 36h; Jan 10, 2027 secondary-curb suspension cliff intact.",
+      "note_2026-12-07": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular in 36h; Jan 10, 2027 secondary-curb cliff intact (REMX -4.78% Fri)."
     }
   ],
   "top_edges": [
@@ -40,7 +41,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "export_control_escalation",
-      "weight": 4.38,
+      "weight": 4.3,
       "directness": 1,
       "last_activated": "2026-11-28",
       "activation_count": 2,

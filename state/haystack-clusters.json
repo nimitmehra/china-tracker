@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -162,6 +162,13 @@
           "epistemic": "CONFIRMED_ACTION",
           "detail": "CCG-4304 crossed PCG flagship BRP Teresa Magbanua's bow at ~73m and fired a water cannon inside the Philippine EEZ (>100 nm NW of Burgos, Ilocos Norte) shielding Tan Suo Er Hao (Day 9 near Luzon Strait subsea cables).",
           "source": "Inquirer.net / Manila Times / Desk 05 (2026-12-05)"
+        },
+        {
+          "date": "2026-12-07",
+          "channel": "Philippine Coast Guard / Maritime Domain Awareness",
+          "epistemic": "CONFIRMED_ACTION",
+          "detail": "Acoustic/cable-sensor test ship Bei Diao 996 lingered NW of Itbayat, Batanes on Dec 7 after Tan Suo Er Hao and Dian Ke 1 Hao exited the Philippine EEZ.",
+          "source": "ABS-CBN / GMA Network / Desk 05 (2026-12-07)"
         }
       ],
       "falsifier": "No official MFA/CCG echo and absence of CMM/CCG patrol expansion north of Luzon over next 90 days."
@@ -328,6 +335,14 @@
           "weight": 0.0,
           "detail": "Philippine HR 1653 accused SeaLight's Ray Powell and Defense Sec. Teodoro of 'China-tagging' Chinese-Filipino schools; Powell rebutted in Philstar (Dec 5) alleging UFWD/PCERC 'one-China'/BRI curriculum embedding.",
           "source": "The Philippine Star / Desk 08 (2026-12-05)"
+        },
+        {
+          "date": "2026-12-07",
+          "channel": "Regional Press / Defense Commentary",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "Business Insider Africa (Dec 7) flagged scrutiny of China's 26-year Namibia satellite-tracking station post-Shiyan-33 (no operational proof); House of Saud/MEE/Militarnyi claimed Pakistan deployed Chinese HQ-9s/JF-17s to Saudi Arabia without official confirmation.",
+          "source": "Business Insider Africa / House of Saud / Desk 06 & 08 (2026-12-07)"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

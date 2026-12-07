@@ -1,0 +1,49 @@
+{
+  "id": "moore-threads",
+  "name": "Moore Threads (Domestic AI GPU Designer)",
+  "type": "company",
+  "cluster": "ai_semis",
+  "created": "2026-12-07",
+  "last_updated": "2026-12-07",
+  "plain_english_explainer": "A Shanghai STAR Market-listed Chinese graphics-chip designer founded by former Nvidia China executives that builds domestic GPUs for AI training and inference. Its ability to scale multi-thousand-chip clusters tests whether China can build a credible non-Nvidia AI compute bench beyond Huawei Ascend.",
+  "summary": "2026-12-07: Powered on a 20,000-GPU MTT S5000 AI training cluster for an unnamed Chinese customer; shares rallied up to +9.3% on Dec 7 as state-backed investors held firm through a 186M-share (~40% equity) post-IPO lock-up expiry.",
+  "current": {
+    "status": "20,000-GPU MTT S5000 cluster powered on; +9.3% rally on Dec 7 despite 186M-share lock-up expiry",
+    "verification_gap": "Real-world training efficiency and software maturity remain unverified independently"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "nvidia-china-corridor",
+      "type": "substitutes",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-07",
+      "activation_count": 2,
+      "context": "Domestic GPU scaling targets Nvidia's restricted China AI-training market (Dec 7)."
+    },
+    {
+      "to": "huawei-ascend-ecosystem",
+      "type": "complements",
+      "weight": 3.0,
+      "directness": 2,
+      "last_activated": "2026-12-07",
+      "activation_count": 2,
+      "context": "20,000-GPU MTT S5000 cluster deepens China's domestic AI-chip bench alongside Huawei Ascend (Dec 7)."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-07",
+      "headline": "Delivered, racked, and powered on a 20,000-GPU MTT S5000 AI training cluster; stock jumped up to +9.3% despite 186M-share (~40% equity) lock-up expiry as state-backed investors held.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-07)",
+        "Caixin Global (2026-12-07)",
+        "Investing.com (2026-12-07)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

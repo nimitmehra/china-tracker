@@ -27,7 +27,7 @@
     {
       "to": "kweichow-moutai",
       "type": "defensive_rotation",
-      "weight": 3.81,
+      "weight": 3.75,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,

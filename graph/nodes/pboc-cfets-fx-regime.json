@@ -4,9 +4,9 @@
   "type": "institution",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "plain_english_explainer": "The PBOC is China's central bank, which manages the onshore yuan through the China Foreign Exchange Trade System (CFETS) by setting a daily midpoint fixing with a strict plus-or-minus 2% trading band. Monitoring the gap between the daily fix, onshore CNY, and freely traded offshore CNH reveals whether Beijing is absorbing capital-flight pressure or actively steering currency expectations.",
-  "summary": "PBOC fixed USD/CNY at 6.7050 on Dec 4—~361 pips weaker than 6.6689 onshore spot and 6.666 CNH as DXY reached 105.17—actively leaning against rapid yuan appreciation to protect exporters.",
+  "summary": "2026-12-07: Official Nov PBOC/SAFE data showed FX reserves fell $21.5B to $3.384T on USD strength (DXY 104.72), while PBOC extended gold buying to 25 consecutive months (+640k oz to 78.94M oz / $288.4B). PBOC set Dec 7 USD/CNY fix at 6.7073 (>410 pips weaker than spot 6.6654) to cap yuan gains.",
   "current": {
     "usdcny_fix": "6.7050 (2026-12-04)",
     "usdcny_spot": "6.6689 (+0.12% 1D)",
@@ -16,14 +16,24 @@
     "usd_cnh_spot": 6.662,
     "pboc_fix_2026_12_04": 6.705,
     "usd_cny": "6.6693 (2026-12-06, +0.14% 1D)",
-    "usd_cnh": "6.662 (2026-12-04, +0.09% 1D)"
+    "usd_cnh": "6.662 (2026-12-04, +0.09% 1D)",
+    "fx_and_gold": "FX reserves $3.384T (-$21.5B Nov); gold 78.94M oz (25th straight month); Dec 7 fix 6.7073 vs spot 6.6654 / CNH 6.6620"
   },
   "active_triggers": [],
   "top_edges": [
     {
+      "to": "china-cgb-lgfv-debt-complex",
+      "type": "anchors",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-07",
+      "activation_count": 2,
+      "context": "PBOC extended gold buying to 25th month (78.94M oz) and fixed CNY at 6.7073 (>410 pips weak) Dec 7."
+    },
+    {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "tariff_fx_tension",
-      "weight": 3.81,
+      "weight": 3.75,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -31,6 +41,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-07",
+      "headline": "Nov FX reserves dipped $21.5B to $3.384T while PBOC bought gold for 25th straight month (+640k oz to 78.94M oz) and fixed USD/CNY at 6.7073 (>410 pips weaker than spot 6.6654).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "PBOC / SAFE (2026-12-07)",
+        "The Standard HK / Morningstar (2026-12-07)",
+        "InvestingLive (2026-12-07)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-06",
       "headline": "Weekend USD/CNY held 6.6693 (Dec 6) vs USD/CNH 6.662 (~73-pip gap) despite US 10Y yields at 5.022% and DXY at 104.9, backed by trade-surplus flows and managed fixings.",
@@ -77,16 +98,6 @@
       "sources": [
         "Newsquawk (2026-11-30)",
         "market-data.json (2026-11-30)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "Onshore USD/CNY traded at 6.6541 (-0.15% 1D) and offshore USD/CNH at 6.6480 (-0.16% 1D) vs PBOC's Nov 27 midpoint fix of 6.7075 (~534 pips weaker than spot), signaling PBOC leaning against yuan appreciation ahead of the EU's Dec 1 hybrid cap.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Market Data (2026-11-29)",
-        "Desk 09 (2026-11-29)"
       ],
       "significance": "medium"
     }

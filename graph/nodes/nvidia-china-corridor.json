@@ -4,12 +4,12 @@
   "type": "corridor_zone",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "plain_english_explainer": "This corridor encompasses US Commerce Department (BIS) export controls governing Nvidia's AI chips—from banned flagship Blackwell processors to contested H20/H200 licenses and overseas cloud rentals—and their spillover onto global partners like TSMC and ASML. It matters because every tightening or loophole in this policy corridor directly dictates both Chinese frontier AI compute access and the pace of Beijing's irreversible pivot to domestic silicon.",
-  "summary": "US export-control pressure escalated sharply Dec 3–4 as Jensen Huang admitted under oath that Nvidia chips are smuggled into China, senators backed a 3-bill NDAA curb package and subpoenaed Sec. Lutnick, banks paused ByteDance's $1.2B Brazil data-center loan, and leaked files linked A800-trained Chinese satellite AI to Iranian strikes on US bases.",
+  "summary": "2026-12-07: Taiwan's MOEA confirmed a joint US–Taiwan probe into illicit third-country transshipment of high-end AI servers (with restricted Nvidia chips) to mainland China, with multiple judicial cases underway and server makers pausing select shipments; NVDA fell -7.81% Fri to $138.81.",
   "current": {
     "status": "NVDA $156.67 (+2.70% 1D, -23.44% 1M); Huang admitted China chip diversion to House panels; DOJ witness subpoena active; Chinese hyperscalers weighing 2027 budget shift.",
-    "nvda_price": "$138.81 (-7.81% 1D, -30.64% 1M)",
+    "nvda_price": "$138.81 (-7.81% 1D, -30.64% 1M as of 2026-12-04)",
     "sec_10q_status": "Delayed citing material weaknesses in Taiwan shipment controls"
   },
   "active_triggers": [],
@@ -26,7 +26,7 @@
     {
       "to": "megaspeed-international",
       "type": "export_control_leakage",
-      "weight": 4.92,
+      "weight": 4.84,
       "directness": 1,
       "last_activated": "2026-12-05",
       "activation_count": 2,
@@ -35,7 +35,7 @@
     {
       "to": "smic",
       "type": "duv_servicing_risk",
-      "weight": 4.38,
+      "weight": 4.3,
       "directness": 1,
       "last_activated": "2026-11-28",
       "activation_count": 2,
@@ -43,6 +43,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-07",
+      "headline": "Taiwan MOEA confirmed joint US–Taiwan probe into illegal third-country AI-server transshipment to China (judicial cases underway; NVDA -7.81% Fri).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Reuters (2026-12-07)",
+        "Taiwan News (2026-12-07)",
+        "market-data.json (2026-12-07)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-06",
       "headline": "Unsealed Congressional transcripts (Dec 5-6) showed Trump demanded 50% of Nvidia's China H200 sales before settling on 25%; separately, BIS remote-access rules threaten Nscale's ~$3B leases to ByteDance and Tencent (REPORTED); NVDA at $138.81 (-7.81% 1D, -30.64% 1M).",
@@ -73,28 +84,6 @@
         "SCMP / Bloomberg (2026-12-02)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "Ahead of Jensen Huang's Dec 1 Congressional testimony, Nvidia paused Dell/Supermicro AI-server shipments to Malaysia, Singapore, Thailand, and Indonesia and launched mandatory 'Fleet Intelligence' chip-tracking software; separately, EU Trade Commissioner Šefčovič formally backed the Netherlands against the US MATCH Act targeting ASML (Nov 30).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "WSJ via TradingView / Free Malaysia Today (2026-12-01)",
-        "SCMP / The Hindu (2026-12-01)",
-        "France 24 (2026-12-01)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-05",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "detail": "Nvidia (NVDA -7.81%) delayed its SEC Form 10-Q citing 'material weaknesses' in internal controls while reviewing Taiwan-assembled Blackwell shipments diverted via Malaysia to China; separately CNN/Tesari (REPORTED) linked blacklisted Zhipu to Nvidia-reliant cloud firm Capital Online.",
-      "sources": [
-        "Investing.com (2026-12-05)",
-        "Hindustan Times (2026-12-05)",
-        "CNN (2026-12-05)"
-      ]
     }
   ],
   "historical_summaries": [

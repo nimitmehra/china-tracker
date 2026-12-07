@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-07",
   "plain_english_explainer": "This infrastructure cluster pairs Chinese Export-Import Bank financing to modernize Bangladesh's Mongla Port with Beijing's bid to fund comprehensive dredging and river management along the transboundary Teesta River. Because the Teesta sits near India's narrow Siliguri Corridor, Chinese hydrological and port presence in Bangladesh represents Beijing's sharpest eastern strategic wedge in South Asia.",
   "summary": "Nov 2026 baseline (08-pakistan-sasia-influence): Following PM Tarique Rahman's Jun 2026 Beijing visit, Dhaka locked in a $335.78 million China Exim Bank loan for Mongla Port while advancing Chinese-backed feasibility talks on Teesta management.",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "india-china-sr-eastern-corps-mechanism",
       "type": "siliguri_wedge",
-      "weight": 8.46,
+      "weight": 8.32,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-07",
+      "headline": "India asked West Bengal to revive the ₹11,080.57 crore Mahananda Irrigation Project pilot (underground pipelines) to tap Teesta water upstream of China's $1B Bangladesh river project.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "The New Indian Express (2026-12-07)",
+        "Dawn Pakistan (2026-12-07)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-02",
       "headline": "Bangladesh's Department of Textiles signed a Zhejiang Agricultural Business College MoU targeting man-made fibers and technical-textile R&D.",

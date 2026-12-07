@@ -4,15 +4,54 @@
   "type": "institution",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-12-07",
   "plain_english_explainer": "The 24-member executive council elected at the 2022 20th Party Congress that sits atop China's Party-state and oversees major political, economic, and military decisions. Losing four sitting members in a single five-year term marks an unprecedented rate of elite turnover in post-Mao Chinese politics.",
-  "summary": "Nov 2026 baseline (01-ccp-politics-society): Depleted to 20 active seats following the 2026-11-24 probe of Chen Jining, who became the fourth sitting member purged since 2022 after He Weidong, Zhang Youxia, and Ma Xingrui.",
+  "summary": "2026-12-07: Chaired by Xi Jinping (20 active of 24 seats), the pre-CEWC Politburo upgraded 2027 fiscal policy to 'more proactive and effective,' retained 'moderately loose' monetary policy, elevated 'employment-first' and halting investment decline, pledged property stabilization and a 'capital market stabilization mechanism,' and reviewed CCDI's 2027 anti-graft report.",
   "current": {
-    "status": "Depleted to 20 active seats following the 2026-11-24 probe of Chen Jining, who became the fourth sitting member purged since 2022 after He Weidong, Zhang Youxia, and Ma Xingrui."
+    "status": "20 active seats (4 purged since 2022); Dec 7 meeting set pro-growth 2027 fiscal/equity tone alongside CCDI discipline."
   },
   "active_triggers": [],
-  "top_edges": [],
+  "top_edges": [
+    {
+      "to": "ccdi",
+      "type": "directs",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-07",
+      "activation_count": 2,
+      "context": "Dec 7 Politburo reviewed CCDI 2027 anti-corruption priorities same day Meng Qingfeng probe broke."
+    },
+    {
+      "to": "china-cgb-lgfv-debt-complex",
+      "type": "steers",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-07",
+      "activation_count": 2,
+      "context": "Dec 7 Politburo fiscal upgrade lifted HK equities but 10Y CGB stayed pinned at 1.558%–1.57%."
+    },
+    {
+      "to": "china-vanke",
+      "type": "supports",
+      "weight": 3.0,
+      "directness": 2,
+      "last_activated": "2026-12-07",
+      "activation_count": 2,
+      "context": "Dec 7 Politburo property-stabilization pledge lifted Vanke +5.01% ahead of Dec 8 bondholder vote."
+    }
+  ],
   "recent_signals": [
+    {
+      "date": "2026-12-07",
+      "headline": "Dec 7 Politburo meeting upgraded 2027 fiscal guidance to 'more proactive and effective,' kept 'moderately loose' monetary policy, pledged property/equity stabilization, and reviewed CCDI 2027 work report.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Xinhua (2026-12-07)",
+        "SCMP (2026-12-07)",
+        "Lianhe Zaobao (2026-12-07)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-26",
       "headline": "Depleted to 20 active seats following the 2026-11-24 probe of Chen Jining, who became the fourth sitting member purged since 2022 after He Weidong, Zhang Youxia, and Ma Xingrui.",

@@ -15,7 +15,7 @@
     {
       "to": "central-military-commission",
       "type": "political_vetting",
-      "weight": 8.46,
+      "weight": 8.32,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
