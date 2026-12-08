@@ -4,11 +4,13 @@
   "type": "macro_pillar",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-08",
   "plain_english_explainer": "Beijing's cross-ministerial policy campaign aimed at halting destructive, zero-sum price wars ('involution' or neijuan) driven by chronic overcapacity across Chinese manufacturing and internet platforms. Its success or failure determines whether Chinese firms restore domestic profitability and reduce the export dumping fueling U.S. and European tariff retaliation.",
   "summary": "Beijing's anti-involution drive faces acute industrial resistance: Caixin reported Dec 3 that Chinese battery makers announced ~100 expansion projects totaling 2,608.5 GWh in Jan–Jul 2026 (~1.5x 2025 output), while NIO's Q3 operating loss more than doubled to RMB 750.2M on chip/material inflation and price wars.",
   "current": {
-    "status": "Active across solar, EVs, steel, and digital delivery platforms in November 2026 via SAMR/MIIT cost-accounting standards and subsidy curbs, yet major solar manufacturers still booked heavy Q3 2026 losses and auto margins remain compressed."
+    "status": "Active across solar, EVs, steel, and digital delivery platforms in November 2026 via SAMR/MIIT cost-accounting standards and subsidy curbs, yet major solar manufacturers still booked heavy Q3 2026 losses and auto margins remain compressed.",
+    "trade_surplus_11m_2026": "$1.16T record (Nov exports +30.2% YoY, imports +41.8% YoY on AI/chip price inflation)",
+    "corporate_distress": "Jinke Property below RMB 1 delisting threshold; GAC selling 51% of logistics unit (~RMB 2.2B) amid EV price war; BYD -2.57%, CATL -2.21%, Aluminum -2.11%."
   },
   "active_triggers": [],
   "top_edges": [
@@ -33,7 +35,7 @@
     {
       "to": "byd",
       "type": "margin_pressure",
-      "weight": 8.32,
+      "weight": 8.19,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -42,7 +44,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "dumping_countermeasure",
-      "weight": 8.32,
+      "weight": 8.19,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -51,7 +53,7 @@
     {
       "to": "catl",
       "type": "overcapacity_adjustment",
-      "weight": 6.24,
+      "weight": 6.14,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -59,6 +61,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-08",
+      "headline": "11M trade surplus hit record $1.16T (IC export value +112.1% vs +3.1% volume), while domestic distress deepened: Jinke neared delisting (<RMB 1), GAC sold 51% of logistics arm (~RMB 2.2B), and BYD (-2.57%)/CATL (-2.21%)/Aluminum (-2.11%) fell.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "GAC / Reuters (2026-12-08)",
+        "Caixin Global (2026-12-07)",
+        "market-data.json (2026-12-08)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-03",
       "headline": "Caixin reported 2,608.5 GWh of planned battery capacity announced Jan–Jul 2026 testing Beijing's capacity freeze, while NIO's Q3 operating loss doubled to RMB 750.2M on component inflation.",
@@ -77,17 +90,6 @@
         "S&P Global (2026-11-28)",
         "Mysteel (2026-11)",
         "Reuters (2026-11-28)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-11-28",
-      "headline": "DIHK survey (Nov 27) showed ~83% of German industrial firms in China face intense local price/tech pressure; Meituan Q3 adjusted profit (RMB 1.9B) missed RMB 2.2B consensus on instant-retail price war; lithium carbonate (CNY 84k–88k/mt) and polysilicon (CNY 39.5/kg) stayed in glut with 10M steel exports at 95.5 Mt.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Caixin / DIHK (2026-11-27)",
-        "SCMP (2026-11-27)",
-        "Mysteel / ISSB (2026-11-27)"
       ],
       "significance": "high"
     },

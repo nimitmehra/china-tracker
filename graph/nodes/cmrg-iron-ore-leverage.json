@@ -4,21 +4,23 @@
   "type": "state_entity",
   "cluster": "markets_commodities",
   "created": "2026-12-05",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-08",
   "plain_english_explainer": "China Mineral Resources Group (CMRG) is Beijing's centralized state-owned iron-ore buyer, created to pool Chinese steelmakers' purchasing power against global mining giants like BHP, Rio Tinto, and Fortescue. When CMRG freezes purchases from a miner, it uses China's ~70% share of seaborne iron-ore demand to force price concessions and shift contracts toward yuan settlement.",
   "summary": "CMRG's 5-month purchase freeze on Australian miner Fortescue's Super Special Fines swelled Chinese port stocks to 16.94M tonnes (+460% YoY, near 8-year high) by Dec 4–5, keeping CFR China iron ore capped at $90–$92/t and weighing on dry-bulk shipping (BDRY -2.31%) amid weak property-steel demand.",
   "current": {
     "fortescue_port_stocks_mt": 16.94,
     "total_port_iron_ore_mt": "155-167",
     "cfr_iron_ore_usd_t": "90-92",
-    "bdry_1d": "-2.31% ($13.93)"
+    "bdry_1d": "-2.31% ($13.93)",
+    "iron_ore_62fe": "$88.60–$88.95/t (Dalian 640.50 CNY/t, multi-week low on 2026-12-08)",
+    "fortescue_status": "CMRG 5-month shipment freeze intact, yet Fortescue launched RMB 3B Panda bond to tap cheap onshore liquidity."
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "deflation_demand_proxy",
-      "weight": 2.42,
+      "weight": 2.38,
       "directness": 1,
       "last_activated": "2026-12-05",
       "activation_count": 1,
@@ -26,6 +28,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-08",
+      "headline": "Iron ore fell to $88.60–$88.95/t (Dalian 640.50 CNY/t) as Politburo omitted concrete property-stimulus totals; Fortescue launched RMB 3B Panda bond despite CMRG's 5-month shipment freeze.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Shanghai Metals Market (2026-12-08)",
+        "Market Index / Grafa (2026-12-08)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-04",
       "epistemic": "CONFIRMED_ACTION",

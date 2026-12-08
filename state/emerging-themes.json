@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,10 +13,10 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-07",
-      "brief_appearances_14d": 10,
+      "last_seen": "2026-12-08",
+      "brief_appearances_14d": 11,
       "urgency": "high",
-      "summary": "Taiwan MOEA confirmed a joint US–Taiwan probe into illicit AI-server transshipments to China (Dec 7, CONFIRMED_ACTION), while US Sen. Ruben Gallego called the KMT 'the biggest hindrance' to Taiwan's defense.",
+      "summary": "Taiwan Air Force commissioned its first two US-built MQ-9B SeaGuardian ISR drones (Dec 8, CONFIRMED_ACTION) even as KMT–TPP froze ~NT$21.45B (~$650M) of the 2027 defense budget, drawing US Sen. Gallego's rebuke.",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race."
     },
     {
@@ -24,10 +24,10 @@
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-07",
-      "brief_appearances_14d": 10,
+      "last_seen": "2026-12-08",
+      "brief_appearances_14d": 11,
       "urgency": "high",
-      "summary": "Fresh IRGC/maritime tanker/mine incidents near Hormuz/Fujairah and CIA Director Ratcliffe's naval-blockade remarks lifted Brent +1.79% to $93.27/bbl (Dec 7, CONFIRMED_ACTION), keeping Chinese refiner costs elevated.",
+      "summary": "Dec 8 reporting (REPORTED) alleged Chinese specialists helped Iran rebuild TEM missile/drone engine lines (Beijing denied), while CREA's Dec 8 survey found 75% of experts say Hormuz risks are accelerating China's shift to renewables.",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions."
     },
     {
@@ -189,10 +189,10 @@
       "title": "BLF Reko Diq Siege & Balochistan Mineral-Corridor Security Spillover",
       "status": "event_section",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-08",
+      "brief_appearances_14d": 2,
       "urgency": "high",
-      "summary": "BLF militants raided Barrick Mining's Reko Diq copper-gold camp in Chagai (Dec 4-5, CONFIRMED_ACTION), killing 8 (3 foreigners) and halting operations next to China's Saindak mine ahead of the late-Dec 15th CPEC JCC.",
+      "summary": "UNSC, Australia, and Beijing condemned the Reko Diq mine raid (9 dead); PM Sharif assured Australian PM Albanese of foreign-worker safety (Dec 8, CONFIRMED_ACTION) as Islamabad priced a $471M London bond.",
       "china_angle": "Exposes acute Chagai kinetic fragility next to China's Saindak mine and elevates security conditions on CPEC Phase-II financing."
     },
     {
@@ -222,22 +222,33 @@
       "title": "EU Dual Visits to Beijing (Tusk & Wadephul) Linking Trade to Ukraine",
       "status": "watching",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-08",
+      "brief_appearances_14d": 2,
       "urgency": "medium",
-      "summary": "Polish PM Donald Tusk (with ~40 executives) and German FM Johann Wadephul arrived in Beijing Dec 7–9 pressing China to use its Russia leverage for Ukraine peace amid EU–China tariff friction.",
+      "summary": "Xi Jinping hosted Polish PM Donald Tusk on Dec 8 on Ukraine and trade deficits the same day Russian Security Council Secretary Sergei Shoigu held the 21st China–Russia Strategic Security Consultation in Beijing (CONFIRMED_ACTION).",
       "china_angle": "Tests whether Beijing can wedge European capitals bilaterally while withholding MOFCOM tariff retaliation."
     },
     {
       "id": "china-transnational-repression-un",
       "title": "UN Pushback on China's Extraterritorial Ethnic Unity Law",
-      "status": "watching",
+      "status": "event_section",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
+      "brief_appearances_14d": 2,
+      "urgency": "high",
+      "summary": "Promoted to event_section (high urgency): Days after 13 nations condemned China's transnational repression at the UN, AFP arrested Sydney accountant Yixin Shen (Dec 8, CONFIRMED_ACTION) under Operation Gravensteen for MSS espionage targeting exiled HK lawmaker Ted Hui.",
+      "china_angle": "Formalizes Beijing's domestic legal toolkit for pressuring overseas Uyghur, Tibetan, and Mongol diaspora communities."
+    },
+    {
+      "id": "hong-kong-iomed-global-south-law",
+      "title": "Hong Kong Inaugural IOMed Forum & Global South Legal Diplomacy",
+      "status": "watching",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
       "brief_appearances_14d": 1,
       "urgency": "medium",
-      "summary": "The US and 12 nations issued a joint UNGA Third Committee statement condemning extraterritorial penal clauses in China's July 1 Ethnic Unity Law, drawing an 89-nation Chinese counter-statement and HKSAR rebuttal (Dec 7, CONFIRMED_ACTION).",
-      "china_angle": "Formalizes Beijing's domestic legal toolkit for pressuring overseas Uyghur, Tibetan, and Mongol diaspora communities."
+      "summary": "Hong Kong hosted the inaugural International Organization for Mediation (IOMed) forum on Dec 8 (CONFIRMED_ACTION) as signatory/acceding membership reached 51 states across the Global South.",
+      "china_angle": "Beijing is repurposing Hong Kong's common-law brand into a non-Western dispute-resolution hub to offset G7 sanctions and national-security reputational damage."
     }
   ]
 }

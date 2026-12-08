@@ -1,0 +1,58 @@
+{
+  "id": "zhang-guoqing",
+  "name": "Zhang Guoqing",
+  "type": "person",
+  "cluster": "ccp",
+  "created": "2026-12-08",
+  "last_updated": "2026-12-08",
+  "plain_english_explainer": "A sitting Politburo member and China's third-ranked Vice Premier overseeing industry, state-owned enterprises, and emergency management, with a background running defense conglomerates and serving as Liaoning Party Secretary. Dispatched concurrently as Shanghai Party Secretary in December 2026, he plays a 'firefighter' stabilization role mirroring Zhang Dejiang's 2012 Chongqing posting and is now a leading contender for the Politburo Standing Committee in late 2027.",
+  "summary": "Appointed Dec 7–8, 2026 to concurrently serve as Shanghai Party Secretary while retaining his Vice Premier and Politburo posts, ending a 13-day vacuum after Chen Jining's CCDI probe.",
+  "current": {
+    "role": "Vice Premier of the State Council & concurrent Shanghai Party Secretary (20th Politburo member)",
+    "status": "Stabilizing Shanghai governance and markets ahead of the late-2027 21st Party Congress."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "chen-jining",
+      "type": "succeeds_ousted",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-08",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+2.0): Replaced purged Shanghai Party Secretary Chen Jining after 13-day vacancy."
+    },
+    {
+      "to": "shanghai-municipal-leadership",
+      "type": "crisis_stabilization",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-08",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+2.0): Dispatched Dec 7–8 as concurrent Shanghai Party Secretary via 2012 Chongqing playbook."
+    },
+    {
+      "to": "twentieth-politburo",
+      "type": "pbsc_contender",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-08",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+2.0): Concurrent Vice Premier + Shanghai role positions Zhang for 21st Party Congress PBSC elevation."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-08",
+      "headline": "Beijing named Vice Premier Zhang Guoqing as concurrent Shanghai Party Secretary, ending a 13-day vacancy after Chen Jining's ouster via the 2012 Zhang Dejiang Chongqing playbook.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "China Daily Asia (2026-12-08)",
+        "SCMP (2026-12-08)",
+        "Caixin Global (2026-12-08)",
+        "HKFP (2026-12-08)"
+      ],
+      "significance": "high"
+    }
+  ]
+}

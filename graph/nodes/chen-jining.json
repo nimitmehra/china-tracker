@@ -4,11 +4,11 @@
   "type": "person",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "plain_english_explainer": "A 62-year-old UK-trained environmental scientist who rose from Tsinghua University President and Beijing Mayor to become Shanghai Communist Party Secretary and a sitting member of China's 24-seat Politburo. Because the Shanghai Party chief post is a traditional launching pad to China's supreme Politburo Standing Committee, his sudden purge jolts both 2027 succession math and foreign business confidence.",
-  "summary": "Nov 2026 baseline (01-ccp-politics-society): Placed under formal CCDI investigation on 2026-11-24 for suspected serious violations of discipline and law, five days after his last public appearance in Shanghai, with no permanent successor yet named.",
+  "summary": "Placed under formal CCDI investigation on 2026-11-24; Beijing ended the 13-day Shanghai Party Secretary vacancy on Dec 7–8 by dispatching Vice Premier Zhang Guoqing concurrently, while probe-expansion risk to municipal/Tsinghua technocrats remains open.",
   "current": {
-    "status": "Under CCDI investigation (Nov 24); Shanghai Party Secretary seat still vacant on Day 5 (Nov 29) with Acting Mayor Zhu Zhongming maintaining continuity."
+    "status": "Under CCDI investigation (Nov 24); Shanghai Party Secretary vacancy filled Dec 7–8 by concurrent Vice Premier Zhang Guoqing."
   },
   "active_triggers": [
     {
@@ -21,11 +21,12 @@
         "xi-jinping"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-08",
       "note_2026-12-04": "UNCHANGED (WATCHING): Day 10 of Shanghai Party Secretary vacancy with no permanent successor named; no confirmed purge expansion to Tsinghua/environment cadres.",
       "note_2026-12-05": "MATERIAL DELTA (STILL WATCHING): Day 11 of Shanghai Party Secretary vacancy; Reuters (Dec 4, REPORTED) says CSRC reviews of Chen-linked tech funds forced AI startups StepFun and Infinigence to halt HK IPO plans.",
       "note_2026-12-06": "UNCHANGED (WATCHING): Day 12 of Shanghai Party Secretary vacancy; no replacement named by CCDI or Xinhua in 36h.",
-      "note_2026-12-07": "UNCHANGED (WATCHING): Day 13 of Shanghai Party Secretary vacancy; no permanent replacement named ahead of Dec 7 Politburo meeting."
+      "note_2026-12-07": "UNCHANGED (WATCHING): Day 13 of Shanghai Party Secretary vacancy; no permanent replacement named ahead of Dec 7 Politburo meeting.",
+      "note_2026-12-08": "UPDATED / VACANCY FILLED (STILL WATCHING PROBE EXPANSION): Vice Premier Zhang Guoqing named concurrent Shanghai Party Secretary Dec 7–8 (2012 Chongqing playbook); probe-expansion watch to Tsinghua/municipal cadres remains open."
     }
   ],
   "top_edges": [
@@ -41,7 +42,7 @@
     {
       "to": "twentieth-politburo",
       "type": "elite_attrition",
-      "weight": 8.32,
+      "weight": 8.19,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -49,6 +50,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-08",
+      "headline": "Beijing ended the 13-day Shanghai Party Secretary vacancy by naming Vice Premier Zhang Guoqing concurrently; watch remains open on whether Chen's probe expands to Tsinghua/municipal cadres.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "China Daily Asia (2026-12-08)",
+        "SCMP (2026-12-08)",
+        "Caixin Global (2026-12-08)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-29",
       "headline": "Shanghai Party Secretary vacancy entered Day 5 post-CCDI probe with no permanent successor named; Acting Mayor Zhu Zhongming maintained administrative continuity as active 20th Politburo dropped to 20 seats.",

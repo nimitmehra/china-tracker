@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -94,6 +94,14 @@
           "weight": 0.0,
           "detail": "Free Press Journal (Dec 5) amplified an earlier BBC Hindi report quoting Upper Subansiri (Arunachal) villagers alleging PLA grazing-land encroachment; Arunachal CM/Home Minister rejected claims and no satellite confirmation exists.",
           "source": "Free Press Journal / The Hindu / Desk 07 (2026-12-05)"
+        },
+        {
+          "date": "2026-12-08",
+          "channel": "AI Deepfake / Social Media (Fact-Checker Debunk)",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "Indian fact-checkers BOOM and NewsMeter (Dec 8) debunked a viral AI-manipulated video falsely showing EAM S. Jaishankar admitting a 25–250 km Chinese border incursion (forged from Nov 1 Atlanta ANI footage; attribution unconfirmed).",
+          "source": "BOOM / NewsMeter / Desk 08 (2026-12-08)"
         }
       ],
       "falsifier": "Independent attribution showing campaigns are purely commercial click-farms unrelated to CCP United Front / MPS networks."
@@ -343,6 +351,14 @@
           "weight": 0.0,
           "detail": "Business Insider Africa (Dec 7) flagged scrutiny of China's 26-year Namibia satellite-tracking station post-Shiyan-33 (no operational proof); House of Saud/MEE/Militarnyi claimed Pakistan deployed Chinese HQ-9s/JF-17s to Saudi Arabia without official confirmation.",
           "source": "Business Insider Africa / House of Saud / Desk 06 & 08 (2026-12-07)"
+        },
+        {
+          "date": "2026-12-08",
+          "channel": "Paywalled Intelligence Trade (Headline Only)",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "[HEADLINE ONLY — DO NOT PROMOTE] Intelligence Online (Dec 8) reported on Nouvelles d'Europe as a CCP United Front Work Department (UFWD) Paris vehicle; logged at 0.0 weight pending open-text corroboration.",
+          "source": "Intelligence Online / Desk 08 (2026-12-08)"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

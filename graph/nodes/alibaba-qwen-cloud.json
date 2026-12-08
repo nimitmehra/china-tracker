@@ -4,17 +4,30 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-08",
   "plain_english_explainer": "Alibaba Cloud is China's largest cloud infrastructure provider, and its Qwen research team produces one of the world's most widely adopted families of open-weight large language models. It matters because Alibaba sits at the intersection of China's global open-source AI influence and the severe capital-allocation strain of funding massive power-intensive data centers amid a brutal domestic token price war.",
   "summary": "Nov 2026 baseline (03-ai-compute-semis): On 2026-11-26, Alibaba sold $482M in ZTO Express shares—its second major divestment in two months—to sharpen capital focus on its Qwen3.8 model family, proprietary Zhenwu V900 silicon, and 20 GW global data-center buildout.",
   "current": {
     "status": "On 2026-11-26, Alibaba sold $482M in ZTO Express shares—its second major divestment in two months—to sharpen capital focus on its Qwen3.8 model family, proprietary Zhenwu V900 silicon, and 20 GW global data-center buildout.",
     "equity_9988_hk": "HK$83.75 (-2.84% 1D, -23.24% 1M, 2026-12-04)",
-    "hk_price": "HK$83.75 (-2.84% 1D, -23.24% 1M)"
+    "hk_price": "HK$83.75 (-2.84% 1D, -23.24% 1M)",
+    "hk_share_price": "HK$85.80 (+1.48% 1D, -17.97% 1M on 2026-12-08)",
+    "latest_release": "HappyWan 45-second single-pass 1080p AI video model launched Dec 7–8 on Alibaba Cloud and Western platforms (fal, ComfyUI, Runway, Pika)."
   },
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-08",
+      "headline": "Alibaba launched HappyWan (45-second single-pass 1080p AI video with audio) across Alibaba Cloud and Western creator platforms (fal, ComfyUI, Runway, Pika).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-08)",
+        "TechNode (2026-12-07)",
+        "Alibaba Cloud (2026-12-07)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-04",
       "headline": "Alibaba released open-weight Qwen4-35B-A3B (Apache 2.0, 3B active, 1M context, day-0 llama.cpp/vLLM support for 24GB GPUs) while MiniMax M4 added Alibaba T-Head Zhenwu M890 support; 9988.HK fell -2.84% to HK$83.75 (-23.24% 1M) in offshore tech selling.",

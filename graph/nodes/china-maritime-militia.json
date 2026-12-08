@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
   "summary": "2026-12-07: PCG tracked 3 dual-use Chinese survey ships (Tan Suo Er Hao, Dian Ke 1 Hao, Bei Diao 996) inside the Philippine EEZ off northern Luzon (2 exited Dec 7; Bei Diao 996 lingered NW of Itbayat), while CCG entered Senkaku/Diaoyu waters Dec 5–6 (22nd intrusion in 2026).",
   "current": {
@@ -21,10 +21,9 @@
         "type-076-sichuan"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-04",
-      "note_2026-12-05": "ELEVATED GRAY-ZONE (UNCHANGED ON KINETIC RED-LINE): CCG-4304 fired water cannon and crossed BRP Teresa Magbanua's bow at 73m off Ilocos Norte shielding Tan Suo Er Hao (Day 9); no fatal collision, blockade, or cable cut.",
-      "note_2026-12-06": "ELEVATED GRAY-ZONE (UNCHANGED ON KINETIC RED-LINE): US Amb. Lipton condemned CCG-4304's Dec 5 double water-cannon clash off Ilocos Norte; no fatal collision, blockade, or cable cut.",
-      "note_2026-12-07": "ELEVATED GRAY-ZONE (UNCHANGED ON KINETIC RED-LINE): 3 dual-use Chinese survey ships in Philippine EEZ (2 exited Dec 7, Bei Diao 996 lingered) + 22nd Senkaku intrusion; no fatal collision, blockade, or cable cut."
+      "last_checked": "2026-12-08",
+      "note_2026-12-07": "ELEVATED GRAY-ZONE (UNCHANGED ON KINETIC RED-LINE): 3 dual-use Chinese survey ships in Philippine EEZ (2 exited Dec 7, Bei Diao 996 lingered) + 22nd Senkaku intrusion; no fatal collision, blockade, or cable cut.",
+      "note_2026-12-08": "UNCHANGED ON KINETIC RED-LINE (WATCHING): 4th straight day of CCG Senkaku intrusions, 39 Yellow Sea PMZ encounters (AMTI), NZ joined US/PH water-cannon condemnation, Bei Diao 996 lingered off Batanes; no fatal collision/blockade/cable cut."
     }
   ],
   "top_edges": [
@@ -39,6 +38,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-08",
+      "headline": "CCG entered Senkaku territorial waters for 4th straight day (Dec 8, CONFIRMED_ACTION), AMTI logged 39 Yellow Sea PMZ China–ROK encounters (CORROBORATED_PATTERN), and NZ joined US/PH condemning Dec 5 water-cannon clash.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Nippon.com (2026-12-08)",
+        "CSIS AMTI (2026-12-07)",
+        "Inquirer.net (2026-12-08)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-07",
       "headline": "Three dual-use Chinese survey ships operated in Philippine EEZ off Luzon (Bei Diao 996 lingering NW of Itbayat); CCG conducted 22nd Senkaku/Diaoyu intrusion of 2026 (Dec 5–6).",
@@ -80,16 +90,6 @@
         "Cebu Daily News / GMA Network (2026-12-03)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Philippine military (AFP) dismissed PLA Southern Theater Command's Nov 29 Scarborough Shoal 'combat-readiness patrol' claim as disinformation, while CAS mothership Tan Suo Er Hao entered Day 7 inside the Philippine EEZ off Ilocos Norte.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "The Defense Post (2026-12-01)",
-        "ABS-CBN News (2026-12-02)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [

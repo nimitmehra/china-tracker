@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "pla_maritime",
   "created": "2026-12-07",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "plain_english_explainer": "China's eight major state-owned defense conglomerates—including AVIC (aircraft), CETC (electronics), Norinco (land systems), CSSC (shipbuilding), and CASC/CASIC (missiles and space)—that manufacture the PLA's hardware. Tracking their annual revenues shows whether Beijing's military anti-corruption purges are actually slowing factory-floor weapons output.",
   "summary": "2026-12-07: SIPRI's Top 100 report confirmed China's 8 state defense giants rebounded +3.2% YoY to $98.0B in 2025 arms revenues (13% global share), recovering from 2024's ~10% corruption-probe slump despite 5 of 7 CMC seats remaining vacant.",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "central-military-commission",
       "type": "tests",
-      "weight": 5.0,
+      "weight": 4.92,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -24,7 +24,7 @@
     {
       "to": "type-076-sichuan",
       "type": "produces",
-      "weight": 5.0,
+      "weight": 4.92,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -32,6 +32,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-08",
+      "headline": "AECC publicly unveiled the clean-sheet 'Tianshan' stealth-fighter turbofan at Zhuhai Airshow (Dec 7–8, CONFIRMED_ACTION display; fleet-installation claims REPORTED as rehearsal J-20As flew WS-10 nozzles).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-08)",
+        "CCTV / Lianhe Zaobao (2026-12-07/08)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-07",
       "headline": "SIPRI Top 100 (Dec 7) showed China's 8 state defense conglomerates grew arms revenues +3.2% YoY to $98.0B in 2025 (5 grew, 2 flat, 1 fell), clearing 2024's corruption-probe contract-review slump.",

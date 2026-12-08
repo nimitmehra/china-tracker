@@ -15,7 +15,7 @@
     {
       "to": "chinese-ior-dual-use-survey-fleet",
       "type": "ior_port_realignment",
-      "weight": 6.24,
+      "weight": 6.14,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 3,

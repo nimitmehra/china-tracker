@@ -4,13 +4,14 @@
   "type": "corridor_zone",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "plain_english_explainer": "This corridor encompasses US Commerce Department (BIS) export controls governing Nvidia's AI chips—from banned flagship Blackwell processors to contested H20/H200 licenses and overseas cloud rentals—and their spillover onto global partners like TSMC and ASML. It matters because every tightening or loophole in this policy corridor directly dictates both Chinese frontier AI compute access and the pace of Beijing's irreversible pivot to domestic silicon.",
   "summary": "2026-12-07: Taiwan's MOEA confirmed a joint US–Taiwan probe into illicit third-country transshipment of high-end AI servers (with restricted Nvidia chips) to mainland China, with multiple judicial cases underway and server makers pausing select shipments; NVDA fell -7.81% Fri to $138.81.",
   "current": {
     "status": "NVDA $156.67 (+2.70% 1D, -23.44% 1M); Huang admitted China chip diversion to House panels; DOJ witness subpoena active; Chinese hyperscalers weighing 2027 budget shift.",
-    "nvda_price": "$138.81 (-7.81% 1D, -30.64% 1M as of 2026-12-04)",
-    "sec_10q_status": "Delayed citing material weaknesses in Taiwan shipment controls"
+    "nvda_price": "$130.87 (-5.72% 1D, -27.94% 1M on 2026-12-07)",
+    "sec_10q_status": "Delayed citing material weaknesses in Taiwan shipment controls",
+    "congressional_curbs": "Dec 7 House transcripts exposed 2020 SAMR Mellanox terms; Vance cleared Huang of DOJ probe; 3-bill NDAA push (AI Overwatch, MATCH Act, Chip Security Act); Dutch FME/ASML oppose MATCH Act."
   },
   "active_triggers": [],
   "top_edges": [
@@ -24,9 +25,18 @@
       "context": "Huang's Dec 1 chip-diversion admission, DOJ witness subpoena, and hyperscaler 2027 budget shift accelerate domestic silicon adoption."
     },
     {
+      "to": "deepseek",
+      "type": "export_control_escalation",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-08",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+2.0): Dec 7 House transcripts exposed 2020 SAMR Mellanox pact, accelerating 3-bill NDAA curb push & NVDA -5.72%."
+    },
+    {
       "to": "megaspeed-international",
       "type": "export_control_leakage",
-      "weight": 4.84,
+      "weight": 4.76,
       "directness": 1,
       "last_activated": "2026-12-05",
       "activation_count": 2,
@@ -35,7 +45,7 @@
     {
       "to": "smic",
       "type": "duv_servicing_risk",
-      "weight": 4.3,
+      "weight": 4.23,
       "directness": 1,
       "last_activated": "2026-11-28",
       "activation_count": 2,
@@ -43,6 +53,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-08",
+      "headline": "US House transcripts exposed Nvidia's confidential 2020 SAMR Mellanox pact (no US R&D onshoring, non-discriminatory China supply), sending NVDA -5.72% ($130.87) and accelerating NDAA curb push as Dutch FME/ASML urged EU front against MATCH Act.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "CBS News (2026-12-07)",
+        "SCMP (2026-12-08)",
+        "CNBC (2026-12-08)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-07",
       "headline": "Taiwan MOEA confirmed joint US–Taiwan probe into illegal third-country AI-server transshipment to China (judicial cases underway; NVDA -7.81% Fri).",
@@ -64,15 +85,6 @@
         "NBC News (2026-12-06)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Tencent, Alibaba, and ByteDance are reportedly redirecting portions of 2027 Nvidia budgets (up to half of Tencent's $4.2B plan) to Huawei, T-Head, Cambricon, and Enflame after US remote-cloud curbs.",
-      "epistemic": "REPORTED",
-      "sources": [
-        "Reuters via SCMP / Seeking Alpha (2026-12-02)"
-      ],
-      "significance": "medium"
     },
     {
       "date": "2026-12-02",

@@ -4,7 +4,7 @@
   "type": "flashpoint",
   "cluster": "sasia_influence",
   "created": "2026-12-06",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-08",
   "plain_english_explainer": "Reko Diq is Pakistan's flagship Western-backed copper-gold mine in Chagai, Balochistan, operated by Canada's Barrick Mining right next to China's long-running Saindak mine. When Baloch separatist militants breach a heavily guarded foreign mining camp in Chagai, it exposes acute security fragility across the entire province and raises immediate kinetic risk for nearby Chinese CPEC personnel and Belt and Road financing.",
   "summary": "On Dec 4-5, 2026, seven Balochistan Liberation Front (BLF) militants breached Barrick Mining's Reko Diq camp in Chagai via vehicle bomb, killing 8 (including 3 foreigners) and forcing >1,000 evacuations and an operational halt next to China's Saindak mine ahead of the late-December 15th CPEC JCC.",
   "current": {
@@ -16,7 +16,7 @@
     {
       "to": "cpec-2-0",
       "type": "security_spillover",
-      "weight": 2.46,
+      "weight": 2.42,
       "directness": 1,
       "last_activated": "2026-12-06",
       "activation_count": 1,
@@ -24,6 +24,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-08",
+      "headline": "UNSC, Australia, and Beijing condemned the weekend Reko Diq mine raid (9 dead); PM Sharif assured Australian PM Albanese of foreign-worker safety (Dec 8).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Dawn (2026-12-08)",
+        "Deccan Herald (2026-12-07)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-06",
       "headline": "BLF militants raided Barrick Mining's Reko Diq camp in Chagai (Dec 4-5), killing 8 (3 foreigners) and halting operations next to China's Saindak mine.",

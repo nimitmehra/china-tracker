@@ -17,7 +17,7 @@
     {
       "to": "central-military-commission",
       "type": "strategic_capability",
-      "weight": 7.38,
+      "weight": 7.25,
       "directness": 1,
       "last_activated": "2026-12-06",
       "activation_count": 3,
@@ -26,7 +26,7 @@
     {
       "to": "qianfan-guowang-constellations",
       "type": "orbital_domain_synergy",
-      "weight": 1.38,
+      "weight": 1.36,
       "directness": 2,
       "last_activated": "2026-12-02",
       "activation_count": 1,

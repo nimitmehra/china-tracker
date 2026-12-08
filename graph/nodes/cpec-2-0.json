@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "plain_english_explainer": "CPEC is China's flagship Belt and Road overland corridor connecting Xinjiang to Pakistan's Arabian Sea port of Gwadar via highways, energy grids, and planned railways. Its \"CPEC 2.0\" rebrand shifts focus from debt-heavy infrastructure toward agriculture, IT, and Balochistan minerals, but it remains critical as a strategic bypass of the Malacca Strait and a barometer of Beijing's debt exposure in Islamabad.",
   "summary": "Pakistan widened multi-vector hedging on Dec 2–3—PM Sharif flew to Tehran for the ECO Summit while Finance Minister Aurangzeb met US Treasury Sec. Bessent and US FinCEN targeted UBL's UAE branches—even as CPEC ML-1 rail financing remains unsigned.",
   "current": {
@@ -21,16 +21,16 @@
         "shenzhou-24-suparco"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-04",
-      "note_2026-12-06": "UNCHANGED (WATCHING): No insurgent halt of Chinese CPEC workforces and no ML-1 rail financing close in 36h (Dec 4-5 BLF raid hit Canadian-run Reko Diq camp next to China's Saindak mine); German FM Wadephul visited Islamabad Dec 6.",
-      "note_2026-12-07": "UNCHANGED (WATCHING): No insurgent halt of Chinese CPEC workforces and no ML-1 rail financing close in 36h; US–Pakistan Dec 10 political talks announced."
+      "last_checked": "2026-12-08",
+      "note_2026-12-07": "UNCHANGED (WATCHING): No insurgent halt of Chinese CPEC workforces and no ML-1 rail financing close in 36h; US–Pakistan Dec 10 political talks announced.",
+      "note_2026-12-08": "UNCHANGED (WATCHING): No insurgent halt of Chinese CPEC workforces and no ML-1 rail financing close in 36h; Pakistan priced $471M London bond ahead of Dec 10 US–Pakistan talks."
     }
   ],
   "top_edges": [
     {
       "to": "hangor-class-submarines",
       "type": "iron_brother_security",
-      "weight": 8.32,
+      "weight": 8.19,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -39,14 +39,34 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "space_diplomacy",
-      "weight": 8.32,
+      "weight": 8.19,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
       "context": "Nov 25 Shenzhou-24 launch of Pakistan's first astronaut projects strategic solidarity despite CPEC commercial friction."
+    },
+    {
+      "to": "reko-diq-balochistan-security",
+      "type": "corridor_security_spillover",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-08",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+1.5): UNSC/Beijing condemned Reko Diq raid as Pakistan priced $471M London bond to widen non-China liquidity."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-08",
+      "headline": "Pakistan priced its inaugural $471M (Rs 130B) rupee-linked London bond (12.50% coupon) ahead of Dec 10 US–Pakistan talks, widening non-China liquidity as UNSC and Beijing condemned the Reko Diq raid.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Dawn (2026-12-08)",
+        "ProPakistani (2026-12-08)",
+        "Deccan Herald (2026-12-07)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-07",
       "headline": "US and Pakistan confirmed Dec 10 direct political consultations in Islamabad (first in ~10 years) covering Reko Diq, energy, and Iran ahead of late-Dec CPEC talks; FM Dar assured Canada on worker safety.",
@@ -74,15 +94,6 @@
       "sources": [
         "Dawn (2026-12-04)",
         "Economic Times / The Print (2026-12-03)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "PM Sharif flew to Tehran for the ECO Summit while FinMin Aurangzeb met US Treasury Sec. Bessent and US FinCEN targeted UBL's UAE branches over Iran links.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Dawn (2026-12-03)"
       ],
       "significance": "medium"
     }

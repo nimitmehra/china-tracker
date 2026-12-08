@@ -15,7 +15,7 @@
     {
       "to": "landspace-zhuque-3",
       "type": "commercial_space_ecosystem",
-      "weight": 2.38,
+      "weight": 2.34,
       "directness": 1,
       "last_activated": "2026-12-04",
       "activation_count": 1,
@@ -24,7 +24,7 @@
     {
       "to": "pla-asat-orbital-weapons",
       "type": "dual_use_rendezvous_overlap",
-      "weight": 1.43,
+      "weight": 1.4,
       "directness": 2,
       "last_activated": "2026-12-04",
       "activation_count": 1,

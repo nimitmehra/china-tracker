@@ -1,0 +1,39 @@
+{
+  "id": "comac-c919",
+  "name": "COMAC C919 Program",
+  "type": "program",
+  "cluster": "hardtech_space",
+  "created": "2026-12-08",
+  "last_updated": "2026-12-08",
+  "plain_english_explainer": "China's state-owned Commercial Aircraft Corporation of China (COMAC) flagship narrow-body passenger jet, built to break the Boeing–Airbus duopoly and insulate Chinese civil aviation from Western sanctions. While state bank lessors and domestic airlines are underwriting massive order books, Western engine/avionics dependencies and slow assembly-line scaling remain its binding constraints.",
+  "summary": "Booked 210 C919 firm orders (250 total aircraft including 40 C909s) on opening day of the 16th Zhuhai Airshow (Dec 7, 2026), nearly doubling its 2024 haul, though delivery schedules remain undisclosed.",
+  "current": {
+    "status": "210 new C919 firm orders (incl. 100 SPDB Leasing, 50 BOC Leasing, 40 plateau variants for Air China/Sichuan Airlines); production ramp-up remains bottleneck."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "fifteenth-five-year-plan",
+      "type": "aerospace_self_reliance",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-08",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+2.0): Booked 210 C919 firm orders (250 total jets) at Zhuhai Airshow, underwritten by state bank lessors."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-08",
+      "headline": "COMAC secured 210 C919 firm orders (250 total jets) on Dec 7 at Zhuhai Airshow, nearly doubling its 2024 opening haul, led by state lessors SPDB and BOC.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "China Daily (2026-12-07)",
+        "Yicai Global (2026-12-07)",
+        "AirData News (2026-12-07)",
+        "Caixin Global (2026-12-08)"
+      ],
+      "significance": "high"
+    }
+  ]
+}

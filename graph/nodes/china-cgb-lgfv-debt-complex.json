@@ -4,18 +4,19 @@
   "type": "macro_pillar",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "plain_english_explainer": "Chinese Government Bonds are Beijing's sovereign debt benchmarks and serve as the cleanest real-time gauge of domestic deflation expectations, while Local Government Financing Vehicles (LGFVs) are off-balance-sheet municipal borrowing arms used to fund infrastructure. Beijing's multi-year program swapping opaque LGFV debt into official municipal bonds lowers systemic default risk but channels cautious banks and insurers heavily into long-dated sovereign bonds.",
   "summary": "2026-12-07: Despite the Dec 7 Politburo fiscal upgrade lifting HK equities (Vanke +5.01%, Meituan +3.28%, BYD +3.11%, 3033.HK +1.60%; ICBC -2.06%), 10Y CGB yield stayed pinned at 1.558%–1.57% (~345 bps below US 10Y 5.022%), 30Y at 2.04%–2.06%, and LPR unchanged (3.00%/3.50%)—confirming bond desks still price deflation.",
   "current": {
-    "cgb_10y_yield": "1.55%-1.58%",
-    "cgb_30y_yield": "2.04%-2.06%",
+    "cgb_10y_yield": "1.54%–1.56% (2026-12-08; ~345 bps below US 10Y 5.004%)",
+    "cgb_30y_yield": "~2.02% (2026-12-08)",
     "us_10y_spread": "~-352 bps (US 10Y at 5.076%)",
     "bond_etf_flow": "Record RMB 117B Nov outflow (Zhuhai Huafa credit stress)",
     "us_10y_yield": "5.022%",
     "us_cn_10y_spread_bps": -345,
     "onshore_margin_borrowing": ">RMB 2.2 trillion (REPORTED, Caixin Dec 3, post-CSRC 100%->80% collateral cut)",
-    "cgb_10y": "1.558%–1.57% (2026-12-07); 30Y 2.04%–2.06%; US 10Y 5.022%"
+    "cgb_10y": "1.558%–1.57% (2026-12-07); 30Y 2.04%–2.06%; US 10Y 5.022%",
+    "panda_bond_wave": "Fortescue launched debut RMB 3B (~$451M) Australian corporate Panda bond; Brazil unveiled debut RMB 5B (~$750M) Latin American sovereign Panda bond."
   },
   "active_triggers": [
     {
@@ -28,13 +29,34 @@
         "anti-involution-campaign"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-05",
-      "note_2026-12-06": "UNCHANGED (WATCHING): Weekend close; 10Y CGB held at 1.55%-1.58% (~-345 bps vs US 10Y 5.022%); <1.50% Japanification trigger not breached.",
-      "note_2026-12-07": "UNCHANGED (WATCHING): 10Y CGB held at 1.558%–1.57% Dec 7 (~-345 bps vs US 10Y 5.022%) despite Politburo fiscal upgrade; <1.50% Japanification trigger not breached."
+      "last_checked": "2026-12-08",
+      "note_2026-12-07": "UNCHANGED (WATCHING): 10Y CGB held at 1.558%–1.57% Dec 7 (~-345 bps vs US 10Y 5.022%) despite Politburo fiscal upgrade; <1.50% Japanification trigger not breached.",
+      "note_2026-12-08": "UNCHANGED (WATCHING): 10Y CGB held at 1.54%–1.56% Dec 8 (~345 bps below US 10Y 5.004%); <1.50% Japanification trigger not breached; ultra-low yields drew Fortescue (RMB 3B) and Brazil (RMB 5B) Panda bonds."
     }
   ],
-  "top_edges": [],
+  "top_edges": [
+    {
+      "to": "cmrg-iron-ore-leverage",
+      "type": "deflation_liquidity_divergence",
+      "weight": 3.0,
+      "directness": 2,
+      "last_activated": "2026-12-08",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+1.5): 1.54%–1.56% 10Y CGB drew Fortescue's RMB 3B Panda bond despite CMRG's 5-month freeze and $88.60/t iron ore."
+    }
+  ],
   "recent_signals": [
+    {
+      "date": "2026-12-08",
+      "headline": "10Y CGB held at 1.54%–1.56% (~345 bps below US 10Y 5.004%), drawing Fortescue's debut RMB 3B Australian corporate Panda bond and Brazil's debut RMB 5B sovereign Panda bond.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "ChinaMoney/CFETS (2026-12-08)",
+        "Market Index (2026-12-08)",
+        "Agencia Brasil (2026-12-08)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-07",
       "headline": "10Y CGB stayed pinned at 1.558%–1.57% despite Dec 7 Politburo 'more proactive and effective' fiscal upgrade and HK equity bounce (ICBC -2.06%).",
@@ -53,15 +75,6 @@
       "sources": [
         "market-data.json (2026-12-06)",
         "Trading Economics / SunSirs (2026-12-05)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Onshore margin-financing balances reportedly crossed RMB 2.2 trillion after CSRC cut margin collateral requirements from 100% to 80%, highlighting rising retail equity leverage that CGB yields (1.55%–1.58%) still reject.",
-      "epistemic": "REPORTED",
-      "sources": [
-        "Caixin Global (2026-12-03)"
       ],
       "significance": "medium"
     },

@@ -4,7 +4,7 @@
   "type": "arena",
   "cluster": "wider_world",
   "created": "2026-11-29",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "plain_english_explainer": "Taiwan's domestic electoral balance between the independence-leaning Democratic Progressive Party (DPP) and the Beijing-friendly Kuomintang (KMT) directly shapes Beijing's cross-strait coercion versus United Front outreach. It matters because local mayoral races serve as a mid-term referendum ahead of the 2028 presidential election, while energy votes determine Taiwan's resilience against a potential PLA blockade.",
   "summary": "2026-12-07: Taiwan's MOEA joined US authorities in probing illicit AI-server transshipments to China, while US Sen. Ruben Gallego called the KMT 'the biggest hindrance' to Taiwan's defense at the Reagan National Defense Forum; Taiwan Strait PLA sorties remained low tempo (3 aircraft, 6 ships).",
   "current": {
@@ -14,17 +14,17 @@
     {
       "condition": "Beijing announces new cross-strait trade/ECFA tariff suspensions or large-scale Joint Sword encirclement drills explicitly tied to Taiwan's post-election political trajectory",
       "status": "watching",
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-08",
       "note": "No new ECFA tariff cuts or Joint Sword drill; CCG Zhujiajian patrolled east of Taiwan (Nov 30) while PLA air sorties dropped near zero (0 Nov 29; 3 Nov 30).",
-      "note_2026-12-06": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills (2 PLA aircraft, 8 ships Dec 6); friction shifted to KMT-TPP 2028 deadlock and undated $14B US arms sale.",
-      "note_2026-12-07": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills (3 PLA aircraft, 6 PLAN ships Dec 7); friction focused on MOEA–US server probe and KMT defense budget."
+      "note_2026-12-07": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills (3 PLA aircraft, 6 PLAN ships Dec 7); friction focused on MOEA–US server probe and KMT defense budget.",
+      "note_2026-12-08": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills; Taiwan commissioned first 2 MQ-9B SeaGuardian drones Dec 8 while KMT–TPP froze NT$21.45B of 2027 defense budget."
     }
   ],
   "top_edges": [
     {
       "to": "nvidia-china-corridor",
       "type": "enforces",
-      "weight": 5.0,
+      "weight": 4.92,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -33,7 +33,7 @@
     {
       "to": "luzon-strait-bashi-channel",
       "type": "blockade_resilience",
-      "weight": 2.63,
+      "weight": 2.58,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -42,7 +42,7 @@
     {
       "to": "china-maritime-militia",
       "type": "gray_zone_quarantine",
-      "weight": 2.22,
+      "weight": 2.19,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -50,6 +50,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-08",
+      "headline": "Taiwan Air Force commissioned first two US-built MQ-9B SeaGuardian ISR drones (Dec 8) even as KMT–TPP froze ~NT$21.45B (~$650M) of the 2027 defense budget, drawing US Sen. Gallego's rebuke.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Taipei Times (2026-12-08)",
+        "Taiwan News (2026-12-07)",
+        "Focus Taiwan (2026-12-07)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-07",
       "headline": "Taiwan MOEA joined US AI-server transshipment probe (judicial cases underway), while US Sen. Gallego called KMT 'the biggest hindrance' to Taiwan's defense.",
@@ -68,18 +79,6 @@
         "Focus Taiwan (2026-12-06)",
         "Taipei Times (2026-12-05)",
         "SCMP (2026-12-06)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-05",
-      "headline": "TSMC pledged an additional $100B in US fab expansion at a Phoenix groundbreaking with President Trump and CEO C.C. Wei, clarifying cumulative Arizona investment to $265B and intensifying domestic 'silicon shield' debate.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "TSMC (2026-12-04)",
-        "Al Jazeera (2026-12-04)",
-        "Focus Taiwan (2026-12-05)",
-        "SCMP (2026-12-05)"
       ],
       "significance": "high"
     }

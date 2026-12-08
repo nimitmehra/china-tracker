@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-08",
+  "edition": "daily",
+  "status": "FLAG",
+  "claims_checked": 58,
+  "critical_issues": [],
+  "minor_issues": [
+    "Markets table rounded Hang Seng Tech ETF (3033.HK) price from HK$3.478 to HK$3.48; corrected inline to HK$3.478 to match market_data_compact verbatim.",
+    "Card 6 stated state automaker GAC moved to sell 'half its logistics unit', whereas Stage-1 ground truth specifies a 51% controlling stake; corrected inline to 'a 51% stake in its logistics unit'.",
+    "Python linter logged 1 non-critical warning: total rendered brief is 3,252 words (slightly above the 3,200-word target cap)."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9.2,
+  "word_count": 3254,
+  "render_stats": {
+    "total_words": 3252,
+    "total_points": 14,
+    "max_point_words": 176,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 1
+  },
+  "elapsed_s": 693.1
+}

@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "plain_english_explainer": "CMEC is China's strategic corridor linking landlocked Yunnan province to the Bay of Bengal via oil-gas pipelines, planned railways, and the Kyaukphyu deep-sea port and Special Economic Zone in Myanmar's Rakhine State. It gives Beijing vital Indian Ocean access bypassing the Malacca Strait, making Myanmar's civil war a direct threat to Chinese energy security.",
   "summary": "Nov 2026 baseline (08-pakistan-sasia-influence): In early Nov 2026, Chinese Foreign Minister Wang Yi pressed junta Investment Minister Aung Kyaw Hoe to accelerate CMEC and protect Chinese assets even as the Arakan Army encircles Kyaukphyu.",
   "current": {
@@ -21,18 +21,19 @@
         "chinese-ior-dual-use-survey-fleet"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-04",
+      "last_checked": "2026-12-08",
       "note_2026-12-04": "UNCHANGED (WATCHING): No Arakan Army breach of Kyaukphyu port or China–Myanmar pipelines in 36h; Beijing pledged $450M in Myanmar purchases ahead of Dec 15–20 Naypyitaw expo.",
       "note_2026-12-05": "UNCHANGED (WATCHING): No Arakan Army breach of Kyaukphyu port or China-Myanmar pipelines in 36h; junta and Chinese legislatures affirmed closer ties ahead of Dec 15-20 Naypyitaw expo.",
       "note_2026-12-06": "UNCHANGED (WATCHING): No Arakan Army breach of Kyaukphyu port or China-Myanmar pipelines in 36h, though AA-junta clashes persist around Thaing Chaung.",
-      "note_2026-12-07": "UNCHANGED (WATCHING): No Arakan Army breach of Kyaukphyu deep-sea port or China–Myanmar oil/gas pipelines in 36h."
+      "note_2026-12-07": "UNCHANGED (WATCHING): No Arakan Army breach of Kyaukphyu deep-sea port or China–Myanmar oil/gas pipelines in 36h.",
+      "note_2026-12-08": "UNCHANGED (WATCHING): No Arakan Army breach of Kyaukphyu port or China–Myanmar pipelines in 36h; Beijing shielded Myanmar's junta at UNSC Dec 8."
     }
   ],
   "top_edges": [
     {
       "to": "cpec-2-0",
       "type": "malacca_bypass_pair",
-      "weight": 8.32,
+      "weight": 8.19,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -40,6 +41,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-08",
+      "headline": "China's UN envoy Fu Cong urged the UNSC (Dec 8) to expand engagement with Myanmar's junta and back ASEAN's lead, shielding CMEC corridors amid UN ICJ Rohingya pressure.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Global Times / CGTN (2026-12-08)",
+        "Telangana Today (2026-12-08)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-04",
       "headline": "The Irrawaddy reported Dec 3 that Beijing pledged $450M in Myanmar purchases ahead of a Dec 15–20 Naypyitaw expo as the junta pitches Chinese capital, while the Arakan Army denied Sittwe-front losses (Kyaukphyu intact).",

@@ -1,0 +1,48 @@
+{
+  "id": "australia-mss-minerals-enforcement",
+  "name": "Australia MSS Espionage & Rare-Earth Enforcement",
+  "type": "policy_event",
+  "cluster": "wider_world",
+  "created": "2026-12-08",
+  "last_updated": "2026-12-08",
+  "plain_english_explainer": "Canberra's coordinated legal escalation pairing counter-espionage prosecutions against China's Ministry of State Security (MSS) diaspora networks with Federal Court enforcement of national-security divestment orders in Australian heavy rare-earth miners. It demonstrates that diplomatic stabilization with Beijing will not soften Australia's red lines on transnational repression or non-Chinese critical-mineral supply chains.",
+  "summary": "On Dec 8, 2026, Australian Federal Police charged Sydney accountant Yixin Shen with MSS foreign interference targeting exiled HK lawmaker Ted Hui, while Treasurer Jim Chalmers sued four China-linked investors for defying Northern Minerals divestment orders.",
+  "current": {
+    "status": "Active dual legal proceedings (Operation Gravensteen criminal charges + Federal Court FIRB divestment suit on Northern Minerals' Browns Range heavy rare-earth deposit)."
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "mofcom-critical-mineral-controls",
+      "type": "counter_ringfencing",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-08",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+2.0): Australia sued 4 China-linked investors for defying Northern Minerals heavy rare-earth divestment orders."
+    },
+    {
+      "to": "xi-jinping",
+      "type": "transnational_repression_pushback",
+      "weight": 3.0,
+      "directness": 2,
+      "last_activated": "2026-12-08",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+1.5): AFP arrested Sydney accountant Yixin Shen for MSS espionage targeting exiled HK lawmaker Ted Hui."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-08",
+      "headline": "AFP arrested Sydney accountant Yixin Shen for MSS espionage targeting exiled HK lawmaker Ted Hui, while Treasurer Chalmers sued four China-linked investors over Northern Minerals divestment orders.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "BBC News (2026-12-08)",
+        "CNA (2026-12-08)",
+        "The Guardian (2026-12-08)",
+        "Mining.com (2026-12-08)"
+      ],
+      "significance": "high"
+    }
+  ]
+}

@@ -4,13 +4,14 @@
   "type": "commodity_chokepoint",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "plain_english_explainer": "China's Ministry of Commerce (MOFCOM) administers dual-use export licensing and bans over critical minerals—including rare earths, gallium, germanium, antimony, and graphite—where China dominates global refining and processing. By alternating between tight restrictions and short tactical pauses, MOFCOM uses supply-chain chokepoints as bilateral bargaining leverage while destabilizing the financing economics of rival Western mining projects.",
   "summary": "2026-12-07: A Journal of Geomechanics/SCMP study (REPORTED) identified a Jiangxi–Anhui tungsten belt that could double China's known reserves, while offshore supplier proxies fell Friday (REMX -4.78%, LIT -2.93%, TAN -2.62%) ahead of MOFCOM's Jan 10 and Jan 27, 2027 snapback cliffs.",
   "current": {
     "status": "On Nov 24–25, 2026, MOFCOM extended its pause on US-targeted gallium, germanium, antimony, superhard-material, and graphite curbs until January 27, 2027, aligning with a January 10, 2027 rare-earth cliff and triggering a sell-off in Western critical-mineral equities.",
     "remx_price": "$46.78 (-4.78% 1D, -38.17% 3M)",
-    "pentagon_jan1_ban": "Case-by-case waivers announced Dec 4-5"
+    "pentagon_jan1_ban": "Case-by-case waivers announced Dec 4-5",
+    "remx_etf": "$45.42 (-2.91% 1D, -40.81% 3M on 2026-12-07)"
   },
   "active_triggers": [
     {
@@ -23,9 +24,9 @@
         "china-mofcom-rare-earth-controls"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-04",
-      "note_2026-12-06": "UNCHANGED (WATCHING): No new MOFCOM circulars on Ga/Ge/Sb/W/graphite in 36h; Jan 27, 2027 US-pause cliff intact.",
-      "note_2026-12-07": "UNCHANGED (WATCHING): No new MOFCOM Ga/Ge/Sb/W/graphite circular in 36h; Jan 27, 2027 US-pause cliff intact (REMX -4.78% Fri)."
+      "last_checked": "2026-12-08",
+      "note_2026-12-07": "UNCHANGED (WATCHING): No new MOFCOM Ga/Ge/Sb/W/graphite circular in 36h; Jan 27, 2027 US-pause cliff intact (REMX -4.78% Fri).",
+      "note_2026-12-08": "UNCHANGED ON MOFCOM CIRCULAR (WATCHING): No new Ga/Ge/Sb/W/graphite circular in 36h; Jan 27, 2027 US-pause cliff intact; Australia sued 4 China-linked Northern Minerals investors (REMX -2.91%)."
     }
   ],
   "top_edges": [
@@ -50,7 +51,7 @@
     {
       "to": "thailand-myanmar-hree-chemical-ban",
       "type": "upstream_vulnerability",
-      "weight": 4.6,
+      "weight": 4.52,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,
@@ -59,7 +60,7 @@
     {
       "to": "china-robotics-export-controls-no63",
       "type": "dual_use_perimeter_expansion",
-      "weight": 4.52,
+      "weight": 4.45,
       "directness": 1,
       "last_activated": "2026-12-01",
       "activation_count": 2,
@@ -68,23 +69,23 @@
   ],
   "recent_signals": [
     {
+      "date": "2026-12-08",
+      "headline": "Australia sued four China-linked investors in Federal Court for defying Northern Minerals heavy rare-earth divestment orders; REMX fell -2.91% ($45.42).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Mining.com (2026-12-08)",
+        "The Guardian (2026-12-08)",
+        "market-data.json (2026-12-07)"
+      ],
+      "significance": "high"
+    },
+    {
       "date": "2026-12-07",
       "headline": "Journal of Geomechanics/SCMP reported a Jiangxi–Anhui tungsten belt that could double China's reserves (REPORTED); supplier proxies slid Friday (REMX -4.78%, LIT -2.93%, TAN -2.62%) with Jan 27 US-pause cliff intact.",
       "epistemic": "REPORTED",
       "sources": [
         "SCMP / Journal of Geomechanics (2026-12-06)",
         "market-data.json (2026-12-07)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "REMX (+4.53% to $47.99) and TAN (+4.25% to $38.80) rallied on ex-China heavy rare-earth milestones (Energy Fuels Utah Gd/Tb validation; Phoenix Tailings/St George Brazil pact) as Thai PBS data showed China topped 2015–2025 mining-chemical exports to Myanmar.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Energy Fuels / Mining.com (2026-12-01/02)",
-        "Thai PBS World (2026-12-02)",
-        "Market Data Snapshot (2026-12-01)"
       ],
       "significance": "medium"
     },

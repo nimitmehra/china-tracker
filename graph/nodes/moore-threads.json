@@ -16,7 +16,7 @@
     {
       "to": "nvidia-china-corridor",
       "type": "substitutes",
-      "weight": 5.0,
+      "weight": 4.92,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -25,7 +25,7 @@
     {
       "to": "huawei-ascend-ecosystem",
       "type": "complements",
-      "weight": 3.0,
+      "weight": 2.95,
       "directness": 2,
       "last_activated": "2026-12-07",
       "activation_count": 2,

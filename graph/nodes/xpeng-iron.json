@@ -15,7 +15,7 @@
     {
       "to": "unitree-robotics",
       "type": "humanoid_ecosystem",
-      "weight": 6.24,
+      "weight": 6.14,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 3,
