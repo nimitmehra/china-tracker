@@ -15,7 +15,7 @@
     {
       "to": "central-military-commission",
       "type": "tests",
-      "weight": 4.92,
+      "weight": 4.84,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -24,7 +24,7 @@
     {
       "to": "type-076-sichuan",
       "type": "produces",
-      "weight": 4.92,
+      "weight": 4.84,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,

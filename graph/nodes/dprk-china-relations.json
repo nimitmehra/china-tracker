@@ -4,7 +4,7 @@
   "type": "arena",
   "cluster": "wider_world",
   "created": "2026-11-30",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-09",
   "plain_english_explainer": "China is North Korea's economic lifeline and sole treaty ally, but Pyongyang's deepening military partnership with Russia has strained Beijing's leverage. High-level summits between Xi Jinping and Kim Jong-un matter because they signal whether Beijing is reasserting diplomatic influence over the Korean Peninsula ahead of major US–China talks.",
   "summary": "2026-12-07: Neither Beijing nor Pyongyang mentioned 'denuclearization' after Kim Jong-un's Dec 1–3 Beijing state visit—the third consecutive Xi–Kim omission—prompting South Korea's presidential office (Dec 6) to warn prolonged silence sends the 'wrong signal'.",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "xi-jinping",
       "type": "bilateral_summit_leverage",
-      "weight": 2.19,
+      "weight": 2.15,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -23,6 +23,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-09",
+      "headline": "North Korea fired multiple short-range ballistic missiles toward its east coast (outside Japan's EEZ) on Dec 9, six days after Kim Jong-un's Beijing state visit; Wang Yi, Russia's Shoigu, and Mongolia held trilateral security talks in Beijing Dec 8.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "France 24 (2026-12-09)",
+        "The Japan Times (2026-12-09)",
+        "SCMP (2026-12-09)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-07",
       "headline": "Third consecutive Xi–Kim readout omission of 'denuclearization' after Dec 1–3 Beijing summit drew South Korean presidential office alarm (Dec 6).",

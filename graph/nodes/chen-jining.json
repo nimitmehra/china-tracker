@@ -21,12 +21,10 @@
         "xi-jinping"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-08",
-      "note_2026-12-04": "UNCHANGED (WATCHING): Day 10 of Shanghai Party Secretary vacancy with no permanent successor named; no confirmed purge expansion to Tsinghua/environment cadres.",
-      "note_2026-12-05": "MATERIAL DELTA (STILL WATCHING): Day 11 of Shanghai Party Secretary vacancy; Reuters (Dec 4, REPORTED) says CSRC reviews of Chen-linked tech funds forced AI startups StepFun and Infinigence to halt HK IPO plans.",
-      "note_2026-12-06": "UNCHANGED (WATCHING): Day 12 of Shanghai Party Secretary vacancy; no replacement named by CCDI or Xinhua in 36h.",
+      "last_checked": "2026-12-09",
       "note_2026-12-07": "UNCHANGED (WATCHING): Day 13 of Shanghai Party Secretary vacancy; no permanent replacement named ahead of Dec 7 Politburo meeting.",
-      "note_2026-12-08": "UPDATED / VACANCY FILLED (STILL WATCHING PROBE EXPANSION): Vice Premier Zhang Guoqing named concurrent Shanghai Party Secretary Dec 7–8 (2012 Chongqing playbook); probe-expansion watch to Tsinghua/municipal cadres remains open."
+      "note_2026-12-08": "UPDATED / VACANCY FILLED (STILL WATCHING PROBE EXPANSION): Vice Premier Zhang Guoqing named concurrent Shanghai Party Secretary Dec 7–8 (2012 Chongqing playbook); probe-expansion watch to Tsinghua/municipal cadres remains open.",
+      "note_2026-12-09": "UNCHANGED (WATCHING): No new secondary CCDI probes into Shanghai municipal or Tsinghua-linked cadres in 36h following Zhang Guoqing's Dec 7–8 concurrent appointment."
     }
   ],
   "top_edges": [
@@ -42,7 +40,7 @@
     {
       "to": "twentieth-politburo",
       "type": "elite_attrition",
-      "weight": 8.19,
+      "weight": 8.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -81,27 +79,19 @@
         "The Standard (2026-11-27)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Placed under formal CCDI investigation on 2026-11-24 for suspected serious violations of discipline and law, five days after his last public appearance in Shanghai, with no permanent successor yet named.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 01-ccp-politics-society (2026-11-26)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-04",
-      "epistemic": "REPORTED",
-      "significance": "HIGH",
-      "detail": "Reuters reported CSRC reviews of Chen-linked tech funds ($2.2B Shanghai Future Industries Fund) forced AI startups StepFun and Infinigence to halt Hong Kong IPO plans; Shanghai Party Secretary seat vacant Day 11.",
-      "sources": [
-        "Reuters (2026-12-04)"
-      ]
     }
   ],
   "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Placed under formal CCDI investigation on 2026-11-24 for suspected serious violations of discipline and law, five days after his last public appearance in Shanghai, with no permanent successor yet named.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "",
+      "signal_count": 1
+    },
     {
       "period": "2026-11",
       "summary": "Placed under formal CCDI investigation on 2026-11-24 for suspected serious violations of discipline and law, five days after his last public appearance in Shanghai, with no permanent successor yet named.",

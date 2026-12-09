@@ -4,7 +4,7 @@
   "type": "arena",
   "cluster": "wider_world",
   "created": "2026-11-29",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "plain_english_explainer": "Taiwan's domestic electoral balance between the independence-leaning Democratic Progressive Party (DPP) and the Beijing-friendly Kuomintang (KMT) directly shapes Beijing's cross-strait coercion versus United Front outreach. It matters because local mayoral races serve as a mid-term referendum ahead of the 2028 presidential election, while energy votes determine Taiwan's resilience against a potential PLA blockade.",
   "summary": "2026-12-07: Taiwan's MOEA joined US authorities in probing illicit AI-server transshipments to China, while US Sen. Ruben Gallego called the KMT 'the biggest hindrance' to Taiwan's defense at the Reagan National Defense Forum; Taiwan Strait PLA sorties remained low tempo (3 aircraft, 6 ships).",
   "current": {
@@ -14,17 +14,18 @@
     {
       "condition": "Beijing announces new cross-strait trade/ECFA tariff suspensions or large-scale Joint Sword encirclement drills explicitly tied to Taiwan's post-election political trajectory",
       "status": "watching",
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-09",
       "note": "No new ECFA tariff cuts or Joint Sword drill; CCG Zhujiajian patrolled east of Taiwan (Nov 30) while PLA air sorties dropped near zero (0 Nov 29; 3 Nov 30).",
       "note_2026-12-07": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills (3 PLA aircraft, 6 PLAN ships Dec 7); friction focused on MOEA–US server probe and KMT defense budget.",
-      "note_2026-12-08": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills; Taiwan commissioned first 2 MQ-9B SeaGuardian drones Dec 8 while KMT–TPP froze NT$21.45B of 2027 defense budget."
+      "note_2026-12-08": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills; Taiwan commissioned first 2 MQ-9B SeaGuardian drones Dec 8 while KMT–TPP froze NT$21.45B of 2027 defense budget.",
+      "note_2026-12-09": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills; KMT blocked China-travel vetting bill Dec 7–8 while Taipei pushed back on Lithuania/South Africa."
     }
   ],
   "top_edges": [
     {
       "to": "nvidia-china-corridor",
       "type": "enforces",
-      "weight": 4.92,
+      "weight": 4.84,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -33,7 +34,7 @@
     {
       "to": "luzon-strait-bashi-channel",
       "type": "blockade_resilience",
-      "weight": 2.58,
+      "weight": 2.54,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -42,7 +43,7 @@
     {
       "to": "china-maritime-militia",
       "type": "gray_zone_quarantine",
-      "weight": 2.19,
+      "weight": 2.15,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -50,6 +51,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-09",
+      "headline": "Taiwan's KMT blocked a DPP China-travel vetting bill (Dec 7–8) after KMT/Kinmen officials met TAO's Song Tao; FM Lin warned Lithuania against renaming Taipei's office and protested South Africa's 'Taiwan, China' customs label.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Taipei Times (2026-12-08)",
+        "Focus Taiwan (2026-12-08)",
+        "Taiwan News (2026-12-08)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-08",
       "headline": "Taiwan Air Force commissioned first two US-built MQ-9B SeaGuardian ISR drones (Dec 8) even as KMT–TPP froze ~NT$21.45B (~$650M) of the 2027 defense budget, drawing US Sen. Gallego's rebuke.",
@@ -60,39 +72,23 @@
         "Focus Taiwan (2026-12-07)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-07",
-      "headline": "Taiwan MOEA joined US AI-server transshipment probe (judicial cases underway), while US Sen. Gallego called KMT 'the biggest hindrance' to Taiwan's defense.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Reuters (2026-12-07)",
-        "Taipei Times / Taiwan News (2026-12-06/07)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-06",
-      "headline": "TPP Chair Huang Kuo-chang said Dec 6 the party received zero KMT outreach on 2028 cooperation, President Lai defended defense spending Dec 5, Trump left a $14B US arms sale undated, and Germany's Taipei envoy said Taiwan ties are 'not Beijing's call'.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Focus Taiwan (2026-12-06)",
-        "Taipei Times (2026-12-05)",
-        "SCMP (2026-12-06)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
-      "period": "2026-11",
-      "summary": "Post-election cross-strait dynamics shifted to maritime gray-zone pressure on Nov 30: CCG's Zhujiajian task group patrolled east of Taiwan while PLA air sorties dropped near zero (0 Nov 29; 3 Nov 30), KMT Chairwoman Cheng Li-wun cancelled her UK trip after local losses, and PNG's PM admitted closing Taiwan's trade office for China's UNSC backing.",
-      "signal_count": 2
-    },
-    {
       "period": "2026-12-02",
       "summary": "KMT Chairwoman Cheng Li-wun apologized for Nov 28 local losses (15→11 seats) but refused to quit; Taiwan's Interior Ministry extended its Xiaohongshu block indefinitely.",
       "signal_count": 2
+    },
+    {
+      "period": "2026-12",
+      "summary": "TPP Chair Huang Kuo-chang said Dec 6 the party received zero KMT outreach on 2028 cooperation, President Lai defended defense spending Dec 5, Trump left a $14B US arms sale undated, and Germany's Taipei envoy said Taiwan",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "Taiwan MOEA joined US AI-server transshipment probe (judicial cases underway), while US Sen. Gallego called KMT 'the biggest hindrance' to Taiwan's defense.",
+      "signal_count": 1
     }
   ]
 }

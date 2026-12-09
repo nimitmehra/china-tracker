@@ -1,0 +1,40 @@
+{
+  "id": "india-rule144-chinese-tanker-waiver",
+  "name": "India GFR Rule 144(xi) Six-Month Chinese Tanker Waiver",
+  "type": "policy_instrument",
+  "cluster": "india_direct",
+  "created": "2026-12-09",
+  "last_updated": "2026-12-09",
+  "plain_english_explainer": "Rule 144(xi) of India's General Financial Rules was enacted after the deadly 2020 Galwan Valley border clash to bar Indian state entities from contracting firms from land-bordering countries without security clearance. New Delhi's December 2026 six-month waiver letting state refiners charter China- and Hong Kong-linked tankers for Persian Gulf oil and gas matters because it shows acute Middle East shipping shocks can force India to temporarily unwind post-Galwan decoupling.",
+  "summary": "On Dec 8–9, 2026, India granted state refiners (IOCL, BPCL, HPCL) a six-month waiver from post-Galwan Rule 144(xi) curbs to charter China/HK-flagged, owned, or operated tankers for Persian Gulf FOB crude, LPG, and LNG amid Strait of Hormuz transit risks.",
+  "current": {
+    "status": "ACTIVE 6-month waiver (from 2026-12-08/09) or until Middle East maritime crisis subsides.",
+    "covered_entities": "IOCL, BPCL, HPCL (FOB Gulf crude, LPG, LNG)"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "india-dgtr-igcr-trade-remedies",
+      "type": "pragmatic_energy_carveout",
+      "weight": 3.0,
+      "directness": 2,
+      "last_activated": "2026-12-09",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+1.5): India waived post-Galwan Rule 144(xi) for 6 months on Gulf tankers while keeping DGTR industrial trade defenses."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-09",
+      "headline": "India temporarily waived post-Galwan Rule 144(xi) curbs for 6 months so IOCL, BPCL, and HPCL can charter Chinese/HK-linked tankers for Persian Gulf energy imports amid Hormuz disruptions.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Reuters (2026-12-09)",
+        "Baird Maritime (2026-12-08)",
+        "PTI / The Hindu (2026-12-08)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

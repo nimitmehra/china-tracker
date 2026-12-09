@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,10 +13,10 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-08",
-      "brief_appearances_14d": 11,
+      "last_seen": "2026-12-09",
+      "brief_appearances_14d": 12,
       "urgency": "high",
-      "summary": "Taiwan Air Force commissioned its first two US-built MQ-9B SeaGuardian ISR drones (Dec 8, CONFIRMED_ACTION) even as KMT–TPP froze ~NT$21.45B (~$650M) of the 2027 defense budget, drawing US Sen. Gallego's rebuke.",
+      "summary": "KMT blocked DPP's China-travel vetting bill (Dec 7–8) after KMT/Kinmen officials met TAO's Song Tao, while FM Lin warned Lithuania against renaming Taipei's office and protested South Africa's 'Taiwan, China' label (CONFIRMED_ACTION).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race."
     },
     {
@@ -24,10 +24,10 @@
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-08",
-      "brief_appearances_14d": 11,
+      "last_seen": "2026-12-09",
+      "brief_appearances_14d": 12,
       "urgency": "high",
-      "summary": "Dec 8 reporting (REPORTED) alleged Chinese specialists helped Iran rebuild TEM missile/drone engine lines (Beijing denied), while CREA's Dec 8 survey found 75% of experts say Hormuz risks are accelerating China's shift to renewables.",
+      "summary": "US Treasury Sec. Bessent praised China as a 'very good partner' on Iran oil isolation (Dec 8) even as Treasury sanctioned HK IRGC oil facilitators, India waived Rule 144(xi) for Chinese Gulf tankers (CONFIRMED_ACTION), and Reuters reported 5 Chinese specialists rebuilt Iran's TEM missile-engine lines (REPORTED).",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions."
     },
     {
@@ -46,10 +46,10 @@
       "title": "Kim Jong-un First Formal State Visit to China (Nov 30–Dec 3)",
       "status": "event_section",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-07",
-      "brief_appearances_14d": 8,
+      "last_seen": "2026-12-09",
+      "brief_appearances_14d": 9,
       "urgency": "high",
-      "summary": "Third consecutive Xi–Kim readout omission of 'denuclearization' after Kim's Dec 1–3 Beijing visit prompted South Korea's presidential office (Dec 6, CONFIRMED_ACTION) to warn prolonged silence sends the 'wrong signal'.",
+      "summary": "North Korea fired multiple short-range ballistic missiles toward its east coast on Dec 9 (CONFIRMED_ACTION), six days after Kim Jong-un's Beijing state visit, showing summit optics did not curb Pyongyang's weapons tempo.",
       "china_angle": "Tests Beijing's effort to reassert diplomatic leverage over Pyongyang amid deepening DPRK-Russia alignment ahead of 2027 US-China talks."
     },
     {
@@ -68,10 +68,10 @@
       "title": "EU Green-Tech Trade Wall (SAF Probe) & Spain's Right-Wing Shift",
       "status": "event_section",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-05",
-      "brief_appearances_14d": 3,
+      "last_seen": "2026-12-09",
+      "brief_appearances_14d": 4,
       "urgency": "high",
-      "summary": "Promoted to event_section (3 appearances in 14d): On Dec 4, the EU enacted 5-year anti-subsidy duties on Chinese tyres (23.89%-24.01%) and thermal paper (28.8%-70.5%), moved to curb scrap-metal exports, and prepared its Feb 18, 2027 Digital Battery Passport.",
+      "summary": "European Commission unveiled DiversifyEU and ReadyEU trade 'kill-switch' on Dec 9 (emergency tariffs/bans without prior member-state approval) plus 19 non-EU mineral projects (CONFIRMED_ACTION); China MFA condemned protectionism.",
       "china_angle": "Widens EU trade walls beyond EVs/hybrids into biofuels while stripping Beijing of its warmest major EU Council backer."
     },
     {
@@ -145,10 +145,10 @@
       "title": "US Scholar Min Zin Moved to Formal Criminal Detention in Yunnan",
       "status": "watching",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-09",
+      "brief_appearances_14d": 2,
       "urgency": "medium",
-      "summary": "China moved detained US citizen and Myanmar scholar Min Zin from 6-month secretive RSDL holding to formal criminal detention in Yunnan (confirmed Dec 3–4 by US State Dept and family), signaling likely prosecution ahead of mid-December Trump–Xi Miami talks.",
+      "summary": "Reuters reported (Dec 8–9, REPORTED) Beijing held a secret one-day espionage trial on Oct 20 for US seismologist Youlin Chen—barring US diplomats despite two personal Trump release requests—raising wrongful-detention designation risks ahead of Miami G20.",
       "china_angle": "Highlights Beijing's use of national-security detentions of foreign scholars as diplomatic leverage."
     },
     {
@@ -211,10 +211,10 @@
       "title": "US COINS Act Biotech Curbs & Beijing Biopharma Export Controls",
       "status": "watching",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-09",
+      "brief_appearances_14d": 2,
       "urgency": "medium",
-      "summary": "Public comments closed Dec 7 on US Treasury COINS Act draft rules restricting US VC/equity/JV investment in Chinese biotech (final rules ~March 2027); paired with Beijing's proposed biopharma export controls, US VCs and global pharmas paused deals and pivoted to in-licensing.",
+      "summary": "Pfizer, J&J, Novartis, and BMS warned US Treasury (Dec 8, CONFIRMED_ACTION) that draft COINS Act equity/JV curbs on Chinese biotech will chill R&D and force contract renegotiations.",
       "china_angle": "Severs US-China biotech equity/JV bridges and forces Western pharmas into pure in-licensing models."
     },
     {
@@ -244,11 +244,22 @@
       "title": "Hong Kong Inaugural IOMed Forum & Global South Legal Diplomacy",
       "status": "watching",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
+      "brief_appearances_14d": 2,
+      "urgency": "medium",
+      "summary": "Inaugural IOMed forum in Hong Kong (Dec 8, CONFIRMED_ACTION) confirmed 51 signatory/acceding states (adding Vietnam, Madagascar, Mongolia) and a double-digit initial caseload alongside tighter HK civil-service discipline.",
+      "china_angle": "Beijing is repurposing Hong Kong's common-law brand into a non-Western dispute-resolution hub to offset G7 sanctions and national-security reputational damage."
+    },
+    {
+      "id": "china-commercial-hts-fusion-hh70",
+      "title": "China Commercial HTS Fusion Milestone (Energy Singularity HH70)",
+      "status": "watching",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
       "brief_appearances_14d": 1,
       "urgency": "medium",
-      "summary": "Hong Kong hosted the inaugural International Organization for Mediation (IOMed) forum on Dec 8 (CONFIRMED_ACTION) as signatory/acceding membership reached 51 states across the Global South.",
-      "china_angle": "Beijing is repurposing Hong Kong's common-law brand into a non-Western dispute-resolution hub to offset G7 sanctions and national-security reputational damage."
+      "summary": "Shanghai startup Energy Singularity ran its HH70 high-temperature superconducting tokamak for a record 11,339 seconds (~3h 9m) at 10M C on Dec 8 (CONFIRMED_ACTION)—a magnet/cooling endurance milestone (not net-energy ignition) that sparked Chinese fusion-stock rallies.",
+      "china_angle": "De-risks China's private superconducting-magnet fusion stack ahead of HH170 and highlights rapid private-capital mobilization in frontier energy."
     }
   ]
 }

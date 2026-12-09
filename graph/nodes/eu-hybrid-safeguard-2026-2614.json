@@ -4,7 +4,7 @@
   "type": "macro_pillar",
   "cluster": "wider_world",
   "created": "2026-11-26",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "plain_english_explainer": "This European Commission trade regulation imposes strict quantitative border caps on imported hybrid vehicles (HEVs, PHEVs, and MHEVs) entering the EU under WTO safeguard rules. It matters because it closes the major tariff loophole Chinese automakers used after Brussels levied up to 45% anti-subsidy duties on pure electric cars, blocking excess units outright rather than merely taxing them.",
   "summary": "EU Commission Implementing Regulation 2026/2614 took effect December 1, 2026, imposing a hard 191,780-unit 200-day quota on China-built hybrid cars (through June 18, 2027); MOFCOM has reserved WTO rights without yet imposing retaliatory duties.",
   "current": {
@@ -22,11 +22,10 @@
         "byd"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-08",
-      "note_2026-12-05": "UNCHANGED (ACTIVE): Dec 1 191,780-unit hybrid cap live with no MOFCOM retaliation in 36h; EU added Dec 4 anti-subsidy duties on Chinese tyres and thermal paper ahead of German FM Wadephul's Dec 7-9 Beijing visit.",
-      "note_2026-12-06": "UNCHANGED (ACTIVE): Dec 1 191,780-unit hybrid cap and Dec 4 tyre/thermal-paper duties live with no MOFCOM retaliation in 36h; He Lifeng held Dec 5 stabilization talks with French FM Lescure ahead of Wadephul's Dec 7-9 visit.",
+      "last_checked": "2026-12-09",
       "note_2026-12-07": "UNCHANGED (ACTIVE): Dec 1 hybrid cap and Dec 4 tyre/thermal-paper duties live with no MOFCOM retaliation; Polish PM Tusk and German FM Wadephul in Beijing Dec 7–9.",
-      "note_2026-12-08": "UNCHANGED ON RETALIATION (ACTIVE): Xi hosted Polish PM Tusk Dec 8 alongside Sergei Shoigu's 21st Russia–China security talks; MOFCOM still withholds retaliatory tariffs."
+      "note_2026-12-08": "UNCHANGED ON RETALIATION (ACTIVE): Xi hosted Polish PM Tusk Dec 8 alongside Sergei Shoigu's 21st Russia–China security talks; MOFCOM still withholds retaliatory tariffs.",
+      "note_2026-12-09": "UPDATED ON EU ESCALATION / UNCHANGED ON RETALIATION (ACTIVE): Brussels unveiled DiversifyEU/ReadyEU trade kill-switch Dec 9; MOFCOM still withholds retaliatory tariffs."
     }
   ],
   "top_edges": [
@@ -41,6 +40,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-09",
+      "headline": "European Commission unveiled DiversifyEU and ReadyEU trade 'kill-switch' on Dec 9 (emergency tariffs/bans without prior member-state approval); China MFA condemned protectionism while MOFCOM still withholds retaliatory tariffs.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Al Jazeera (2026-12-09)",
+        "SCMP (2026-12-08)",
+        "Reuters/ET (2026-12-09)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-07",
       "headline": "Polish PM Donald Tusk and German FM Johann Wadephul arrived in Beijing (Dec 7–9) linking EU–China trade/tariffs to Ukraine peace leverage; no MOFCOM retaliation to Dec 1 hybrid cap or Dec 4 tyre duties.",
@@ -61,51 +71,28 @@
         "Lianhe Zaobao (2026-12-05)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "EU Commission Regulation 2026/2614 took effect Dec 1, 2026 (191,780-unit 200-day hard quota on China-built hybrids); MOFCOM reserved WTO dispute/compensation rights without immediate retaliatory duties.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "EU Official Journal (2026-12-01)",
-        "CnEVPost (2026-11-30)",
-        "CarNewsChina (2026-11-30)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-11-30",
-      "headline": "Ahead of Dec 1 hybrid cap, EU opened anti-dumping probe & import registration on Chinese/Singaporean SAF, while Spain's Nov 29 election ousted pro-China PM Pedro Sánchez (PP+Vox majority).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "S&P Global (2026-11-30)",
-        "Caixin Global (2026-11-30)",
-        "The Guardian / SCMP (2026-11-30)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "48 hours to Dec 1 enforcement (191,780-unit 200-day cap, EREV excluded); MOFCOM reserved WTO rights without retaliatory duties while BYD entered exclusive talks to acquire INEOS's 900-worker Hambach, France plant.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "China Daily (2026-11-25)",
-        "CarNewsChina (2026-11-25)",
-        "Caixin Global (2026-11-25)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
-      "period": "2026-12",
-      "summary": "EU enacted 5-year anti-subsidy duties on Chinese tyres (23.89%-24.01%) and thermal paper (28.8%-70.5%) on Dec 4 and moved to curb scrap-metal exports; MOFCOM held fire ahead of Ger",
+      "period": "2026-11",
+      "summary": "Ahead of Dec 1 enforcement, MOFCOM spokesperson He Yadong voiced dissatisfaction and reserved WTO rights but withheld retaliatory duties; BY",
+      "signal_count": 2
+    },
+    {
+      "period": "2026-11",
+      "summary": "48 hours to Dec 1 enforcement (191,780-unit 200-day cap, EREV excluded); MOFCOM reserved WTO rights without retaliatory duties while BYD entered exclusive talks to acquire INEOS's 900-worker Hambach, France plant.",
       "signal_count": 1
     },
     {
       "period": "2026-11",
-      "summary": "Ahead of Dec 1 enforcement, MOFCOM spokesperson He Yadong voiced dissatisfaction and reserved WTO rights but withheld retaliatory duties; BY",
-      "signal_count": 2
+      "summary": "Ahead of Dec 1 hybrid cap, EU opened anti-dumping probe & import registration on Chinese/Singaporean SAF, while Spain's Nov 29 election ousted pro-China PM Pedro Sánchez (PP+Vox majority).",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "EU Commission Regulation 2026/2614 took effect Dec 1, 2026 (191,780-unit 200-day hard quota on China-built hybrids); MOFCOM reserved WTO dispute/compensation rights without immediate retaliatory duties.",
+      "signal_count": 1
     }
   ]
 }

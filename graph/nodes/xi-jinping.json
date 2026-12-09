@@ -33,7 +33,7 @@
     {
       "to": "fifteenth-five-year-plan",
       "type": "strategic_direction",
-      "weight": 8.19,
+      "weight": 8.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -42,7 +42,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "cross_strait_coercion",
-      "weight": 4.3,
+      "weight": 4.23,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 2,

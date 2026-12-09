@@ -21,9 +21,10 @@
         "type-076-sichuan"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-09",
       "note_2026-12-07": "ELEVATED GRAY-ZONE (UNCHANGED ON KINETIC RED-LINE): 3 dual-use Chinese survey ships in Philippine EEZ (2 exited Dec 7, Bei Diao 996 lingered) + 22nd Senkaku intrusion; no fatal collision, blockade, or cable cut.",
-      "note_2026-12-08": "UNCHANGED ON KINETIC RED-LINE (WATCHING): 4th straight day of CCG Senkaku intrusions, 39 Yellow Sea PMZ encounters (AMTI), NZ joined US/PH water-cannon condemnation, Bei Diao 996 lingered off Batanes; no fatal collision/blockade/cable cut."
+      "note_2026-12-08": "UNCHANGED ON KINETIC RED-LINE (WATCHING): 4th straight day of CCG Senkaku intrusions, 39 Yellow Sea PMZ encounters (AMTI), NZ joined US/PH water-cannon condemnation, Bei Diao 996 lingered off Batanes; no fatal collision/blockade/cable cut.",
+      "note_2026-12-09": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No confirmed fatal collision, resupply blockade, or subsea cable disruption in 36h."
     }
   ],
   "top_edges": [
@@ -69,27 +70,6 @@
         "Inquirer / GMA News (2026-12-06)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "China escalated its unauthorized seabed survey off Ilocos Norte (Philippine EEZ) into a 3-ship formation—adding CCG 4304 (Dec 3) and maritime militia transport Yue Zhan Yu Yun 28007 (Dec 4) to escort Tan Suo Er Hao—prompting Manila to deploy flagship BRP Teresa Magbanua.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "ABS-CBN News (2026-12-04)",
-        "Philippine Daily Inquirer (2026-12-04)",
-        "Manila Bulletin (2026-12-03)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "MEE issued its 3rd Scarborough Shoal ecological report as AFP logged 66 Chinese ships across four WPS features in November (22 at Scarborough: 7 PLAN, 15 CCG).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SCMP (2026-12-03)",
-        "Cebu Daily News / GMA Network (2026-12-03)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
@@ -102,6 +82,16 @@
       "period": "2026-12",
       "summary": "CAS deep-sea mothership Tan Suo Er Hao remained inside Philippine EEZ (~94 nm NW of Burgos, Ilocos Norte, ~2.5 knots) on Day 6 of unauthoriz",
       "signal_count": 2
+    },
+    {
+      "period": "2026-12",
+      "summary": "MEE issued its 3rd Scarborough Shoal ecological report as AFP logged 66 Chinese ships across four WPS features in November (22 at Scarborough: 7 PLAN, 15 CCG).",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "China escalated its unauthorized seabed survey off Ilocos Norte (Philippine EEZ) into a 3-ship formation—adding CCG 4304 (Dec 3) and maritime militia transport Yue Zhan Yu Yun 28007 (Dec 4) to escort Tan Suo Er Hao—promp",
+      "signal_count": 1
     }
   ]
 }

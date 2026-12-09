@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-12-02",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-09",
   "plain_english_explainer": "China's orbiting kinetic anti-satellite (ASAT) weapon is a space-based spacecraft designed to physically strike or disable another satellite in low-Earth orbit using a projectile rather than a ground-launched missile. It matters because an orbital platform compresses warning times against US and allied reconnaissance, navigation, and broadband constellations (like Starlink/Starshield) while avoiding the international backlash of a debris-generating 2007-style ground-launched test.",
   "summary": "USINDOPACOM chief Adm. Samuel Paparo publicly confirmed on the record (Dec 5-6, 2026) that China's Shiyan-33 satellite fired a kinetic interceptor at an ascending missile in late October, calling it 'brazen' and revealing Beijing masked the orbital firing with a simultaneous surface-launched missile 'smokescreen'.",
   "current": {
@@ -17,7 +17,7 @@
     {
       "to": "central-military-commission",
       "type": "strategic_capability",
-      "weight": 7.25,
+      "weight": 7.13,
       "directness": 1,
       "last_activated": "2026-12-06",
       "activation_count": 3,
@@ -26,7 +26,7 @@
     {
       "to": "qianfan-guowang-constellations",
       "type": "orbital_domain_synergy",
-      "weight": 1.36,
+      "weight": 1.33,
       "directness": 2,
       "last_activated": "2026-12-02",
       "activation_count": 1,
@@ -34,6 +34,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-09",
+      "headline": "US firm Vantor published the first commercial Non-Earth Imaging photos inside China's secretive Shenlong space plane payload bay (Dec 8–9), while CASM and Wuhan University published a 1.85-km Earth gravity map (WHU-CASM-UGM2025) enabling GPS-denied navigation.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Vantor (2026-12-08)",
+        "Space.com (2026-12-09)",
+        "SCMP (2026-12-09)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-06",
       "headline": "USINDOPACOM chief Adm. Samuel Paparo confirmed China's late-Oct Shiyan-33 orbital interceptor test on the record, calling it 'brazen' and revealing a simultaneous surface-missile smokescreen.",

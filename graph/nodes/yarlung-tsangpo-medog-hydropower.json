@@ -20,19 +20,17 @@
         "india-china-sr-eastern-corps-mechanism"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-08",
-      "note_2026-12-04": "UNCHANGED (WATCHING): No new satellite OSINT confirming primary river diversion or cofferdam closure at Medog in 36h window.",
-      "note_2026-12-05": "UNCHANGED (WATCHING): No new satellite OSINT confirming primary river diversion or cofferdam closure at Medog in 36h.",
-      "note_2026-12-06": "UNCHANGED (WATCHING): No new satellite OSINT confirming primary river diversion or cofferdam closure at Medog in 36h.",
+      "last_checked": "2026-12-09",
       "note_2026-12-07": "UNCHANGED (WATCHING): No new satellite OSINT confirming primary river diversion or cofferdam closure at Medog in 36h.",
-      "note_2026-12-08": "UNCHANGED (WATCHING): No new satellite OSINT confirming primary river diversion or cofferdam closure at Medog in 36h."
+      "note_2026-12-08": "UNCHANGED (WATCHING): No new satellite OSINT confirming primary river diversion or cofferdam closure at Medog in 36h.",
+      "note_2026-12-09": "UNCHANGED (WATCHING): No new satellite OSINT confirming primary river diversion or cofferdam closure at Medog in 36h."
     }
   ],
   "top_edges": [
     {
       "to": "india-china-sr-eastern-corps-mechanism",
       "type": "water_security_friction",
-      "weight": 8.19,
+      "weight": 8.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,

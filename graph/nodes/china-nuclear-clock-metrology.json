@@ -16,7 +16,7 @@
     {
       "to": "ustc-zuchongzhi-quantum",
       "type": "quantum_metrology_synergy",
-      "weight": 2.3,
+      "weight": 2.26,
       "directness": 1,
       "last_activated": "2026-12-03",
       "activation_count": 1,
@@ -25,7 +25,7 @@
     {
       "to": "pla-asat-orbital-weapons",
       "type": "dual_use_pnt_resilience",
-      "weight": 1.38,
+      "weight": 1.36,
       "directness": 2,
       "last_activated": "2026-12-03",
       "activation_count": 1,

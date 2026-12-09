@@ -4,7 +4,7 @@
   "type": "policy",
   "cluster": "hardtech_space",
   "created": "2026-12-07",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-09",
   "plain_english_explainer": "A two-sided regulatory squeeze on cross-border US-China life-sciences capital: Washington's Comprehensive Outbound Investment National Security (COINS) Act restricts US VC, equity, and joint ventures in Chinese biotech, while Beijing has proposed export controls on key biopharma technologies. Together, they are severing equity ties and forcing Western drugmakers toward pure in-licensing.",
   "summary": "2026-12-07: Public comment closed Dec 7 on US Treasury COINS Act draft rules restricting US equity/JV investment in Chinese biotech (final rules expected March 2027); paired with Beijing's proposed biopharma export controls, US VCs and global pharmas paused talks and pivoted toward in-licensing.",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "china-biomanufacturing-15th-fyp",
       "type": "constrains",
-      "weight": 4.92,
+      "weight": 4.84,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -24,7 +24,7 @@
     {
       "to": "us-china-business-advisory-2026",
       "type": "reinforces",
-      "weight": 2.95,
+      "weight": 2.9,
       "directness": 2,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -32,6 +32,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-09",
+      "headline": "After Dec 7 comment close on Treasury draft COINS Act rules, Pfizer, J&J, Novartis, and BMS warned (reported Dec 8) that barring US equity/JVs in Chinese biotech will chill R&D and force contract renegotiations.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Reuters (2026-12-08)",
+        "The Business Times (2026-12-08)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-07",
       "headline": "US Treasury COINS Act biotech outbound-investment comment period closed Dec 7; combined with Beijing's proposed biopharma export controls, US VCs and pharmas paused equity/JV talks and pivoted to in-licensing.",

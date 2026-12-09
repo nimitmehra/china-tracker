@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-09",
   "plain_english_explainer": "The Chinese Communist Party's powerful internal anti-corruption and political-loyalty watchdog, operating outside the regular court system to detain and investigate Party officials. Its standard phrase—\"suspected serious violations of discipline and law\"—serves as the definitive public signal that a senior official's political career is over.",
   "summary": "2026-12-07: CCDI/NSC placed retired Public Security Vice Minister Meng Qingfeng (69, former 'Operation Fox Hunt' chief & 2015 stock-market probe lead) under formal corruption investigation six years post-retirement, the same day the Politburo reviewed CCDI's 2027 anti-corruption priorities.",
   "current": {
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-09",
+      "headline": "CCP launched renewed nationwide 'liudu' ('pernicious influence') political rectification drive across Eastern/Central Theatre Commands and Tibet Military District to dismantle ousted officials' patronage networks.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Xinhua (2026-12-09)",
+        "SCMP (2026-12-09)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-07",
       "headline": "CCDI/NSC placed retired Public Security Vice Minister Meng Qingfeng (69, former Operation Fox Hunt chief) under formal corruption probe six years after retirement.",

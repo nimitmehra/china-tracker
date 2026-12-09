@@ -1,0 +1,50 @@
+{
+  "id": "eu-diversifyeu-readyeu-kill-switch",
+  "name": "EU DiversifyEU & ReadyEU Trade Kill-Switch",
+  "type": "macro_pillar",
+  "cluster": "wider_world",
+  "created": "2026-12-09",
+  "last_updated": "2026-12-09",
+  "plain_english_explainer": "DiversifyEU and ReadyEU (Rapid Enforcement Action and Deterrence Instrument) are European Commission economic-defense tools unveiled in December 2026 that allow Brussels to impose emergency tariffs, quotas, or tech curbs—including on EU subsidiaries of foreign firms—without prior member-state approval. They matter because they replace slow anti-dumping probes with executive-speed lockouts aimed at Chinese overcapacity and >40% single-source critical-mineral reliance.",
+  "summary": "On Dec 9, 2026, the European Commission unveiled DiversifyEU and ReadyEU (a trade 'kill-switch' blockable only by reverse qualified majority) alongside 19 non-EU critical-mineral projects; Beijing's MFA condemned the move as protectionism while MOFCOM withheld retaliatory tariffs.",
+  "current": {
+    "status": "Unveiled 2026-12-09 by European Commission; pending Council/Parliament legislative track.",
+    "mineral_projects": "19 non-EU strategic mineral projects (Canada, Australia, Norway, Argentina)"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "eu-hybrid-safeguard-2026-2614",
+      "type": "trade_defense_escalation",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-09",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+2.0): Brussels unveiled DiversifyEU/ReadyEU kill-switch on Dec 9 to speed tariffs/bans without national vetoes."
+    },
+    {
+      "to": "mofcom-critical-mineral-controls",
+      "type": "mineral_derisking_counter",
+      "weight": 3.0,
+      "directness": 2,
+      "last_activated": "2026-12-09",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+1.5): EU paired DiversifyEU with 19 non-EU mineral projects and >40% single-source limits ahead of Jan 2027 MOFCOM cliffs."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-09",
+      "headline": "European Commission unveiled DiversifyEU and ReadyEU trade 'kill-switch' (emergency tariffs/bans without prior member-state vote), >40% single-source limits across 200+ goods, and 19 non-EU mineral projects; China MFA condemned protectionism.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Al Jazeera (2026-12-09)",
+        "SCMP (2026-12-08)",
+        "Reuters/ET (2026-12-09)",
+        "EU Today (2026-12-09)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "plain_english_explainer": "CMEC is China's strategic corridor linking landlocked Yunnan province to the Bay of Bengal via oil-gas pipelines, planned railways, and the Kyaukphyu deep-sea port and Special Economic Zone in Myanmar's Rakhine State. It gives Beijing vital Indian Ocean access bypassing the Malacca Strait, making Myanmar's civil war a direct threat to Chinese energy security.",
   "summary": "Nov 2026 baseline (08-pakistan-sasia-influence): In early Nov 2026, Chinese Foreign Minister Wang Yi pressed junta Investment Minister Aung Kyaw Hoe to accelerate CMEC and protect Chinese assets even as the Arakan Army encircles Kyaukphyu.",
   "current": {
@@ -21,19 +21,17 @@
         "chinese-ior-dual-use-survey-fleet"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-08",
-      "note_2026-12-04": "UNCHANGED (WATCHING): No Arakan Army breach of Kyaukphyu port or China–Myanmar pipelines in 36h; Beijing pledged $450M in Myanmar purchases ahead of Dec 15–20 Naypyitaw expo.",
-      "note_2026-12-05": "UNCHANGED (WATCHING): No Arakan Army breach of Kyaukphyu port or China-Myanmar pipelines in 36h; junta and Chinese legislatures affirmed closer ties ahead of Dec 15-20 Naypyitaw expo.",
-      "note_2026-12-06": "UNCHANGED (WATCHING): No Arakan Army breach of Kyaukphyu port or China-Myanmar pipelines in 36h, though AA-junta clashes persist around Thaing Chaung.",
+      "last_checked": "2026-12-09",
       "note_2026-12-07": "UNCHANGED (WATCHING): No Arakan Army breach of Kyaukphyu deep-sea port or China–Myanmar oil/gas pipelines in 36h.",
-      "note_2026-12-08": "UNCHANGED (WATCHING): No Arakan Army breach of Kyaukphyu port or China–Myanmar pipelines in 36h; Beijing shielded Myanmar's junta at UNSC Dec 8."
+      "note_2026-12-08": "UNCHANGED (WATCHING): No Arakan Army breach of Kyaukphyu port or China–Myanmar pipelines in 36h; Beijing shielded Myanmar's junta at UNSC Dec 8.",
+      "note_2026-12-09": "UNCHANGED ON BREACH (WATCHING): No Arakan Army breach of Kyaukphyu port or pipelines in 36h; Thailand's detention of AA commander Kyaw Han (reported Dec 8) raises diplomatic stakes in Rakhine."
     }
   ],
   "top_edges": [
     {
       "to": "cpec-2-0",
       "type": "malacca_bypass_pair",
-      "weight": 8.19,
+      "weight": 8.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -41,6 +39,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-09",
+      "headline": "Thai immigration detained ULA/Arakan Army second vice-chairman Kyaw Han in Bangkok on Dec 5 (reported Dec 8) on a Myanmar junta warrant; Czech refugee status complicates extradition while raising diplomatic stakes around Rakhine/Kyaukphyu.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "The Irrawaddy (2026-12-08)",
+        "Bangkok Post (2026-12-08)",
+        "DVB (2026-12-08)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-08",
       "headline": "China's UN envoy Fu Cong urged the UNSC (Dec 8) to expand engagement with Myanmar's junta and back ASEAN's lead, shielding CMEC corridors amid UN ICJ Rohingya pressure.",
@@ -59,52 +68,28 @@
         "The Irrawaddy (2026-12-03)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Chinese-owned Spring Moon Garment announced its Yangon factory closure amid blackouts and FX controls, joining foreign business exits from Myanmar.",
-      "epistemic": "REPORTED",
-      "sources": [
-        "The Irrawaddy (2026-12-02)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Thai PBS trade data (Dec 2) showed China was Myanmar's top 2015–2025 mining-chemical exporter (now squeezed by Thailand's Nov 30 ban), while Myanmar's junta reportedly received Russian T-90S battle tanks.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Thai PBS World (2026-12-02)",
-        "The Irrawaddy (2026-12-01)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "Myanmar's junta reportedly rejected the Kachin Independence Organization's (KIO) proposal for China-hosted peace talks in Yunnan (Nov 30) and deadlocked with Thailand over a 6-month rare-earth/gold mine halt (Dec 1).",
-      "epistemic": "REPORTED",
-      "sources": [
-        "The Irrawaddy (2026-11-30, 2026-12-01)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "No pipeline/port breach, but Arakan Army escalated assaults in Kyaukphyu Township; Dhaka explored a China-Myanmar-Bangladesh Economic Corridor (CMBEC) via Kyaukphyu while conditioning progress on Rakhine stability; Beijing shielded junta post-ICJ ruling.",
-      "epistemic": "CORROBORATED_PATTERN",
-      "sources": [
-        "The Daily Star (2026-11-29)",
-        "The Irrawaddy (2026-11-27)",
-        "Narinjara News (2026-11-25)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
-      "summary": "In early Nov 2026, Chinese Foreign Minister Wang Yi pressed junta Investment Minister Aung Kyaw Hoe to accelerate CMEC and protect Chinese assets even as the Arakan Army encircles Kyaukphyu.",
-      "signal_count": 2
+      "summary": "No pipeline/port breach, but Arakan Army escalated assaults in Kyaukphyu Township; Dhaka explored a China-Myanmar-Bangladesh Economic Corridor (CMBEC) via Kyaukphyu while conditioning progress on Rakhine stability; Beiji",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "Myanmar's junta reportedly rejected the Kachin Independence Organization's (KIO) proposal for China-hosted peace talks in Yunnan (Nov 30) and deadlocked with Thailand over a 6-month rare-earth/gold mine halt (Dec 1).",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "Thai PBS trade data (Dec 2) showed China was Myanmar's top 2015–2025 mining-chemical exporter (now squeezed by Thailand's Nov 30 ban), while Myanmar's junta reportedly received Russian T-90S battle tanks.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "Chinese-owned Spring Moon Garment announced its Yangon factory closure amid blackouts and FX controls, joining foreign business exits from Myanmar.",
+      "signal_count": 1
     }
   ]
 }

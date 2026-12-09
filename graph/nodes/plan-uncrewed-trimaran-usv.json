@@ -16,7 +16,7 @@
     {
       "to": "central-military-commission",
       "type": "strategic_capability",
-      "weight": 2.42,
+      "weight": 2.38,
       "directness": 1,
       "last_activated": "2026-12-06",
       "activation_count": 1,
@@ -25,7 +25,7 @@
     {
       "to": "type-076-sichuan",
       "type": "operational_synergy",
-      "weight": 1.45,
+      "weight": 1.43,
       "directness": 2,
       "last_activated": "2026-12-06",
       "activation_count": 1,

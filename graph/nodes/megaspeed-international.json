@@ -4,9 +4,9 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-09",
   "plain_english_explainer": "Megaspeed International is a Singapore-based data-center operator and Nvidia hardware partner investigated by US authorities as a potential conduit for diverting restricted AI GPUs into China. It matters because its blacklisting—and CEO Jensen Huang's ties to former Megaspeed executive Alice Huang—became the flashpoint triggering bipartisan US congressional legislation to mandate chip location-verification and seal Southeast Asian smuggling routes.",
-  "summary": "House committee chairs stated Nvidia General Counsel Tim Teter's 9+ hour Dec 2 deposition contradicted CEO Jensen Huang on export-control due diligence and whether Megaspeed was on internal 'no-sell lists', raising statutory liability risk ahead of Huang's Dec 3 Senate Banking hearing.",
+  "summary": "2026-12-08: US DOJ unsealed a superseding criminal indictment charging Megaspeed-linked Chinese executive Shuwei 'Sam' Shao and Super Micro co-founder Yih-Shyan Liaw in a $2.5B Nvidia B200/H200 diversion scheme to China.",
   "current": {
     "status": "On 2026-11-23, US BIS placed Megaspeed International and six Southeast Asian affiliates on the Entity List over suspected illicit Nvidia GPU diversion to China, coinciding with Jensen Huang's reinstatement as Nvidia CEO."
   },
@@ -17,12 +17,23 @@
       "type": "smuggling_enforcement",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-12-03",
-      "activation_count": 10,
-      "context": "Nvidia GC Tim Teter contradicted Jensen Huang in a 9+ hr Dec 2 House deposition over Megaspeed compliance."
+      "last_activated": "2026-12-09",
+      "activation_count": 12,
+      "context": "CONFIRMED_ACTION (+2.0): DOJ Dec 8 superseding indictment charged Megaspeed-linked Shuwei Shao in $2.5B Nvidia B200/H200 smuggling case."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-09",
+      "headline": "US DOJ unsealed a Dec 8 superseding indictment charging Chinese executive Shuwei 'Sam' Shao (Megaspeed) alongside Super Micro co-founder Yih-Shyan Liaw and Ruei-Tsang Chang in a $2.5B Nvidia B200/H200 smuggling scheme to China.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "US DOJ (2026-12-08)",
+        "AP / The Guardian / PBS (2026-12-08/09)",
+        "SCMP (2026-12-08)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-04",
       "headline": "At a Dec 3 Senate Banking hearing, Nvidia CEO Jensen Huang admitted chips are smuggled into China while denying knowing diversion via Entity-Listed Megaspeed; Sen. Warren floated a DOJ referral.",

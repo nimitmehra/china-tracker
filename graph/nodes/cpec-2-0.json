@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "plain_english_explainer": "CPEC is China's flagship Belt and Road overland corridor connecting Xinjiang to Pakistan's Arabian Sea port of Gwadar via highways, energy grids, and planned railways. Its \"CPEC 2.0\" rebrand shifts focus from debt-heavy infrastructure toward agriculture, IT, and Balochistan minerals, but it remains critical as a strategic bypass of the Malacca Strait and a barometer of Beijing's debt exposure in Islamabad.",
   "summary": "Pakistan widened multi-vector hedging on Dec 2–3—PM Sharif flew to Tehran for the ECO Summit while Finance Minister Aurangzeb met US Treasury Sec. Bessent and US FinCEN targeted UBL's UAE branches—even as CPEC ML-1 rail financing remains unsigned.",
   "current": {
@@ -21,16 +21,17 @@
         "shenzhou-24-suparco"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-09",
       "note_2026-12-07": "UNCHANGED (WATCHING): No insurgent halt of Chinese CPEC workforces and no ML-1 rail financing close in 36h; US–Pakistan Dec 10 political talks announced.",
-      "note_2026-12-08": "UNCHANGED (WATCHING): No insurgent halt of Chinese CPEC workforces and no ML-1 rail financing close in 36h; Pakistan priced $471M London bond ahead of Dec 10 US–Pakistan talks."
+      "note_2026-12-08": "UNCHANGED (WATCHING): No insurgent halt of Chinese CPEC workforces and no ML-1 rail financing close in 36h; Pakistan priced $471M London bond ahead of Dec 10 US–Pakistan talks.",
+      "note_2026-12-09": "UNCHANGED (WATCHING): No insurgent halt of Chinese CPEC workforces and no ML-1 rail financing close in 36h."
     }
   ],
   "top_edges": [
     {
       "to": "hangor-class-submarines",
       "type": "iron_brother_security",
-      "weight": 8.19,
+      "weight": 8.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -39,7 +40,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "space_diplomacy",
-      "weight": 8.19,
+      "weight": 8.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -48,7 +49,7 @@
     {
       "to": "reko-diq-balochistan-security",
       "type": "corridor_security_spillover",
-      "weight": 5.0,
+      "weight": 4.92,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 2,
@@ -56,6 +57,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-09",
+      "headline": "China Daily (Dec 9) promoted Khunjerab Pass's agricultural Green Channel and Tiangong cyanobacteria handover, while Dawn/ThePrint highlighted Pakistan's export gap, ADB 3.7% growth, and Reko Diq/TTP pressures ahead of Dec 10 US–Pakistan talks.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "China Daily (2026-12-09)",
+        "Dawn (2026-12-09)",
+        "ThePrint (2026-12-09)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-08",
       "headline": "Pakistan priced its inaugural $471M (Rs 130B) rupee-linked London bond (12.50% coupon) ahead of Dec 10 US–Pakistan talks, widening non-China liquidity as UNSC and Beijing condemned the Reko Diq raid.",
@@ -66,48 +78,23 @@
         "Deccan Herald (2026-12-07)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-07",
-      "headline": "US and Pakistan confirmed Dec 10 direct political consultations in Islamabad (first in ~10 years) covering Reko Diq, energy, and Iran ahead of late-Dec CPEC talks; FM Dar assured Canada on worker safety.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Dawn Pakistan (2026-12-07)",
-        "The Times of India (2026-12-07)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-06",
-      "headline": "German FM Wadephul met Pakistani DPM Ishaq Dar in Islamabad (Dec 6) backing E4-R4 coordination alongside ADB agrifood TA; China MOFA met Pakistan's envoy ahead of late-Dec 15th CPEC JCC ($1.1B KKH loan pending, REPORTED).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Dawn Pakistan (2026-12-06)",
-        "China MOFA (2026-12-05)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "Pakistan advanced a 5-year Roscosmos space/AI-satellite framework during PM Sharif's Russia trip before flying to Tehran's ECO Summit; separately, Indian media alleged Chinese firms shifted Gwadar management to Karachi (unconfirmed by Islamabad/COPHC).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Dawn (2026-12-04)",
-        "Economic Times / The Print (2026-12-03)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
     {
-      "period": "2026-11",
-      "summary": "In Nov 2026, Beijing rolled over $4 billion in Pakistani loans to maintain liquidity while Gwadar underutilization, ML-1 financing delays, and Balochistan insurgent threats keep physical expansion stalled.",
-      "signal_count": 4
+      "period": "2026-12",
+      "summary": "Pakistan advanced a 5-year Roscosmos space/AI-satellite framework during PM Sharif's Russia trip before flying to Tehran's ECO Summit; separately, Indian media alleged Chinese firms shifted Gwadar management to Karachi (",
+      "signal_count": 1
     },
     {
       "period": "2026-12",
-      "summary": "Pakistan's China-built PEACE submarine cable suffered a shunt fault under repair through Dec 10 (PTA/Dawn), while China and Pakistan reporte",
-      "signal_count": 2
+      "summary": "German FM Wadephul met Pakistani DPM Ishaq Dar in Islamabad (Dec 6) backing E4-R4 coordination alongside ADB agrifood TA; China MOFA met Pakistan's envoy ahead of late-Dec 15th CPEC JCC ($1.1B KKH loan pending, REPORTED)",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "US and Pakistan confirmed Dec 10 direct political consultations in Islamabad (first in ~10 years) covering Reko Diq, energy, and Iran ahead of late-Dec CPEC talks; FM Dar assured C",
+      "signal_count": 1
     }
   ]
 }

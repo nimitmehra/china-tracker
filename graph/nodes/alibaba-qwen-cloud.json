@@ -4,19 +4,29 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "plain_english_explainer": "Alibaba Cloud is China's largest cloud infrastructure provider, and its Qwen research team produces one of the world's most widely adopted families of open-weight large language models. It matters because Alibaba sits at the intersection of China's global open-source AI influence and the severe capital-allocation strain of funding massive power-intensive data centers amid a brutal domestic token price war.",
   "summary": "Nov 2026 baseline (03-ai-compute-semis): On 2026-11-26, Alibaba sold $482M in ZTO Express shares—its second major divestment in two months—to sharpen capital focus on its Qwen3.8 model family, proprietary Zhenwu V900 silicon, and 20 GW global data-center buildout.",
   "current": {
     "status": "On 2026-11-26, Alibaba sold $482M in ZTO Express shares—its second major divestment in two months—to sharpen capital focus on its Qwen3.8 model family, proprietary Zhenwu V900 silicon, and 20 GW global data-center buildout.",
     "equity_9988_hk": "HK$83.75 (-2.84% 1D, -23.24% 1M, 2026-12-04)",
-    "hk_price": "HK$83.75 (-2.84% 1D, -23.24% 1M)",
+    "hk_price": "HK$85.80 (+0.00% 1D, -15.55% 1M, 2026-12-09)",
     "hk_share_price": "HK$85.80 (+1.48% 1D, -17.97% 1M on 2026-12-08)",
     "latest_release": "HappyWan 45-second single-pass 1080p AI video model launched Dec 7–8 on Alibaba Cloud and Western platforms (fal, ComfyUI, Runway, Pika)."
   },
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-09",
+      "headline": "Alibaba CEO Eddie Wu unified DingTalk, enterprise agent QwenWork, AI coder Qoder, and Lingyang under Alibaba Token Hub (ATH) led by Chen Yusen (Dec 9), mirroring ByteDance CEO Liang Rubo taking direct control of Seed.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-09)",
+        "Lianhe Zaobao / 36Kr (2026-12-08/09)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-08",
       "headline": "Alibaba launched HappyWan (45-second single-pass 1080p AI video with audio) across Alibaba Cloud and Western creator platforms (fal, ComfyUI, Runway, Pika).",

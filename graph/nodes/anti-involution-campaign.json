@@ -35,7 +35,7 @@
     {
       "to": "byd",
       "type": "margin_pressure",
-      "weight": 8.19,
+      "weight": 8.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -44,7 +44,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "dumping_countermeasure",
-      "weight": 8.19,
+      "weight": 8.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -53,7 +53,7 @@
     {
       "to": "catl",
       "type": "overcapacity_adjustment",
-      "weight": 6.14,
+      "weight": 6.04,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 3,

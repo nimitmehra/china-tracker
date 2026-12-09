@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-09",
+  "edition": "daily",
+  "status": "PASS",
+  "claims_checked": 57,
+  "critical_issues": [],
+  "minor_issues": [
+    "Markets table (China 10-Year Government Bond Yield): clarified '~3.45% below US' to '~3.45 percentage points below US' to avoid percentage vs. percentage-point ambiguity.",
+    "What to Watch Next (Dec 29): replaced mildly technical 'embodied artificial-intelligence software' with plain-English 'software that lets artificial intelligence control physical robots', and trimmed 2 words in India Card #1 to bring it within the 185-word soft linter target."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9.5,
+  "word_count": 3306,
+  "render_stats": {
+    "total_words": 3302,
+    "total_points": 12,
+    "max_point_words": 187,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 2
+  },
+  "elapsed_s": 311.4
+}

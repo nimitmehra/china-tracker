@@ -5,7 +5,7 @@
   "camp_b": "Fourth-year property collapse (-21.6%), stalled retail (+0.4%), and 1.62% 10Y CGB yields lock China into a prolonged balance-sheet deflation trap",
   "current_lean": "leaning_b",
   "confidence": "high",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "summary": "Weekly audit (Dec 5) maintains leaning_b: 10Y CGB deflation pricing (1.55%–1.58%), LGFV freezes, US/EU trade/IP walls (Panasonic USITC suit, EU tyres/thermal paper duties), and retail margin leverage (>RMB 2.2T) outweigh state industrial consolidation and education-reform pledges.",
   "evidence_for_a": [
     {
@@ -81,7 +81,8 @@
     "2026-12-05 (Weekly Audit, CONFIRMED_ACTION): SASAC launched 101st central SOE China Specialty Chemicals Group (taking controlling stakes in Anhui Jiangnan Chemical & North Chemical), and Beijing issued basic-education guidelines expanding free preschool/senior high-school education.",
     "2026-12-06 [CONFIRMED_ACTION]: Vice Premier He Lifeng held stabilization talks with French FM Lescure, PBOC's Xuan Changneng pledged 15th-FYP demand support, and USD/CNY held 6.6693 against 5.022% US 10Y yields.",
     "2026-12-07 [CONFIRMED_ACTION]: Dec 7 Politburo upgraded 2027 fiscal policy to 'more proactive and effective,' pledged property/equity stabilization (Vanke +5.01%, Meituan +3.28%, BYD +3.11%), and NEA reported offshore wind crossed 51.27 GW.",
-    "2026-12-08 (CONFIRMED_ACTION): China's 11-month trade surplus hit a record $1.16T (Nov exports +30.2% YoY, imports +41.8% YoY on AI/chip hardware); offshore tech rallied (Xiaomi +3.14%, Tencent +3.01%, HSTECH +2.96%)."
+    "2026-12-08 (CONFIRMED_ACTION): China's 11-month trade surplus hit a record $1.16T (Nov exports +30.2% YoY, imports +41.8% YoY on AI/chip hardware); offshore tech rallied (Xiaomi +3.14%, Tencent +3.01%, HSTECH +2.96%).",
+    "2026-12-09 (CONFIRMED_ACTION): PBOC added 19.9t gold in Nov (25th straight month, #3 globally at 2,455.3t); dry bulk (BDRY +5.15%) and copper (HG=F +2.34%) rebounded on grid/restocking demand; Politburo locked in 'more proactive' 2027 fiscal tone."
   ],
   "evidence_for_b": [
     {
@@ -160,7 +161,8 @@
     "2026-12-05 (Weekly Audit, CONFIRMED_ACTION / REPORTED): Onshore margin borrowing reportedly topped RMB 2.2T (Caixin, REPORTED) while 10Y CGB remained pinned at 1.55%–1.58%, and Panasonic's USITC/E.D. Tex. patent suit against EVE Energy and Western OEMs (CONFIRMED_ACTION) widened IP walls.",
     "2026-12-06 [CONFIRMED_ACTION]: 10Y CGBs stayed pinned at 1.55%-1.58%, China lithium carbonate hovered at CNY 85k-91k/t, and capital rotated defensively into Moutai (+16.43% 3M) and ICBC.",
     "2026-12-07 [CONFIRMED_ACTION]: Despite Politburo rhetoric, 10Y CGB stayed pinned at 1.558%–1.57%, state automaker GAC sold 51% of its logistics arm for RMB 2.19B amid RMB 7B losses, and gluts hit aluminum (-3.71%) and Dalian iron ore (-1.07%).",
-    "2026-12-08 (CONFIRMED_ACTION): 10Y CGB stayed pinned at 1.54%–1.56%, iron ore slid to $88.60–$88.95/t on missing Politburo stimulus totals, Vanke proposed a tougher 5%-upfront extension, Jinke neared delisting (<RMB 1), and GAC moved to sell 51% of its logistics unit (~RMB 2.2B)."
+    "2026-12-08 (CONFIRMED_ACTION): 10Y CGB stayed pinned at 1.54%–1.56%, iron ore slid to $88.60–$88.95/t on missing Politburo stimulus totals, Vanke proposed a tougher 5%-upfront extension, Jinke neared delisting (<RMB 1), and GAC moved to sell 51% of its logistics unit (~RMB 2.2B).",
+    "2026-12-09 (CONFIRMED_ACTION): Nov CPI eased to +0.6% YoY (-0.2% MoM) and PPI fell -0.3% MoM; 10Y CGB stayed pinned at 1.55%–1.56%; Zhuhai Huafa contagion cancelled 108 onshore bond sales (RMB 63.9B); BYD (-2.82%) and CATL (-0.83%) slid amid EV slump; EU unveiled DiversifyEU/ReadyEU kill-switch."
   ],
   "falsifiers": {
     "favors_a_if": [

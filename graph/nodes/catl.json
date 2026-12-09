@@ -4,13 +4,13 @@
   "type": "company_champion",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-09",
   "plain_english_explainer": "CATL is the world's largest electric-vehicle and grid energy-storage battery manufacturer, anchoring China's global dominance across lithium refining and cell production. Its equity performance and production schedules act as a leading indicator for global EV demand, battery-chemical pricing, and industrial overcapacity pressure.",
   "summary": "CATL (300750.SZ, RMB 205.02, -3.13% 1D, -22.36% 1M) slid amid Q4 battery margin pressure, domestic licensing freezes, EU's Feb 2027 Digital Battery Passport, and Panasonic's Dec 1 USITC/E.D. Tex. patent suit against Chinese rival EVE Energy and Western OEMs (BMW, Bosch, TTI, Chervon, Greenworks).",
   "current": {
     "status": "300750.SZ RMB 205.02 (-3.13% 1D, -22.36% 1M, -43.61% 3M, Dec 4) amid EV/battery margin squeeze and escalating US/EU IP & passport walls.",
     "equity_300750_sz": "RMB 205.02 (-3.13% 1D, -22.36% 1M, -43.61% 3M, 2026-12-04)",
-    "sz_price": "CNY 205.02 (-3.13% 1D, -22.36% 1M)",
+    "sz_price": "RMB 199.58 (-0.83% 1D, -20.15% 1M, 2026-12-09)",
     "lithium_carbonate_cny_t": "85k-91k"
   },
   "active_triggers": [],
@@ -18,7 +18,7 @@
     {
       "to": "catl-debrecen",
       "type": "eu_localization",
-      "weight": 8.19,
+      "weight": 8.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -26,6 +26,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-09",
+      "headline": "CATL (300750.SZ) dipped -0.83% 1D (-20.15% 1M, -42.90% 3M) to RMB 199.58 as China's EV slump eroded pricing power—automakers shifted orders to Gotion/EVE/in-house lines, prompting 5% direct LFP discounts on CATL Mall (REPORTED).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "market-data.json (2026-12-09)",
+        "Caixin Global (2026-12-09)",
+        "CarNewsChina (2026-12-08)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-04",
       "headline": "CATL (300750.SZ) fell -3.13% to RMB 205.02 (-22.36% 1M, -43.61% 3M) on Dec 4 amid Q4 battery margin concerns and broader offshore/EV tech selling, even as domestic lithium carbonate rebounded +4.7% weekly.",

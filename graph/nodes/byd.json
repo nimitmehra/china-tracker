@@ -4,19 +4,19 @@
   "type": "company_champion",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-09",
   "plain_english_explainer": "BYD is China's largest electric-vehicle and plug-in hybrid automaker, vertically integrated from battery cells to finished cars. Its pricing behavior and overseas factory acquisitions serve as a real-time diagnostic of China's domestic auto price war and Beijing's strategy for routing industrial exports around Western tariff barriers.",
   "summary": "BYD (1211.HK) plunged -6.93% to HK$55.75 (-22.94% 1M, -34.60% 3M) on Dec 2 after November sales (500,170; ~4.12M YTD) put its 5.0M–5.5M annual target out of reach and revealed a ~6% YoY domestic China retail contraction offset only by +31% YoY exports (172,834 units).",
   "current": {
     "status": "1211.HK HK$55.75 (-6.93% 1D, -22.94% 1M); Nov sales 500,170 (domestic ~-6% YoY, exports +31% YoY to 172,834); likely to miss 5.0M–5.5M 2026 target.",
-    "hk_price": "HK$59.90 (+0.50% 1D, -14.98% 1M)"
+    "hk_price": "HK$53.45 (-2.82% 1D, -25.71% 1M, 2026-12-09)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "byd-global-factories",
       "type": "tariff_bypass_expansion",
-      "weight": 8.19,
+      "weight": 8.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -25,7 +25,7 @@
     {
       "to": "eu-hybrid-safeguard-2026-2614",
       "type": "export_friction",
-      "weight": 4.52,
+      "weight": 4.45,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,
@@ -33,6 +33,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-09",
+      "headline": "BYD (1211.HK) fell -2.82% 1D (-25.71% 1M, -34.66% 3M) to HK$53.45 amid domestic EV slump, gasoline car sales plunging 48%–55% YoY, and Brussels' Dec 9 DiversifyEU/ReadyEU trade kill-switch.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "market-data.json (2026-12-09)",
+        "Caixin Global (2026-12-09)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-06",
       "headline": "BYD Energy Storage's 'Magic Cube' sodium-ion grid battery passed UL 9540A-2026 fire-propagation test (zero spread over 22h >1,300°C burn, Dec 4), unlocking export bankability under China's 2026-2028 tax exemption; 1211.HK at HK$54.75 (-27.68% 1M).",

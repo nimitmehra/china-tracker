@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -102,6 +102,14 @@
           "weight": 0.0,
           "detail": "Indian fact-checkers BOOM and NewsMeter (Dec 8) debunked a viral AI-manipulated video falsely showing EAM S. Jaishankar admitting a 25–250 km Chinese border incursion (forged from Nov 1 Atlanta ANI footage; attribution unconfirmed).",
           "source": "BOOM / NewsMeter / Desk 08 (2026-12-08)"
+        },
+        {
+          "date": "2026-12-09",
+          "channel": "AI Deepfake / Forensic Fact-Check (CyberPeace)",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "CyberPeace (Dec 8) corroborated BOOM/NewsMeter debunking of viral AI voice-cloned video (99%+ synthetic audio over Nov 1 ANI Atlanta G20 footage) falsely showing EAM Jaishankar admitting a 250 km Chinese territorial incursion.",
+          "source": "CyberPeace / BOOM / Desk 07 & 08 (2026-12-08)"
         }
       ],
       "falsifier": "Independent attribution showing campaigns are purely commercial click-farms unrelated to CCP United Front / MPS networks."
@@ -359,6 +367,22 @@
           "weight": 0.0,
           "detail": "[HEADLINE ONLY — DO NOT PROMOTE] Intelligence Online (Dec 8) reported on Nouvelles d'Europe as a CCP United Front Work Department (UFWD) Paris vehicle; logged at 0.0 weight pending open-text corroboration.",
           "source": "Intelligence Online / Desk 08 (2026-12-08)"
+        },
+        {
+          "date": "2026-12-09",
+          "channel": "Paywalled US Press (Headline Only)",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "[HEADLINE ONLY — DO NOT PROMOTE] NYT (Dec 8) headline alleged Megaspeed had multiple contacts with China's MSS; paywalled and uncorroborated in open DOJ indictment text.",
+          "source": "NYT / Desk 03 (2026-12-08)"
+        },
+        {
+          "date": "2026-12-09",
+          "channel": "Paywalled Intelligence Trade (Headline Only)",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "[HEADLINE ONLY — DO NOT PROMOTE] Intelligence Online (Dec 8–9) reported a UK National Security Act probe of Paris-based UFWD-linked outlet Nouvelles d'Europe; paywalled, logged at 0.0 weight.",
+          "source": "Intelligence Online / Desk 08 (2026-12-08/09)"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."
