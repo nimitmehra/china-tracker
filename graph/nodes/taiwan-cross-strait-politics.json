@@ -4,9 +4,9 @@
   "type": "arena",
   "cluster": "wider_world",
   "created": "2026-11-29",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "plain_english_explainer": "Taiwan's domestic electoral balance between the independence-leaning Democratic Progressive Party (DPP) and the Beijing-friendly Kuomintang (KMT) directly shapes Beijing's cross-strait coercion versus United Front outreach. It matters because local mayoral races serve as a mid-term referendum ahead of the 2028 presidential election, while energy votes determine Taiwan's resilience against a potential PLA blockade.",
-  "summary": "2026-12-07: Taiwan's MOEA joined US authorities in probing illicit AI-server transshipments to China, while US Sen. Ruben Gallego called the KMT 'the biggest hindrance' to Taiwan's defense at the Reagan National Defense Forum; Taiwan Strait PLA sorties remained low tempo (3 aircraft, 6 ships).",
+  "summary": "2026-12-10: Taiwan's MAC approved ~100 Shanghai delegates (led by Vice Mayor Lu Shan) for the Dec 16 Twin-City Forum but barred Shanghai TAO directors, drawing Beijing 'obstruction' blasts; KMT and DPP finalized playbooks for 8 early-2027 legislative by-elections.",
   "current": {
     "status": "Post-election cross-strait standoff: DPP doubled local seats (10) and voters revived nuclear power; Beijing's TAO rejected political shift while Taipei's MAC demanded precondition-free dialogue."
   },
@@ -14,18 +14,17 @@
     {
       "condition": "Beijing announces new cross-strait trade/ECFA tariff suspensions or large-scale Joint Sword encirclement drills explicitly tied to Taiwan's post-election political trajectory",
       "status": "watching",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "note": "No new ECFA tariff cuts or Joint Sword drill; CCG Zhujiajian patrolled east of Taiwan (Nov 30) while PLA air sorties dropped near zero (0 Nov 29; 3 Nov 30).",
-      "note_2026-12-07": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills (3 PLA aircraft, 6 PLAN ships Dec 7); friction focused on MOEA–US server probe and KMT defense budget.",
-      "note_2026-12-08": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills; Taiwan commissioned first 2 MQ-9B SeaGuardian drones Dec 8 while KMT–TPP froze NT$21.45B of 2027 defense budget.",
-      "note_2026-12-09": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills; KMT blocked China-travel vetting bill Dec 7–8 while Taipei pushed back on Lithuania/South Africa."
+      "note_2026-12-09": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills; KMT blocked China-travel vetting bill Dec 7–8 while Taipei pushed back on Lithuania/South Africa.",
+      "note_2026-12-10": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills; MAC barred Shanghai TAO officials from Dec 16 Twin-City Forum while approving Vice Mayor Lu Shan."
     }
   ],
   "top_edges": [
     {
       "to": "nvidia-china-corridor",
       "type": "enforces",
-      "weight": 4.84,
+      "weight": 4.76,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -34,7 +33,7 @@
     {
       "to": "luzon-strait-bashi-channel",
       "type": "blockade_resilience",
-      "weight": 2.54,
+      "weight": 2.5,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -43,7 +42,7 @@
     {
       "to": "china-maritime-militia",
       "type": "gray_zone_quarantine",
-      "weight": 2.15,
+      "weight": 2.12,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -51,6 +50,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-10",
+      "headline": "Taiwan MAC approved Shanghai Vice Mayor Lu Shan's Dec 16 Twin-City Forum delegation but barred Shanghai TAO directors (drawing TAO blasts); KMT and DPP set playbooks for 8 early-2027 legislative by-elections.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Taipei Times (2026-12-10)",
+        "Focus Taiwan (2026-12-09)",
+        "CGTN (2026-12-09)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-09",
       "headline": "Taiwan's KMT blocked a DPP China-travel vetting bill (Dec 7–8) after KMT/Kinmen officials met TAO's Song Tao; FM Lin warned Lithuania against renaming Taipei's office and protested South Africa's 'Taiwan, China' customs label.",

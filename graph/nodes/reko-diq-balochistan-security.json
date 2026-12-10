@@ -4,9 +4,9 @@
   "type": "flashpoint",
   "cluster": "sasia_influence",
   "created": "2026-12-06",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-10",
   "plain_english_explainer": "Reko Diq is Pakistan's flagship Western-backed copper-gold mine in Chagai, Balochistan, operated by Canada's Barrick Mining right next to China's long-running Saindak mine. When Baloch separatist militants breach a heavily guarded foreign mining camp in Chagai, it exposes acute security fragility across the entire province and raises immediate kinetic risk for nearby Chinese CPEC personnel and Belt and Road financing.",
-  "summary": "On Dec 4-5, 2026, seven Balochistan Liberation Front (BLF) militants breached Barrick Mining's Reko Diq camp in Chagai via vehicle bomb, killing 8 (including 3 foreigners) and forcing >1,000 evacuations and an operational halt next to China's Saindak mine ahead of the late-December 15th CPEC JCC.",
+  "summary": "2026-12-10: Following the Dec 4-5 BLF raid on Reko Diq, Pakistan struck Nimroz (Dec 7-8) and Afghanistan announced retaliatory strikes on Nushki (Dec 8) even as US-Pakistan BPC talks Dec 10 spotlighted Reko Diq critical minerals.",
   "current": {
     "status": "Operations halted by Barrick Mining following Dec 4-5 BLF raid (8 killed, 7 attackers killed by SSG)",
     "china_exposure": "Adjacent to China's Saindak copper-gold mine in Chagai; elevates security risk ahead of late-Dec CPEC JCC"
@@ -16,14 +16,25 @@
     {
       "to": "cpec-2-0",
       "type": "security_spillover",
-      "weight": 2.38,
+      "weight": 5.0,
       "directness": 1,
-      "last_activated": "2026-12-06",
-      "activation_count": 1,
-      "context": "Dec 4-5 BLF raid on Barrick's Reko Diq camp next to China's Saindak mine elevates Chagai security risk ahead of late-Dec CPEC JCC."
+      "last_activated": "2026-12-10",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+1.5): Reko Diq raid spiraled into Pak-Afghan strikes in Nimroz/Nushki next to Saindak mine as US-Pakistan BPC talks Dec 10 spotlighted Reko Diq minerals."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-10",
+      "headline": "Reko Diq raid spiraled into Pak-Afghan strikes across Nimroz and Nushki (Dec 7-9) right next to China's Saindak mine, as Dec 10 US-Pakistan BPC talks spotlighted Reko Diq minerals.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Al Jazeera (2026-12-09)",
+        "The Hindu (2026-12-09)",
+        "Arab News Pakistan (2026-12-10)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-08",
       "headline": "UNSC, Australia, and Beijing condemned the weekend Reko Diq mine raid (9 dead); PM Sharif assured Australian PM Albanese of foreign-worker safety (Dec 8).",

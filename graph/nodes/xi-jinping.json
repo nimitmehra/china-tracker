@@ -15,7 +15,7 @@
     {
       "to": "ccdi",
       "type": "institutional_control",
-      "weight": 10.0,
+      "weight": 9.9,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -24,7 +24,7 @@
     {
       "to": "central-military-commission",
       "type": "command_purge",
-      "weight": 10.0,
+      "weight": 9.9,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -33,7 +33,7 @@
     {
       "to": "fifteenth-five-year-plan",
       "type": "strategic_direction",
-      "weight": 8.05,
+      "weight": 7.92,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -42,7 +42,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "cross_strait_coercion",
-      "weight": 4.23,
+      "weight": 4.16,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 2,

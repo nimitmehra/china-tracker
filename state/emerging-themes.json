@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,10 +13,10 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-09",
-      "brief_appearances_14d": 12,
+      "last_seen": "2026-12-10",
+      "brief_appearances_14d": 13,
       "urgency": "high",
-      "summary": "KMT blocked DPP's China-travel vetting bill (Dec 7–8) after KMT/Kinmen officials met TAO's Song Tao, while FM Lin warned Lithuania against renaming Taipei's office and protested South Africa's 'Taiwan, China' label (CONFIRMED_ACTION).",
+      "summary": "Taiwan MAC approved Shanghai Vice Mayor Lu Shan's Dec 16 Twin-City Forum delegation but barred Shanghai TAO directors (drawing Beijing 'obstruction' blasts); KMT and DPP finalized playbooks for 8 early-2027 legislative by-elections (CONFIRMED_ACTION).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race."
     },
     {
@@ -24,10 +24,10 @@
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-09",
-      "brief_appearances_14d": 12,
+      "last_seen": "2026-12-10",
+      "brief_appearances_14d": 13,
       "urgency": "high",
-      "summary": "US Treasury Sec. Bessent praised China as a 'very good partner' on Iran oil isolation (Dec 8) even as Treasury sanctioned HK IRGC oil facilitators, India waived Rule 144(xi) for Chinese Gulf tankers (CONFIRMED_ACTION), and Reuters reported 5 Chinese specialists rebuilt Iran's TEM missile-engine lines (REPORTED).",
+      "summary": "Sinopec SEDRI projected China's 2026 oil demand will fall a record ~8% to 716M metric tons (2025 peak) as Iran-war Hormuz disruptions collided with EV adoption, capping Brent near $89.52/bbl (CONFIRMED_ACTION).",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions."
     },
     {
@@ -68,10 +68,10 @@
       "title": "EU Green-Tech Trade Wall (SAF Probe) & Spain's Right-Wing Shift",
       "status": "event_section",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-09",
-      "brief_appearances_14d": 4,
+      "last_seen": "2026-12-10",
+      "brief_appearances_14d": 5,
       "urgency": "high",
-      "summary": "European Commission unveiled DiversifyEU and ReadyEU trade 'kill-switch' on Dec 9 (emergency tariffs/bans without prior member-state approval) plus 19 non-EU mineral projects (CONFIRMED_ACTION); China MFA condemned protectionism.",
+      "summary": "EU export ban on EV-battery 'black mass' to non-OECD nations (incl. China) took effect Dec 9 (~60% / €150M/yr EU waste cut off, CONFIRMED_ACTION) as EU leaders sought Miami G20 talks with Xi after unveiling ReadyEU (REPORTED).",
       "china_angle": "Widens EU trade walls beyond EVs/hybrids into biofuels while stripping Beijing of its warmest major EU Council backer."
     },
     {
@@ -260,6 +260,28 @@
       "urgency": "medium",
       "summary": "Shanghai startup Energy Singularity ran its HH70 high-temperature superconducting tokamak for a record 11,339 seconds (~3h 9m) at 10M C on Dec 8 (CONFIRMED_ACTION)—a magnet/cooling endurance milestone (not net-energy ignition) that sparked Chinese fusion-stock rallies.",
       "china_angle": "De-risks China's private superconducting-magnet fusion stack ahead of HH170 and highlights rapid private-capital mobilization in frontier energy."
+    },
+    {
+      "id": "us-connected-vehicle-ban-hr8730",
+      "title": "US House Bipartisan Ban on Chinese Connected Vehicles Through 2042 (H.R. 8730)",
+      "status": "event_section",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "brief_appearances_14d": 1,
+      "urgency": "high",
+      "summary": "US House passed H.R. 8730 by voice vote Dec 9 barring imports, manufacture, and sales of Chinese-linked connected vehicles, software, and hardware through ~2042 (20%->15% equity cap); bill heads to Senate (CONFIRMED_ACTION).",
+      "china_angle": "Locks Chinese automakers (BYD, Geely) out of the US market for a generation and threatens Western OEMs with Chinese software JVs."
+    },
+    {
+      "id": "state-council-crypto-gambling-rules",
+      "title": "State Council Crypto & Cross-Border Gambling Capital-Flight Decree",
+      "status": "watching",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "34-article State Council decree signed by Premier Li Qiang (eff Jan 1, 2027) outlaws crypto/USDT transfers and underground payment channels for cross-border gambling, imposing bank reporting and 6-month to 3-year travel bans (CONFIRMED_ACTION).",
+      "china_angle": "Hands Beijing a sharp new statutory tool to choke off stablecoin-based capital flight amid domestic economic stress."
     }
   ]
 }

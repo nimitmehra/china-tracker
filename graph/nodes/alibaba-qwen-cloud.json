@@ -4,7 +4,7 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "plain_english_explainer": "Alibaba Cloud is China's largest cloud infrastructure provider, and its Qwen research team produces one of the world's most widely adopted families of open-weight large language models. It matters because Alibaba sits at the intersection of China's global open-source AI influence and the severe capital-allocation strain of funding massive power-intensive data centers amid a brutal domestic token price war.",
   "summary": "Nov 2026 baseline (03-ai-compute-semis): On 2026-11-26, Alibaba sold $482M in ZTO Express shares—its second major divestment in two months—to sharpen capital focus on its Qwen3.8 model family, proprietary Zhenwu V900 silicon, and 20 GW global data-center buildout.",
   "current": {
@@ -17,6 +17,16 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-10",
+      "headline": "Alibaba CEO Eddie Wu unified DingTalk, QwenWork, Qoder, and Lingyang into an Enterprise AI division under Alibaba Token Hub (led by Chen Yusen) Dec 9; 9988.HK -0.58% (HK$85.30, -15.21% 1M).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-09)",
+        "Yicai Global (2026-12-09)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-09",
       "headline": "Alibaba CEO Eddie Wu unified DingTalk, enterprise agent QwenWork, AI coder Qoder, and Lingyang under Alibaba Token Hub (ATH) led by Chen Yusen (Dec 9), mirroring ByteDance CEO Liang Rubo taking direct control of Seed.",
@@ -69,25 +79,6 @@
         "market-data.json (2026-11-29)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "On 2026-11-26, Alibaba sold $482M in ZTO Express shares—its second major divestment in two months—to sharpen capital focus on its Qwen3.8 model family, proprietary Zhenwu V900 silicon, and 20 GW global data-center buildout.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 03-ai-compute-semis (2026-11-26)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-04",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "MEDIUM",
-      "detail": "Alibaba opened Qwen-powered BermudaScope scientific AI platform globally (exposing reasoning steps, beating benchmarks on 105 MIPLIB problems); 9988.HK fell -2.84% in tech selloff.",
-      "sources": [
-        "SCMP (2026-12-04)",
-        "Lianhe Zaobao (2026-12-04)"
-      ]
     }
   ],
   "historical_summaries": [

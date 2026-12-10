@@ -4,7 +4,7 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "plain_english_explainer": "DeepSeek is a Hangzhou frontier AI laboratory spun out of a quantitative hedge fund that specializes in ultra-low-cost, open-weight Mixture-of-Experts and reasoning models. It matters because its aggressive open releases and low API pricing repeatedly compress global AI monetization margins while demonstrating China's ability to train near-frontier models despite US GPU export controls.",
   "summary": "DeepSeek published a 3-tier safety framework on Dec 3 signaling future frontier L3 models may stay closed-source via controlled APIs, days after open-sourcing DeepInfer for Huawei Ascend 950DT; full V4 open weights and independent pre-training cost-parity audits remain unpublished.",
   "current": {
@@ -22,10 +22,11 @@
         "alibaba-qwen-cloud"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "note_2026-12-07": "UNCHANGED (WATCHING): No full V4 open weights or independent Huawei Ascend cost-parity audit in 36h; Dec 3 L3 policy signals potential future weight-gating.",
       "note_2026-12-08": "UNCHANGED (WATCHING): No full V4 open weights or independent Huawei Ascend cost-parity audit in 36h; MiniMax's Dec 7 M4 open-weight delay reinforces China's frontier open-weight pullback.",
-      "note_2026-12-09": "UNCHANGED (WATCHING): No full V4 open weights or independent Huawei Ascend cost-parity audit in 36h; Dec 9 embodied-AI hiring tracks signal robotics software push."
+      "note_2026-12-09": "UNCHANGED (WATCHING): No full V4 open weights or independent Huawei Ascend cost-parity audit in 36h; Dec 9 embodied-AI hiring tracks signal robotics software push.",
+      "note_2026-12-10": "UNCHANGED (WATCHING): No full V4 open weights or independent Huawei Ascend cost-parity audit in 36h."
     }
   ],
   "top_edges": [
@@ -41,7 +42,7 @@
     {
       "to": "alibaba-qwen-cloud",
       "type": "open_weight_competition",
-      "weight": 8.05,
+      "weight": 7.92,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -50,7 +51,7 @@
     {
       "to": "huawei-ascend-ecosystem",
       "type": "native_inference_stack",
-      "weight": 4.45,
+      "weight": 4.38,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,

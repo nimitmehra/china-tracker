@@ -4,7 +4,7 @@
   "type": "macro_pillar",
   "cluster": "wider_world",
   "created": "2026-11-26",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "plain_english_explainer": "This European Commission trade regulation imposes strict quantitative border caps on imported hybrid vehicles (HEVs, PHEVs, and MHEVs) entering the EU under WTO safeguard rules. It matters because it closes the major tariff loophole Chinese automakers used after Brussels levied up to 45% anti-subsidy duties on pure electric cars, blocking excess units outright rather than merely taxing them.",
   "summary": "EU Commission Implementing Regulation 2026/2614 took effect December 1, 2026, imposing a hard 191,780-unit 200-day quota on China-built hybrid cars (through June 18, 2027); MOFCOM has reserved WTO rights without yet imposing retaliatory duties.",
   "current": {
@@ -22,10 +22,11 @@
         "byd"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "note_2026-12-07": "UNCHANGED (ACTIVE): Dec 1 hybrid cap and Dec 4 tyre/thermal-paper duties live with no MOFCOM retaliation; Polish PM Tusk and German FM Wadephul in Beijing Dec 7–9.",
       "note_2026-12-08": "UNCHANGED ON RETALIATION (ACTIVE): Xi hosted Polish PM Tusk Dec 8 alongside Sergei Shoigu's 21st Russia–China security talks; MOFCOM still withholds retaliatory tariffs.",
-      "note_2026-12-09": "UPDATED ON EU ESCALATION / UNCHANGED ON RETALIATION (ACTIVE): Brussels unveiled DiversifyEU/ReadyEU trade kill-switch Dec 9; MOFCOM still withholds retaliatory tariffs."
+      "note_2026-12-09": "UPDATED ON EU ESCALATION / UNCHANGED ON RETALIATION (ACTIVE): Brussels unveiled DiversifyEU/ReadyEU trade kill-switch Dec 9; MOFCOM still withholds retaliatory tariffs.",
+      "note_2026-12-10": "UNCHANGED ON RETALIATION (ACTIVE): MOFCOM threatened 'resolute retaliation' after Dec 9 ReadyEU launch but issued no duties; EU leaders sought Miami G20 talks with Xi (REPORTED) as EU battery black-mass export ban took effect Dec 9."
     }
   ],
   "top_edges": [
@@ -40,6 +41,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-10",
+      "headline": "EU leaders von der Leyen and Costa sought a Miami G20 sit-down with Xi after unveiling ReadyEU (REPORTED); MOFCOM warned of 'resolute retaliation' without issuing duties.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "SCMP (2026-12-09)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-09",
       "headline": "European Commission unveiled DiversifyEU and ReadyEU trade 'kill-switch' on Dec 9 (emergency tariffs/bans without prior member-state approval); China MFA condemned protectionism while MOFCOM still withholds retaliatory tariffs.",

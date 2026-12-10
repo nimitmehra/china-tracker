@@ -5,7 +5,7 @@
   "camp_b": "Balochistan insurgent attacks, circular power debt, and stalled Gwadar/ML-1 projects turn CPEC into an unviable financial sinkhole",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-10",
   "summary": "Weekly audit (Dec 5) maintains balanced: Pakistan sustained multi-vector hedging (German FM Wadephul visit, US–Iran mediation offer) while CPEC ML-1 rail financing remained unsigned and no insurgent workforce halt occurred.",
   "evidence_for_a": [
     {
@@ -118,7 +118,16 @@
     "2026-12-05: German FM Wadephul visited Islamabad (Dec 5-6) en route to Beijing on Ukraine peace while PM Sharif offered to host US-Iran mediation, sustaining Pakistan's multi-vector hedging (CONFIRMED_ACTION).",
     "2026-12-06 [CONFIRMED_ACTION]: BLF militants raided Barrick's Reko Diq camp in Chagai next to China's Saindak mine (8 killed, ops halted), while German FM Wadephul met DPM Dar in Islamabad alongside ADB agrifood TA.",
     "2026-12-07 [CONFIRMED_ACTION]: US and Pakistan confirmed Dec 10 direct political talks in Islamabad (first in ~10 years) covering Reko Diq, energy, and Iran while FM Dar assured Canada on worker safety and CPEC ML-1 remained unsigned.",
-    "2026-12-08 (CONFIRMED_ACTION): Pakistan priced its inaugural $471M (Rs 130B) rupee-linked London bond (12.50% coupon) ahead of Dec 10 US–Pakistan talks, widening non-China liquidity while CPEC ML-1 rail financing remains unsigned."
+    "2026-12-08 (CONFIRMED_ACTION): Pakistan priced its inaugural $471M (Rs 130B) rupee-linked London bond (12.50% coupon) ahead of Dec 10 US–Pakistan talks, widening non-China liquidity while CPEC ML-1 rail financing remains unsigned.",
+    {
+      "date": "2026-12-10",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "US and Pakistan held their first Bilateral Political Consultations in ~10 years Dec 10 spotlighting Reko Diq critical minerals ahead of late-Dec CPEC JCC, while Pak-Afghan strikes across Nimroz and Nushki exposed Balochistan security fragility next to China's Saindak mine.",
+      "sources": [
+        "Arab News Pakistan (2026-12-10)",
+        "Al Jazeera (2026-12-09)"
+      ]
+    }
   ],
   "falsifiers": {
     "favors_a_if": [

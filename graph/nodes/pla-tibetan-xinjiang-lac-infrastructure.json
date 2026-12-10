@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-10",
   "plain_english_explainer": "This network comprises hardened People's Liberation Army (PLA) airbases, surface-to-air missile shelters, drone hubs, and dual-use transport corridors spanning Tibet and southern Xinjiang opposite India's northern frontier. It matters because permanent high-altitude basing compresses Chinese mobilization timelines and neutralizes the buffer benefits of localized border disengagement.",
   "summary": "Satellite imagery from the Mitchell Institute revealed 279 visible (~300+ total) PLAAF aircraft—including J-20s, H-6s, and Y-20 tankers—dispersed across 11 Western Theater airbases for Red Sword 2026 (+44% vs late 2025), while India inaugurated ₹8 cr Vibrant Villages border roads in Anini, Arunachal Pradesh.",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "india-china-sr-eastern-corps-mechanism",
       "type": "tactical_thaw_vs_buildup",
-      "weight": 8.05,
+      "weight": 7.92,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-10",
+      "headline": "CCTV Military Channel released rare Y-20 heavy transport unpaved dirt-runway takeoff/landing and icing test footage Dec 9, confirming austere-airfield airlift capability relevant to Tibetan/LAC logistics.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "CCTV Military Channel (2026-12-09)",
+        "SCMP (2026-12-10)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-08",
       "headline": "India is reportedly exploring Canadian Bombardier Global 6500 jets for DRDO's ISTAR LAC surveillance fleet ahead of Modi's Canada visit, while Beijing upgrades Tibet xiaokang border villages into strategic towns (Marmang/Tsona <10 km from Arunachal).",

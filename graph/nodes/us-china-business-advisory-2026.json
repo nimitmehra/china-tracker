@@ -15,7 +15,7 @@
     {
       "to": "nvidia-china-corridor",
       "type": "dual_compliance_trap",
-      "weight": 4.38,
+      "weight": 4.3,
       "directness": 1,
       "last_activated": "2026-12-01",
       "activation_count": 2,
@@ -24,7 +24,7 @@
     {
       "to": "smic",
       "type": "compliance_risk_selloff",
-      "weight": 4.38,
+      "weight": 4.3,
       "directness": 1,
       "last_activated": "2026-12-01",
       "activation_count": 2,

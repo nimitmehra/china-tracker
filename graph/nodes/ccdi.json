@@ -4,9 +4,9 @@
   "type": "institution",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "plain_english_explainer": "The Chinese Communist Party's powerful internal anti-corruption and political-loyalty watchdog, operating outside the regular court system to detain and investigate Party officials. Its standard phrase—\"suspected serious violations of discipline and law\"—serves as the definitive public signal that a senior official's political career is over.",
-  "summary": "2026-12-07: CCDI/NSC placed retired Public Security Vice Minister Meng Qingfeng (69, former 'Operation Fox Hunt' chief & 2015 stock-market probe lead) under formal corruption investigation six years post-retirement, the same day the Politburo reviewed CCDI's 2027 anti-corruption priorities.",
+  "summary": "2026-12-10: China executed ex-Nanjing official Yang Youlin Dec 9 (RMB 2.21B graft); on Dec 10 CCDI expelled ex-SASTIND deputy Bian Zhigang (civilian defense regulator) and ex-Chongqing official Luo Lin (citing 'politically problematic books').",
   "current": {
     "status": "Post-Fifth Plenum anti-graft and counter-espionage deterrence actively targeting Politburo technocrats (Chen Jining), central-ministry officials, and Tier-1 central SOE executives (CR Land)."
   },
@@ -15,7 +15,7 @@
     {
       "to": "chen-jining",
       "type": "purge_investigation",
-      "weight": 10.0,
+      "weight": 9.9,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -23,6 +23,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-10",
+      "headline": "China executed ex-Nanjing official Yang Youlin Dec 9 (RMB 2.21B graft); CCDI expelled ex-SASTIND deputy Bian Zhigang and ex-Chongqing official Luo Lin Dec 10 (citing 'politically problematic books').",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "China Daily (2026-12-09/10)",
+        "AP (2026-12-09)",
+        "Lianhe Zaobao / Caixin (2026-12-10)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-09",
       "headline": "CCP launched renewed nationwide 'liudu' ('pernicious influence') political rectification drive across Eastern/Central Theatre Commands and Tibet Military District to dismantle ousted officials' patronage networks.",
@@ -76,25 +87,6 @@
         "Caixin Global (2026-11-28)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-11-28",
-      "headline": "China Resources Land President Xu Rong resigned (Nov 25 HKEX filing, 'personal affairs') amid Caixin reporting (Nov 28) he was taken away for official investigation, extending anti-graft scrutiny to central SOE property executives.",
-      "epistemic": "REPORTED",
-      "sources": [
-        "Caixin Global (2026-11-28)",
-        "SCMP (2026-11-27)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Spearheading the November 2026 probe into Chen Jining after driving the expulsion of 33 senior officials ratified at October's Fifth Plenum.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 01-ccp-politics-society (2026-11-26)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [

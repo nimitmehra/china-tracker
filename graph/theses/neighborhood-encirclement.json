@@ -5,7 +5,7 @@
   "camp_b": "Local sovereignty politics, IMF debt guardrails, active civil war in Myanmar, and Indian counter-diplomacy sharply cap Beijing's durable control",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "summary": "Weekly audit (Dec 5) maintains balanced: Beijing's nuclear/green-energy scale (#2 globally), CAFTA 3.0, and KMT outreach counterbalanced by TSMC's $265B US fab expansion, India's S-5 SSBN confirmation, EU trade walls, and Philippine EEZ friction.",
   "evidence_for_a": [
     {
@@ -151,7 +151,17 @@
     "2026-12-06 [CONFIRMED_ACTION]: ADB approved $245.19M for Bangladesh rail and IMF unlocked $340M for Sri Lanka, while Germany's Taipei envoy said Taiwan ties are 'not Beijing's call'.",
     "2026-12-07 [CONFIRMED_ACTION]: Polish PM Tusk and German FM Wadephul pressed Beijing on Ukraine/trade in Dec 7–9 visits, while Taiwan's MOEA joined the US AI-server transshipment crackdown.",
     "2026-12-08 (CONFIRMED_ACTION): Australia arrested Sydney accountant Yixin Shen for MSS espionage and sued 4 China-linked Northern Minerals investors, Taiwan commissioned its first 2 MQ-9B SeaGuardian drones, NZ joined US/PH water-cannon condemnation, and Tokyo Gov. Koike sparked a China–Japan row.",
-    "2026-12-09 (CONFIRMED_ACTION): EU unveiled DiversifyEU/ReadyEU trade kill-switch; North Korea fired ballistic missiles 6 days after Kim Jong-un's Beijing state visit."
+    "2026-12-09 (CONFIRMED_ACTION): EU unveiled DiversifyEU/ReadyEU trade kill-switch; North Korea fired ballistic missiles 6 days after Kim Jong-un's Beijing state visit.",
+    {
+      "date": "2026-12-10",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "India MoD signed a ₹650-crore HAL contract Dec 9 to upgrade 32 Coast Guard Dorniers for IOR surveillance against Chinese survey/naval vessels; US Congress aligned on a $60B FY27 Navy shipbuilding budget; Manila NMC/Teodoro condemned Dec 5 CCG water-cannon attack as CCG expelled a Japanese boat off Senkaku/Diaoyu.",
+      "sources": [
+        "The Hindu / India Today (2026-12-09)",
+        "USNI News (2026-12-09)",
+        "Inquirer.net (2026-12-10)"
+      ]
+    }
   ],
   "falsifiers": {
     "favors_a_if": [

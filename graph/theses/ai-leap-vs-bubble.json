@@ -5,7 +5,7 @@
   "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "summary": "Weekly audit (Dec 5) maintains leaning_a: Huawei's 100M+ HarmonyOS milestone, DeepSeek/MiniMax Ascend runs, and Tianwen-2 autonomous sampling reinforce domestic stack resilience, offset by Nvidia's SEC 10-Q delay (NVDA -7.81%) and TSMC's $100B/$265B Phoenix expansion.",
   "evidence_for_a": [
     {
@@ -91,7 +91,17 @@
     "2026-12-06 [CORROBORATED_PATTERN]: Global AI HBM crunch opened a mobile DRAM window for CXMT (24Gb LPDDR5X / 32Gb DDR5 on DUV), while BYD's sodium-ion grid battery passed UL 9540A-2026 fire testing (CONFIRMED_ACTION).",
     "2026-12-07 [CONFIRMED_ACTION]: Moore Threads powered on a 20,000-GPU MTT S5000 AI cluster (+9.3% despite lock-up expiry), CNSA issued China's first reusable-rocket standards (v1.0) alongside CASC's 30-engine LM-9B, and AZSpace launched DEAR-6/11 orbital lab.",
     "2026-12-08 (CONFIRMED_ACTION): Alibaba launched HappyWan (45s single-pass 1080p AI video), COMAC booked 210 C919 firm orders at Zhuhai, and Dutch lobby FME (incl. ASML) urged a joint EU front against the US MATCH Act.",
-    "2026-12-09 (CONFIRMED_ACTION): ByteDance (Seed) and Alibaba (Token Hub) centralized AI command; Shanghai's Energy Singularity hit a 11,339s HTS fusion run (HH70); CASC unveiled 30-engine Long March-9B tail section; CASM/Wuhan Univ published 1.85-km gravity map."
+    "2026-12-09 (CONFIRMED_ACTION): ByteDance (Seed) and Alibaba (Token Hub) centralized AI command; Shanghai's Energy Singularity hit a 11,339s HTS fusion run (HH70); CASC unveiled 30-engine Long March-9B tail section; CASM/Wuhan Univ published 1.85-km gravity map.",
+    {
+      "date": "2026-12-10",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "UK AISI tests showed Moonshot AI's open-weight Kimi K3.1 Pro matches Anthropic's Claude Mythos 5 in autonomous cyberattacks; MiniMax open-sourced MFlashKV (SSD KV-cache offload for Ascend/Hopper); CAS Shanghai unveiled a ±0.1nm CD-SAXS X-ray chip metrology tool; Kelun-Biotech published Phase III ADC data in NEJM.",
+      "sources": [
+        "UK AISI / Guardian (2026-12-09)",
+        "MiniMax GitHub (2026-12-09)",
+        "SCMP (2026-12-10)"
+      ]
+    }
   ],
   "evidence_for_b": [
     {
@@ -176,7 +186,16 @@
     "2026-12-06 [CONFIRMED_ACTION]: China's MPS cybersecurity bureau found training-data compliance violations at >60% of audited AI firms and dengbao failures at >200 services, raising regulatory drag on downstream startups.",
     "2026-12-07 [CONFIRMED_ACTION]: Taiwan MOEA confirmed a joint US–Taiwan probe into illegal AI-server transshipment to China (NVDA -7.81% Fri), while US COINS Act biotech curbs (Dec 7 comment close) froze cross-border pharma VC/JV deals.",
     "2026-12-08 (CONFIRMED_ACTION): US House transcripts exposed Nvidia's 2020 SAMR Mellanox pact (NVDA -5.72%, accelerating 3-bill NDAA curbs), while MiniMax restricted M4 and delayed open-sourcing over encryption-cracking fears.",
-    "2026-12-09 (CONFIRMED_ACTION): US DOJ indicted Megaspeed-linked Shuwei Shao in $2.5B Nvidia smuggling case; finalized FY2027 NDAA codified AI Overwatch/MATCH/Chip Security Acts; Big Pharma warned Treasury that COINS Act biotech curbs will chill R&D."
+    "2026-12-09 (CONFIRMED_ACTION): US DOJ indicted Megaspeed-linked Shuwei Shao in $2.5B Nvidia smuggling case; finalized FY2027 NDAA codified AI Overwatch/MATCH/Chip Security Acts; Big Pharma warned Treasury that COINS Act biotech curbs will chill R&D.",
+    {
+      "date": "2026-12-10",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Nvidia Form 10-Q disclosed Megaspeed grand jury subpoena and potential Taiwan-shipment fines (cutting Huang's salary to $1 through FY28), while TrendForce/Counterpoint warned CXMT's 20-30% HBM yields will delay domestic HBM scale until 2028 (driving 20-50% domestic chip price hikes).",
+      "sources": [
+        "Nvidia Form 10-Q / Reuters (2026-12-10)",
+        "SCMP / Counterpoint (2026-12-09)"
+      ]
+    }
   ],
   "falsifiers": {
     "favors_a_if": [

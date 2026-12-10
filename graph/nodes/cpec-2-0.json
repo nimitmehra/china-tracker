@@ -4,9 +4,9 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "plain_english_explainer": "CPEC is China's flagship Belt and Road overland corridor connecting Xinjiang to Pakistan's Arabian Sea port of Gwadar via highways, energy grids, and planned railways. Its \"CPEC 2.0\" rebrand shifts focus from debt-heavy infrastructure toward agriculture, IT, and Balochistan minerals, but it remains critical as a strategic bypass of the Malacca Strait and a barometer of Beijing's debt exposure in Islamabad.",
-  "summary": "Pakistan widened multi-vector hedging on Dec 2–3—PM Sharif flew to Tehran for the ECO Summit while Finance Minister Aurangzeb met US Treasury Sec. Bessent and US FinCEN targeted UBL's UAE branches—even as CPEC ML-1 rail financing remains unsigned.",
+  "summary": "2026-12-10: US and Pakistan held their first Bilateral Political Consultations in nearly a decade Dec 10 (spotlighting Reko Diq minerals) ahead of late-Dec CPEC JCC, while Pak-Afghan cross-border strikes in Nimroz and Nushki pressured CPEC's western flank.",
   "current": {
     "status": "In Nov 2026, Beijing rolled over $4 billion in Pakistani loans to maintain liquidity while Gwadar underutilization, ML-1 financing delays, and Balochistan insurgent threats keep physical expansion stalled."
   },
@@ -21,17 +21,16 @@
         "shenzhou-24-suparco"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-09",
-      "note_2026-12-07": "UNCHANGED (WATCHING): No insurgent halt of Chinese CPEC workforces and no ML-1 rail financing close in 36h; US–Pakistan Dec 10 political talks announced.",
-      "note_2026-12-08": "UNCHANGED (WATCHING): No insurgent halt of Chinese CPEC workforces and no ML-1 rail financing close in 36h; Pakistan priced $471M London bond ahead of Dec 10 US–Pakistan talks.",
-      "note_2026-12-09": "UNCHANGED (WATCHING): No insurgent halt of Chinese CPEC workforces and no ML-1 rail financing close in 36h."
+      "last_checked": "2026-12-10",
+      "note_2026-12-09": "UNCHANGED (WATCHING): No insurgent halt of Chinese CPEC workforces and no ML-1 rail financing close in 36h.",
+      "note_2026-12-10": "UNCHANGED ON TRIGGER (WATCHING): No insurgent halt of Chinese CPEC workforces and no ML-1 rail financing close in 36h; US-Pakistan BPC resumed Dec 10 and Pak-Afghan strikes hit Nimroz/Nushki."
     }
   ],
   "top_edges": [
     {
       "to": "hangor-class-submarines",
       "type": "iron_brother_security",
-      "weight": 8.05,
+      "weight": 7.92,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -40,7 +39,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "space_diplomacy",
-      "weight": 8.05,
+      "weight": 7.92,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -49,7 +48,7 @@
     {
       "to": "reko-diq-balochistan-security",
       "type": "corridor_security_spillover",
-      "weight": 4.92,
+      "weight": 4.84,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 2,
@@ -57,6 +56,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-10",
+      "headline": "US Under Sec. Allison Hooker co-chaired first US-Pakistan Bilateral Political Consultations in ~10 years Dec 10 (focusing on Reko Diq minerals) as Pak-Afghan strikes in Nimroz/Nushki pressured CPEC's western flank.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Arab News Pakistan (2026-12-10)",
+        "Express Tribune (2026-12-10)",
+        "Al Jazeera (2026-12-09)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-09",
       "headline": "China Daily (Dec 9) promoted Khunjerab Pass's agricultural Green Channel and Tiangong cyanobacteria handover, while Dawn/ThePrint highlighted Pakistan's export gap, ADB 3.7% growth, and Reko Diq/TTP pressures ahead of Dec 10 US–Pakistan talks.",

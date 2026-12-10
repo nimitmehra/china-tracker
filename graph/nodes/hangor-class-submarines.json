@@ -15,7 +15,7 @@
     {
       "to": "chinese-ior-dual-use-survey-fleet",
       "type": "ior_maritime_synergy",
-      "weight": 8.05,
+      "weight": 7.92,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -24,7 +24,7 @@
     {
       "to": "india-s5-ssbn-deterrent",
       "type": "deterrence_response",
-      "weight": 2.34,
+      "weight": 2.3,
       "directness": 1,
       "last_activated": "2026-12-05",
       "activation_count": 1,

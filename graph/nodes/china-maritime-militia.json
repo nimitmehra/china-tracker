@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-10",
   "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
   "summary": "2026-12-07: PCG tracked 3 dual-use Chinese survey ships (Tan Suo Er Hao, Dian Ke 1 Hao, Bei Diao 996) inside the Philippine EEZ off northern Luzon (2 exited Dec 7; Bei Diao 996 lingered NW of Itbayat), while CCG entered Senkaku/Diaoyu waters Dec 5–6 (22nd intrusion in 2026).",
   "current": {
@@ -21,10 +21,9 @@
         "type-076-sichuan"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-09",
-      "note_2026-12-07": "ELEVATED GRAY-ZONE (UNCHANGED ON KINETIC RED-LINE): 3 dual-use Chinese survey ships in Philippine EEZ (2 exited Dec 7, Bei Diao 996 lingered) + 22nd Senkaku intrusion; no fatal collision, blockade, or cable cut.",
-      "note_2026-12-08": "UNCHANGED ON KINETIC RED-LINE (WATCHING): 4th straight day of CCG Senkaku intrusions, 39 Yellow Sea PMZ encounters (AMTI), NZ joined US/PH water-cannon condemnation, Bei Diao 996 lingered off Batanes; no fatal collision/blockade/cable cut.",
-      "note_2026-12-09": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No confirmed fatal collision, resupply blockade, or subsea cable disruption in 36h."
+      "last_checked": "2026-12-10",
+      "note_2026-12-09": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No confirmed fatal collision, resupply blockade, or subsea cable disruption in 36h.",
+      "note_2026-12-10": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or cable disruption in 36h; CCG warned off Japanese boat Zuihoumaru off Senkaku/Diaoyu Dec 9 while Manila NMC/Teodoro condemned Dec 5 CCG-4304 water-cannon attack."
     }
   ],
   "top_edges": [
@@ -39,6 +38,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-10",
+      "headline": "CCG warned off Japanese fishing boat Zuihoumaru off Senkaku/Diaoyu Dec 9 (consecutive armed entries) as Manila's NMC and Defense Sec. Teodoro condemned Dec 5 CCG-4304 water-cannon attack off Ilocos Norte.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "China Daily HK (2026-12-09)",
+        "Lianhe Zaobao (2026-12-09)",
+        "Inquirer.net / ABS-CBN (2026-12-10)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-08",
       "headline": "CCG entered Senkaku territorial waters for 4th straight day (Dec 8, CONFIRMED_ACTION), AMTI logged 39 Yellow Sea PMZ China–ROK encounters (CORROBORATED_PATTERN), and NZ joined US/PH condemning Dec 5 water-cannon clash.",

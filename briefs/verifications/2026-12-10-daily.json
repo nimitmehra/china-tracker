@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-10",
+  "edition": "daily",
+  "status": "PASS",
+  "claims_checked": 58,
+  "critical_issues": [],
+  "minor_issues": [
+    "Python lint warning (non-critical): Card #3 ('War disruptions and electric cars drive China's steepest oil-demand drop on record') is 187 words vs. 185-word target, and total brief length is 3,359 words vs. 3,200-word target cap."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9.5,
+  "word_count": 3358,
+  "render_stats": {
+    "total_words": 3359,
+    "total_points": 12,
+    "max_point_words": 187,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 2
+  },
+  "elapsed_s": 324.2
+}

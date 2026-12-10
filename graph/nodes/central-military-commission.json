@@ -4,9 +4,9 @@
   "type": "institution",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "plain_english_explainer": "The Central Military Commission is the Chinese Communist Party's supreme command organ that directly controls the People's Liberation Army, meaning the armed forces answer to the Party rather than the state. Watching CMC vacancies and PLA Daily loyalty editorials is the primary barometer of Xi Jinping's trust in his senior generals and Beijing's appetite for high-risk military operations.",
-  "summary": "Nov 2026 baseline (05-pla-cmc-maritime): As of November 2026, the seven-seat body installed in 2022 remains hollowed out to just two active members—Xi Jinping and Zhang Shengmin—following the January 2026 purges of Zhang Youxia and Liu Zhenli and no operational replacements at October's Fifth Plenum.",
+  "summary": "2026-12-10: 5 of 7 CMC seats remain vacant, but Xi Jinping promulgated 60-article Regulations on Military Strategic Planning Work on Dec 9 (eff Jan 1, 2027) locking in CMC oversight over theaters/services; Peng Liyuan wore a PLA uniform with CMC Political Work Dept patch at CFLAC.",
   "current": {
     "status": "As of November 2026, the seven-seat body installed in 2022 remains hollowed out to just two active members—Xi Jinping and Zhang Shengmin—following the January 2026 purges of Zhang Youxia and Liu Zhenli and no operational replacements at October's Fifth Plenum."
   },
@@ -22,17 +22,16 @@
         "type-003-fujian"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-09",
-      "note_2026-12-07": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; SIPRI Dec 7 data showed China's 8 state defense firms rebounded +3.2% to $98.0B in 2025.",
-      "note_2026-12-08": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; PLA Daily focused on tightened officer-vetting and political-loyalty rules.",
-      "note_2026-12-09": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; Dec 9 nationwide 'liudu' rectification drive swept Eastern/Central Theatre Commands and Tibet Military District."
+      "last_checked": "2026-12-10",
+      "note_2026-12-09": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; Dec 9 nationwide 'liudu' rectification drive swept Eastern/Central Theatre Commands and Tibet Military District.",
+      "note_2026-12-10": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; Xi signed 60-article Military Strategic Planning Regulations Dec 9 (eff Jan 1, 2027) to keep 2027 force planning on track."
     }
   ],
   "top_edges": [
     {
       "to": "pla-rocket-force",
       "type": "purge_vs_expansion",
-      "weight": 8.05,
+      "weight": 7.92,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -41,7 +40,7 @@
     {
       "to": "pla-tibetan-xinjiang-lac-infrastructure",
       "type": "frontier_modernization",
-      "weight": 8.05,
+      "weight": 7.92,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -50,7 +49,7 @@
     {
       "to": "type-003-fujian",
       "type": "modernization_continuity",
-      "weight": 8.05,
+      "weight": 7.92,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -59,7 +58,7 @@
     {
       "to": "china-maritime-militia",
       "type": "low_risk_coercion",
-      "weight": 4.83,
+      "weight": 4.75,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -67,6 +66,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-10",
+      "headline": "Xi Jinping promulgated 60-article Regulations on Military Strategic Planning Work Dec 9 (eff Jan 1, 2027) codifying CMC strategy and audit control despite 5 vacant seats; Peng Liyuan appeared in PLA uniform with CMC Political Work Dept patch.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "MND / Xinhua (2026-12-09)",
+        "Lianhe Zaobao (2026-12-09)",
+        "SCMP (2026-12-10)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-09",
       "headline": "Eastern and Central Theatre Commands and Tibet Military District pledged to eradicate 'lingering pernicious influence' (liudu) of ousted commanders; 5 of 7 CMC seats remain vacant.",

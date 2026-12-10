@@ -4,7 +4,7 @@
   "type": "commodity_chokepoint",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "plain_english_explainer": "China's Ministry of Commerce (MOFCOM) administers dual-use export licensing and bans over critical minerals—including rare earths, gallium, germanium, antimony, and graphite—where China dominates global refining and processing. By alternating between tight restrictions and short tactical pauses, MOFCOM uses supply-chain chokepoints as bilateral bargaining leverage while destabilizing the financing economics of rival Western mining projects.",
   "summary": "2026-12-07: A Journal of Geomechanics/SCMP study (REPORTED) identified a Jiangxi–Anhui tungsten belt that could double China's known reserves, while offshore supplier proxies fell Friday (REMX -4.78%, LIT -2.93%, TAN -2.62%) ahead of MOFCOM's Jan 10 and Jan 27, 2027 snapback cliffs.",
   "current": {
@@ -24,9 +24,9 @@
         "china-mofcom-rare-earth-controls"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-09",
-      "note_2026-12-08": "UNCHANGED ON MOFCOM CIRCULAR (WATCHING): No new Ga/Ge/Sb/W/graphite circular in 36h; Jan 27, 2027 US-pause cliff intact; Australia sued 4 China-linked Northern Minerals investors (REMX -2.91%).",
-      "note_2026-12-09": "UNCHANGED ON MOFCOM CIRCULAR (WATCHING): No new Ga/Ge/Sb/W/graphite circular; Jan 27, 2027 US-pause cliff intact; Nov rare-earth exports +16.9% to 5,129.4t while EU launched 19 non-EU mineral projects."
+      "last_checked": "2026-12-10",
+      "note_2026-12-09": "UNCHANGED ON MOFCOM CIRCULAR (WATCHING): No new Ga/Ge/Sb/W/graphite circular; Jan 27, 2027 US-pause cliff intact; Nov rare-earth exports +16.9% to 5,129.4t while EU launched 19 non-EU mineral projects.",
+      "note_2026-12-10": "UNCHANGED ON MOFCOM CIRCULAR (WATCHING): No new Ga/Ge/Sb/W/graphite circular Dec 9–10; Jan 27, 2027 US-pause cliff intact; EU's Dec 9 non-OECD battery 'black mass' export ban cut ~60% (€150M/yr) of EU feedstock to Chinese refiners (REMX +2.50%)."
     }
   ],
   "top_edges": [
@@ -42,7 +42,7 @@
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "asymmetric_retaliation",
-      "weight": 10.0,
+      "weight": 9.9,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -51,7 +51,7 @@
     {
       "to": "thailand-myanmar-hree-chemical-ban",
       "type": "upstream_vulnerability",
-      "weight": 4.45,
+      "weight": 4.38,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,
@@ -60,7 +60,7 @@
     {
       "to": "china-robotics-export-controls-no63",
       "type": "dual_use_perimeter_expansion",
-      "weight": 4.38,
+      "weight": 4.3,
       "directness": 1,
       "last_activated": "2026-12-01",
       "activation_count": 2,

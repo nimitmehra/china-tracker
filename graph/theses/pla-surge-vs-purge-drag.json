@@ -5,7 +5,7 @@
   "camp_b": "Hollowing the 7-seat CMC down to just Xi and anti-graft commissar Zhang Shengmin paralyzes joint-command trust and raises caution against high-risk kinetic war",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "summary": "Weekly audit (Dec 5) maintains balanced: PLA orbital/space-proximity tempo (Shiyan-33 ASAT, Tianwen-2 autonomous sampling), maritime gray-zone pressure (CCG-4304 off Ilocos Norte), and Zhuhai defense debuts continue despite 5 of 7 CMC seats remaining vacant and tightened officer vetting.",
   "evidence_for_a": [
     {
@@ -82,7 +82,16 @@
     "2026-12-06 [CONFIRMED_ACTION]: USINDOPACOM chief Adm. Paparo confirmed Shiyan-33's orbital interceptor test + surface-launch smokescreen; PLAN named 11th Type 055 Zhuhai (Hull 183); satellite imagery revealed a 55-56m uncrewed trimaran USV at Jiangnan (CORROBORATED_PATTERN).",
     "2026-12-07 [CONFIRMED_ACTION]: SIPRI Top 100 showed China's 8 state defense firms rebounded +3.2% to $98.0B in 2025 despite 5/7 CMC vacancies; PLAN signaled imminent Type 076 Sichuan service at Zhuhai while 3 survey ships entered Philippine EEZ and CCG logged its 22nd Senkaku intrusion.",
     "2026-12-08 (CONFIRMED_ACTION / CORROBORATED_PATTERN): AECC publicly debuted the clean-sheet 'Tianshan' stealth-fighter turbofan at Zhuhai, CCG entered Senkaku waters for a 4th straight day, and AMTI logged 39 Yellow Sea PMZ China–ROK encounters.",
-    "2026-12-09 (CONFIRMED_ACTION): CASM/Wuhan Univ published 1.85-km Earth gravity map for GPS-denied navigation; Vantor released first commercial satellite imagery inside China's active Shenlong space plane payload bay."
+    "2026-12-09 (CONFIRMED_ACTION): CASM/Wuhan Univ published 1.85-km Earth gravity map for GPS-denied navigation; Vantor released first commercial satellite imagery inside China's active Shenlong space plane payload bay.",
+    {
+      "date": "2026-12-10",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Xi Jinping promulgated 60-article Regulations on Military Strategic Planning Work Dec 9 (eff Jan 1, 2027) to keep force planning on track despite 5 vacant CMC seats; Norinco debuted a 116-unit autonomous platoon at Zhuhai, CCTV showed Y-20 dirt-runway tests, and China orbited 6 Yaogan-56 satellites.",
+      "sources": [
+        "MND / Xinhua (2026-12-09)",
+        "Reuters / SCMP (2026-12-10)"
+      ]
+    }
   ],
   "evidence_for_b": [
     {
@@ -119,7 +128,16 @@
     },
     "2026-12-05: With 5 of 7 CMC seats still vacant, the CMC issued new officer-appointment vetting rules targeting 'two-faced cadres' (Dec 4 PLA Daily), signaling ongoing political-loyalty drag (CONFIRMED_ACTION).",
     "2026-12-08 (CONFIRMED_ACTION): 5 of 7 CMC seats remain vacant as PLA Daily emphasized tightened officer-vetting and political-loyalty rules; Zhuhai J-20A rehearsal jets still flew older WS-10 nozzles.",
-    "2026-12-09 (CONFIRMED_ACTION): CCP launched renewed nationwide 'liudu' ('pernicious influence') purge across Eastern/Central Theatre Commands and Tibet Military District while 5 of 7 CMC seats remain vacant."
+    "2026-12-09 (CONFIRMED_ACTION): CCP launched renewed nationwide 'liudu' ('pernicious influence') purge across Eastern/Central Theatre Commands and Tibet Military District while 5 of 7 CMC seats remain vacant.",
+    {
+      "date": "2026-12-10",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "CCDI expelled ex-SASTIND deputy director Bian Zhigang Dec 10 for bribery tied to defense-industry IPOs and projects, extending the military purge into civilian defense-industrial regulators.",
+      "sources": [
+        "Lianhe Zaobao / Caixin (2026-12-10)",
+        "China Daily (2026-12-10)"
+      ]
+    }
   ],
   "falsifiers": {
     "favors_a_if": [

@@ -1,0 +1,49 @@
+{
+  "id": "eu-battery-black-mass-ban",
+  "name": "EU Non-OECD Battery 'Black Mass' Export Ban (Decision 2025/934)",
+  "type": "regulatory_chokepoint",
+  "cluster": "markets_commodities",
+  "created": "2026-12-10",
+  "last_updated": "2026-12-10",
+  "plain_english_explainer": "Battery 'black mass' is the shredded powder from spent electric-vehicle batteries rich in lithium, nickel, cobalt, and manganese. Effective Dec 9, 2026, European Commission Delegated Decision (EU) 2025/934 reclassified black mass as hazardous waste, triggering a Basel Convention export ban to non-OECD countries including China and India—cutting off >=60% (~€150M/yr) of Europe's recycled battery feedstock from Chinese refiners.",
+  "summary": "2026-12-10: EU export ban on battery 'black mass' to non-OECD nations (incl. China) took effect Dec 9, cutting off ~60% (€150M/yr) of EU battery waste from Chinese refiners (REMX +2.50%, LIT +0.69%).",
+  "current": {
+    "effective_date": "2026-12-09",
+    "legal_instrument": "Commission Delegated Decision (EU) 2025/934 (hazardous waste / Basel Convention)",
+    "volume_impact": ">=60% of EU black mass (~€150M/yr) previously exported, mostly to China",
+    "market_reaction": "REMX +2.50% ($45.95); LIT +0.69% ($55.24) on 2026-12-09"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "catl",
+      "type": "feedstock_cutoff",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-10",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): EU Decision 2025/934 banned non-OECD battery black-mass exports Dec 9, cutting ~60% (€150M/yr) of EU recycled feedstock to Chinese refiners."
+    },
+    {
+      "to": "mofcom-critical-mineral-controls",
+      "type": "critical_mineral_countermeasure",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-10",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Brussels closed secondary battery-mineral outflows to China ahead of Beijing's Jan 2027 rare-earth/mineral cliffs."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-10",
+      "headline": "EU ban on exporting EV-battery 'black mass' to non-OECD countries (incl. China/India) took effect Dec 9 under Decision 2025/934, cutting ~60% (€150M/yr) of EU feedstock to Chinese refiners.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "European Commission / Europa.eu (2026-12-09)",
+        "Mining.com (2026-12-10)"
+      ],
+      "significance": "high"
+    }
+  ]
+}

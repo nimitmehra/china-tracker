@@ -4,15 +4,17 @@
   "type": "company_champion",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "plain_english_explainer": "One of China's largest and historically most financially conservative property developers, backed by state-owned Shenzhen Metro Group. Because markets long viewed Vanke as a bellwether for surviving state-affiliated developers, its recurring debt extensions signal how deeply the property slump continues to drain sector liquidity.",
-  "summary": "2026-12-07: HK shares (2202.HK) rallied +5.01% to HK$1.885 (+11% intraday) on the Dec 7 Politburo property-stabilization pledge, one day ahead of the Dec 8 bondholder vote (>90% bar for 5% upfront / 95% 3-year deferral of RMB 1.2B 22 Vanke MTN004 due Dec 15).",
+  "summary": "2026-12-10: Bondholder vote on Vanke's RMB 1.2B MTN004 3-year extension (5% upfront, >90% bar) concludes Dec 10 with tally pending; 2202.HK rose +3.45% to HK$1.95 as Evergrande's Hengda entered formal bankruptcy ($159B-$180B claims) and CR Land launched a $2.98B 25.38%-discount rights issue.",
   "current": {
     "equity_2202_hk": "HK$1.795 (-3.75% 1D, -21.62% 1M, 2026-12-04)",
     "next_catalyst": "Dec 8 creditor vote (>90% bar) on 5% upfront / 95% 3-yr deferral of Dec 15 RMB 1.1988B bond",
     "hk_price": "HK$1.885 (-0.79% 1D, -14.12% 1M, 2026-12-09)",
     "hk_share_price": "HK$1.90 (+0.80% 1D, -12.04% 1M on 2026-12-08)",
-    "bond_vote": "22 Vanke MTN004 (RMB 1.1988B due Dec 15) bondholder meeting opened Dec 8; voting through Dec 10 on tougher 5% upfront / 95% 3-year extension to Dec 2029 (>90% bar)."
+    "bond_vote": "22 Vanke MTN004 (RMB 1.1988B due Dec 15) bondholder meeting opened Dec 8; voting through Dec 10 on tougher 5% upfront / 95% 3-year extension to Dec 2029 (>90% bar).",
+    "stock_hk": "HK$1.95 (+3.45% 1D, -10.76% 1M, 2026-12-10)",
+    "mtn004_vote": "Concluding Dec 10 (>90% bar); tally pending"
   },
   "active_triggers": [
     {
@@ -25,10 +27,9 @@
         "peoples-bank-of-china"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-09",
-      "note_2026-12-07": "ACTIVE (UPDATED): HK shares jumped +5.01% to HK$1.885 on Dec 7 Politburo property pledge ahead of Dec 8 creditor vote (>90% bar for RMB 1.2B MTN004 due Dec 15).",
-      "note_2026-12-08": "ACTIVE (UPDATED): Dec 8 bondholder meeting opened (voting through Dec 10) on tougher 5% upfront / 95% 3-year extension to Dec 2029 (>90% bar); 2202.HK +0.80% to HK$1.90.",
-      "note_2026-12-09": "ACTIVE (UNCHANGED): Bondholder vote on 5% upfront / 95% 3-year extension for RMB 1.2B MTN004 runs through Dec 10 (>90% bar); 2202.HK -0.79% to HK$1.885; no result yet."
+      "last_checked": "2026-12-10",
+      "note_2026-12-09": "ACTIVE (UNCHANGED): Bondholder vote on 5% upfront / 95% 3-year extension for RMB 1.2B MTN004 runs through Dec 10 (>90% bar); 2202.HK -0.79% to HK$1.885; no result yet.",
+      "note_2026-12-10": "ACTIVE (UNCHANGED): Bondholder vote on RMB 1.2B MTN004 extension concludes Dec 10 with tally pending; 2202.HK +3.45% to HK$1.95."
     }
   ],
   "top_edges": [
@@ -43,6 +44,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-10",
+      "headline": "2202.HK rose +3.45% to HK$1.95 as MTN004 vote concludes (tally pending); sector stress deepened as Evergrande's Hengda entered formal bankruptcy ($159B-$180B claims) and CR Land launched a $2.98B 25.38%-discount rights issue.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Caixin Global (2026-12-10)",
+        "Investing.com (2026-12-10)",
+        "market-data-summary.md (2026-12-10)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-09",
       "headline": "Vanke (2202.HK) slipped -0.79% to HK$1.885 (-14.12% 1M) as bondholder voting on its 5% upfront / 95% 3-year extension for RMB 1.2B '22 Vanke MTN004' continued toward the Dec 10 deadline (>90% approval bar).",

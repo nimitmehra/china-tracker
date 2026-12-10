@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "hardtech_space",
   "created": "2026-11-26",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-10",
   "plain_english_explainer": "Qianfan (backed by the Shanghai municipal government) and Guowang (directed by China's central state) are China's two planned low-Earth orbit broadband satellite mega-constellations intended to rival SpaceX's Starlink. Together they represent tens of thousands of planned satellites aimed at securing global communications sovereignty and dual-use orbital infrastructure.",
   "summary": "Nov 2026 baseline (04-hardtech-robotics-space): Qianfan reached roughly 275 active satellites in low-Earth orbit by late November 2026, while Guowang continues procurement and early deployment pending higher-cadence reusable rocket capacity.",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "aerospace_ecosystem",
-      "weight": 3.62,
+      "weight": 3.56,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-10",
+      "headline": "China orbited six Yaogan-56 remote-sensing satellites Dec 10 (684th Long March flight) as private LEO rival GalaxySpace cleared CSRC pre-IPO tutoring with Huatai United Securities.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Anadolu Agency / China Daily (2026-12-10)",
+        "SCMP / CSRC filings (2026-12-10)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-30",
       "headline": "Long March-6C launched 4 satellites from Taiyuan (Nov 29): two Tianjiyun-01/02 'space cloud' orbital computing testbeds and two GalaxySpace X-band SAR radar craft (AIRSAT 12/13).",

@@ -15,7 +15,7 @@
     {
       "to": "china-biomanufacturing-15th-fyp",
       "type": "constrains",
-      "weight": 4.84,
+      "weight": 4.76,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -24,7 +24,7 @@
     {
       "to": "us-china-business-advisory-2026",
       "type": "reinforces",
-      "weight": 2.9,
+      "weight": 2.85,
       "directness": 2,
       "last_activated": "2026-12-07",
       "activation_count": 2,

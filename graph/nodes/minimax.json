@@ -4,9 +4,9 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-12-04",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-10",
   "plain_english_explainer": "MiniMax is a Hong Kong-listed Shanghai frontier AI lab and one of China's leading 'AI Tigers' competing with DeepSeek and Alibaba Qwen. It matters because its new 2.74T-parameter M4 model is co-designed natively for Huawei Ascend and Alibaba Zhenwu chips, showing Chinese labs can work around US HBM and Nvidia curbs via software-hardware co-design.",
-  "summary": "Shanghai AI lab MiniMax debuted its 2.74T-parameter multimodal MoE model M4 on Dec 4 (66B active, 1M context, $0.80/M input), engineered natively for Huawei Ascend 950DT and Alibaba Zhenwu M890 chips using sparse attention (MSA2) and SSD KV-cache offloading (MFlashKV), sending HK shares up to +42%.",
+  "summary": "2026-12-10: MiniMax open-sourced MFlashKV (MIT license) Dec 9 to offload AI KV-cache from scarce HBM to NVMe SSDs on Nvidia Hopper and Huawei Ascend, mitigating China's domestic HBM yield bottleneck (CXMT 20-30% yields until 2028).",
   "current": {
     "status": "M4 launched Dec 4; HK shares surged up to +42%; open weights pending safety review.",
     "m4_status": "Restricted high-risk capabilities and delayed open-sourcing on Dec 7 over AI-assisted cryptanalysis/encryption fears."
@@ -16,7 +16,7 @@
     {
       "to": "alibaba-qwen-cloud",
       "type": "native_silicon_codesign",
-      "weight": 2.3,
+      "weight": 2.26,
       "directness": 1,
       "last_activated": "2026-12-04",
       "activation_count": 1,
@@ -25,7 +25,7 @@
     {
       "to": "huawei-ascend-ecosystem",
       "type": "native_silicon_codesign",
-      "weight": 2.3,
+      "weight": 2.26,
       "directness": 1,
       "last_activated": "2026-12-04",
       "activation_count": 1,
@@ -33,6 +33,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-10",
+      "headline": "MiniMax open-sourced MFlashKV (MIT license) Dec 9 to offload KV-cache from HBM to NVMe SSDs on Hopper and Huawei Ascend, as TrendForce/Counterpoint warned China won't scale domestic HBM until 2028.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "MiniMax GitHub / Tom's Hardware (2026-12-09)",
+        "SCMP / Counterpoint (2026-12-09)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-08",
       "headline": "MiniMax restricted M4 capabilities and delayed open-weight release (Dec 7) over encryption-cracking risks, widening China's frontier open-weight pullback after DeepSeek's Dec 3 framework.",

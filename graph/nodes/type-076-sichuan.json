@@ -15,7 +15,7 @@
     {
       "to": "luzon-strait-bashi-channel",
       "type": "taiwan_scs_projection",
-      "weight": 6.04,
+      "weight": 5.94,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 3,
