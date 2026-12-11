@@ -15,7 +15,7 @@
     {
       "to": "local-government-financing-vehicles",
       "type": "debt_swap",
-      "weight": 9.9,
+      "weight": 9.74,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,

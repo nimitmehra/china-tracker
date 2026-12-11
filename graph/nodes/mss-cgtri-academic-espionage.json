@@ -1,0 +1,49 @@
+{
+  "id": "mss-cgtri-academic-espionage",
+  "name": "MSS-Linked CGTRI Academic Espionage & UFWD Cartel-Laundering Nexus",
+  "type": "intelligence_network",
+  "cluster": "sasia_influence",
+  "created": "2026-12-11",
+  "last_updated": "2026-12-11",
+  "plain_english_explainer": "The China General Technology Research Institute (CGTRI) is a research body flagged by UK MI5 for ties to China's Ministry of State Security (MSS, Beijing's civilian foreign-intelligence agency) that funds Western university projects in sensitive dual-use fields. Alongside US Senate testimony linking Chinese cartel-laundering syndicates to MSS and United Front Work Department (UFWD) operations, it illustrates Beijing's non-traditional intelligence and influence channels.",
+  "summary": "2026-12-11: UK MI5 and Reuters exposed MSS-linked CGTRI funding 260+ papers across 20+ countries (90+ US, 100+ UK) in cryptography, quantum, AI, and stealth since 2016; concurrently, a US Senate Intelligence hearing linked ~$312B in Chinese cartel money laundering (2020–2024) to MSS/UFWD operations.",
+  "current": {
+    "cgtri_exposure": "260+ Western papers funded since 2016 (90+ US, 100+ UK) in quantum/crypto/AI/stealth; Beijing called MI5 alert 'baseless'",
+    "cartel_laundering_nexus": "US Senate Intel hearing (Dec 9–10) cited FinCEN ~$312B suspicious Chinese laundering (2020–2024) subsidizing MSS/UFWD ops"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "nvidia-china-corridor",
+      "type": "tech_harvesting_pressure",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-11",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): MSS-linked CGTRI funding of Western AI/quantum/crypto labs reinforces US export-control and lease-only hardware tightening."
+    },
+    {
+      "to": "spamouflage-dragonbridge",
+      "type": "intelligence_influence_nexus",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-11",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): MI5/Reuters exposed MSS-linked CGTRI funding 260+ Western dual-use papers alongside US Senate testimony linking $312B cartel laundering to MSS/UFWD."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-11",
+      "headline": "MI5 alert and Reuters (Dec 11) exposed MSS-linked CGTRI funding 260+ Western research papers (90+ US, 100+ UK) in crypto/quantum/AI/stealth; US Senate Intelligence hearing (Dec 9–10) linked ~$312B in Chinese cartel laundering to MSS/UFWD ops.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Reuters (2026-12-11)",
+        "Research Professional News (2026-12-11)",
+        "U.S. Senate Intelligence Committee (2026-12-10)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

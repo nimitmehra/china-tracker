@@ -15,7 +15,7 @@
     {
       "to": "pla-tibetan-xinjiang-lac-infrastructure",
       "type": "two_front_maritime_land",
-      "weight": 3.56,
+      "weight": 3.5,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -24,7 +24,7 @@
     {
       "to": "india-s5-ssbn-deterrent",
       "type": "deterrence_response",
-      "weight": 2.3,
+      "weight": 2.26,
       "directness": 1,
       "last_activated": "2026-12-05",
       "activation_count": 1,

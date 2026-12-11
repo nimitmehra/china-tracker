@@ -4,20 +4,22 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-12-02",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-11",
   "plain_english_explainer": "China's orbiting kinetic anti-satellite (ASAT) weapon is a space-based spacecraft designed to physically strike or disable another satellite in low-Earth orbit using a projectile rather than a ground-launched missile. It matters because an orbital platform compresses warning times against US and allied reconnaissance, navigation, and broadband constellations (like Starlink/Starshield) while avoiding the international backlash of a debris-generating 2007-style ground-launched test.",
-  "summary": "USINDOPACOM chief Adm. Samuel Paparo publicly confirmed on the record (Dec 5-6, 2026) that China's Shiyan-33 satellite fired a kinetic interceptor at an ascending missile in late October, calling it 'brazen' and revealing Beijing masked the orbital firing with a simultaneous surface-launched missile 'smokescreen'.",
+  "summary": "2026-12-11: China executed back-to-back Long March-4B launches orbiting 6 Yaogan-56 dual-use ISR satellites (Dec 10) and Gaofen-7 02 (Dec 11) as a US Space Force nominee warned of widening counter-space weapons, while Hainan's 140m rocket-recovery ship Tianju was detailed.",
   "current": {
     "status": "On-the-record USINDOPACOM confirmation (Adm. Paparo, Dec 5-6) of late-Oct Shiyan-33 orbital kinetic interceptor test + surface-launch smokescreen.",
     "latest_test": "Shiyan-33 orbital kinetic anti-missile interceptor test (Oct 31, 2026; disclosed Dec 4-5)",
-    "debris": "No lasting orbital debris field"
+    "debris": "No lasting orbital debris field",
+    "launch_tempo": "Long March-4B flights #684 (6x Yaogan-56, Dec 10) & #685 (Gaofen-7 02, Dec 11)",
+    "reusable_recovery": "140m DP2 rocket-recovery ship Tianju detailed for Hainan spaceport (2026-12-11)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "central-military-commission",
       "type": "strategic_capability",
-      "weight": 7.02,
+      "weight": 6.9,
       "directness": 1,
       "last_activated": "2026-12-06",
       "activation_count": 3,
@@ -26,7 +28,7 @@
     {
       "to": "qianfan-guowang-constellations",
       "type": "orbital_domain_synergy",
-      "weight": 1.31,
+      "weight": 1.29,
       "directness": 2,
       "last_activated": "2026-12-02",
       "activation_count": 1,
@@ -34,6 +36,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-11",
+      "headline": "Back-to-back Long March-4B launches orbited 6 Yaogan-56 dual-use ISR satellites (Dec 10) and Gaofen-7 02 (Dec 11) amid US Space Force counter-space warnings; 140m rocket-recovery ship Tianju detailed.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Anadolu Agency (2026-12-10)",
+        "Global Times / China Daily (2026-12-11)",
+        "Baird Maritime (2026-12-11)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-09",
       "headline": "US firm Vantor published the first commercial Non-Earth Imaging photos inside China's secretive Shenlong space plane payload bay (Dec 8–9), while CASM and Wuhan University published a 1.85-km Earth gravity map (WHU-CASM-UGM2025) enabling GPS-denied navigation.",

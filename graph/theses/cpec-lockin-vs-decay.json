@@ -5,7 +5,7 @@
   "camp_b": "Balochistan insurgent attacks, circular power debt, and stalled Gwadar/ML-1 projects turn CPEC into an unviable financial sinkhole",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "summary": "Weekly audit (Dec 5) maintains balanced: Pakistan sustained multi-vector hedging (German FM Wadephul visit, US–Iran mediation offer) while CPEC ML-1 rail financing remained unsigned and no insurgent workforce halt occurred.",
   "evidence_for_a": [
     {
@@ -126,6 +126,14 @@
       "sources": [
         "Arab News Pakistan (2026-12-10)",
         "Al Jazeera (2026-12-09)"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Pakistan FM Aurangzeb signaled Dec 10 an imminent US tariff/trade and critical-minerals pact (EXIM/DFC) after talks with USTR Greer and Treasury Sec. Bessent, expanding Islamabad's hedge as ML-1 shifts to an ADB-led multilateral model.",
+      "sources": [
+        "Dawn / Arab News Pakistan (2026-12-11)"
       ]
     }
   ],

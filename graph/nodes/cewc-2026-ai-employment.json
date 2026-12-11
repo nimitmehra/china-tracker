@@ -1,0 +1,60 @@
+{
+  "id": "cewc-2026-ai-employment",
+  "name": "2026 Central Economic Work Conference (CEWC) & AI Job-Risk Mandate",
+  "type": "policy_initiative",
+  "cluster": "economy",
+  "created": "2026-12-11",
+  "last_updated": "2026-12-11",
+  "plain_english_explainer": "The Central Economic Work Conference (CEWC) is the CCP's annual closed-door December conclave chaired by Xi Jinping that sets China's economic priorities for the coming year. In December 2026, Beijing paired its 'AI Plus' industrial push with its first-ever mandate to monitor and cushion AI-driven job displacement, signaling that automation is colliding with fragile youth employment and weak household spending.",
+  "summary": "2026-12-11: Concluding Dec 9–10, the CEWC pledged 'appropriately accommodative' monetary policy (RRR/rate cuts), an income-first domestic demand pivot, and—for the first time—state systems to evaluate and mitigate AI/automation job losses alongside 'AI Plus', while withholding concrete fiscal-deficit totals.",
+  "current": {
+    "monetary_stance": "Appropriately accommodative (explicit RRR & interest-rate cuts signaled for 2027)",
+    "fiscal_stance": "More proactive and effective; concrete deficit ratio withheld until March 2027 Two Sessions",
+    "ai_labor_mandate": "First-ever CEWC directive to monitor, assess, and cushion AI/automation job displacement"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "china-cgb-lgfv-debt-complex",
+      "type": "macro_policy_signal",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-11",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): CEWC pledged 'appropriately accommodative' RRR/rate cuts but withheld fiscal-deficit totals, keeping 10Y CGB at 1.53%."
+    },
+    {
+      "to": "xi-jinping",
+      "type": "policy_directive",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-11",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): Xi chaired Dec 9–10 CEWC elevating AI job-displacement monitoring and income-first demand for 2027."
+    },
+    {
+      "to": "anti-involution-campaign",
+      "type": "labor_industrial_tension",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-11",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): CEWC paired 'AI Plus' industrial push with first-ever AI job-risk guardrails to cushion labor-market friction."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-11",
+      "headline": "Dec 9–10 CEWC chaired by Xi Jinping elevated an 'employment priority strategy' alongside domestic demand and ordered state organs to evaluate and mitigate AI/automation job losses for the first time, while omitting shock-and-awe fiscal deficit totals.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Gov.cn (2026-12-11)",
+        "ThinkChina (2026-12-11)",
+        "Yicai Global (2026-12-11)",
+        "Caixin Global (2026-12-11)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

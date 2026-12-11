@@ -4,20 +4,23 @@
   "type": "company_champion",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "plain_english_explainer": "BYD is China's largest electric-vehicle and plug-in hybrid automaker, vertically integrated from battery cells to finished cars. Its pricing behavior and overseas factory acquisitions serve as a real-time diagnostic of China's domestic auto price war and Beijing's strategy for routing industrial exports around Western tariff barriers.",
-  "summary": "BYD (1211.HK) plunged -6.93% to HK$55.75 (-22.94% 1M, -34.60% 3M) on Dec 2 after November sales (500,170; ~4.12M YTD) put its 5.0M–5.5M annual target out of reach and revealed a ~6% YoY domestic China retail contraction offset only by +31% YoY exports (172,834 units).",
+  "summary": "2026-12-11: China's Jan–Nov 2026 vehicle exports topped 10.303M units (+62.4% YoY, $190.6B, 50.2% NEV share—first time >10M and >50% NEV); MIIT proposed a mandatory 60-min post-crash 'no fire' EV battery rule (eff. 2028) as BYD's sodium-ion BESS passed UL 9540A-2026 (1211.HK +1.63%).",
   "current": {
     "status": "1211.HK HK$55.75 (-6.93% 1D, -22.94% 1M); Nov sales 500,170 (domestic ~-6% YoY, exports +31% YoY to 172,834); likely to miss 5.0M–5.5M 2026 target.",
     "hk_price": "HK$53.45 (-2.82% 1D, -25.71% 1M, 2026-12-09)",
-    "stock_hk": "HK$55.25 (+3.37% 1D, -20.16% 1M, 2026-12-10)"
+    "stock_hk": "HK$55.25 (+3.37% 1D, -20.16% 1M, 2026-12-10)",
+    "share_price_hkd": "56.15 (+1.63% 1D, -16.88% 1M, 2026-12-11)",
+    "china_auto_exports_ytd": "10.303M units Jan–Nov 2026 (+62.4% YoY, $190.6B, 50.2% NEV share)",
+    "sodium_ion_safety": "BYD sodium-ion BESS passed UL 9540A-2026 fire test (2026-12-10)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "byd-global-factories",
       "type": "tariff_bypass_expansion",
-      "weight": 7.92,
+      "weight": 7.79,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -25,15 +28,26 @@
     },
     {
       "to": "eu-hybrid-safeguard-2026-2614",
-      "type": "export_friction",
-      "weight": 4.38,
+      "type": "export_surge_friction",
+      "weight": 7.5,
       "directness": 1,
-      "last_activated": "2026-12-02",
-      "activation_count": 2,
-      "context": "BYD (-6.93%) faces slowing overseas growth (~32% YoY) and EU hybrid-cap pressure as domestic retail shrinks ~6% YoY."
+      "last_activated": "2026-12-11",
+      "activation_count": 3,
+      "context": "CONFIRMED_ACTION (+1.5): China's Jan–Nov auto exports topped 10.303M units (50.2% NEV), intensifying EU/US non-tariff walls."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-11",
+      "headline": "China Jan–Nov auto exports topped 10.303M units (+62.4% YoY, 50.2% NEV); MIIT proposed mandatory 60-min post-crash 'no fire' battery rule (eff. 2028) and BYD sodium-ion BESS passed UL 9540A-2026.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "CAAM / Caixin Global (2026-12-11)",
+        "SCMP / CarNewsChina (2026-12-10)",
+        "TaiyangNews (2026-12-10)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-10",
       "headline": "BYD (1211.HK) rallied +3.37% to HK$55.25 Dec 10, shrugging off US House passage of H.R. 8730 banning Chinese-linked connected vehicles through ~2042 as markets priced out US access.",
@@ -63,44 +77,27 @@
         "Automotive World (2026-12-04)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "BYD (1211.HK) fell -6.93% to HK$55.75 (-22.94% 1M) after Nov deliveries (500,170; 4.12M YTD) signaled an annual target miss and ~6% YoY domestic China retail decline masked by +31% YoY exports.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Market Data Snapshot (2026-12-02)",
-        "Yicai Global / SCMP (2026-12-02)",
-        "Invezz / The Standard HK (2026-12-02)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "EU Regulation 2026/2614's 191,780-unit hybrid cap took effect Dec 1 (accelerating BYD's Hungary/Europe localization push); BYD (1211.HK) closed HK$59.90 (+0.50% 1D, -14.98% 1M) as Chinese NEV peers XPeng (60,041) and Leapmotor (111,823) posted surging Nov deliveries.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "EU Official Journal (2026-12-01)",
-        "CnEVPost (2026-12-01)",
-        "market-data.json (2026-12-01)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-11-28",
-      "headline": "BYD (1211.HK) bounced +3.69% 1D to HK$59.00 (-14.06% 1M, -35.83% 3M) as it pursued exclusive talks for INEOS's Hambach, France plant ahead of Dec 1 EU hybrid cap.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SCMP (2026-11-28)",
-        "market-data.json (2026-11-28)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "In late November 2026, BYD shares traded near HK$56.90 (-37.64% 3M) amid domestic EV price-war pressure as the automaker entered exclusive talks with INEOS Automotive to acquire its Hambach, France manufacturing plant.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-11",
+      "summary": "BYD (1211.HK) bounced +3.69% 1D to HK$59.00 (-14.06% 1M, -35.83% 3M) as it pursued exclusive talks for INEOS's Hambach, France plant ahead of Dec 1 EU hybrid cap.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "EU Regulation 2026/2614's 191,780-unit hybrid cap took effect Dec 1 (accelerating BYD's Hungary/Europe localization push); BYD (1211.HK) closed HK$59.90 (+0.50% 1D, -14.98% 1M) as Chinese NEV peers XP",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "BYD (1211.HK) fell -6.93% to HK$55.75 (-22.94% 1M) after Nov deliveries (500,170; 4.12M YTD) signaled an annual target miss and ~6% YoY domestic China retail decline masked by +31% YoY exports.",
       "signal_count": 1
     }
   ]

@@ -4,19 +4,21 @@
   "type": "capability",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-11",
   "plain_english_explainer": "Huawei's Ascend processor line and CloudMatrix super-clusters form China's primary domestic alternative to Nvidia's restricted AI graphics chips, backed by Huawei semiconductor chief He Tingbo's Tau Scaling Law (optimizing signal delay and 3D packaging rather than shrinking transistors). It matters because Huawei anchors Beijing's effort to build an end-to-end, sanctions-proof AI hardware and software stack spanning EDA tools, accelerators, and optical interconnects.",
-  "summary": "Huawei's domestic tech stack accelerated on two fronts in early Dec 2026: HarmonyOS (5/6/7) crossed 100M+ active devices (103M+, Dec 4) confirming consumer-OS decoupling from Android, while DeepSeek DeepInfer and MiniMax M4 validated native inference on Ascend 950DT despite HBM/CANN ceilings.",
+  "summary": "2026-12-11: Counterpoint Q3 2026 data showed Huawei HiSilicon doubled its global smartphone AP-SoC share to 6% (Kirin 9050 Pro), while CAS academician Ni Guangnan projected China's RISC-V market will triple to $86.4B by 2031.",
   "current": {
     "status": "Domestic silicon crossed into 8,192-chip Ascend 910C pre-training (China Telecom 285B Xing4.1-Preview), colliding with US 10-count felony conviction and HBM/CANN yield ceilings.",
-    "harmonyos_active_devices": "103M+ (HarmonyOS 5/6/7, Dec 4, 2026)"
+    "harmonyos_active_devices": "103M+ (HarmonyOS 5/6/7, Dec 4, 2026)",
+    "hisilicon_q3_share": "6% global smartphone AP-SoC share (doubled from 3% YoY, Counterpoint Q3 2026)",
+    "riscv_projection": "China RISC-V market projected to triple from $24B (2025) to $86.4B by 2031 (CAS)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "deepseek",
       "type": "native_compute_stack",
-      "weight": 9.9,
+      "weight": 9.74,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -24,6 +26,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-11",
+      "headline": "Huawei HiSilicon doubled its Q3 2026 global smartphone AP-SoC share to 6% (Kirin 9050 Pro); CAS projected China's RISC-V chip market will triple to $86.4B by 2031.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Counterpoint Research / SCMP (2026-12-10)",
+        "SCMP (2026-12-11)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-04",
       "headline": "Huawei's independent, non-Android HarmonyOS (versions 5, 6, and 7) surpassed 100 million active devices (103M+), marked by a Dongguan ceremony honoring 71,000+ internal and partner R&D staff.",
@@ -54,37 +66,6 @@
         "Reuters (2026-12-02)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "China Telecom's Xingchen AGI Lab disclosed pre-training its 285B MoE model (Xing4.1-Preview) entirely on 8,192 Huawei Ascend 910C chips and began trillion-parameter Ascend training, though SemiAnalysis/IEEE ComSoc note HBM and CANN ceilings persist.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SCMP (2026-11-29)",
-        "HelloChinaTech (2026-11-29)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "Brooklyn federal jury convicted Huawei on 10 of 12 criminal counts (fraud, Iran sanctions, trade-secret theft) while acquitting on RICO (Nov 24); same week, Huawei/Phlexing validated Tau EDA via tape-outs and Guangdong unveiled a 2,500-EFlops (by 2030) domestic-chip computing plan.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "The Guardian (2026-11-24)",
-        "Courthouse News (2026-11-24)",
-        "BigGo Finance (2026-11-27)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-11-28",
-      "headline": "Huawei founder Ren Zhengfei (NYT interview, Nov 27–28) credited US curbs with accelerating domestic R&D ($27B+/yr) across Ascend 950 clustering, 'Tao EDA,' and Tau Scaling Law.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Chosun Ilbo (2026-11-27)",
-        "Tech in Asia (2026-11-27)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
@@ -96,6 +77,21 @@
     {
       "period": "2026-11",
       "summary": "On 2026-11-24, Huawei and Hangzhou partner Phlexing Technology announced domestic EDA chip-design breakthroughs built around Huawei's Tau Scaling Law as UBS projected domestic AI accelerators could capture 88% of China's market by 2028.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-11",
+      "summary": "Huawei founder Ren Zhengfei (NYT interview, Nov 27–28) credited US curbs with accelerating domestic R&D ($27B+/yr) across Ascend 950 clustering, 'Tao EDA,' and Tau Scaling Law.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-11",
+      "summary": "Brooklyn federal jury convicted Huawei on 10 of 12 criminal counts (fraud, Iran sanctions, trade-secret theft) while acquitting on RICO (Nov 24); same week, Huawei/Phlexing validated Tau EDA via tape-",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-11",
+      "summary": "China Telecom's Xingchen AGI Lab disclosed pre-training its 285B MoE model (Xing4.1-Preview) entirely on 8,192 Huawei Ascend 910C chips and began trillion-parameter Ascend training, though SemiAnalysi",
       "signal_count": 1
     }
   ]

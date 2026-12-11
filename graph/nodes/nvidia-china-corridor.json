@@ -4,15 +4,17 @@
   "type": "corridor_zone",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "plain_english_explainer": "This corridor encompasses US Commerce Department (BIS) export controls governing Nvidia's AI chips—from banned flagship Blackwell processors to contested H20/H200 licenses and overseas cloud rentals—and their spillover onto global partners like TSMC and ASML. It matters because every tightening or loophole in this policy corridor directly dictates both Chinese frontier AI compute access and the pace of Beijing's irreversible pivot to domestic silicon.",
-  "summary": "2026-12-10: Nvidia's delayed Form 10-Q cut CEO Jensen Huang's salary to $1 through FY2028, disclosed a Dec 2025 N.D. Cal. grand jury subpoena on Megaspeed, and flagged potential material US fines over Taiwan shipments; ex-Supermicro director sued over alleged USTC deal (NVDA +2.28% to $132.82).",
+  "summary": "2026-12-11: Nvidia CEO Jensen Huang pledged Dec 10 (House Intel) to lease—never sell—next-gen Vera Rubin AI racks to overseas regional clouds with Fleet Intelligence tracking; NVDA fell -5.46% (-25.65% 1M) on Nscale's data-center financing pause, while China black-market B300 racks reportedly jumped ~30% to $2.7M–$3.0M.",
   "current": {
     "status": "NVDA $156.67 (+2.70% 1D, -23.44% 1M); Huang admitted China chip diversion to House panels; DOJ witness subpoena active; Chinese hyperscalers weighing 2027 budget shift.",
-    "nvda_price": "$132.82 (+2.28% 1D, -25.66% 1M, 2026-12-09)",
+    "nvda_price": "$125.57 (-5.46% 1D, -25.65% 1M, -42.48% 3M, 2026-12-10)",
     "sec_10q_status": "Delayed citing material weaknesses in Taiwan shipment controls",
     "congressional_curbs": "Dec 7 House transcripts exposed 2020 SAMR Mellanox terms; Vance cleared Huang of DOJ probe; 3-bill NDAA push (AI Overwatch, MATCH Act, Chip Security Act); Dutch FME/ASML oppose MATCH Act.",
-    "legal_exposure": "Megaspeed grand jury subpoena + Taiwan shipment fine warning"
+    "legal_exposure": "Megaspeed grand jury subpoena + Taiwan shipment fine warning",
+    "overseas_policy": "Lease-only Vera Rubin racks for overseas regional clouds with Fleet Intelligence tracking (Dec 10)",
+    "black_market_b300": "Reportedly +30% to $2.7M–$3.0M/rack via WeChat/HK warehouses (REPORTED)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -26,9 +28,18 @@
       "context": "Huang's Dec 1 chip-diversion admission, DOJ witness subpoena, and hyperscaler 2027 budget shift accelerate domestic silicon adoption."
     },
     {
+      "to": "smic",
+      "type": "compute_wall_spillover",
+      "weight": 7.5,
+      "directness": 1,
+      "last_activated": "2026-12-11",
+      "activation_count": 3,
+      "context": "CONFIRMED_ACTION (+1.5): Nvidia's lease-only Vera Rubin pledge and Nscale financing rout dragged NVDA (-5.46%) and SMIC (-2.63%) lower."
+    },
+    {
       "to": "megaspeed-international",
       "type": "export_control_leakage",
-      "weight": 7.5,
+      "weight": 7.38,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 3,
@@ -37,23 +48,26 @@
     {
       "to": "deepseek",
       "type": "export_control_escalation",
-      "weight": 4.84,
+      "weight": 4.76,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 2,
       "context": "CONFIRMED_ACTION (+2.0): Dec 7 House transcripts exposed 2020 SAMR Mellanox pact, accelerating 3-bill NDAA curb push & NVDA -5.72%."
-    },
-    {
-      "to": "smic",
-      "type": "duv_servicing_risk",
-      "weight": 4.09,
-      "directness": 1,
-      "last_activated": "2026-11-28",
-      "activation_count": 2,
-      "context": "Dutch Trade Minister vowed to block US MATCH Act protecting ~350 ASML DUV scanners in China."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-11",
+      "headline": "Jensen Huang pledged Dec 10 (House Intel) to lease—never sell—Vera Rubin racks to overseas regional clouds with Fleet Intelligence tracking; NVDA fell -5.46% on Nscale financing pause while black-market B300 prices reportedly jumped ~30%.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-11)",
+        "CBS News / NPR (2026-12-10/11)",
+        "Reuters / BBC (2026-12-11)",
+        "market-data.json (2026-12-11)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-10",
       "headline": "Nvidia delayed Form 10-Q cut Jensen Huang's salary to $1 through FY2028, disclosed Megaspeed federal grand jury subpoena, and flagged potential material US fines over Taiwan shipments; ex-Supermicro director sued over alleged USTC deal.",
@@ -63,52 +77,22 @@
         "CNBC / NBC News (2026-12-09/10)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "DOJ indicted Megaspeed-linked executive Shuwei Shao in $2.5B Nvidia smuggling case (Dec 8) hours before Congress released finalized FY2027 NDAA text codifying 18-month top-AI-chip denials and location tracking; NVDA -0.77% 1D (-17.11% 1W, -30.42% 1M) to $129.86.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "US DOJ (2026-12-08)",
-        "Reuters (2026-12-09)",
-        "market-data.json (2026-12-09)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "US House transcripts exposed Nvidia's confidential 2020 SAMR Mellanox pact (no US R&D onshoring, non-discriminatory China supply), sending NVDA -5.72% ($130.87) and accelerating NDAA curb push as Dutch FME/ASML urged EU front against MATCH Act.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "CBS News (2026-12-07)",
-        "SCMP (2026-12-08)",
-        "CNBC (2026-12-08)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-07",
-      "headline": "Taiwan MOEA confirmed joint US–Taiwan probe into illegal third-country AI-server transshipment to China (judicial cases underway; NVDA -7.81% Fri).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Reuters (2026-12-07)",
-        "Taiwan News (2026-12-07)",
-        "market-data.json (2026-12-07)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
-    "2026-12-04: ",
-    "2026-12-03: ",
     {
       "period": "2026-12",
-      "summary": "Nvidia CEO Jensen Huang admitted restricted AI chips were diverted to China in a 12-hour closed-door US House hearing (Dec 1) as the DOJ subpoenaed Nvidia as a witness in Megaspeed/Supermicro smuggling probes.",
+      "summary": "Taiwan MOEA confirmed joint US–Taiwan probe into illegal third-country AI-server transshipment to China (judicial cases underway; NVDA -7.81% Fri).",
       "signal_count": 1
     },
     {
       "period": "2026-12",
-      "summary": "Unsealed Congressional transcripts (Dec 5-6) showed Trump demanded 50% of Nvidia's China H200 sales before settling on 25%; separately, BIS remote-access rules threaten Nscale's ~$3B leases to ByteDance and Tencent (REPO",
+      "summary": "US House transcripts exposed Nvidia's confidential 2020 SAMR Mellanox pact (no US R&D onshoring, non-discriminatory China supply), sending NVDA -5.72% ($130.87) and accelerating NDAA curb push as Dutc",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "DOJ indicted Megaspeed-linked executive Shuwei Shao in $2.5B Nvidia smuggling case (Dec 8) hours before Congress released finalized FY2027 NDAA text codifying 18-month top-AI-chip denials and location",
       "signal_count": 1
     }
   ]

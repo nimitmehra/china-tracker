@@ -4,21 +4,23 @@
   "type": "company_champion",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-11",
   "plain_english_explainer": "CATL is the world's largest electric-vehicle and grid energy-storage battery manufacturer, anchoring China's global dominance across lithium refining and cell production. Its equity performance and production schedules act as a leading indicator for global EV demand, battery-chemical pricing, and industrial overcapacity pressure.",
-  "summary": "CATL (300750.SZ, RMB 205.02, -3.13% 1D, -22.36% 1M) slid amid Q4 battery margin pressure, domestic licensing freezes, EU's Feb 2027 Digital Battery Passport, and Panasonic's Dec 1 USITC/E.D. Tex. patent suit against Chinese rival EVE Energy and Western OEMs (BMW, Bosch, TTI, Chervon, Greenworks).",
+  "summary": "2026-12-11: MIIT proposed a world-first mandatory 60-minute post-crash 'no fire' EV battery rule (eff. Jan 1, 2028), reinforcing consolidation around CATL and BYD; CATL (300750.SZ) rose +2.09% to RMB 206.34 (-14.03% 1M).",
   "current": {
     "status": "300750.SZ RMB 205.02 (-3.13% 1D, -22.36% 1M, -43.61% 3M, Dec 4) amid EV/battery margin squeeze and escalating US/EU IP & passport walls.",
     "equity_300750_sz": "RMB 205.02 (-3.13% 1D, -22.36% 1M, -43.61% 3M, 2026-12-04)",
     "sz_price": "RMB 199.58 (-0.83% 1D, -20.15% 1M, 2026-12-09)",
-    "lithium_carbonate_cny_t": "85k-91k"
+    "lithium_carbonate_cny_t": "85k-91k",
+    "share_price_cny": "206.34 (+2.09% 1D, -14.03% 1M, 2026-12-11)",
+    "miit_battery_rule": "Mandatory 60-min post-crash no-fire/no-explosion standard proposed (eff. Jan 1, 2028)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "catl-debrecen",
       "type": "eu_localization",
-      "weight": 7.92,
+      "weight": 7.79,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -26,6 +28,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-11",
+      "headline": "MIIT proposed a mandatory 60-minute post-crash 'no fire' EV battery standard (eff. Jan 1, 2028), favoring CATL/BYD consolidation; CATL (300750.SZ) gained +2.09%.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-10)",
+        "CarNewsChina / Battery-Tech (2026-12-10)",
+        "market-data.json (2026-12-11)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-09",
       "headline": "CATL (300750.SZ) dipped -0.83% 1D (-20.15% 1M, -42.90% 3M) to RMB 199.58 as China's EV slump eroded pricing power—automakers shifted orders to Gotion/EVE/in-house lines, prompting 5% direct LFP discounts on CATL Mall (REPORTED).",
@@ -75,32 +88,22 @@
         "market-data.json (2026-11-28)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "In late November 2026, CATL's Shenzhen shares slipped to RMB 204.22 (-47.79% 3M), breaking below an RMB 1 trillion market capitalization on reported November energy-storage output cuts despite upcoming December inclusion in the expanded Hang Seng Tech Index.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 09-quant-markets-commodities (2026-11-26)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-04",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "detail": "Panasonic sued China's EVE Energy (naming BMW, Bosch, TTI, Chervon) at USITC Section 337 & E.D. Tex over EV battery patents as China's battery boom hits domestic licensing freezes and EU's Feb 2027 Digital Battery Passport (CATL -3.13%, LIT -2.93%).",
-      "sources": [
-        "Caixin Global (2026-12-04)",
-        "The Elec (2026-12-04)",
-        "SCMP (2026-12-05)"
-      ]
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "In late November 2026, CATL's Shenzhen shares slipped to RMB 204.22 (-47.79% 3M), breaking below an RMB 1 trillion market capitalization on reported November energy-storage output cuts despite upcoming December inclusion in the expanded Han",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-11",
+      "summary": "In late November 2026, CATL's Shenzhen shares slipped to RMB 204.22 (-47.79% 3M), breaking below an RMB 1 trillion market capitalization on reported November energy-storage output cuts despite upcomin",
       "signal_count": 1
     }
   ]

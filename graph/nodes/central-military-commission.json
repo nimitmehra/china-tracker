@@ -4,11 +4,13 @@
   "type": "institution",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "plain_english_explainer": "The Central Military Commission is the Chinese Communist Party's supreme command organ that directly controls the People's Liberation Army, meaning the armed forces answer to the Party rather than the state. Watching CMC vacancies and PLA Daily loyalty editorials is the primary barometer of Xi Jinping's trust in his senior generals and Beijing's appetite for high-risk military operations.",
-  "summary": "2026-12-10: 5 of 7 CMC seats remain vacant, but Xi Jinping promulgated 60-article Regulations on Military Strategic Planning Work on Dec 9 (eff Jan 1, 2027) locking in CMC oversight over theaters/services; Peng Liyuan wore a PLA uniform with CMC Political Work Dept patch at CFLAC.",
+  "summary": "2026-12-11: Despite 5 of 7 CMC seats remaining vacant, CMC OIMC and the Pentagon held the 20th Defense Policy Coordination Talks in Beijing (Dec 10–11) ahead of Xi's Miami G20 trip, while PLAN confirmed YJ-20 hypersonic anti-ship VLS specs and mass-produced swarm drones at Zhuhai.",
   "current": {
-    "status": "As of November 2026, the seven-seat body installed in 2022 remains hollowed out to just two active members—Xi Jinping and Zhang Shengmin—following the January 2026 purges of Zhang Youxia and Liu Zhenli and no operational replacements at October's Fifth Plenum."
+    "status": "As of November 2026, the seven-seat body installed in 2022 remains hollowed out to just two active members—Xi Jinping and Zhang Shengmin—following the January 2026 purges of Zhang Youxia and Liu Zhenli and no operational replacements at October's Fifth Plenum.",
+    "dpct_talks": "20th US–China Defense Policy Coordination Talks held in Beijing Dec 10–11",
+    "zhuhai_debuts": "PLAN confirmed YJ-20 skip-glide Mach 5+ VLS profile; CS-200/CS-500 swarm drones showcased"
   },
   "active_triggers": [
     {
@@ -22,16 +24,16 @@
         "type-003-fujian"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-10",
-      "note_2026-12-09": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; Dec 9 nationwide 'liudu' rectification drive swept Eastern/Central Theatre Commands and Tibet Military District.",
-      "note_2026-12-10": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; Xi signed 60-article Military Strategic Planning Regulations Dec 9 (eff Jan 1, 2027) to keep 2027 force planning on track."
+      "last_checked": "2026-12-11",
+      "note_2026-12-10": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; Xi signed 60-article Military Strategic Planning Regulations Dec 9 (eff Jan 1, 2027) to keep 2027 force planning on track.",
+      "note_2026-12-11": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; CMC OIMC convened 20th US–China DPCT talks Dec 10–11 ahead of Xi's Miami G20 trip."
     }
   ],
   "top_edges": [
     {
       "to": "pla-rocket-force",
       "type": "purge_vs_expansion",
-      "weight": 7.92,
+      "weight": 7.79,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -40,7 +42,7 @@
     {
       "to": "pla-tibetan-xinjiang-lac-infrastructure",
       "type": "frontier_modernization",
-      "weight": 7.92,
+      "weight": 7.79,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -49,7 +51,7 @@
     {
       "to": "type-003-fujian",
       "type": "modernization_continuity",
-      "weight": 7.92,
+      "weight": 7.79,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -58,7 +60,7 @@
     {
       "to": "china-maritime-militia",
       "type": "low_risk_coercion",
-      "weight": 4.75,
+      "weight": 4.67,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -66,6 +68,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-11",
+      "headline": "CMC OIMC and Pentagon held 20th Defense Policy Coordination Talks in Beijing (Dec 10–11) ahead of Miami G20; PLAN confirmed YJ-20 hypersonic VLS specs and mass-produced swarm drones at Zhuhai.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "China MND (2026-12-11)",
+        "The Guardian (2026-12-10)",
+        "SCMP / Reuters (2026-12-11)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-10",
       "headline": "Xi Jinping promulgated 60-article Regulations on Military Strategic Planning Work Dec 9 (eff Jan 1, 2027) codifying CMC strategy and audit control despite 5 vacant seats; Peng Liyuan appeared in PLA uniform with CMC Political Work Dept patch.",
@@ -76,42 +89,17 @@
         "SCMP (2026-12-10)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "Eastern and Central Theatre Commands and Tibet Military District pledged to eradicate 'lingering pernicious influence' (liudu) of ousted commanders; 5 of 7 CMC seats remain vacant.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Xinhua (2026-12-09)",
-        "SCMP (2026-12-09)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-06",
-      "headline": "PLAN named its 11th Type 055 guided-missile destroyer Zhuhai (Hull 183) at Gaolan Port ahead of Airshow China (Dec 7-13) alongside Type 075 Hubei, while 5 of 7 CMC seats remain vacant.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "China MND / Global Times (2026-12-06)",
-        "Lianhe Zaobao (2026-12-06)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
-      "summary": "",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-11",
-      "summary": "Zhuhai Airshow (Dec 7-13) expands to first-ever PLAN warship tours (Type 055/075/054A) & Z-20F ASW heli debut, while CSIS Peace Disease report warns scripted drills, corruption & dual command still limit PLA readiness.",
+      "summary": "PLAN named its 11th Type 055 guided-missile destroyer Zhuhai (Hull 183) at Gaolan Port ahead of Airshow China (Dec 7-13) alongside Type 075 Hubei, while 5 of 7 CMC seats remain vacant.",
       "signal_count": 1
     },
     {
       "period": "2026-12",
-      "summary": "PLA overhauled its official Junyu military lexicon (>80% rewritten, first since 2011) for machine-readable AI joint warfare and AVIC unveiled the LDMF crewed/uncrewed stealth fight",
+      "summary": "Eastern and Central Theatre Commands and Tibet Military District pledged to eradicate 'lingering pernicious influence' (liudu) of ousted commanders; 5 of 7 CMC seats remain vacant.",
       "signal_count": 1
     }
   ]

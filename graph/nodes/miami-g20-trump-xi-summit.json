@@ -1,0 +1,60 @@
+{
+  "id": "miami-g20-trump-xi-summit",
+  "name": "Miami G20 Trump–Xi Summit & Jan 10 Trade-Truce Extension",
+  "type": "diplomatic_forum",
+  "cluster": "wider_world",
+  "created": "2026-12-11",
+  "last_updated": "2026-12-11",
+  "plain_english_explainer": "The December 13–16, 2026 Miami G20 at Trump National Doral hosts Xi Jinping's fourth 2026 meeting with President Donald Trump. It matters because both leaders are using the summit to extend the bilateral tariff truce expiring January 10, 2027 and maintain military crisis guardrails, even as structural US tech, connected-vehicle, and supply-chain walls harden.",
+  "summary": "2026-12-11: China's MFA confirmed Xi Jinping will attend the Dec 13–16 Miami G20; Trump phoned Xi Dec 10 and signaled Washington will extend the Jan 10 trade truce, while the 20th US–China DPCT military talks convened in Beijing Dec 10–11 and 'Free Jimmy Lai' billboards greeted Xi's trip.",
+  "current": {
+    "summit_dates": "2026-12-13 to 2026-12-16 (Trump National Doral, Miami)",
+    "trade_truce_status": "Trump signaled Dec 10 extension of Jan 10, 2027 trade truce; Beijing omitted soybean claims",
+    "mil_guardrails": "20th US–China DPCT held in Beijing Dec 10–11 ahead of summit"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "central-military-commission",
+      "type": "crisis_guardrails",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-11",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): CMC OIMC and Pentagon held 20th DPCT talks in Beijing Dec 10–11 to stabilize mil-to-mil ties before Miami G20."
+    },
+    {
+      "to": "xi-jinping",
+      "type": "leader_diplomacy",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-11",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): MFA confirmed Dec 11 Xi will attend Miami G20 (Dec 13–16) after Trump signaled Jan 10 trade-truce extension."
+    },
+    {
+      "to": "eu-hybrid-safeguard-2026-2614",
+      "type": "trade_wall_divergence",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-11",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): US–China tariff truce extension contrasts with French FM Barrot's Dec 10 €1B/day EU deficit warning in Beijing."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-11",
+      "headline": "MFA spokeswoman Mao Ning confirmed Dec 11 Xi Jinping will attend the Miami G20 (Dec 13–16) after Trump's Dec 10 call signaling extension of the Jan 10 trade truce; 'Free Jimmy Lai' billboards went up across Miami.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-11)",
+        "Politico (2026-12-10)",
+        "RTHK (2026-12-11)",
+        "WLRN (2026-12-11)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

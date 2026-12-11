@@ -5,7 +5,7 @@
   "camp_b": "Commercial interdependence keeps trade flowing ($105.93B 9M-2026 deficit) while tactical border/flight normalization stabilizes bilateral business",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-11",
   "summary": "Weekly audit (Dec 5) maintains leaning_a: India's FY26 imports from China reached $131.63B (>$112B deficit) and Pentagon case-by-case waivers past Jan 1, 2027 validated Beijing's critical-mineral processing chokehold ahead of MOFCOM's Jan 10/27 cliffs.",
   "evidence_for_a": [
     {
@@ -115,7 +115,15 @@
     },
     "2026-12-04: State-owned IREL launched Vietnam rare-earth concentrate pilot trials ahead of China's Jan 10, 2027 export-control cliff; JSW Motors launched its Chery-licensed PHEV SUV in Mumbai, showing non-equity licensing workarounds persist.",
     "2026-12-08 (CONFIRMED_ACTION): Australia's Federal Court suit against four China-linked Northern Minerals investors reinforced allied ring-fencing of non-Chinese heavy rare-earth deposits.",
-    "2026-12-09 (CONFIRMED_ACTION): India granted state refiners a 6-month Rule 144(xi) waiver to charter Chinese/HK tankers for Gulf oil/gas amid Hormuz risks; China Nov rare-earth exports rose +16.9% to 5,129.4t as EU unveiled 19 non-EU mineral projects."
+    "2026-12-09 (CONFIRMED_ACTION): India granted state refiners a 6-month Rule 144(xi) waiver to charter Chinese/HK tankers for Gulf oil/gas amid Hormuz risks; China Nov rare-earth exports rose +16.9% to 5,129.4t as EU unveiled 19 non-EU mineral projects.",
+    {
+      "date": "2026-12-11",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "India's Midwest Energy launches its first commercial rare-earth permanent magnet plant in Hyderabad on Dec 14 (500 t/yr, ~12.5% of India's ~4,000 t/yr demand)—a physical de-risking beachhead ahead of MOFCOM's Jan 10 cliff, though China's 85–90% grip holds near-term.",
+      "sources": [
+        "The New Indian Express / PSU Watch / DW (2026-12-10)"
+      ]
+    }
   ],
   "falsifiers": {
     "favors_a_if": [

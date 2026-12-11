@@ -5,7 +5,7 @@
   "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "summary": "Weekly audit (Dec 5) maintains leaning_a: Huawei's 100M+ HarmonyOS milestone, DeepSeek/MiniMax Ascend runs, and Tianwen-2 autonomous sampling reinforce domestic stack resilience, offset by Nvidia's SEC 10-Q delay (NVDA -7.81%) and TSMC's $100B/$265B Phoenix expansion.",
   "evidence_for_a": [
     {
@@ -101,6 +101,15 @@
         "MiniMax GitHub (2026-12-09)",
         "SCMP (2026-12-10)"
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Huawei HiSilicon doubled Q3 2026 global smartphone AP-SoC share to 6%; CAS projected China's RISC-V market tripling to $86.4B by 2031; MIIT proposed a world-first 60-min post-crash EV battery rule; China held 74% of top unlisted Asia–Europe life-science firms ($4.4B Sobi–Ribo RNA deal).",
+      "sources": [
+        "Counterpoint / SCMP (2026-12-10/11)",
+        "Hurun / FierceBiotech (2026-12-10/11)"
+      ]
     }
   ],
   "evidence_for_b": [
@@ -194,6 +203,15 @@
       "sources": [
         "Nvidia Form 10-Q / Reuters (2026-12-10)",
         "SCMP / Counterpoint (2026-12-09)"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Nvidia CEO Jensen Huang pledged Dec 10 (House Intel) to lease—never sell—Vera Rubin racks to overseas clouds with Fleet Intelligence tracking, while Nscale's data-center financing pause dragged NVDA (-5.46%) and SMIC (-2.63%) lower.",
+      "sources": [
+        "SCMP / Reuters / NPR (2026-12-10/11)",
+        "market-data.json (2026-12-11)"
       ]
     }
   ],

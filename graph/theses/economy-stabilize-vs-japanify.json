@@ -5,7 +5,7 @@
   "camp_b": "Fourth-year property collapse (-21.6%), stalled retail (+0.4%), and 1.62% 10Y CGB yields lock China into a prolonged balance-sheet deflation trap",
   "current_lean": "leaning_b",
   "confidence": "high",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "summary": "Weekly audit (Dec 5) maintains leaning_b: 10Y CGB deflation pricing (1.55%–1.58%), LGFV freezes, US/EU trade/IP walls (Panasonic USITC suit, EU tyres/thermal paper duties), and retail margin leverage (>RMB 2.2T) outweigh state industrial consolidation and education-reform pledges.",
   "evidence_for_a": [
     {
@@ -82,7 +82,16 @@
     "2026-12-06 [CONFIRMED_ACTION]: Vice Premier He Lifeng held stabilization talks with French FM Lescure, PBOC's Xuan Changneng pledged 15th-FYP demand support, and USD/CNY held 6.6693 against 5.022% US 10Y yields.",
     "2026-12-07 [CONFIRMED_ACTION]: Dec 7 Politburo upgraded 2027 fiscal policy to 'more proactive and effective,' pledged property/equity stabilization (Vanke +5.01%, Meituan +3.28%, BYD +3.11%), and NEA reported offshore wind crossed 51.27 GW.",
     "2026-12-08 (CONFIRMED_ACTION): China's 11-month trade surplus hit a record $1.16T (Nov exports +30.2% YoY, imports +41.8% YoY on AI/chip hardware); offshore tech rallied (Xiaomi +3.14%, Tencent +3.01%, HSTECH +2.96%).",
-    "2026-12-09 (CONFIRMED_ACTION): PBOC added 19.9t gold in Nov (25th straight month, #3 globally at 2,455.3t); dry bulk (BDRY +5.15%) and copper (HG=F +2.34%) rebounded on grid/restocking demand; Politburo locked in 'more proactive' 2027 fiscal tone."
+    "2026-12-09 (CONFIRMED_ACTION): PBOC added 19.9t gold in Nov (25th straight month, #3 globally at 2,455.3t); dry bulk (BDRY +5.15%) and copper (HG=F +2.34%) rebounded on grid/restocking demand; Politburo locked in 'more proactive' 2027 fiscal tone.",
+    {
+      "date": "2026-12-11",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "China's Jan–Nov 2026 vehicle exports topped 10.303M units (+62.4% YoY, $190.6B, 50.2% NEV share—first time >10M and >50% NEV); Meituan (3690.HK) jumped +6.13% on cooling delivery price wars.",
+      "sources": [
+        "CAAM / Caixin Global (2026-12-11)",
+        "market-data.json (2026-12-11)"
+      ]
+    }
   ],
   "evidence_for_b": [
     {
@@ -171,6 +180,16 @@
         "Caixin Global (2026-12-10)",
         "ChinaMoney / CFETS (2026-12-10)",
         "SCMP / Europa.eu (2026-12-09/10)"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "10Y CGB eased to 1.53% (30Y 1.98%, -340 bps vs US 10Y); CEWC omitted concrete fiscal-deficit totals, sending iron ore to $88.5–$89.2/t, BDRY -2.88%, secondary copper operating rate to 29.26%, and Vanke -2.82%.",
+      "sources": [
+        "Trading Economics / SMM (2026-12-11)",
+        "Yicai / Caixin (2026-12-11)",
+        "market-data.json (2026-12-11)"
       ]
     }
   ],

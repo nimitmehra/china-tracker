@@ -17,7 +17,7 @@
     {
       "to": "us-china-business-advisory-2026",
       "type": "legal_compliance_trap",
-      "weight": 2.3,
+      "weight": 2.26,
       "directness": 1,
       "last_activated": "2026-12-05",
       "activation_count": 1,

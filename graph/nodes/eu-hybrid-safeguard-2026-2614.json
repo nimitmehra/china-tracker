@@ -4,11 +4,12 @@
   "type": "macro_pillar",
   "cluster": "wider_world",
   "created": "2026-11-26",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "plain_english_explainer": "This European Commission trade regulation imposes strict quantitative border caps on imported hybrid vehicles (HEVs, PHEVs, and MHEVs) entering the EU under WTO safeguard rules. It matters because it closes the major tariff loophole Chinese automakers used after Brussels levied up to 45% anti-subsidy duties on pure electric cars, blocking excess units outright rather than merely taxing them.",
-  "summary": "EU Commission Implementing Regulation 2026/2614 took effect December 1, 2026, imposing a hard 191,780-unit 200-day quota on China-built hybrid cars (through June 18, 2027); MOFCOM has reserved WTO rights without yet imposing retaliatory duties.",
+  "summary": "2026-12-11: French FM Jean-Noël Barrot warned Wang Yi in Beijing (Dec 10) that the EU's ~€1B/day China trade deficit is 'unsustainable' and pressed on Ukraine and Strait of Hormuz reopening; MOFCOM has still issued no retaliatory duties.",
   "current": {
-    "status": "ACTIVE (effective 2026-12-01): 191,780-unit 200-day hard quota live; MOFCOM withholding immediate retaliatory duties."
+    "status": "ACTIVE (effective 2026-12-01): 191,780-unit 200-day hard quota live; MOFCOM withholding immediate retaliatory duties.",
+    "eu_diplomacy": "French FM Barrot warned Wang Yi Dec 10 of 'unsustainable' €1B/day EU deficit; pressed on Ukraine & Hormuz"
   },
   "active_triggers": [
     {
@@ -22,11 +23,12 @@
         "byd"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "note_2026-12-07": "UNCHANGED (ACTIVE): Dec 1 hybrid cap and Dec 4 tyre/thermal-paper duties live with no MOFCOM retaliation; Polish PM Tusk and German FM Wadephul in Beijing Dec 7–9.",
       "note_2026-12-08": "UNCHANGED ON RETALIATION (ACTIVE): Xi hosted Polish PM Tusk Dec 8 alongside Sergei Shoigu's 21st Russia–China security talks; MOFCOM still withholds retaliatory tariffs.",
       "note_2026-12-09": "UPDATED ON EU ESCALATION / UNCHANGED ON RETALIATION (ACTIVE): Brussels unveiled DiversifyEU/ReadyEU trade kill-switch Dec 9; MOFCOM still withholds retaliatory tariffs.",
-      "note_2026-12-10": "UNCHANGED ON RETALIATION (ACTIVE): MOFCOM threatened 'resolute retaliation' after Dec 9 ReadyEU launch but issued no duties; EU leaders sought Miami G20 talks with Xi (REPORTED) as EU battery black-mass export ban took effect Dec 9."
+      "note_2026-12-10": "UNCHANGED ON RETALIATION (ACTIVE): MOFCOM threatened 'resolute retaliation' after Dec 9 ReadyEU launch but issued no duties; EU leaders sought Miami G20 talks with Xi (REPORTED) as EU battery black-mass export ban took effect Dec 9.",
+      "note_2026-12-11": "UNCHANGED ON RETALIATION (ACTIVE): No new MOFCOM retaliatory duties in 36h; French FM Barrot warned Wang Yi Dec 10 of 'unsustainable' €1B/day EU deficit."
     }
   ],
   "top_edges": [
@@ -42,6 +44,17 @@
   ],
   "recent_signals": [
     {
+      "date": "2026-12-11",
+      "headline": "French FM Jean-Noël Barrot warned Wang Yi in Beijing (Dec 10) that the EU's ~€1B/day China deficit is 'unsustainable' and urged Ukraine restraint and Hormuz reopening; no MOFCOM retaliatory duties.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-11)",
+        "Lianhe Zaobao (2026-12-10)",
+        "Arab News (2026-12-11)"
+      ],
+      "significance": "high"
+    },
+    {
       "date": "2026-12-10",
       "headline": "EU leaders von der Leyen and Costa sought a Miami G20 sit-down with Xi after unveiling ReadyEU (REPORTED); MOFCOM warned of 'resolute retaliation' without issuing duties.",
       "epistemic": "REPORTED",
@@ -49,59 +62,27 @@
         "SCMP (2026-12-09)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "European Commission unveiled DiversifyEU and ReadyEU trade 'kill-switch' on Dec 9 (emergency tariffs/bans without prior member-state approval); China MFA condemned protectionism while MOFCOM still withholds retaliatory tariffs.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Al Jazeera (2026-12-09)",
-        "SCMP (2026-12-08)",
-        "Reuters/ET (2026-12-09)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-07",
-      "headline": "Polish PM Donald Tusk and German FM Johann Wadephul arrived in Beijing (Dec 7–9) linking EU–China trade/tariffs to Ukraine peace leverage; no MOFCOM retaliation to Dec 1 hybrid cap or Dec 4 tyre duties.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "FMPRC (2026-12-07)",
-        "Bloomberg (2026-12-07)",
-        "Lianhe Zaobao (2026-12-07)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-05",
-      "headline": "Vice Premier He Lifeng held Dec 5 videolink talks with French FM Roland Lescure (at Paris's request) and Ding Xuexiang addressed the Zhengzhou-Luxembourg Air Silk Road Forum, signaling bilateral stabilization ahead of German FM Wadephul's Dec 7-9 Beijing visit.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Xinhua (2026-12-05)",
-        "Lianhe Zaobao (2026-12-05)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
     {
-      "period": "2026-11",
-      "summary": "Ahead of Dec 1 enforcement, MOFCOM spokesperson He Yadong voiced dissatisfaction and reserved WTO rights but withheld retaliatory duties; BY",
-      "signal_count": 2
-    },
-    {
-      "period": "2026-11",
-      "summary": "48 hours to Dec 1 enforcement (191,780-unit 200-day cap, EREV excluded); MOFCOM reserved WTO rights without retaliatory duties while BYD entered exclusive talks to acquire INEOS's 900-worker Hambach, France plant.",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-11",
-      "summary": "Ahead of Dec 1 hybrid cap, EU opened anti-dumping probe & import registration on Chinese/Singaporean SAF, while Spain's Nov 29 election ousted pro-China PM Pedro Sánchez (PP+Vox majority).",
+      "period": "2026-12",
+      "summary": "EU Commission Regulation 2026/2614 took effect Dec 1, 2026 (191,780-unit 200-day hard quota on China-built hybrids); MOFCOM reserved WTO dispute/compensation rights without immediate retaliatory duties.",
       "signal_count": 1
     },
     {
       "period": "2026-12",
-      "summary": "EU Commission Regulation 2026/2614 took effect Dec 1, 2026 (191,780-unit 200-day hard quota on China-built hybrids); MOFCOM reserved WTO dispute/compensation rights without immediate retaliatory duties.",
+      "summary": "Vice Premier He Lifeng held Dec 5 videolink talks with French FM Roland Lescure (at Paris's request) and Ding Xuexiang addressed the Zhengzhou-Luxembourg Air Silk Road Forum, signaling bilateral stabi",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "Polish PM Donald Tusk and German FM Johann Wadephul arrived in Beijing (Dec 7–9) linking EU–China trade/tariffs to Ukraine peace leverage; no MOFCOM retaliation to Dec 1 hybrid cap or Dec 4 tyre dutie",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "European Commission unveiled DiversifyEU and ReadyEU trade 'kill-switch' on Dec 9 (emergency tariffs/bans without prior member-state approval); China MFA condemned protectionism while MOFCOM still wit",
       "signal_count": 1
     }
   ]

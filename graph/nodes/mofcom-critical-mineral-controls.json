@@ -4,14 +4,17 @@
   "type": "commodity_chokepoint",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "plain_english_explainer": "China's Ministry of Commerce (MOFCOM) administers dual-use export licensing and bans over critical minerals—including rare earths, gallium, germanium, antimony, and graphite—where China dominates global refining and processing. By alternating between tight restrictions and short tactical pauses, MOFCOM uses supply-chain chokepoints as bilateral bargaining leverage while destabilizing the financing economics of rival Western mining projects.",
-  "summary": "2026-12-07: A Journal of Geomechanics/SCMP study (REPORTED) identified a Jiangxi–Anhui tungsten belt that could double China's known reserves, while offshore supplier proxies fell Friday (REMX -4.78%, LIT -2.93%, TAN -2.62%) ahead of MOFCOM's Jan 10 and Jan 27, 2027 snapback cliffs.",
+  "summary": "2026-12-11: No new MOFCOM Ga/Ge/Sb/W/graphite circular (Jan 27, 2027 US-pause cliff intact), while global tech-financing jitters and battery-glut pressure dragged REMX (-3.44%), LIT (-2.28%), and TAN (-4.18%) lower as Albemarle reportedly explored selling four China lithium refineries.",
   "current": {
     "status": "On Nov 24–25, 2026, MOFCOM extended its pause on US-targeted gallium, germanium, antimony, superhard-material, and graphite curbs until January 27, 2027, aligning with a January 10, 2027 rare-earth cliff and triggering a sell-off in Western critical-mineral equities.",
-    "remx_price": "$44.83 (-1.30% 1D, -12.78% 1M, 2026-12-08)",
+    "remx_price": "$44.37 (-3.44% 1D, -14.41% 1M, 2026-12-10)",
     "pentagon_jan1_ban": "Case-by-case waivers announced Dec 4-5",
-    "remx_etf": "$45.42 (-2.91% 1D, -40.81% 3M on 2026-12-07)"
+    "remx_etf": "$45.42 (-2.91% 1D, -40.81% 3M on 2026-12-07)",
+    "lit_price": "$53.98 (-2.28% 1D, -10.00% 1M, 2026-12-10)",
+    "tan_price": "$36.18 (-4.18% 1D, -16.85% 1M, 2026-12-10)",
+    "lithium_carbonate_spot": "CNY 87,050/t (~$12,360/t, 2026-12-11)"
   },
   "active_triggers": [
     {
@@ -24,9 +27,9 @@
         "china-mofcom-rare-earth-controls"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-10",
-      "note_2026-12-09": "UNCHANGED ON MOFCOM CIRCULAR (WATCHING): No new Ga/Ge/Sb/W/graphite circular; Jan 27, 2027 US-pause cliff intact; Nov rare-earth exports +16.9% to 5,129.4t while EU launched 19 non-EU mineral projects.",
-      "note_2026-12-10": "UNCHANGED ON MOFCOM CIRCULAR (WATCHING): No new Ga/Ge/Sb/W/graphite circular Dec 9–10; Jan 27, 2027 US-pause cliff intact; EU's Dec 9 non-OECD battery 'black mass' export ban cut ~60% (€150M/yr) of EU feedstock to Chinese refiners (REMX +2.50%)."
+      "last_checked": "2026-12-11",
+      "note_2026-12-10": "UNCHANGED ON MOFCOM CIRCULAR (WATCHING): No new Ga/Ge/Sb/W/graphite circular Dec 9–10; Jan 27, 2027 US-pause cliff intact; EU's Dec 9 non-OECD battery 'black mass' export ban cut ~60% (€150M/yr) of EU feedstock to Chinese refiners (REMX +2.50%).",
+      "note_2026-12-11": "UNCHANGED ON MOFCOM CIRCULAR (WATCHING): No new Ga/Ge/Sb/W/graphite circular; Jan 27, 2027 US-pause cliff intact (one rare sub-tonne US gallium approval); REMX -3.44%."
     }
   ],
   "top_edges": [
@@ -42,7 +45,7 @@
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "asymmetric_retaliation",
-      "weight": 9.9,
+      "weight": 9.74,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -51,7 +54,7 @@
     {
       "to": "thailand-myanmar-hree-chemical-ban",
       "type": "upstream_vulnerability",
-      "weight": 4.38,
+      "weight": 4.3,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,
@@ -60,7 +63,7 @@
     {
       "to": "china-robotics-export-controls-no63",
       "type": "dual_use_perimeter_expansion",
-      "weight": 4.3,
+      "weight": 4.23,
       "directness": 1,
       "last_activated": "2026-12-01",
       "activation_count": 2,
@@ -68,6 +71,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-11",
+      "headline": "REMX (-3.44%), LIT (-2.28%), and TAN (-4.18%) sold off amid US AI-financing jitters and battery glut; Albemarle reportedly hired JPMorgan to explore selling 4 China lithium refineries (REPORTED).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "market-data.json (2026-12-11)",
+        "Energy Connects / Mining Weekly (2026-12-11)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-09",
       "headline": "China's Nov rare-earth exports rose 16.9% to 5,129.4t (Dec 8) while Brussels unveiled 19 non-EU strategic mineral projects and >40% single-source limits (Dec 9); REMX -1.30% 1D (-12.78% 1M) to $44.83.",
@@ -78,33 +91,17 @@
         "market-data.json (2026-12-09)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Australia sued four China-linked investors in Federal Court for defying Northern Minerals heavy rare-earth divestment orders; REMX fell -2.91% ($45.42).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Mining.com (2026-12-08)",
-        "The Guardian (2026-12-08)",
-        "market-data.json (2026-12-07)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
-      "period": "2026-11",
-      "summary": "On Nov 24–25, 2026, MOFCOM extended its pause on US-targeted gallium, germanium, antimony, superhard-material, and graphite curbs until January 27, 2027, aligning with a January 10, 2027 rare-earth cliff and triggering a sell-off in Western",
-      "signal_count": 5
-    },
-    {
       "period": "2026-12",
-      "summary": "",
+      "summary": "Journal of Geomechanics/SCMP reported a Jiangxi–Anhui tungsten belt that could double China's reserves (REPORTED); supplier proxies slid Friday (REMX -4.78%, LIT -2.93%, TAN -2.62%",
       "signal_count": 1
     },
     {
       "period": "2026-12",
-      "summary": "Journal of Geomechanics/SCMP reported a Jiangxi–Anhui tungsten belt that could double China's reserves (REPORTED); supplier proxies slid Friday (REMX -4.78%, LIT -2.93%, TAN -2.62%",
+      "summary": "Australia sued four China-linked investors in Federal Court for defying Northern Minerals heavy rare-earth divestment orders; REMX fell -2.91% ($45.42).",
       "signal_count": 1
     }
   ]

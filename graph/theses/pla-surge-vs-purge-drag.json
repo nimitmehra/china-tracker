@@ -5,7 +5,7 @@
   "camp_b": "Hollowing the 7-seat CMC down to just Xi and anti-graft commissar Zhang Shengmin paralyzes joint-command trust and raises caution against high-risk kinetic war",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "summary": "Weekly audit (Dec 5) maintains balanced: PLA orbital/space-proximity tempo (Shiyan-33 ASAT, Tianwen-2 autonomous sampling), maritime gray-zone pressure (CCG-4304 off Ilocos Norte), and Zhuhai defense debuts continue despite 5 of 7 CMC seats remaining vacant and tightened officer vetting.",
   "evidence_for_a": [
     {
@@ -90,6 +90,16 @@
       "sources": [
         "MND / Xinhua (2026-12-09)",
         "Reuters / SCMP (2026-12-10)"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Despite 5 of 7 CMC seats remaining vacant, CMC OIMC held the 20th US–China DPCT talks (Dec 10–11), PLAN confirmed YJ-20 hypersonic VLS specs and swarm drones at Zhuhai, and Long March-4B executed back-to-back Yaogan-56/Gaofen-7 launches.",
+      "sources": [
+        "China MND (2026-12-11)",
+        "The Guardian / SCMP (2026-12-10/11)",
+        "Anadolu / Global Times (2026-12-10/11)"
       ]
     }
   ],

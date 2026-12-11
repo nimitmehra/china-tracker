@@ -4,7 +4,7 @@
   "type": "person",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "plain_english_explainer": "A 62-year-old UK-trained environmental scientist who rose from Tsinghua University President and Beijing Mayor to become Shanghai Communist Party Secretary and a sitting member of China's 24-seat Politburo. Because the Shanghai Party chief post is a traditional launching pad to China's supreme Politburo Standing Committee, his sudden purge jolts both 2027 succession math and foreign business confidence.",
   "summary": "Placed under formal CCDI investigation on 2026-11-24; Beijing ended the 13-day Shanghai Party Secretary vacancy on Dec 7–8 by dispatching Vice Premier Zhang Guoqing concurrently, while probe-expansion risk to municipal/Tsinghua technocrats remains open.",
   "current": {
@@ -21,11 +21,12 @@
         "xi-jinping"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "note_2026-12-07": "UNCHANGED (WATCHING): Day 13 of Shanghai Party Secretary vacancy; no permanent replacement named ahead of Dec 7 Politburo meeting.",
       "note_2026-12-08": "UPDATED / VACANCY FILLED (STILL WATCHING PROBE EXPANSION): Vice Premier Zhang Guoqing named concurrent Shanghai Party Secretary Dec 7–8 (2012 Chongqing playbook); probe-expansion watch to Tsinghua/municipal cadres remains open.",
       "note_2026-12-09": "UNCHANGED (WATCHING): No new secondary CCDI probes into Shanghai municipal or Tsinghua-linked cadres in 36h following Zhang Guoqing's Dec 7–8 concurrent appointment.",
-      "note_2026-12-10": "UNCHANGED (WATCHING): No secondary CCDI probes into Shanghai municipal or Tsinghua-linked cadres in 36h; Dec 10 SCMP/ThinkChina confirm Zhang Guoqing's mandate is stabilization."
+      "note_2026-12-10": "UNCHANGED (WATCHING): No secondary CCDI probes into Shanghai municipal or Tsinghua-linked cadres in 36h; Dec 10 SCMP/ThinkChina confirm Zhang Guoqing's mandate is stabilization.",
+      "note_2026-12-11": "UNCHANGED (WATCHING): No new secondary CCDI probes in 36h; Vice-Premier Zhang Guoqing remains concurrent Shanghai Party Secretary."
     }
   ],
   "top_edges": [
@@ -41,7 +42,7 @@
     {
       "to": "twentieth-politburo",
       "type": "elite_attrition",
-      "weight": 7.92,
+      "weight": 7.79,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,

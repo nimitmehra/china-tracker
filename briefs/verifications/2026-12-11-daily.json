@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-11",
+  "edition": "daily",
+  "status": "FLAG",
+  "claims_checked": 48,
+  "critical_issues": [],
+  "minor_issues": [
+    "Takeaway 3 and Section II headline phrased India's rare-earth magnet plant in the past/present tense ('opened' / 'opens'), whereas ground truth confirms production begins December 14, 2026 \u2014 polished inline to 'set a December 14 launch for'.",
+    "Acronym 'IREL' appeared without expansion in Section II ('state-run IREL') \u2014 glossed inline as 'state-run mineral firm IREL (Indian Rare Earths)'.",
+    "Minor technical phrase 'flagship model weights' in the DeepSeek card \u2014 simplified inline to 'flagship AI model' for general-reader clarity.",
+    "Python linter flagged a non-critical word-count warning (3,318 words vs. 3,200 soft target cap)."
+  ],
+  "unexplained_china_jargon": [
+    "IREL"
+  ],
+  "tone_score": 9,
+  "word_count": 3332,
+  "render_stats": {
+    "total_words": 3318,
+    "total_points": 14,
+    "max_point_words": 172,
+    "market_rows": 9,
+    "critical_lint_count": 0,
+    "warning_lint_count": 1
+  },
+  "elapsed_s": 526.9
+}

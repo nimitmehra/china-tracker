@@ -4,19 +4,20 @@
   "type": "macro_pillar",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "plain_english_explainer": "Chinese Government Bonds are Beijing's sovereign debt benchmarks and serve as the cleanest real-time gauge of domestic deflation expectations, while Local Government Financing Vehicles (LGFVs) are off-balance-sheet municipal borrowing arms used to fund infrastructure. Beijing's multi-year program swapping opaque LGFV debt into official municipal bonds lowers systemic default risk but channels cautious banks and insurers heavily into long-dated sovereign bonds.",
-  "summary": "2026-12-10: China 10Y CGB yield slipped ~1 bp to 1.54% (30Y 2.02%–2.03%, ~-340 bps vs US 10Y 4.937%) as Zhuhai Huafa contagion pushed ~14% of China's RMB 34T bank WMPs below initial NAV and LGFV spreads hit a 21-month high (73 bps).",
+  "summary": "2026-12-11: China 10Y CGB yield eased 1 bp to 1.53% (30Y 1.98%, ~-340 bps vs US 10Y 4.929%) as PBOC anchored overnight reverse repos at 1.25% and held 1Y/5Y LPR flat (3.00%/3.50%); Fortescue priced its RMB 3B Panda bond at 2.5%.",
   "current": {
-    "cgb_10y_yield": "1.54% (2026-12-10; ~-340 bps vs US 10Y 4.937%)",
-    "cgb_30y_yield": "2.02%–2.03% (2026-12-10)",
+    "cgb_10y_yield": "1.53% (2026-12-11; ~-340 bps vs US 10Y 4.929%)",
+    "cgb_30y_yield": "1.98% (2026-12-11)",
     "bond_etf_flow": "Record RMB 117B Nov outflow (Zhuhai Huafa credit stress)",
-    "us_10y_yield": "4.937% (2026-12-09)",
+    "us_10y_yield": "4.929% (2026-12-10)",
     "us_cn_10y_spread_bps": -340,
     "onshore_margin_borrowing": ">RMB 2.2 trillion (REPORTED, Caixin Dec 3, post-CSRC 100%->80% collateral cut)",
-    "panda_bond_wave": "Fortescue launched debut RMB 3B (~$451M) Australian corporate Panda bond; Brazil unveiled debut RMB 5B (~$750M) Latin American sovereign Panda bond.",
+    "panda_bond_wave": "Fortescue priced RMB 3B (~$450M) 3-year Panda bond at 2.5% (2026-12-11)",
     "nov_cpi_ppi": "CPI +0.6% YoY (-0.2% MoM, core +0.8%); PPI +5.3% YoY (-0.3% MoM)",
-    "wmp_stress": "~14% of RMB 34T bank WMPs below initial NAV (up from 2%); LGFV spreads 73 bps (21-month high)"
+    "wmp_stress": "~14% of RMB 34T bank WMPs below initial NAV (up from 2%); LGFV spreads 73 bps (21-month high)",
+    "pboc_policy_anchor": "Overnight reverse repo 1.25%; 1Y/5Y LPR flat at 3.00%/3.50% (18th month)"
   },
   "active_triggers": [
     {
@@ -29,25 +30,26 @@
         "anti-involution-campaign"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "note_2026-12-09": "UNCHANGED (WATCHING): 10Y CGB held at 1.55%–1.56% Dec 9 (~345 bps below US 10Y 5.004%) despite cooling Nov CPI/PPI and Zhuhai Huafa bond cancellations; <1.50% Japanification trigger not breached.",
-      "note_2026-12-10": "UNCHANGED ON <1.50% TRIGGER (WATCHING): 10Y CGB eased to 1.54% Dec 10 (~-340 bps vs US 10Y 4.937%) as ~14% of RMB 34T WMPs fell below NAV and LGFV spreads hit 73 bps; <1.50% trigger not breached."
+      "note_2026-12-10": "UNCHANGED ON <1.50% TRIGGER (WATCHING): 10Y CGB eased to 1.54% Dec 10 (~-340 bps vs US 10Y 4.937%) as ~14% of RMB 34T WMPs fell below NAV and LGFV spreads hit 73 bps; <1.50% trigger not breached.",
+      "note_2026-12-11": "UNCHANGED ON <1.50% TRIGGER (WATCHING): 10Y CGB eased to 1.53% (30Y 1.98%) on Dec 11—3 bps above the <1.50% Japanification threshold; Fortescue priced RMB 3B Panda bond at 2.5%."
     }
   ],
   "top_edges": [
     {
       "to": "cmrg-iron-ore-leverage",
       "type": "deflation_liquidity_divergence",
-      "weight": 2.9,
+      "weight": 4.5,
       "directness": 2,
-      "last_activated": "2026-12-08",
-      "activation_count": 2,
-      "context": "CONFIRMED_ACTION (+1.5): 1.54%–1.56% 10Y CGB drew Fortescue's RMB 3B Panda bond despite CMRG's 5-month freeze and $88.60/t iron ore."
+      "last_activated": "2026-12-11",
+      "activation_count": 3,
+      "context": "CONFIRMED_ACTION (+1.5): 1.53% 10Y CGB enabled Fortescue's 2.5% RMB 3B Panda bond even as iron ore slipped to $88.5–$89.2/t on muted CEWC stimulus."
     },
     {
       "to": "zhuhai-huafa-group",
       "type": "credit_contagion",
-      "weight": 2.5,
+      "weight": 2.46,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 1,
@@ -55,6 +57,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-11",
+      "headline": "10Y CGB eased to 1.53% (30Y 1.98%, -340 bps vs US 10Y 4.929%) as PBOC anchored overnight reverse repo at 1.25% and Fortescue priced RMB 3B Panda bond at 2.5%.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Trading Economics / FXStreet (2026-12-11)",
+        "Mining.com / AFR (2026-12-11)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-10",
       "headline": "10Y CGB slipped to 1.54% (30Y 2.02%–2.03%) as Zhuhai Huafa contagion pushed ~14% of China's RMB 34T bank WMPs below initial NAV and LGFV spreads to 73 bps (21-month high); PBOC held 1Y/5Y LPR at 3.00%/3.50%.",
@@ -64,33 +76,17 @@
         "Lianhe Zaobao / The Edge (2026-12-10)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "Nov NBS CPI eased to +0.6% YoY (-0.2% MoM; food -3.7%, AI hardware surging) and PPI to +5.3% YoY (-0.3% MoM); 10Y CGB held 1.55%–1.56% (~345 bps below US 10Y 5.004%) as Zhuhai Huafa contagion cancelled 108 onshore bond sales (RMB 63.9B).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "NBS / Reuters (2026-12-09)",
-        "Caixin Global (2026-12-09)",
-        "TradingEconomics (2026-12-09)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
-      "summary": "China 10Y CGB yield slipped to 1.54%–1.56% (30Y 2.04%–2.05%, ~-352 bps vs US 10Y 5.076%) on Dec 4 following a record RMB 117B November fixed-income ETF outflow sparked by Zhuhai Huafa trust misses, prompting PBOC outrigh",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
-      "summary": "Weekend hold: 10Y CGB at 1.55%-1.58% (~-345 bps vs US 10Y 5.022%), 62% Fe iron ore steady at $91-$92.50/t (BDRY +10.47% 1M), lithium carbonate pinned at CNY 85k-91k/t, defensive rotation into Moutai (600519.SS +16.43% 3M",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
       "summary": "10Y CGB stayed pinned at 1.558%–1.57% despite Dec 7 Politburo 'more proactive and effective' fiscal upgrade and HK equity bounce (ICBC -2.06%).",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "Nov NBS CPI eased to +0.6% YoY (-0.2% MoM; food -3.7%, AI hardware surging) and PPI to +5.3% YoY (-0.3% MoM); 10Y CGB held 1.55%–1.56% (~345 bps below US 10Y 5.004%) as Zhuhai Huafa contagion cancelle",
       "signal_count": 1
     }
   ]

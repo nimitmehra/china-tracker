@@ -4,11 +4,12 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
-  "summary": "2026-12-07: PCG tracked 3 dual-use Chinese survey ships (Tan Suo Er Hao, Dian Ke 1 Hao, Bei Diao 996) inside the Philippine EEZ off northern Luzon (2 exited Dec 7; Bei Diao 996 lingered NW of Itbayat), while CCG entered Senkaku/Diaoyu waters Dec 5–6 (22nd intrusion in 2026).",
+  "summary": "2026-12-11: No new CMM/CCG kinetic incident in 36h, while regional deterrence hardened: the Philippines and Vietnam signed Manila's first ASEAN military logistics pact during a US–Japan–PH SCS group sail, Japan deployed its Type 25 hypersonic missile on Hokkaido, and the US Navy stood up 9th Fleet.",
   "current": {
-    "status": "In November 2026, the CMM sustained 240+ daily average hulls in the South China Sea—contributing to a post-ASEAN rebound to 48 Chinese maritime/naval vessels in the West Philippine Sea—while expanding gray-zone patrols near Taiwan's eastern and southwestern coasts."
+    "status": "In November 2026, the CMM sustained 240+ daily average hulls in the South China Sea—contributing to a post-ASEAN rebound to 48 Chinese maritime/naval vessels in the West Philippine Sea—while expanding gray-zone patrols near Taiwan's eastern and southwestern coasts.",
+    "regional_deterrence": "PH–Vietnam non-lethal MLSA signed Dec 9–10; US–Japan–PH SCS sail; Japan Type 25 HVGP on Hokkaido; US 9th Fleet stood up"
   },
   "active_triggers": [
     {
@@ -21,9 +22,10 @@
         "type-076-sichuan"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "note_2026-12-09": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No confirmed fatal collision, resupply blockade, or subsea cable disruption in 36h.",
-      "note_2026-12-10": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or cable disruption in 36h; CCG warned off Japanese boat Zuihoumaru off Senkaku/Diaoyu Dec 9 while Manila NMC/Teodoro condemned Dec 5 CCG-4304 water-cannon attack."
+      "note_2026-12-10": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or cable disruption in 36h; CCG warned off Japanese boat Zuihoumaru off Senkaku/Diaoyu Dec 9 while Manila NMC/Teodoro condemned Dec 5 CCG-4304 water-cannon attack.",
+      "note_2026-12-11": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or cable disruption in 36h; PH–Vietnam signed ASEAN MLSA and Japan deployed Type 25 HVGP."
     }
   ],
   "top_edges": [
@@ -39,6 +41,17 @@
   ],
   "recent_signals": [
     {
+      "date": "2026-12-11",
+      "headline": "Philippines and Vietnam signed Manila's first ASEAN Mutual Logistics Support MOU during a US–Japan–PH SCS group sail; Japan deployed Type 25 HVGP hypersonic missiles on Hokkaido and US Navy stood up 9th Fleet.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Inquirer.net / ABS-CBN (2026-12-10/11)",
+        "DVIDS (2026-12-11)",
+        "USNI News (2026-12-10)"
+      ],
+      "significance": "high"
+    },
+    {
       "date": "2026-12-10",
       "headline": "CCG warned off Japanese fishing boat Zuihoumaru off Senkaku/Diaoyu Dec 9 (consecutive armed entries) as Manila's NMC and Defense Sec. Teodoro condemned Dec 5 CCG-4304 water-cannon attack off Ilocos Norte.",
       "epistemic": "CONFIRMED_ACTION",
@@ -48,51 +61,9 @@
         "Inquirer.net / ABS-CBN (2026-12-10)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "CCG entered Senkaku territorial waters for 4th straight day (Dec 8, CONFIRMED_ACTION), AMTI logged 39 Yellow Sea PMZ China–ROK encounters (CORROBORATED_PATTERN), and NZ joined US/PH condemning Dec 5 water-cannon clash.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Nippon.com (2026-12-08)",
-        "CSIS AMTI (2026-12-07)",
-        "Inquirer.net (2026-12-08)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-07",
-      "headline": "Three dual-use Chinese survey ships operated in Philippine EEZ off Luzon (Bei Diao 996 lingering NW of Itbayat); CCG conducted 22nd Senkaku/Diaoyu intrusion of 2026 (Dec 5–6).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "ABS-CBN News (2026-12-07)",
-        "AP News (2026-12-07)",
-        "The Japan Times (2026-12-06)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-06",
-      "headline": "US Amb. Lee Lipton condemned (Dec 6) CCG-4304's Dec 5 double water-cannon attack and bow crossing on BRP Teresa Magbanua off Ilocos Norte shielding unauthorized survey ship Tan Suo Er Hao.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "US Embassy Manila (2026-12-06)",
-        "Inquirer / GMA News (2026-12-06)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
-    {
-      "period": "2026-11",
-      "summary": "In November 2026, the CMM sustained 240+ daily average hulls in the South China Sea—contributing to a post-ASEAN rebound to 48 Chinese maritime/naval vessels in the West Philippine Sea—while expanding gray-zone patrols near Taiwan's eastern",
-      "signal_count": 6
-    },
-    {
-      "period": "2026-12",
-      "summary": "CAS deep-sea mothership Tan Suo Er Hao remained inside Philippine EEZ (~94 nm NW of Burgos, Ilocos Norte, ~2.5 knots) on Day 6 of unauthoriz",
-      "signal_count": 2
-    },
     {
       "period": "2026-12",
       "summary": "MEE issued its 3rd Scarborough Shoal ecological report as AFP logged 66 Chinese ships across four WPS features in November (22 at Scarborough: 7 PLAN, 15 CCG).",
@@ -101,6 +72,21 @@
     {
       "period": "2026-12",
       "summary": "China escalated its unauthorized seabed survey off Ilocos Norte (Philippine EEZ) into a 3-ship formation—adding CCG 4304 (Dec 3) and maritime militia transport Yue Zhan Yu Yun 28007 (Dec 4) to escort Tan Suo Er Hao—promp",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "US Amb. Lee Lipton condemned (Dec 6) CCG-4304's Dec 5 double water-cannon attack and bow crossing on BRP Teresa Magbanua off Ilocos Norte shielding unauthorized survey ship Tan Suo Er Hao.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "Three dual-use Chinese survey ships operated in Philippine EEZ off Luzon (Bei Diao 996 lingering NW of Itbayat); CCG conducted 22nd Senkaku/Diaoyu intrusion of 2026 (Dec 5–6).",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "CCG entered Senkaku territorial waters for 4th straight day (Dec 8, CONFIRMED_ACTION), AMTI logged 39 Yellow Sea PMZ China–ROK encounters (CORROBORATED_PATTERN), and NZ joined US/PH condemning Dec 5 w",
       "signal_count": 1
     }
   ]

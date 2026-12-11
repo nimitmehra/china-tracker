@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,10 +13,10 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-10",
-      "brief_appearances_14d": 13,
+      "last_seen": "2026-12-11",
+      "brief_appearances_14d": 14,
       "urgency": "high",
-      "summary": "Taiwan MAC approved Shanghai Vice Mayor Lu Shan's Dec 16 Twin-City Forum delegation but barred Shanghai TAO directors (drawing Beijing 'obstruction' blasts); KMT and DPP finalized playbooks for 8 early-2027 legislative by-elections (CONFIRMED_ACTION).",
+      "summary": "Taiwan MAC stripped 132 citizens of status over PRC IDs/Xiamen loan-scam espionage rings and Cabinet moved to drop 'nuclear-free homeland' law for AI/chip power; PLA air sorties dropped to 0–2/day ahead of Miami G20 (CONFIRMED_ACTION).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race."
     },
     {
@@ -24,10 +24,10 @@
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-10",
-      "brief_appearances_14d": 13,
+      "last_seen": "2026-12-11",
+      "brief_appearances_14d": 14,
       "urgency": "high",
-      "summary": "Sinopec SEDRI projected China's 2026 oil demand will fall a record ~8% to 716M metric tons (2025 peak) as Iran-war Hormuz disruptions collided with EV adoption, capping Brent near $89.52/bbl (CONFIRMED_ACTION).",
+      "summary": "Brent (BZ=F) plunged -6.79% to $84.06/bbl (-20.46% 3M) on US House Iran war-powers vote, Israeli leadership shift, and Sinopec's -8% 2026 China demand forecast, forcing Shandong teapots to swap Iraqi cargoes before Dec 31 quota cutoffs (CONFIRMED_ACTION).",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions."
     },
     {
@@ -46,10 +46,10 @@
       "title": "Kim Jong-un First Formal State Visit to China (Nov 30–Dec 3)",
       "status": "event_section",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-09",
-      "brief_appearances_14d": 9,
+      "last_seen": "2026-12-11",
+      "brief_appearances_14d": 10,
       "urgency": "high",
-      "summary": "North Korea fired multiple short-range ballistic missiles toward its east coast on Dec 9 (CONFIRMED_ACTION), six days after Kim Jong-un's Beijing state visit, showing summit optics did not curb Pyongyang's weapons tempo.",
+      "summary": "North Korea fired ballistic missiles (~900 km) for a second straight day Dec 10 after US–ROK NCG talks, a week after Kim Jong-un's Beijing summit, complicating Xi's pre-Miami G20 stabilizer pitch (CONFIRMED_ACTION).",
       "china_angle": "Tests Beijing's effort to reassert diplomatic leverage over Pyongyang amid deepening DPRK-Russia alignment ahead of 2027 US-China talks."
     },
     {
@@ -220,12 +220,12 @@
     {
       "id": "eu-china-ukraine-diplomacy",
       "title": "EU Dual Visits to Beijing (Tusk & Wadephul) Linking Trade to Ukraine",
-      "status": "watching",
+      "status": "event_section",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-08",
-      "brief_appearances_14d": 2,
-      "urgency": "medium",
-      "summary": "Xi Jinping hosted Polish PM Donald Tusk on Dec 8 on Ukraine and trade deficits the same day Russian Security Council Secretary Sergei Shoigu held the 21st China–Russia Strategic Security Consultation in Beijing (CONFIRMED_ACTION).",
+      "last_seen": "2026-12-11",
+      "brief_appearances_14d": 3,
+      "urgency": "high",
+      "summary": "Promoted to event_section (3 appearances in 14d): French FM Jean-Noël Barrot warned Wang Yi in Beijing (Dec 10) that the EU's ~€1B/day China deficit is 'unsustainable' and pressed on Ukraine restraint and Hormuz reopening (CONFIRMED_ACTION).",
       "china_angle": "Tests whether Beijing can wedge European capitals bilaterally while withholding MOFCOM tariff retaliation."
     },
     {
@@ -282,6 +282,61 @@
       "urgency": "medium",
       "summary": "34-article State Council decree signed by Premier Li Qiang (eff Jan 1, 2027) outlaws crypto/USDT transfers and underground payment channels for cross-border gambling, imposing bank reporting and 6-month to 3-year travel bans (CONFIRMED_ACTION).",
       "china_angle": "Hands Beijing a sharp new statutory tool to choke off stablecoin-based capital flight amid domestic economic stress."
+    },
+    {
+      "id": "miami-g20-trump-xi-summit",
+      "title": "Miami G20 Trump–Xi Summit & Jan 10 Trade-Truce Extension",
+      "status": "event_section",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "brief_appearances_14d": 1,
+      "urgency": "high",
+      "summary": "Beijing confirmed Dec 11 Xi Jinping will attend the Dec 13–16 Miami G20 after Trump's Dec 10 call signaling extension of the Jan 10 trade truce; 20th US–China DPCT talks convened in Beijing Dec 10–11 (CONFIRMED_ACTION).",
+      "china_angle": "Preserves tactical tariff calm into 2027 even as structural US tech, connected-vehicle, and supply-chain walls harden."
+    },
+    {
+      "id": "cewc-2026-ai-employment",
+      "title": "CEWC 2026 First-Ever AI Job-Displacement Mandate & Income-First Pivot",
+      "status": "event_section",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "brief_appearances_14d": 1,
+      "urgency": "high",
+      "summary": "Dec 9–10 Central Economic Work Conference paired 'AI Plus' with Beijing's first-ever mandate to monitor and cushion AI/automation job losses alongside 'appropriately accommodative' monetary policy (CONFIRMED_ACTION).",
+      "china_angle": "Signals rapid AI/robotics adoption is colliding with youth unemployment and weak household spending."
+    },
+    {
+      "id": "mss-cgtri-academic-espionage",
+      "title": "MI5/Reuters CGTRI Academic Espionage & US Senate $312B Cartel-Laundering Nexus",
+      "status": "event_section",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "brief_appearances_14d": 1,
+      "urgency": "high",
+      "summary": "MI5/Reuters (Dec 11) exposed MSS-linked CGTRI funding 260+ Western dual-use papers (90+ US, 100+ UK), while a US Senate Intel hearing linked ~$312B in Chinese cartel laundering to MSS/UFWD ops (CONFIRMED_ACTION).",
+      "china_angle": "Likely triggers fresh Western university research audits and US Treasury–DOJ sanctions on underground PRC banking networks."
+    },
+    {
+      "id": "shandong-yanggu-heating-failure",
+      "title": "Shandong Yanggu County Coal-to-Clean-Heat Outage (100,000+ Freezing)",
+      "status": "watching",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Yanggu County shut its sole coal heating plant in April before its replacement was ready, leaving 100,000+ residents unheated for 3 weeks and triggering a CCTV rebuke and provincial probe (CONFIRMED_ACTION).",
+      "china_angle": "Exposes local 'tearing down before standing up' governance failures under Beijing's green-transition mandates."
+    },
+    {
+      "id": "novatek-china-lng-pivot",
+      "title": "Russia's Novatek Redirecting Yamal LNG to China Ahead of EU Jan 1 Ban",
+      "status": "watching",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "OilPrice/Interfax (Dec 10–11) reported Russia's Novatek is accelerating talks with Chinese buyers to redirect Yamal LNG cargoes ahead of the EU's Jan 1, 2027 total Russian LNG ban (REPORTED).",
+      "china_angle": "Hands Chinese state buyers pricing leverage for discounted Russian LNG while straining ice-class tanker logistics."
     }
   ]
 }

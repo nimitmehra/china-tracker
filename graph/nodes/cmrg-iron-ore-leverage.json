@@ -4,23 +4,25 @@
   "type": "state_entity",
   "cluster": "markets_commodities",
   "created": "2026-12-05",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-11",
   "plain_english_explainer": "China Mineral Resources Group (CMRG) is Beijing's centralized state-owned iron-ore buyer, created to pool Chinese steelmakers' purchasing power against global mining giants like BHP, Rio Tinto, and Fortescue. When CMRG freezes purchases from a miner, it uses China's ~70% share of seaborne iron-ore demand to force price concessions and shift contracts toward yuan settlement.",
-  "summary": "CMRG's 5-month purchase freeze on Australian miner Fortescue's Super Special Fines swelled Chinese port stocks to 16.94M tonnes (+460% YoY, near 8-year high) by Dec 4–5, keeping CFR China iron ore capped at $90–$92/t and weighing on dry-bulk shipping (BDRY -2.31%) amid weak property-steel demand.",
+  "summary": "2026-12-11: Singapore 62% Fe iron ore slipped to $88.5–$89.2/t (Dalian <643 CNY/t) and dry bulk (BDRY) fell -2.88% as winter steel restocking failed and CEWC omitted fiscal-bazooka totals; Fortescue priced RMB 3B Panda bond at 2.5%.",
   "current": {
     "fortescue_port_stocks_mt": 16.94,
     "total_port_iron_ore_mt": "155-167",
     "cfr_iron_ore_usd_t": "90-92",
-    "bdry_1d": "-2.31% ($13.93)",
+    "bdry_1d": "-2.88% ($13.48, 2026-12-10)",
     "iron_ore_62fe": "$88.60–$88.95/t (Dalian 640.50 CNY/t, multi-week low on 2026-12-08)",
-    "fortescue_status": "CMRG 5-month shipment freeze intact, yet Fortescue launched RMB 3B Panda bond to tap cheap onshore liquidity."
+    "fortescue_status": "CMRG 5-month shipment freeze intact, yet Fortescue launched RMB 3B Panda bond to tap cheap onshore liquidity.",
+    "iron_ore_62fe_sgx": "$88.5–$89.2/t (2026-12-11; Dalian <643 CNY/t)",
+    "nov_steel_exports": "10.72Mt (+8.8% MoM; 106.22Mt YTD; GACC Jan 1 compliance rules)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "deflation_demand_proxy",
-      "weight": 2.3,
+      "weight": 2.26,
       "directness": 1,
       "last_activated": "2026-12-05",
       "activation_count": 1,
@@ -28,6 +30,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-11",
+      "headline": "Singapore 62% Fe iron ore slipped to $88.5–$89.2/t and BDRY fell -2.88% on failed winter restocking and muted CEWC fiscal details; GACC reported Nov steel exports rose 8.8% MoM to 10.72Mt.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SMM / Mining.com (2026-12-11)",
+        "GACC / SteelOrbis (2026-12-11)",
+        "market-data.json (2026-12-11)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-08",
       "headline": "Iron ore fell to $88.60–$88.95/t (Dalian 640.50 CNY/t) as Politburo omitted concrete property-stimulus totals; Fortescue launched RMB 3B Panda bond despite CMRG's 5-month shipment freeze.",

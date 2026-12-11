@@ -5,7 +5,7 @@
   "camp_b": "17.2% youth unemployment across 12.7M graduates, sub-8M births, wage compression, and cascading elite purges erode quiet legitimacy and cadre initiative",
   "current_lean": "leaning_b",
   "confidence": "medium",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-11",
   "summary": "Weekly audit (Dec 5) maintains leaning_b: Dec 4 education-reform pledges face local fiscal strain, while NRTA's 500,000-microdrama purge under Xi's Qiushi mandate, the Fujian tunnel fire (26 dead), and persistent 'downgraded consumption' sentiment underscore social-contract friction.",
   "evidence_for_a": [
     {
@@ -52,7 +52,16 @@
     "2026-12-04: CPC Central Committee & State Council issued a 2030 basic-education blueprint expanding free education and public high-school places ahead of the 2029 enrollment peak.",
     "2026-12-05 (Weekly Audit, CONFIRMED_ACTION): CCP Central Committee and State Council issued Dec 4 basic-education guidelines directing local governments to expand free preschool/senior high-school education and ease zhongkao bottlenecks.",
     "2026-12-07 [CONFIRMED_ACTION]: Dec 7 Politburo elevated 'employment-first' and domestic demand to a prominent position for 2027.",
-    "2026-12-09 (CONFIRMED_ACTION): Beijing channeled Weibo outrage over NYC chef Jacky Liang's killing into a state-approved 'Chinese Lives Matter' nationalist narrative while domestic economic grievances stayed censored."
+    "2026-12-09 (CONFIRMED_ACTION): Beijing channeled Weibo outrage over NYC chef Jacky Liang's killing into a state-approved 'Chinese Lives Matter' nationalist narrative while domestic economic grievances stayed censored.",
+    {
+      "date": "2026-12-11",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Dec 9–10 CEWC introduced Beijing's first-ever mandate to monitor and mitigate AI/automation job losses alongside 'employment priority', and Shandong dispatched a rapid provincial probe after CCTV exposed Yanggu's heating outage.",
+      "sources": [
+        "Gov.cn / ThinkChina (2026-12-11)",
+        "SCMP / China Daily (2026-12-10/11)"
+      ]
+    }
   ],
   "evidence_for_b": [
     {
@@ -128,7 +137,16 @@
     "2026-12-05: Fujian Jikeng tunnel fire killed 26 sparking a State Council probe and Weibo backlash; UFWD vice-minister Chen Ruifeng warned of foreign interference under Article 63; former Beijing Jiaotong Univ. president Yu Zujun surrendered to CCDI (CONFIRMED_ACTION).",
     "2026-12-05 (Weekly Audit, CONFIRMED_ACTION): NRTA scrubbed nearly 500,000 'harmful, vulgar' AI microdramas (>90% AI-generated) operationalizing Xi's Dec 1 Qiushi cyberspace-control mandate, while online 'downgraded consumption' pushback persisted.",
     "2026-12-06 [CONFIRMED_ACTION]: Zhejiang cities rolled out reconfigurable 'tidal schools' under Dec 2026 CCP/State Council directives to manage staggered demographic collapse and avoid stranded municipal campuses.",
-    "2026-12-07 [CONFIRMED_ACTION]: CCDI probed retired MPS Vice Minister Meng Qingfeng (6 years post-retirement) and state-secrets authorities publicized a criminal conviction over civilian drone photos of a PLA missile unit."
+    "2026-12-07 [CONFIRMED_ACTION]: CCDI probed retired MPS Vice Minister Meng Qingfeng (6 years post-retirement) and state-secrets authorities publicized a criminal conviction over civilian drone photos of a PLA missile unit.",
+    {
+      "date": "2026-12-11",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Shandong's Yanggu County left 100,000+ residents freezing for 3 weeks after prematurely demolishing its coal heating plant ('tearing down before standing up'), sparking Weibo outrage alongside graduate/AI job anxiety.",
+      "sources": [
+        "SCMP (2026-12-11)",
+        "Lianhe Zaobao / China Daily (2026-12-10)"
+      ]
+    }
   ],
   "falsifiers": {
     "favors_a_if": [
