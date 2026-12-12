@@ -1,0 +1,50 @@
+{
+  "id": "kazsat-3r-china-space-export",
+  "name": "KazSat-3R China–Kazakhstan Turnkey Satellite Export",
+  "type": "commercial_contract",
+  "cluster": "hardtech_space",
+  "created": "2026-12-12",
+  "last_updated": "2026-12-12",
+  "plain_english_explainer": "KazSat-3R is a Ku-band geostationary communications satellite contracted by Kazakhstan to China Great Wall Industry Corporation (CGWIC), the commercial export arm of China's main state rocket and spacecraft builder CASC. Winning Kazakhstan's open international tender marks China's first turnkey telecom satellite export to Central Asia and breaks Russia's 20-year monopoly over the KazSat fleet.",
+  "summary": "2026-12-12: CGWIC (CASC) won Kazakhstan's open international tender to build and launch the KazSat-3R geostationary communications satellite on a Long March-4—China's first turnkey telecom satellite export to Central Asia, displacing 20 years of Russian supply.",
+  "current": {
+    "contractor": "CGWIC / CAST (CASC) with Kazakhstan RCSC",
+    "launch_and_scope": "Ku-band GEO telecom satellite on Long March-4 from Xichang + Kazakh ground-control systems",
+    "strategic_impact": "Breaks Russia's 20-year KazSat monopoly via competitive open tender (12+ global bidders)"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "cnsa-tianwen-2-deep-space",
+      "type": "aerospace_export_breakthrough",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-12",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): CGWIC won Kazakhstan's open tender for KazSat-3R, China's first turnkey GEO telecom satellite export to Central Asia."
+    },
+    {
+      "to": "russia-china-financial-dialogue",
+      "type": "central_asia_displacement",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-12",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): KazSat-3R breaks Russia's 20-year monopoly over Kazakhstan's satellite fleet."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-12",
+      "headline": "CGWIC signed a turnkey contract with Kazakhstan's RCSC to build and launch KazSat-3R after winning an open international tender, breaking Russia's 20-year KazSat monopoly.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "The Times of Central Asia (2026-12-11)",
+        "Qazinform (2026-12-11)",
+        "Tengrinews.kz (2026-12-11)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

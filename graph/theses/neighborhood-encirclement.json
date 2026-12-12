@@ -5,7 +5,7 @@
   "camp_b": "Local sovereignty politics, IMF debt guardrails, active civil war in Myanmar, and Indian counter-diplomacy sharply cap Beijing's durable control",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "summary": "Weekly audit (Dec 5) maintains balanced: Beijing's nuclear/green-energy scale (#2 globally), CAFTA 3.0, and KMT outreach counterbalanced by TSMC's $265B US fab expansion, India's S-5 SSBN confirmation, EU trade walls, and Philippine EEZ friction.",
   "evidence_for_a": [
     {
@@ -82,7 +82,8 @@
         "ThePrint / Hindustan Times (2026-12-10)",
         "The Kathmandu Post / IDCPC (2026-12-10/11)"
       ]
-    }
+    },
+    "2026-12-12: CGWIC won Kazakhstan's open tender for KazSat-3R, breaking Russia's 20-year satellite monopoly in Central Asia (CONFIRMED_ACTION)."
   ],
   "evidence_for_b": [
     {
@@ -180,7 +181,8 @@
         "SCMP / Focus Taiwan (2026-12-10/11)",
         "Dawn (2026-12-11)"
       ]
-    }
+    },
+    "2026-12-12: Japan set record ¥66.3T defense budget and ¥1T Bangladesh Matarbari push; US–Japan–PH held Sama Sama SCS sail as CVN-73 returned; Niger sanctioned CNPC ($5B) and Kenya picked US consortium for $63B Mrima Hill (CONFIRMED_ACTION)."
   ],
   "falsifiers": {
     "favors_a_if": [

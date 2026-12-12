@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -423,6 +423,14 @@
           "weight": 0.0,
           "detail": "WeChat/HK warehouse listings for Nvidia B300 racks settled in USDT (unverified volumes); Intelligence Online headline-only French probe into Nouvelles d'Europe; Business in Vancouver (Dec 11, REPORTED) flagged BC Premier Eby meeting a US-flagged influence group.",
           "source": "Desk 03 & 08 (2026-12-11)"
+        },
+        {
+          "date": "2026-12-12",
+          "channel": "Intelligence Trade / Subnational Press / Defense Commentary",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "Intelligence Online (Dec 11) profiled Nouvelles d'Europe / Viginum 'borrowed mouths' EU proxy media; Business in Vancouver (Dec 11) flagged BC Premier Eby meeting UFWD/CPAFFC-linked group; The Times (Dec 11) flagged Russia–China cognitive war (zhinaoquan); NK News (Dec 11, REPORTED) spotted two KPA attachés inspecting Guangdong Hongda aero-engine hardware at Zhuhai.",
+          "source": "Desk 05 & 08 (2026-12-11/12)"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

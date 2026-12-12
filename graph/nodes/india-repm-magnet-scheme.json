@@ -17,7 +17,7 @@
     {
       "to": "china-mofcom-rare-earth-controls",
       "type": "supply_chain_derisking",
-      "weight": 2.5,
+      "weight": 2.46,
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 1,

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-12",
+  "edition": "daily",
+  "status": "FLAG",
+  "claims_checked": 84,
+  "critical_issues": [],
+  "minor_issues": [
+    "Markets table: China Vanke (2202.HK) price was rounded to HK$1.90 instead of verbatim market_data_compact value HK$1.895 (corrected inline).",
+    "Markets table: Copper Futures (HG=F) price was rounded to $5.39/lb instead of verbatim market_data_compact value $5.389/lb (corrected inline).",
+    "Card 6 (China's 1.52% bond yield): Clarified 'as copper and aluminum fell' to 'as copper and aluminum slumped over the past month' because aluminum rose +0.88% 1D while falling -10.13% 1M (corrected inline).",
+    "Card 14 (IMF approves $1.2 billion for Pakistan): Added a brief inline gloss for 'China Plus One' -> 'China Plus One' (diversifying factories beyond China) for cold-reader clarity (corrected inline)."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9.5,
+  "word_count": 3068,
+  "render_stats": {
+    "total_words": 3061,
+    "total_points": 14,
+    "max_point_words": 160,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 0
+  },
+  "elapsed_s": 482.5
+}

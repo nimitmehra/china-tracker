@@ -4,38 +4,40 @@
   "type": "diplomatic_forum",
   "cluster": "wider_world",
   "created": "2026-12-11",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "plain_english_explainer": "The December 13–16, 2026 Miami G20 at Trump National Doral hosts Xi Jinping's fourth 2026 meeting with President Donald Trump. It matters because both leaders are using the summit to extend the bilateral tariff truce expiring January 10, 2027 and maintain military crisis guardrails, even as structural US tech, connected-vehicle, and supply-chain walls harden.",
-  "summary": "2026-12-11: China's MFA confirmed Xi Jinping will attend the Dec 13–16 Miami G20; Trump phoned Xi Dec 10 and signaled Washington will extend the Jan 10 trade truce, while the 20th US–China DPCT military talks convened in Beijing Dec 10–11 and 'Free Jimmy Lai' billboards greeted Xi's trip.",
+  "summary": "2026-12-12: 24 hours before Xi–Trump Miami G20 talks, China's MPS announced 26 arrests in cross-border fentanyl-precursor cases (RMB 4.5M) as a timed counternarcotics deliverable, while PLA Taiwan air sorties dropped to zero.",
   "current": {
     "summit_dates": "2026-12-13 to 2026-12-16 (Trump National Doral, Miami)",
     "trade_truce_status": "Trump signaled Dec 10 extension of Jan 10, 2027 trade truce; Beijing omitted soybean claims",
-    "mil_guardrails": "20th US–China DPCT held in Beijing Dec 10–11 ahead of summit"
+    "mil_guardrails": "20th US–China DPCT held in Beijing Dec 10–11 ahead of summit",
+    "fentanyl_deliverable": "MPS announced 26 arrests across 4 cross-border fentanyl-precursor cases (RMB 4.5M) on Dec 12",
+    "military_optics": "PLA Taiwan air sorties hit 0 on Dec 12; Pentagon DPCT readout (Dec 12) maintained sharp deterrence tone"
   },
   "active_triggers": [],
   "top_edges": [
     {
+      "to": "xi-jinping",
+      "type": "leader_diplomacy",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-12",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+1.5): MPS announced 26 fentanyl-precursor arrests 24h before Xi–Trump Miami G20 talks."
+    },
+    {
       "to": "central-military-commission",
       "type": "crisis_guardrails",
-      "weight": 2.5,
+      "weight": 2.46,
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 1,
       "context": "CONFIRMED_ACTION (+1.5): CMC OIMC and Pentagon held 20th DPCT talks in Beijing Dec 10–11 to stabilize mil-to-mil ties before Miami G20."
     },
     {
-      "to": "xi-jinping",
-      "type": "leader_diplomacy",
-      "weight": 2.5,
-      "directness": 1,
-      "last_activated": "2026-12-11",
-      "activation_count": 1,
-      "context": "CONFIRMED_ACTION (+2.0): MFA confirmed Dec 11 Xi will attend Miami G20 (Dec 13–16) after Trump signaled Jan 10 trade-truce extension."
-    },
-    {
       "to": "eu-hybrid-safeguard-2026-2614",
       "type": "trade_wall_divergence",
-      "weight": 1.5,
+      "weight": 1.48,
       "directness": 2,
       "last_activated": "2026-12-11",
       "activation_count": 1,
@@ -43,6 +45,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-12",
+      "headline": "China's MPS announced 26 arrests in cross-border fentanyl-precursor cases (RMB 4.5M) on Dec 12—a timed deliverable 24h before Xi–Trump Miami G20 talks.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Xinhua (2026-12-12)",
+        "Bloomberg (2026-12-12)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-11",
       "headline": "MFA spokeswoman Mao Ning confirmed Dec 11 Xi Jinping will attend the Miami G20 (Dec 13–16) after Trump's Dec 10 call signaling extension of the Jan 10 trade truce; 'Free Jimmy Lai' billboards went up across Miami.",

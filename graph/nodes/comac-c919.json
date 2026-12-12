@@ -4,18 +4,19 @@
   "type": "program",
   "cluster": "hardtech_space",
   "created": "2026-12-08",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-12",
   "plain_english_explainer": "China's state-owned Commercial Aircraft Corporation of China (COMAC) flagship narrow-body passenger jet, built to break the Boeing–Airbus duopoly and insulate Chinese civil aviation from Western sanctions. While state bank lessors and domestic airlines are underwriting massive order books, Western engine/avionics dependencies and slow assembly-line scaling remain its binding constraints.",
-  "summary": "Booked 210 C919 firm orders (250 total aircraft including 40 C909s) on opening day of the 16th Zhuhai Airshow (Dec 7, 2026), nearly doubling its 2024 haul, though delivery schedules remain undisclosed.",
+  "summary": "2026-12-12: COMAC debuted the firefighting variant of its C909 regional jet at the 16th Zhuhai Airshow with a live water-drop demo and delivery to launch customer Shanxi Victory.",
   "current": {
-    "status": "210 new C919 firm orders (incl. 100 SPDB Leasing, 50 BOC Leasing, 40 plateau variants for Air China/Sichuan Airlines); production ramp-up remains bottleneck."
+    "status": "210 new C919 firm orders (incl. 100 SPDB Leasing, 50 BOC Leasing, 40 plateau variants for Air China/Sichuan Airlines); production ramp-up remains bottleneck.",
+    "c909_firefighting": "Debuted at 16th Zhuhai Airshow (Dec 11) with live water-drop demo and delivery to Shanxi Victory"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "fifteenth-five-year-plan",
       "type": "aerospace_self_reliance",
-      "weight": 4.76,
+      "weight": 4.68,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 2,
@@ -23,6 +24,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-12",
+      "headline": "COMAC debuted the C909 firefighting jet at Zhuhai Airshow with a live water-drop demo and initial delivery to Shanxi Victory.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Caixin Global (2026-12-11)",
+        "China Daily (2026-12-11)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-08",
       "headline": "COMAC secured 210 C919 firm orders (250 total jets) on Dec 7 at Zhuhai Airshow, nearly doubling its 2024 opening haul, led by state lessors SPDB and BOC.",

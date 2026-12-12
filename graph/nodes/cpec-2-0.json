@@ -4,12 +4,13 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "plain_english_explainer": "CPEC is China's flagship Belt and Road overland corridor connecting Xinjiang to Pakistan's Arabian Sea port of Gwadar via highways, energy grids, and planned railways. Its \"CPEC 2.0\" rebrand shifts focus from debt-heavy infrastructure toward agriculture, IT, and Balochistan minerals, but it remains critical as a strategic bypass of the Malacca Strait and a barometer of Beijing's debt exposure in Islamabad.",
-  "summary": "2026-12-11: Pakistan Finance Minister Aurangzeb signaled Dec 10 an imminent US tariff/trade and critical-minerals pact (EXIM/DFC) after talks with USTR Greer and Treasury Sec. Bessent, giving Islamabad leverage as ML-1 shifts to an ADB-led multilateral model.",
+  "summary": "2026-12-12: The IMF Executive Board approved $1.2B for Pakistan ($1B EFF + $205M RSF, ~$6B total), easing near-term external pressure and giving Islamabad leverage in Chinese debt-rollover talks; ML-1 remains unsigned.",
   "current": {
     "status": "In Nov 2026, Beijing rolled over $4 billion in Pakistani loans to maintain liquidity while Gwadar underutilization, ML-1 financing delays, and Balochistan insurgent threats keep physical expansion stalled.",
-    "us_pakistan_hedge": "FM Aurangzeb signaled imminent US tariff/trade & critical-minerals pact (2026-12-10)"
+    "us_pakistan_hedge": "FM Aurangzeb signaled imminent US tariff/trade & critical-minerals pact (2026-12-10)",
+    "imf_disbursement": "$1.2B approved Dec 12 ($1B EFF + $205M RSF; ~$6B total disbursed)"
   },
   "active_triggers": [
     {
@@ -22,17 +23,15 @@
         "shenzhou-24-suparco"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-11",
-      "note_2026-12-09": "UNCHANGED (WATCHING): No insurgent halt of Chinese CPEC workforces and no ML-1 rail financing close in 36h.",
-      "note_2026-12-10": "UNCHANGED ON TRIGGER (WATCHING): No insurgent halt of Chinese CPEC workforces and no ML-1 rail financing close in 36h; US-Pakistan BPC resumed Dec 10 and Pak-Afghan strikes hit Nimroz/Nushki.",
-      "note_2026-12-11": "UNCHANGED ON TRIGGER (WATCHING): No insurgent halt of Chinese CPEC workforces and no bilateral Chinese ML-1 rail financing close; Pakistan signaled imminent US trade/minerals pact Dec 10."
+      "last_checked": "2026-12-12",
+      "note_2026-12-12": "UNCHANGED ON TRIGGER (WATCHING): No insurgent halt of Chinese CPEC workforces and no bilateral Chinese ML-1 rail financing close; IMF approved $1.2B disbursement Dec 12."
     }
   ],
   "top_edges": [
     {
       "to": "hangor-class-submarines",
       "type": "iron_brother_security",
-      "weight": 7.79,
+      "weight": 7.66,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -41,7 +40,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "space_diplomacy",
-      "weight": 7.79,
+      "weight": 7.66,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -50,7 +49,7 @@
     {
       "to": "reko-diq-balochistan-security",
       "type": "corridor_security_spillover",
-      "weight": 4.76,
+      "weight": 4.68,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 2,
@@ -58,6 +57,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-12",
+      "headline": "IMF Executive Board approved $1.2B disbursement for Pakistan ($1B EFF + $205M RSF), easing near-term external pressure and strengthening Islamabad's hand in Chinese debt-rollover talks.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Dawn (2026-12-12)",
+        "The Diplomatic Insight / IMF (2026-12-12)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-11",
       "headline": "Pakistan FM Aurangzeb said Islamabad is 'very close' to a US tariff/trade and critical-minerals pact (EXIM/DFC), expanding multi-vector leverage ahead of CPEC Phase 2 talks.",
@@ -68,25 +77,9 @@
         "Thursday Times (2026-12-11)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "US Under Sec. Allison Hooker co-chaired first US-Pakistan Bilateral Political Consultations in ~10 years Dec 10 (focusing on Reko Diq minerals) as Pak-Afghan strikes in Nimroz/Nushki pressured CPEC's western flank.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Arab News Pakistan (2026-12-10)",
-        "Express Tribune (2026-12-10)",
-        "Al Jazeera (2026-12-09)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
-    {
-      "period": "2026-12",
-      "summary": "US and Pakistan confirmed Dec 10 direct political consultations in Islamabad (first in ~10 years) covering Reko Diq, energy, and Iran ahead of late-Dec CPEC talks; FM Dar assured C",
-      "signal_count": 1
-    },
     {
       "period": "2026-12",
       "summary": "Pakistan priced its inaugural $471M (Rs 130B) rupee-linked London bond (12.50% coupon) ahead of Dec 10 US–Pakistan talks, widening non-China liquidity as UNSC and Beijing condemned the Reko Diq raid.",

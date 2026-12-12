@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "policy": "Principal-triggered ONLY via /deep-dive-china <slug>. Never auto-runs.",
   "queue": [
     {

@@ -4,17 +4,18 @@
   "type": "corridor_zone",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "plain_english_explainer": "This corridor encompasses US Commerce Department (BIS) export controls governing Nvidia's AI chips—from banned flagship Blackwell processors to contested H20/H200 licenses and overseas cloud rentals—and their spillover onto global partners like TSMC and ASML. It matters because every tightening or loophole in this policy corridor directly dictates both Chinese frontier AI compute access and the pace of Beijing's irreversible pivot to domestic silicon.",
-  "summary": "2026-12-11: Nvidia CEO Jensen Huang pledged Dec 10 (House Intel) to lease—never sell—next-gen Vera Rubin AI racks to overseas regional clouds with Fleet Intelligence tracking; NVDA fell -5.46% (-25.65% 1M) on Nscale's data-center financing pause, while China black-market B300 racks reportedly jumped ~30% to $2.7M–$3.0M.",
+  "summary": "2026-12-12: US Commerce insiders told CBS News (REPORTED) Jensen Huang's clout slowed China chip-smuggling probes, even as Congress folded strict chip-control bills into the FY2027 NDAA; NVDA at $127.53 (+1.56% 1D, -26.59% 1M).",
   "current": {
     "status": "NVDA $156.67 (+2.70% 1D, -23.44% 1M); Huang admitted China chip diversion to House panels; DOJ witness subpoena active; Chinese hyperscalers weighing 2027 budget shift.",
-    "nvda_price": "$125.57 (-5.46% 1D, -25.65% 1M, -42.48% 3M, 2026-12-10)",
+    "nvda_price": "$127.53 (+1.56% 1D, -26.59% 1M, 2026-12-11)",
     "sec_10q_status": "Delayed citing material weaknesses in Taiwan shipment controls",
     "congressional_curbs": "Dec 7 House transcripts exposed 2020 SAMR Mellanox terms; Vance cleared Huang of DOJ probe; 3-bill NDAA push (AI Overwatch, MATCH Act, Chip Security Act); Dutch FME/ASML oppose MATCH Act.",
     "legal_exposure": "Megaspeed grand jury subpoena + Taiwan shipment fine warning",
     "overseas_policy": "Lease-only Vera Rubin racks for overseas regional clouds with Fleet Intelligence tracking (Dec 10)",
-    "black_market_b300": "Reportedly +30% to $2.7M–$3.0M/rack via WeChat/HK warehouses (REPORTED)"
+    "black_market_b300": "Reportedly +30% to $2.7M–$3.0M/rack via WeChat/HK warehouses (REPORTED)",
+    "enforcement_friction": "Commerce insiders alleged Nvidia clout slowed China smuggling probes (CBS News, Dec 12, REPORTED)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -30,7 +31,7 @@
     {
       "to": "smic",
       "type": "compute_wall_spillover",
-      "weight": 7.5,
+      "weight": 7.38,
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 3,
@@ -39,7 +40,7 @@
     {
       "to": "megaspeed-international",
       "type": "export_control_leakage",
-      "weight": 7.38,
+      "weight": 7.25,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 3,
@@ -48,7 +49,7 @@
     {
       "to": "deepseek",
       "type": "export_control_escalation",
-      "weight": 4.76,
+      "weight": 4.68,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 2,
@@ -56,6 +57,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-12",
+      "headline": "US Commerce insiders alleged Jensen Huang's clout slowed China chip-smuggling probes (CBS News, REPORTED) as Congress folded strict chip-control acts into FY2027 NDAA.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "CBS News (2026-12-12)",
+        "Global Times (2026-12-12)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-11",
       "headline": "Jensen Huang pledged Dec 10 (House Intel) to lease—never sell—Vera Rubin racks to overseas regional clouds with Fleet Intelligence tracking; NVDA fell -5.46% on Nscale financing pause while black-market B300 prices reportedly jumped ~30%.",

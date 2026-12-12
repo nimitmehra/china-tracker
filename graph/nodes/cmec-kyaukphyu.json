@@ -4,11 +4,12 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "plain_english_explainer": "CMEC is China's strategic corridor linking landlocked Yunnan province to the Bay of Bengal via oil-gas pipelines, planned railways, and the Kyaukphyu deep-sea port and Special Economic Zone in Myanmar's Rakhine State. It gives Beijing vital Indian Ocean access bypassing the Malacca Strait, making Myanmar's civil war a direct threat to Chinese energy security.",
-  "summary": "Nov 2026 baseline (08-pakistan-sasia-influence): In early Nov 2026, Chinese Foreign Minister Wang Yi pressed junta Investment Minister Aung Kyaw Hoe to accelerate CMEC and protect Chinese assets even as the Arakan Army encircles Kyaukphyu.",
+  "summary": "2026-12-12: Mandalay anti-junta fighters (Myingyan PDF) destroyed a regime guard post protecting a China–Myanmar oil/gas pipeline offtake station near Taung Tha (Irrawaddy, REPORTED), triggering junta airstrikes; no Arakan Army breach at Kyaukphyu.",
   "current": {
-    "status": "In early Nov 2026, Chinese Foreign Minister Wang Yi pressed junta Investment Minister Aung Kyaw Hoe to accelerate CMEC and protect Chinese assets even as the Arakan Army encircles Kyaukphyu."
+    "status": "In early Nov 2026, Chinese Foreign Minister Wang Yi pressed junta Investment Minister Aung Kyaw Hoe to accelerate CMEC and protect Chinese assets even as the Arakan Army encircles Kyaukphyu.",
+    "inland_security": "Myingyan PDF destroyed junta guard post at China–Myanmar pipeline offtake near Taung Tha (Irrawaddy, Dec 11, REPORTED)"
   },
   "active_triggers": [
     {
@@ -21,19 +22,15 @@
         "chinese-ior-dual-use-survey-fleet"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-11",
-      "note_2026-12-07": "UNCHANGED (WATCHING): No Arakan Army breach of Kyaukphyu deep-sea port or China–Myanmar oil/gas pipelines in 36h.",
-      "note_2026-12-08": "UNCHANGED (WATCHING): No Arakan Army breach of Kyaukphyu port or China–Myanmar pipelines in 36h; Beijing shielded Myanmar's junta at UNSC Dec 8.",
-      "note_2026-12-09": "UNCHANGED ON BREACH (WATCHING): No Arakan Army breach of Kyaukphyu port or pipelines in 36h; Thailand's detention of AA commander Kyaw Han (reported Dec 8) raises diplomatic stakes in Rakhine.",
-      "note_2026-12-10": "UNCHANGED ON BREACH (WATCHING): No Arakan Army breach of Kyaukphyu port or pipelines in 36h; World Bank halved Myanmar growth forecast to 1% on Iran-war fuel shocks.",
-      "note_2026-12-11": "UNCHANGED ON BREACH (WATCHING): No Arakan Army breach of Kyaukphyu port or pipelines in 36h."
+      "last_checked": "2026-12-12",
+      "note_2026-12-12": "UNCHANGED ON ARAKAN ARMY / RAKHINE BREACH (WATCHING): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines in 36h; Mandalay PDF raided an inland pipeline-offtake guard post (REPORTED)."
     }
   ],
   "top_edges": [
     {
       "to": "cpec-2-0",
       "type": "malacca_bypass_pair",
-      "weight": 7.79,
+      "weight": 7.66,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -41,6 +38,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-12",
+      "headline": "Mandalay resistance fighters destroyed a junta guard post protecting a China–Myanmar pipeline offtake station near Taung Tha, triggering airstrikes (REPORTED; no confirmed flow halt).",
+      "epistemic": "REPORTED",
+      "sources": [
+        "The Irrawaddy (2026-12-11)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-09",
       "headline": "Thai immigration detained ULA/Arakan Army second vice-chairman Kyaw Han in Bangkok on Dec 5 (reported Dec 8) on a Myanmar junta warrant; Czech refugee status complicates extradition while raising diplomatic stakes around Rakhine/Kyaukphyu.",
@@ -51,38 +57,9 @@
         "DVB (2026-12-08)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "China's UN envoy Fu Cong urged the UNSC (Dec 8) to expand engagement with Myanmar's junta and back ASEAN's lead, shielding CMEC corridors amid UN ICJ Rohingya pressure.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Global Times / CGTN (2026-12-08)",
-        "Telangana Today (2026-12-08)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "The Irrawaddy reported Dec 3 that Beijing pledged $450M in Myanmar purchases ahead of a Dec 15–20 Naypyitaw expo as the junta pitches Chinese capital, while the Arakan Army denied Sittwe-front losses (Kyaukphyu intact).",
-      "epistemic": "REPORTED",
-      "sources": [
-        "The Irrawaddy (2026-12-03)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
-    {
-      "period": "2026-11",
-      "summary": "No pipeline/port breach, but Arakan Army escalated assaults in Kyaukphyu Township; Dhaka explored a China-Myanmar-Bangladesh Economic Corridor (CMBEC) via Kyaukphyu while conditioning progress on Rakhine stability; Beiji",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
-      "summary": "Myanmar's junta reportedly rejected the Kachin Independence Organization's (KIO) proposal for China-hosted peace talks in Yunnan (Nov 30) and deadlocked with Thailand over a 6-month rare-earth/gold mine halt (Dec 1).",
-      "signal_count": 1
-    },
     {
       "period": "2026-12",
       "summary": "Thai PBS trade data (Dec 2) showed China was Myanmar's top 2015–2025 mining-chemical exporter (now squeezed by Thailand's Nov 30 ban), while Myanmar's junta reportedly received Russian T-90S battle tanks.",

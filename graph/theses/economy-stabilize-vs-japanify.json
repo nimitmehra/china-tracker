@@ -5,7 +5,7 @@
   "camp_b": "Fourth-year property collapse (-21.6%), stalled retail (+0.4%), and 1.62% 10Y CGB yields lock China into a prolonged balance-sheet deflation trap",
   "current_lean": "leaning_b",
   "confidence": "high",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "summary": "Weekly audit (Dec 5) maintains leaning_b: 10Y CGB deflation pricing (1.55%–1.58%), LGFV freezes, US/EU trade/IP walls (Panasonic USITC suit, EU tyres/thermal paper duties), and retail margin leverage (>RMB 2.2T) outweigh state industrial consolidation and education-reform pledges.",
   "evidence_for_a": [
     {
@@ -91,7 +91,8 @@
         "CAAM / Caixin Global (2026-12-11)",
         "market-data.json (2026-12-11)"
       ]
-    }
+    },
+    "2026-12-12: Brazil priced LatAm's first sovereign Panda bond (RMB 4.5B at 2.60%–2.99%); Meituan (+6.13%) and KWEB (+3.27%) rallied on 2027 income-support pledges (CONFIRMED_ACTION)."
   ],
   "evidence_for_b": [
     {
@@ -191,7 +192,8 @@
         "Yicai / Caixin (2026-12-11)",
         "market-data.json (2026-12-11)"
       ]
-    }
+    },
+    "2026-12-12: Bondholders rejected Vanke's 3-yr MTN004 deferral (~80% opposed, 30-day grace period); 10Y CGB hit 1.516%–1.518%; Chinese aluminum hit 18-month low and copper fell -14.11% 1M on failed winter restocking (CONFIRMED_ACTION)."
   ],
   "falsifiers": {
     "favors_a_if": [

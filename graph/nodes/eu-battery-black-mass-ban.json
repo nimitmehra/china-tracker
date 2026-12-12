@@ -18,7 +18,7 @@
     {
       "to": "catl",
       "type": "feedstock_cutoff",
-      "weight": 2.46,
+      "weight": 2.42,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 1,
@@ -27,7 +27,7 @@
     {
       "to": "mofcom-critical-mineral-controls",
       "type": "critical_mineral_countermeasure",
-      "weight": 2.46,
+      "weight": 2.42,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 1,

@@ -16,7 +16,7 @@
     {
       "to": "cpec-2-0",
       "type": "security_spillover",
-      "weight": 4.92,
+      "weight": 4.84,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 2,

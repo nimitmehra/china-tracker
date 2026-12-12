@@ -4,18 +4,20 @@
   "type": "institution",
   "cluster": "pla_maritime",
   "created": "2026-12-07",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-12",
   "plain_english_explainer": "China's eight major state-owned defense conglomerates—including AVIC (aircraft), CETC (electronics), Norinco (land systems), CSSC (shipbuilding), and CASC/CASIC (missiles and space)—that manufacture the PLA's hardware. Tracking their annual revenues shows whether Beijing's military anti-corruption purges are actually slowing factory-floor weapons output.",
-  "summary": "2026-12-07: SIPRI's Top 100 report confirmed China's 8 state defense giants rebounded +3.2% YoY to $98.0B in 2025 arms revenues (13% global share), recovering from 2024's ~10% corruption-probe slump despite 5 of 7 CMC seats remaining vacant.",
+  "summary": "2026-12-12: At Zhuhai Airshow, CASIC unveiled an export 'Sea Defence Combat System' linking satellites/drones to YJ-12E/YJ-18E anti-ship missiles, while Weibo photos showed two DPRK attachés inspecting aero-engine hardware (REPORTED).",
   "current": {
-    "status": "2025 arms revenues $98.0B (+3.2% YoY, 13% global share); AVIC #8 ($21.3B, +4.6%), CETC #9 ($20.3B), Norinco #13 ($14.9B)"
+    "status": "2025 arms revenues $98.0B (+3.2% YoY, 13% global share); AVIC #8 ($21.3B, +4.6%), CETC #9 ($20.3B), Norinco #13 ($14.9B)",
+    "zhuhai_export_kill_chain": "CASIC unveiled export 'Sea Defence Combat System' (YJ-12E/YJ-18E coastal kill chain, Dec 11)",
+    "dprk_attache_sighting": "Two uniformed KPA attachés photographed inspecting Guangdong Hongda aero-engine hardware (NK News, REPORTED)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "central-military-commission",
       "type": "tests",
-      "weight": 4.68,
+      "weight": 4.6,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -24,7 +26,7 @@
     {
       "to": "type-076-sichuan",
       "type": "produces",
-      "weight": 4.68,
+      "weight": 4.6,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -32,6 +34,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-12",
+      "headline": "CASIC unveiled an export 'Sea Defence Combat System' (YJ-12E/YJ-18E) at Zhuhai Airshow; Weibo photos showed two DPRK attachés inspecting aero-engine hardware (REPORTED).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-11)",
+        "USNI News (2026-12-11)",
+        "NK News (2026-12-11)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-08",
       "headline": "AECC publicly unveiled the clean-sheet 'Tianshan' stealth-fighter turbofan at Zhuhai Airshow (Dec 7–8, CONFIRMED_ACTION display; fleet-installation claims REPORTED as rehearsal J-20As flew WS-10 nozzles).",

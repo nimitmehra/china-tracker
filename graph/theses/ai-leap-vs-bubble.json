@@ -5,7 +5,7 @@
   "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "summary": "Weekly audit (Dec 5) maintains leaning_a: Huawei's 100M+ HarmonyOS milestone, DeepSeek/MiniMax Ascend runs, and Tianwen-2 autonomous sampling reinforce domestic stack resilience, offset by Nvidia's SEC 10-Q delay (NVDA -7.81%) and TSMC's $100B/$265B Phoenix expansion.",
   "evidence_for_a": [
     {
@@ -110,7 +110,8 @@
         "Counterpoint / SCMP (2026-12-10/11)",
         "Hurun / FierceBiotech (2026-12-10/11)"
       ]
-    }
+    },
+    "2026-12-12: Huawei Ascend 2026 shipments topped 1M units with RMB 1T revenue; ByteDance Seed offered $588k base pay for AI safety researchers (CONFIRMED_ACTION)."
   ],
   "evidence_for_b": [
     {
@@ -213,7 +214,8 @@
         "SCMP / Reuters / NPR (2026-12-10/11)",
         "market-data.json (2026-12-11)"
       ]
-    }
+    },
+    "2026-12-12: Huawei's Eric Xu warned fab/equipment bottlenecks remain binding; MIIT drafted humanoid ethics curbs; US Congress folded chip-control acts into FY2027 NDAA and MiniMax pushed back on TRACE Act KYC (CONFIRMED_ACTION)."
   ],
   "falsifiers": {
     "favors_a_if": [

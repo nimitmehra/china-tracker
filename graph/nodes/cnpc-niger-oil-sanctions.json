@@ -1,0 +1,50 @@
+{
+  "id": "cnpc-niger-oil-sanctions",
+  "name": "Niger Sanctions on CNPC & Sahel Oil Stand-Off",
+  "type": "geopolitical_flashpoint",
+  "cluster": "wider_world",
+  "created": "2026-12-12",
+  "last_updated": "2026-12-12",
+  "plain_english_explainer": "China National Petroleum Corporation (CNPC) is China's flagship state oil major and the primary developer of Niger's Agadem oilfields, SORAZ refinery, and the 2,000-km Niger–Benin export pipeline. Niger's military junta sanctioning CNPC over $5 billion in allegedly unrepatriated oil proceeds matters because it shows Chinese state energy giants are no longer insulated from resource-nationalist expropriation in Africa's Sahel.",
+  "summary": "2026-12-12: After a 45-day ultimatum lapsed, Niger's junta sanctioned CNPC and its SORAZ/WAPCO units over $5B in allegedly unrepatriated crude proceeds, revoking undeveloped Agadem rights and canceling expat visas as Xi Jinping sent a conciliatory message to Gen. Tiani.",
+  "current": {
+    "dispute_amount": "$5B in allegedly unrepatriated crude export proceeds since April 2024",
+    "sanctions": "Fines on CNPC/SORAZ/WAPCO, revoked unexploited Agadem rights, ended state funding for Niger–Benin pipeline, canceled expat visas",
+    "beijing_response": "Xi Jinping sent a quiet diplomatic message to Gen. Abdourahamane Tiani seeking talks"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "china-peak-oil-iran-shock",
+      "type": "resource_nationalism_risk",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-12",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Niger junta sanctioned CNPC over $5B oil proceeds, exposing China's African energy assets."
+    },
+    {
+      "to": "xi-jinping",
+      "type": "diplomatic_damage_control",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-12",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Xi Jinping sent a conciliatory message to Niger's Gen. Tiani seeking talks after CNPC sanctions."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-12",
+      "headline": "Niger's junta sanctioned CNPC (SORAZ/WAPCO) over $5B in allegedly unrepatriated oil proceeds, revoking undeveloped Agadem rights and expat visas; Xi Jinping sent a conciliatory message to Gen. Tiani.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-12)",
+        "Business Insider Africa (2026-12-11)",
+        "New Indian Express (2026-12-11)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

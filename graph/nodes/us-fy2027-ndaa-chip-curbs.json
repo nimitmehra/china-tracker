@@ -16,7 +16,7 @@
     {
       "to": "nvidia-china-corridor",
       "type": "statutory_export_ban",
-      "weight": 4.84,
+      "weight": 4.76,
       "directness": 1,
       "last_activated": "2026-12-09",
       "activation_count": 2,
@@ -25,7 +25,7 @@
     {
       "to": "smic",
       "type": "tool_servicing_squeeze",
-      "weight": 4.84,
+      "weight": 4.76,
       "directness": 1,
       "last_activated": "2026-12-09",
       "activation_count": 2,

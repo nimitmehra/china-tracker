@@ -4,15 +4,27 @@
   "type": "company_champion",
   "cluster": "hardtech_space",
   "created": "2026-11-26",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-12",
   "plain_english_explainer": "Unitree Robotics is a Hangzhou-based robotics firm that popularized low-cost quadruped and bipedal humanoid robots for research, education, and commercial markets. Its 2026 IPO on Shanghai's STAR Market made it a bellwether public benchmark for China's domestic robotics hardware dominance.",
-  "summary": "Unitree Robotics has slid ~55% from its post-IPO peak as CSRC informally slowed humanoid-robot IPOs and MIIT unveiled draft mandatory consumer-humanoid ethics rules (Dec 3–4) requiring machine-identity reminders and a one-click emotional shutdown switch.",
+  "summary": "2026-12-12: MIIT co-developed with Unitree, UBTech, and AgiBot draft mandatory ethical standards for consumer humanoid robots requiring a 'one-click' emotional-mode kill switch, anti-dependency ban, and encrypted biometric wiping.",
   "current": {
-    "status": "Publicly traded on Shanghai's STAR Market since its 2026-08-19 IPO debut under ticker 688836, shipping tens of thousands of lower-cost bipedal and quadruped units globally."
+    "status": "Publicly traded on Shanghai's STAR Market since its 2026-08-19 IPO debut under ticker 688836, shipping tens of thousands of lower-cost bipedal and quadruped units globally.",
+    "miit_ethics_rules": "Co-developed MIIT draft humanoid ethics standards (one-click emotional kill switch, anti-dependency ban, Dec 11–12)"
   },
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-12",
+      "headline": "MIIT co-developed with Unitree, UBTech, and AgiBot draft consumer humanoid ethics rules mandating a 'one-click' emotional kill switch and anti-dependency ban.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "The Guardian (2026-12-11)",
+        "Forbes (2026-12-11)",
+        "Global Times (2026-12-11)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-07",
       "headline": "Caixin (Dec 7) reported humanoid-robotics VC pullback deepening (>40% monthly drop from summer peaks, state funds pausing reviews over subsidized-order valuation padding) after Unitree's ~55% post-IPO slide.",
@@ -62,18 +74,14 @@
         "TechFlow / BigGo Finance (2026-11-27)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Publicly traded on Shanghai's STAR Market since its 2026-08-19 IPO debut under ticker 688836, shipping tens of thousands of lower-cost bipedal and quadruped units globally.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 04-hardtech-robotics-space (2026-11-26)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Publicly traded on Shanghai's STAR Market since its 2026-08-19 IPO debut under ticker 688836, shipping tens of thousands of lower-cost bipedal and quadruped units globally.",
+      "signal_count": 1
+    },
     {
       "period": "2026-11",
       "summary": "Publicly traded on Shanghai's STAR Market since its 2026-08-19 IPO debut under ticker 688836, shipping tens of thousands of lower-cost bipedal and quadruped units globally.",

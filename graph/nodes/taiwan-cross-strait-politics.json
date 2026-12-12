@@ -4,31 +4,30 @@
   "type": "arena",
   "cluster": "wider_world",
   "created": "2026-11-29",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "plain_english_explainer": "Taiwan's domestic electoral balance between the independence-leaning Democratic Progressive Party (DPP) and the Beijing-friendly Kuomintang (KMT) directly shapes Beijing's cross-strait coercion versus United Front outreach. It matters because local mayoral races serve as a mid-term referendum ahead of the 2028 presidential election, while energy votes determine Taiwan's resilience against a potential PLA blockade.",
-  "summary": "2026-12-11: Taiwan MAC revoked 132 citizenships tied to PRC ID/Xiamen loan-scam espionage rings and Taiwan's Cabinet moved to scrap its 'nuclear-free homeland' law for AI/chip power, while PLA air sorties around Taiwan dropped to 0–2/day ahead of Miami G20.",
+  "summary": "2026-12-12: KMT and DPP mobilized for eight March 2027 legislative by-elections as Taiwan MOFA defended its €21M Lithuania investment amid Vilnius office-renaming talk; PLA air sorties hit 0 aircraft on Dec 12 (7 PLAN + 2 official ships).",
   "current": {
-    "status": "Post-election cross-strait standoff: DPP doubled local seats (10) and voters revived nuclear power; Beijing's TAO rejected political shift while Taipei's MAC demanded precondition-free dialogue.",
     "counter_infiltration": "MAC stripped 132 citizens of Taiwan status since Jan 2025 for holding PRC IDs (Xiamen loan-scam pipeline)",
     "nuclear_policy": "Taiwan Cabinet approved draft bills dropping 'nuclear-free homeland' clause (executing Nov 28 referendum)",
-    "pla_sorties": "Muted: 0 PLA aircraft (Dec 10), 2 aircraft (Dec 11), steady 8–9 naval/official ships"
+    "pla_sorties": "0 PLA aircraft on Dec 12 (down from 2 Dec 11); 7 PLAN + 2 official ships",
+    "by_elections": "KMT & DPP mobilized for 8 March 2027 legislative by-elections; Taiwan mandated 4-yr reservist training",
+    "lithuania_friction": "MOFA defended €21M investment as Vilnius weighed renaming 'Taiwanese Representative Office'"
   },
   "active_triggers": [
     {
       "condition": "Beijing announces new cross-strait trade/ECFA tariff suspensions or large-scale Joint Sword encirclement drills explicitly tied to Taiwan's post-election political trajectory",
       "status": "watching",
-      "last_checked": "2026-12-11",
+      "last_checked": "2026-12-12",
       "note": "No new ECFA tariff cuts or Joint Sword drill; CCG Zhujiajian patrolled east of Taiwan (Nov 30) while PLA air sorties dropped near zero (0 Nov 29; 3 Nov 30).",
-      "note_2026-12-09": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills; KMT blocked China-travel vetting bill Dec 7–8 while Taipei pushed back on Lithuania/South Africa.",
-      "note_2026-12-10": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills; MAC barred Shanghai TAO officials from Dec 16 Twin-City Forum while approving Vice Mayor Lu Shan.",
-      "note_2026-12-11": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills; PLA air sorties muted (0–2/day) as MAC stripped 132 PRC-ID holders."
+      "note_2026-12-12": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills; PLA air sorties dropped to 0 on Dec 12 (7 PLAN + 2 official ships) as parties mobilized for 8 March 2027 by-elections."
     }
   ],
   "top_edges": [
     {
       "to": "nvidia-china-corridor",
       "type": "enforces",
-      "weight": 4.68,
+      "weight": 4.6,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -37,7 +36,7 @@
     {
       "to": "luzon-strait-bashi-channel",
       "type": "blockade_resilience",
-      "weight": 2.46,
+      "weight": 2.42,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -46,7 +45,7 @@
     {
       "to": "china-maritime-militia",
       "type": "gray_zone_quarantine",
-      "weight": 2.08,
+      "weight": 2.05,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -54,6 +53,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-12",
+      "headline": "KMT/DPP mobilized for 8 March 2027 by-elections; Taiwan defended €21M Lithuania investment amid renaming talk; PLA air sorties hit 0 on Dec 12 (7 PLAN + 2 official ships).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Focus Taiwan (2026-12-11)",
+        "Taipei Times (2026-12-11)",
+        "Taiwan MND (2026-12-12)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-11",
       "headline": "Taiwan MAC stripped 132 citizens of status over PRC IDs/espionage rings and Cabinet moved to drop 'nuclear-free' law for AI/chip power; PLA air sorties fell to 0–2/day ahead of Miami G20.",
@@ -63,28 +73,17 @@
         "Taiwan MND / Taiwan News (2026-12-10/11)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Taiwan MAC approved Shanghai Vice Mayor Lu Shan's Dec 16 Twin-City Forum delegation but barred Shanghai TAO directors (drawing TAO blasts); KMT and DPP set playbooks for 8 early-2027 legislative by-elections.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Taipei Times (2026-12-10)",
-        "Focus Taiwan (2026-12-09)",
-        "CGTN (2026-12-09)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
-      "summary": "Taiwan Air Force commissioned first two US-built MQ-9B SeaGuardian ISR drones (Dec 8) even as KMT–TPP froze ~NT$21.45B (~$650M) of the 2027 defense budget, drawing US Sen. Gallego's rebuke.",
+      "summary": "Taiwan's KMT blocked a DPP China-travel vetting bill (Dec 7–8) after KMT/Kinmen officials met TAO's Song Tao; FM Lin warned Lithuania against renaming Taipei's office and protested South Africa's 'Tai",
       "signal_count": 1
     },
     {
       "period": "2026-12",
-      "summary": "Taiwan's KMT blocked a DPP China-travel vetting bill (Dec 7–8) after KMT/Kinmen officials met TAO's Song Tao; FM Lin warned Lithuania against renaming Taipei's office and protested South Africa's 'Tai",
+      "summary": "Taiwan MAC approved Shanghai Vice Mayor Lu Shan's Dec 16 Twin-City Forum delegation but barred Shanghai TAO directors (drawing TAO blasts); KMT and DPP set playbooks for 8 early-20",
       "signal_count": 1
     }
   ]

@@ -1,0 +1,50 @@
+{
+  "id": "openai-shanghai-supply-chain",
+  "name": "OpenAI Shanghai Hardware Supply-Chain Subsidiary (Aolian)",
+  "type": "company_entity",
+  "cluster": "ai_semis",
+  "created": "2026-12-12",
+  "last_updated": "2026-12-12",
+  "plain_english_explainer": "Aolian (Shanghai) Supply Chain Management Co., Ltd. is OpenAI's first wholly owned mainland China subsidiary, registered in the Shanghai Free Trade Zone to manage hardware procurement and industrial design with Chinese electronics assemblers such as Luxshare and Goertek. It matters because even as US–China AI decoupling hardens across software and data-center chips, America's leading AI lab still depends on China's consumer-hardware manufacturing ecosystem.",
+  "summary": "2026-12-12: Filings revealed OpenAI registered its first wholly owned mainland China subsidiary (Aolian Supply Chain Management, RMB 500,000 capital) in the Shanghai FTZ for consumer AI hardware procurement, while ChatGPT and APIs remain blocked.",
+  "current": {
+    "entity_name": "Aolian (Shanghai) Supply Chain Management Co., Ltd. (Shanghai FTZ, incorporated 2026-10-12)",
+    "capital_and_rep": "RMB 500,000 (~$75,000); legal rep OpenAI VP Stephen Anthony Bonovich",
+    "scope": "Hardware procurement, import/export, industrial design (Luxshare, Goertek); ChatGPT/APIs remain blocked"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "nvidia-china-corridor",
+      "type": "hardware_decoupling_paradox",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-12",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): OpenAI registered Shanghai FTZ hardware supply-chain unit even as US–China AI chip/software walls harden."
+    },
+    {
+      "to": "us-china-business-advisory-2026",
+      "type": "dual_compliance_exposure",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-12",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): OpenAI's Shanghai hardware unit creates a new US–China supply-chain pinch point."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-12",
+      "headline": "OpenAI confirmed registering its first wholly owned mainland China subsidiary (Aolian Supply Chain Management) in Shanghai FTZ strictly for consumer AI hardware supply-chain operations.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-11)",
+        "Reuters / Economic Times (2026-12-12)",
+        "TechNode (2026-12-11)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

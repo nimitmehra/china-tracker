@@ -4,21 +4,22 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "plain_english_explainer": "SMIC is China's largest state-backed contract semiconductor foundry, responsible for fabricating advanced logic chips for domestic designers cut off from Taiwan's TSMC. It matters because SMIC's ability to squeeze 5nm-class output out of older Deep Ultraviolet (DUV) lithography machines sets the physical volume ceiling for China's domestic AI accelerators.",
-  "summary": "2026-12-11: SMIC (0981.HK) fell -2.63% to HK$50.05 (-20.74% 3M) amid the global AI-financing selloff triggered by Nscale's data-center pause and Nvidia's -5.46% drop.",
+  "summary": "2026-12-12: SMIC (0981.HK) traded at HK$50.05 (-2.63% 1D, -20.74% 3M) as Huawei's Eric Xu confirmed wafer-fab capacity, materials, and advanced chipmaking equipment remain China's primary ceiling on Ascend AI chip scaling.",
   "current": {
     "status": "0981.HK surged +16.39% 1D (+18.77% 1M) to HK$53.40 on domestic-chip policy tailwinds and Dutch ASML servicing pushback.",
     "hk_price": "HK$50.85 (-4.51% 1D, +7.05% 1M)",
     "equity_0981_hk": "HK$50.85 (-4.51% 1D, -4.78% 1W, -24.33% 3M, 2026-12-04)",
-    "share_price_hkd": "50.05 (-2.63% 1D, -20.74% 3M, 2026-12-11)"
+    "share_price_hkd": "50.05 (2026-12-11, -2.63% 1D, -20.74% 3M)",
+    "capacity_signal": "Huawei Eric Xu (Dec 12) flagged wafer-fab capacity and equipment as primary Ascend scaling bottleneck"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "huawei-ascend-ecosystem",
       "type": "foundry_ceiling",
-      "weight": 9.74,
+      "weight": 9.57,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -26,6 +27,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-12",
+      "headline": "Huawei's Eric Xu confirmed wafer-fab capacity and advanced chipmaking equipment remain China's binding ceiling on AI-chip scaling; SMIC (0981.HK) at HK$50.05 (-2.63% 1D).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "DigiTimes (2026-12-12)",
+        "SCMP (2026-12-12)",
+        "market-data.json (2026-12-11)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-11",
       "headline": "SMIC (0981.HK) dropped -2.63% to HK$50.05 (-20.74% 3M) in sympathy with the US AI-financing rout (Nscale pause, NVDA -5.46%).",
@@ -84,21 +96,17 @@
         "SCMP (2026-11-27)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "SMIC has pushed into pilot and early production on 5nm-class (N+3) processors for domestic clients like Huawei via DUV multi-patterning, trading high fabrication costs and lower yields for strategic self-reliance.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 03-ai-compute-semis (2026-11-26)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "SMIC has pushed into pilot and early production on 5nm-class (N+3) processors for domestic clients like Huawei via DUV multi-patterning, trading high fabrication costs and lower yields for strategic self-reliance.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-11",
+      "summary": "SMIC has pushed into pilot and early production on 5nm-class (N+3) processors for domestic clients like Huawei via DUV multi-patterning, trading high fabrication costs and lower yi",
       "signal_count": 1
     }
   ]

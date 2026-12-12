@@ -4,19 +4,21 @@
   "type": "macro_pillar",
   "cluster": "wider_world",
   "created": "2026-12-09",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-12",
   "plain_english_explainer": "DiversifyEU and ReadyEU (Rapid Enforcement Action and Deterrence Instrument) are European Commission economic-defense tools unveiled in December 2026 that allow Brussels to impose emergency tariffs, quotas, or tech curbs—including on EU subsidiaries of foreign firms—without prior member-state approval. They matter because they replace slow anti-dumping probes with executive-speed lockouts aimed at Chinese overcapacity and >40% single-source critical-mineral reliance.",
-  "summary": "On Dec 9, 2026, the European Commission unveiled DiversifyEU and ReadyEU (a trade 'kill-switch' blockable only by reverse qualified majority) alongside 19 non-EU critical-mineral projects; Beijing's MFA condemned the move as protectionism while MOFCOM withheld retaliatory tariffs.",
+  "summary": "2026-12-12: Follow-through on the EU's Dec 9 DiversifyEU / ReadyEU emergency kill-switch drew Asian press scrutiny for steering supply chains toward ASEAN/India, while USTR Greer slammed China's 'structural excess capacity' ahead of Miami G20.",
   "current": {
     "status": "Unveiled 2026-12-09 by European Commission; pending Council/Parliament legislative track.",
-    "mineral_projects": "19 non-EU strategic mineral projects (Canada, Australia, Norway, Argentina)"
+    "mineral_projects": "19 non-EU strategic mineral projects (Canada, Australia, Norway, Argentina)",
+    "asian_reaction": "Asia Times/Nikkei (Dec 11–12) noted ReadyEU steers EU supply chains to ASEAN/India; MOFCOM slammed as 'decoupling'",
+    "us_alignment": "USTR Jamieson Greer slammed China's 'structural excess capacity' ahead of Miami G20 (SCMP, Dec 12)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "eu-hybrid-safeguard-2026-2614",
       "type": "trade_defense_escalation",
-      "weight": 4.84,
+      "weight": 4.76,
       "directness": 1,
       "last_activated": "2026-12-09",
       "activation_count": 2,
@@ -25,7 +27,7 @@
     {
       "to": "mofcom-critical-mineral-controls",
       "type": "mineral_derisking_counter",
-      "weight": 2.9,
+      "weight": 2.85,
       "directness": 2,
       "last_activated": "2026-12-09",
       "activation_count": 2,
@@ -33,6 +35,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-12",
+      "headline": "DiversifyEU/ReadyEU kill switch drew Asian scrutiny for steering EU chains to ASEAN/India as USTR Greer slammed China's 'structural excess capacity' ahead of Miami G20.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Asia Times (2026-12-12)",
+        "SCMP (2026-12-12)",
+        "EEAS (2026-12-11)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-09",
       "headline": "European Commission unveiled DiversifyEU and ReadyEU trade 'kill-switch' (emergency tariffs/bans without prior member-state vote), >40% single-source limits across 200+ goods, and 19 non-EU mineral projects; China MFA condemned protectionism.",

@@ -17,7 +17,7 @@
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "macro_policy_signal",
-      "weight": 2.5,
+      "weight": 2.46,
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 1,
@@ -26,7 +26,7 @@
     {
       "to": "xi-jinping",
       "type": "policy_directive",
-      "weight": 2.5,
+      "weight": 2.46,
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 1,
@@ -35,7 +35,7 @@
     {
       "to": "anti-involution-campaign",
       "type": "labor_industrial_tension",
-      "weight": 1.5,
+      "weight": 1.48,
       "directness": 2,
       "last_activated": "2026-12-11",
       "activation_count": 1,

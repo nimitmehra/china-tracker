@@ -4,19 +4,15 @@
   "type": "company_champion",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "plain_english_explainer": "One of China's largest and historically most financially conservative property developers, backed by state-owned Shenzhen Metro Group. Because markets long viewed Vanke as a bellwether for surviving state-affiliated developers, its recurring debt extensions signal how deeply the property slump continues to drain sector liquidity.",
-  "summary": "2026-12-11: China Vanke (2202.HK) fell -2.82% to HK$1.895 (-12.27% 1M) as the certified bondholder vote tally on its RMB 1.2B 22 Vanke MTN004 3-year deferral (due Dec 15) remained pending.",
+  "summary": "2026-12-12: Bondholders rejected China Vanke's 3-year deferral (5% upfront / 95% deferred) on its RMB 1.2B 22 Vanke MTN004 note due Dec 15 (~80% opposed, 0% in favor), granting a 30-working-day grace period (Dec 16–late Jan 2027) as a second onshore bond vote looms Dec 21–23.",
   "current": {
-    "equity_2202_hk": "HK$1.795 (-3.75% 1D, -21.62% 1M, 2026-12-04)",
-    "next_catalyst": "Dec 8 creditor vote (>90% bar) on 5% upfront / 95% 3-yr deferral of Dec 15 RMB 1.1988B bond",
-    "hk_price": "HK$1.885 (-0.79% 1D, -14.12% 1M, 2026-12-09)",
-    "hk_share_price": "HK$1.90 (+0.80% 1D, -12.04% 1M on 2026-12-08)",
     "bond_vote": "22 Vanke MTN004 (RMB 1.1988B due Dec 15) bondholder meeting opened Dec 8; voting through Dec 10 on tougher 5% upfront / 95% 3-year extension to Dec 2029 (>90% bar).",
     "stock_hk": "HK$1.95 (+3.45% 1D, -10.76% 1M, 2026-12-10)",
     "mtn004_vote": "Concluding Dec 10 (>90% bar); tally pending",
     "share_price_hkd": "1.895 (2026-12-11, -2.82% 1D, -12.27% 1M)",
-    "mtn004_status": "RMB 1.2B bond due 2026-12-15; 5% upfront / 95% 3-year deferral tally pending"
+    "mtn004_status": "3-yr deferral REJECTED Dec 11 (~80% opposed, 0% in favor); 30-working-day grace period granted (Dec 16–late Jan 2027)"
   },
   "active_triggers": [
     {
@@ -29,10 +25,8 @@
         "peoples-bank-of-china"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-11",
-      "note_2026-12-09": "ACTIVE (UNCHANGED): Bondholder vote on 5% upfront / 95% 3-year extension for RMB 1.2B MTN004 runs through Dec 10 (>90% bar); 2202.HK -0.79% to HK$1.885; no result yet.",
-      "note_2026-12-10": "ACTIVE (UNCHANGED): Bondholder vote on RMB 1.2B MTN004 extension concludes Dec 10 with tally pending; 2202.HK +3.45% to HK$1.95.",
-      "note_2026-12-11": "ACTIVE (UNCHANGED): Certified bondholder tally on RMB 1.2B MTN004 deferral (due Dec 15) still pending; 2202.HK -2.82% to HK$1.895."
+      "last_checked": "2026-12-12",
+      "note_2026-12-12": "ACTIVE (MATERIAL UPDATE): Bondholders rejected 3-yr deferral on RMB 1.2B MTN004 (~80% opposed, 0% in favor) on Dec 11, granting a 30-working-day grace period (avoiding immediate Dec 15 default); second bond vote set Dec 21–23."
     }
   ],
   "top_edges": [
@@ -41,12 +35,23 @@
       "type": "property_credit_stress",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-12-03",
-      "activation_count": 9,
-      "context": "Vanke fell -3.37% to HK$1.865 on Dec 3 as 10Y CGB held at 1.57%–1.58% (~-350 bps vs US 10Y)."
+      "last_activated": "2026-12-12",
+      "activation_count": 10,
+      "context": "CONFIRMED_ACTION (+2.0): Vanke bondholders rejected 3-yr MTN004 deferral (~80% opposed), granting 30-day grace period as 10Y CGB hit 1.516%."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-12",
+      "headline": "Bondholders rejected China Vanke's 3-year deferral on RMB 1.2B 22 Vanke MTN004 due Dec 15 (~80% opposed, 0% in favor), granting a 30-working-day grace period; second bond vote set Dec 21–23.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Shanghai Clearing House / Reuters / Lianhe Zaobao (2026-12-11)",
+        "Caixin Global (2026-12-11)",
+        "The Edge Malaysia (2026-12-11)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-11",
       "headline": "China Vanke (2202.HK) fell -2.82% to HK$1.895 (-12.27% 1M) with certified bondholder tally on RMB 1.2B MTN004 deferral (due Dec 15) still pending.",
@@ -56,35 +61,9 @@
         "Desk 02 & 09 (2026-12-11)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "2202.HK rose +3.45% to HK$1.95 as MTN004 vote concludes (tally pending); sector stress deepened as Evergrande's Hengda entered formal bankruptcy ($159B-$180B claims) and CR Land launched a $2.98B 25.38%-discount rights issue.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Caixin Global (2026-12-10)",
-        "Investing.com (2026-12-10)",
-        "market-data-summary.md (2026-12-10)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
-    {
-      "period": "2026-12",
-      "summary": "China Vanke (2202.HK) fell -3.37% to HK$1.865 (-15.99% 1M) ahead of its Dec 8 creditor vote on the Dec 15 RMB 1.2B onshore bond extension.",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
-      "summary": "2202.HK fell -3.75% to HK$1.795 (-21.62% 1M) on Dec 4 after convener SPD Bank disclosed Dec 3 extension terms for 22 Vanke MTN004 (RMB 1.1988B): 5% upfront, 95% deferred 3 years to Dec 2029 at 3.00%, requiring >90% credi",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
-      "summary": "China Vanke (2202.HK) jumped +5.01% to HK$1.885 on Dec 7 Politburo property pledge ahead of Dec 8 bondholder vote on RMB 1.2B MTN004.",
-      "signal_count": 1
-    },
     {
       "period": "2026-12",
       "summary": "Vanke's RMB 1.2B MTN004 bondholder meeting opened Dec 8 (voting through Dec 10) on a tougher 5%-upfront / 95% 3-year extension (>90% bar); 2202.HK +0.80% to HK$1.90.",

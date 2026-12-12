@@ -4,15 +4,26 @@
   "type": "institution",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-12",
   "plain_english_explainer": "DGTR is the investigative arm of India's Ministry of Commerce that recommends anti-dumping and anti-subsidy duties to protect domestic industry from underpriced imports, paired with Customs origin-verification rules (IGCR). As India's China trade deficit passed $105.93B in 9M 2026, DGTR has become New Delhi's primary legal shield against Chinese industrial overcapacity dumping.",
-  "summary": "On Dec 6, 2026, India's DGTR recommended five-year anti-dumping duties on Chinese halobutyl rubber ($358/MT) and sublimation paper ($10.89/1,000 sq m), reinforcing New Delhi's sector-by-sector wall against Chinese overcapacity even as JSW Group leverages non-equity Chinese EV licensing.",
+  "summary": "2026-12-12: Union IT Minister Ashwini Vaishnaw announced India's electronic component and module exports (including to China) crossed ₹35,000 crore (~$4.1B), making electronics India's 3rd-largest export category despite a >$112B China deficit.",
   "current": {
-    "status": "Throughout 2026, DGTR stepped up anti-dumping and countervailing probes on Chinese chemicals, copper tubes, optical lenses, titanium dioxide, and PCB tools, reinforced by Customs Notification No. 28/2026 enforcing strict IGCR and origin rules."
+    "status": "Throughout 2026, DGTR stepped up anti-dumping and countervailing probes on Chinese chemicals, copper tubes, optical lenses, titanium dioxide, and PCB tools, reinforced by Customs Notification No. 28/2026 enforcing strict IGCR and origin rules.",
+    "electronics_component_exports": ">₹35,000 crore (~$4.1B, including to China), 3rd-largest export category (Vaishnaw, Dec 12)"
   },
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-12",
+      "headline": "IT Minister Ashwini Vaishnaw announced India's electronic component exports (including to China) crossed ₹35,000 crore (~$4.1B), lifting electronics to India's 3rd-largest export category.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Communications Today (2026-12-12)",
+        "Economic Times (2026-12-12)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-08",
       "headline": "China's record $1.16T 11M trade surplus (+30.2% Nov exports) sharpened India's >$112B 'assembly trap' dilemma as >70% of India's China imports remain intermediate inputs.",
@@ -74,22 +85,17 @@
         "Baseline Backfill Desk 07-india-china-direct (2026-11-26)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-12-04",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "detail": "Official Indian Commerce data showed FY26 exports to China surged 36.7% to $19.48B, but imports climbed to $131.63B, widening the bilateral trade deficit past $112B.",
-      "sources": [
-        "DD News / Ministry of Commerce (2026-12-04)",
-        "The Hindu"
-      ]
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "Throughout 2026, DGTR stepped up anti-dumping and countervailing probes on Chinese chemicals, copper tubes, optical lenses, titanium dioxide, and PCB tools, reinforced by Customs Notification No. 28/2026 enforcing strict IGCR and origin rul",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "",
       "signal_count": 1
     }
   ]

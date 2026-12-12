@@ -4,19 +4,20 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-12-04",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-12",
   "plain_english_explainer": "MiniMax is a Hong Kong-listed Shanghai frontier AI lab and one of China's leading 'AI Tigers' competing with DeepSeek and Alibaba Qwen. It matters because its new 2.74T-parameter M4 model is co-designed natively for Huawei Ascend and Alibaba Zhenwu chips, showing Chinese labs can work around US HBM and Nvidia curbs via software-hardware co-design.",
-  "summary": "2026-12-10: MiniMax open-sourced MFlashKV (MIT license) Dec 9 to offload AI KV-cache from scarce HBM to NVMe SSDs on Nvidia Hopper and Huawei Ascend, mitigating China's domestic HBM yield bottleneck (CXMT 20-30% yields until 2028).",
+  "summary": "2026-12-12: MiniMax open-source lead Ryan Lee publicly criticized the Dec 9 US TRACE Act mandating Hugging Face/GitHub KYC for Chinese open-weight models, warning it will harm US students and researchers.",
   "current": {
     "status": "M4 launched Dec 4; HK shares surged up to +42%; open weights pending safety review.",
-    "m4_status": "Restricted high-risk capabilities and delayed open-sourcing on Dec 7 over AI-assisted cryptanalysis/encryption fears."
+    "m4_status": "Restricted high-risk capabilities and delayed open-sourcing on Dec 7 over AI-assisted cryptanalysis/encryption fears.",
+    "trace_act_pushback": "Open-source lead Ryan Lee criticized US TRACE Act KYC mandate (Dec 11)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "alibaba-qwen-cloud",
       "type": "native_silicon_codesign",
-      "weight": 2.22,
+      "weight": 2.19,
       "directness": 1,
       "last_activated": "2026-12-04",
       "activation_count": 1,
@@ -25,7 +26,7 @@
     {
       "to": "huawei-ascend-ecosystem",
       "type": "native_silicon_codesign",
-      "weight": 2.22,
+      "weight": 2.19,
       "directness": 1,
       "last_activated": "2026-12-04",
       "activation_count": 1,
@@ -33,6 +34,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-12",
+      "headline": "MiniMax open-source lead Ryan Lee slammed the US TRACE Act's Hugging Face/GitHub KYC mandate for Chinese open-weight models.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-11)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-10",
       "headline": "MiniMax open-sourced MFlashKV (MIT license) Dec 9 to offload KV-cache from HBM to NVMe SSDs on Hopper and Huawei Ascend, as TrendForce/Counterpoint warned China won't scale domestic HBM until 2028.",

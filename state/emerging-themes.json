@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,10 +13,10 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-11",
-      "brief_appearances_14d": 14,
+      "last_seen": "2026-12-12",
+      "brief_appearances_14d": 15,
       "urgency": "high",
-      "summary": "Taiwan MAC stripped 132 citizens of status over PRC IDs/Xiamen loan-scam espionage rings and Cabinet moved to drop 'nuclear-free homeland' law for AI/chip power; PLA air sorties dropped to 0–2/day ahead of Miami G20 (CONFIRMED_ACTION).",
+      "summary": "KMT and DPP mobilized for 8 March 2027 legislative by-elections as Taiwan MOFA defended €21M Lithuania investment amid Vilnius office-renaming talk; PLA air sorties hit 0 on Dec 12 (7 PLAN + 2 official ships, CONFIRMED_ACTION).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race."
     },
     {
@@ -24,10 +24,10 @@
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-11",
-      "brief_appearances_14d": 14,
+      "last_seen": "2026-12-12",
+      "brief_appearances_14d": 15,
       "urgency": "high",
-      "summary": "Brent (BZ=F) plunged -6.79% to $84.06/bbl (-20.46% 3M) on US House Iran war-powers vote, Israeli leadership shift, and Sinopec's -8% 2026 China demand forecast, forcing Shandong teapots to swap Iraqi cargoes before Dec 31 quota cutoffs (CONFIRMED_ACTION).",
+      "summary": "Brent (BZ=F) fell -6.00% 1D to $84.77 (-19.79% 3M) on cooling Middle East risk and Sinopec's -8% 2026 China demand forecast, while US Treasury Sec. Bessent noted cooperative Chinese banking channels on Iranian oil (CONFIRMED_ACTION).",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions."
     },
     {
@@ -46,10 +46,10 @@
       "title": "Kim Jong-un First Formal State Visit to China (Nov 30–Dec 3)",
       "status": "event_section",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-11",
-      "brief_appearances_14d": 10,
+      "last_seen": "2026-12-12",
+      "brief_appearances_14d": 11,
       "urgency": "high",
-      "summary": "North Korea fired ballistic missiles (~900 km) for a second straight day Dec 10 after US–ROK NCG talks, a week after Kim Jong-un's Beijing summit, complicating Xi's pre-Miami G20 stabilizer pitch (CONFIRMED_ACTION).",
+      "summary": "Daily NK (Dec 12) reported a Dandong rush for border-resident IDs (RMB 8,000/day duty-free trade) post-Kim visit while NK News (Dec 11) spotted two KPA attachés inspecting aero-engine hardware at Zhuhai Airshow (REPORTED).",
       "china_angle": "Tests Beijing's effort to reassert diplomatic leverage over Pyongyang amid deepening DPRK-Russia alignment ahead of 2027 US-China talks."
     },
     {
@@ -288,10 +288,10 @@
       "title": "Miami G20 Trump–Xi Summit & Jan 10 Trade-Truce Extension",
       "status": "event_section",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-12",
+      "brief_appearances_14d": 2,
       "urgency": "high",
-      "summary": "Beijing confirmed Dec 11 Xi Jinping will attend the Dec 13–16 Miami G20 after Trump's Dec 10 call signaling extension of the Jan 10 trade truce; 20th US–China DPCT talks convened in Beijing Dec 10–11 (CONFIRMED_ACTION).",
+      "summary": "MPS announced 26 arrests in cross-border fentanyl-precursor cases (RMB 4.5M) on Dec 12 as a pre-summit deliverable 24h before Xi–Trump Miami talks, while Pentagon's Dec 12 DPCT readout maintained sharp Pacific deterrence framing (CONFIRMED_ACTION).",
       "china_angle": "Preserves tactical tariff calm into 2027 even as structural US tech, connected-vehicle, and supply-chain walls harden."
     },
     {
@@ -337,6 +337,50 @@
       "urgency": "medium",
       "summary": "OilPrice/Interfax (Dec 10–11) reported Russia's Novatek is accelerating talks with Chinese buyers to redirect Yamal LNG cargoes ahead of the EU's Jan 1, 2027 total Russian LNG ban (REPORTED).",
       "china_angle": "Hands Chinese state buyers pricing leverage for discounted Russian LNG while straining ice-class tanker logistics."
+    },
+    {
+      "id": "cnpc-niger-oil-sanctions",
+      "title": "Niger Junta Sanctions CNPC in $5B Sahel Oil Stand-Off",
+      "status": "event_section",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "brief_appearances_14d": 1,
+      "urgency": "high",
+      "summary": "After a 45-day ultimatum lapsed, Niger's junta sanctioned CNPC (SORAZ/WAPCO) over $5B in allegedly unrepatriated oil proceeds, revoking undeveloped Agadem rights and expat visas as Xi Jinping sent a conciliatory message to Gen. Tiani (CONFIRMED_ACTION).",
+      "china_angle": "Exposes Chinese state energy majors to Sahel resource-nationalist expropriation alongside Kenya's $63B Mrima Hill rare-earth loss to a US-led consortium."
+    },
+    {
+      "id": "openai-shanghai-supply-chain",
+      "title": "OpenAI Registers First Mainland China Hardware Supply-Chain Unit",
+      "status": "watching",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Filings surfaced Dec 11–12 showing OpenAI registered Aolian (Shanghai) Supply Chain Management (RMB 500k capital, Shanghai FTZ) for consumer AI hardware assembly (Luxshare/Goertek) while ChatGPT/APIs stay blocked (CONFIRMED_ACTION).",
+      "china_angle": "Highlights America's ongoing dependence on China's consumer-electronics manufacturing ecosystem even as AI software/compute decoupling hardens."
+    },
+    {
+      "id": "miit-humanoid-ethics-rules",
+      "title": "MIIT Drafts Consumer Humanoid Robot Ethics Rules ('Emotional Kill Switch')",
+      "status": "watching",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "MIIT (with UBTech, Unitree, AgiBot) unveiled draft mandatory rules banning psychological/romantic dependency in consumer humanoids, requiring a 'one-click' emotional kill switch and encrypted biometric wiping (CONFIRMED_ACTION).",
+      "china_angle": "Sets world-first embodied-AI behavioral guardrails as Chinese humanoid output scales past 100,000 units toward eldercare."
+    },
+    {
+      "id": "kazsat-3r-china-space-export",
+      "title": "CGWIC Wins Kazakhstan's KazSat-3R Satellite Tender, Displacing Russia",
+      "status": "watching",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "China's CGWIC won Kazakhstan's open international tender to build and launch KazSat-3R on a Long March-4—China's first turnkey telecom satellite export to Central Asia, ending Russia's 20-year KazSat monopoly (CONFIRMED_ACTION).",
+      "china_angle": "Demonstrates Chinese state aerospace firms winning competitive commercial tenders in Moscow's traditional backyard."
     }
   ]
 }

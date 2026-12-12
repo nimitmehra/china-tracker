@@ -4,7 +4,7 @@
   "type": "commodity_chokepoint",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "plain_english_explainer": "MOFCOM is China's central trade ministry that administers export licenses and dual-use technology controls across global supply chains. Because China controls roughly 90% of global rare-earth refining and supplies ~85% of India's permanent magnets, MOFCOM licensing decisions directly dictate production risk for Indian EV, wind, and defense manufacturers.",
   "summary": "Nov 2026 baseline (07-india-china-direct): As of November 2026, MOFCOM extended its temporary suspension of secondary rare-earth export curbs by only two months to January 10, 2027, while maintaining strict export licensing on heavy rare earths vital for permanent magnets.",
   "current": {
@@ -21,12 +21,13 @@
         "india-dgtr-igcr-trade-remedies"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-11",
+      "last_checked": "2026-12-12",
       "note_2026-12-07": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular in 36h; Jan 10, 2027 secondary-curb cliff intact (REMX -4.78% Fri).",
       "note_2026-12-08": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular in 36h; Jan 10, 2027 secondary-curb cliff intact.",
       "note_2026-12-09": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular in 36h; Jan 10, 2027 secondary-curb cliff intact.",
       "note_2026-12-10": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular in 36h; Jan 10, 2027 secondary-curb cliff intact.",
-      "note_2026-12-11": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular in 36h; Jan 10, 2027 cliff intact as India sets Dec 14 launch for 500 t/yr Hyderabad magnet plant."
+      "note_2026-12-11": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular in 36h; Jan 10, 2027 cliff intact as India sets Dec 14 launch for 500 t/yr Hyderabad magnet plant.",
+      "note_2026-12-12": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular in 36h; Jan 10, 2027 cliff intact ahead of Dec 14 Hyderabad magnet plant launch."
     }
   ],
   "top_edges": [
@@ -42,7 +43,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "export_control_escalation",
-      "weight": 4.03,
+      "weight": 3.96,
       "directness": 1,
       "last_activated": "2026-11-28",
       "activation_count": 2,

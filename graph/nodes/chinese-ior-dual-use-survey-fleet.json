@@ -4,18 +4,19 @@
   "type": "capability",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-12",
   "plain_english_explainer": "These civilian-flagged Chinese oceanographic, geophysical, and space-tracking ships operate across the Indian Ocean officially for marine science and satellite telemetry. Indian and Western navies classify them as dual-use military-civil fusion assets because seabed bathymetry and thermal-layer mapping directly support People's Liberation Army Navy (PLAN) submarine operations and missile-test monitoring.",
-  "summary": "Nov 2026 baseline (07-india-china-direct): In 2026, Beijing's survey vessels sustain persistent Indian Ocean sweeps and shifted port replenishment calls from Sri Lanka to President Mohamed Muizzu's Maldives under continuous Indian Navy surveillance.",
+  "summary": "2026-12-12: Indian Navy Chief Adm. Krishna Swaminathan warned Dec 11 (REPORTED) that China's expanding Indian Ocean footprint is a permanent reality and regional states could tilt toward Beijing if New Delhi fails to match their capacity needs.",
   "current": {
-    "status": "In 2026, Beijing's survey vessels sustain persistent Indian Ocean sweeps and shifted port replenishment calls from Sri Lanka to President Mohamed Muizzu's Maldives under continuous Indian Navy surveillance."
+    "status": "In 2026, Beijing's survey vessels sustain persistent Indian Ocean sweeps and shifted port replenishment calls from Sri Lanka to President Mohamed Muizzu's Maldives under continuous Indian Navy surveillance.",
+    "indian_navy_warning": "Adm. Swaminathan (Dec 11, REPORTED): China IOR reach is permanent reality; neighbors may tilt to Beijing if India falls short"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "pla-tibetan-xinjiang-lac-infrastructure",
       "type": "two_front_maritime_land",
-      "weight": 3.5,
+      "weight": 3.45,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -24,7 +25,7 @@
     {
       "to": "india-s5-ssbn-deterrent",
       "type": "deterrence_response",
-      "weight": 2.26,
+      "weight": 2.22,
       "directness": 1,
       "last_activated": "2026-12-05",
       "activation_count": 1,
@@ -32,6 +33,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-12",
+      "headline": "Indian Navy Chief Adm. Krishna Swaminathan warned China's IOR footprint is a permanent reality and neighbors could tilt to Beijing if India fails to match their capacity needs.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "News18 (2026-12-11)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-10",
       "headline": "India MoD signed ₹650-crore HAL contract Dec 9 to install upgraded day/night EO/IR sensors on 32 Coast Guard Dorniers to sharpen IOR tracking of Chinese dual-use survey vessels and naval deployments.",

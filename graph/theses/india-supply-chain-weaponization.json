@@ -5,7 +5,7 @@
   "camp_b": "Commercial interdependence keeps trade flowing ($105.93B 9M-2026 deficit) while tactical border/flight normalization stabilizes bilateral business",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "summary": "Weekly audit (Dec 5) maintains leaning_a: India's FY26 imports from China reached $131.63B (>$112B deficit) and Pentagon case-by-case waivers past Jan 1, 2027 validated Beijing's critical-mineral processing chokehold ahead of MOFCOM's Jan 10/27 cliffs.",
   "evidence_for_a": [
     {
@@ -123,7 +123,8 @@
       "sources": [
         "The New Indian Express / PSU Watch / DW (2026-12-10)"
       ]
-    }
+    },
+    "2026-12-12: India's electronic component exports (incl. to China) crossed ₹35,000 crore (~$4.1B); allied rare-earth supply chains broke out via LS Group/Vietnam samarium, EU Wicheeda, and Kenya Mrima Hill (CONFIRMED_ACTION)."
   ],
   "falsifiers": {
     "favors_a_if": [

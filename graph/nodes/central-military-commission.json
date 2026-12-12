@@ -4,13 +4,15 @@
   "type": "institution",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "plain_english_explainer": "The Central Military Commission is the Chinese Communist Party's supreme command organ that directly controls the People's Liberation Army, meaning the armed forces answer to the Party rather than the state. Watching CMC vacancies and PLA Daily loyalty editorials is the primary barometer of Xi Jinping's trust in his senior generals and Beijing's appetite for high-risk military operations.",
-  "summary": "2026-12-11: Despite 5 of 7 CMC seats remaining vacant, CMC OIMC and the Pentagon held the 20th Defense Policy Coordination Talks in Beijing (Dec 10–11) ahead of Xi's Miami G20 trip, while PLAN confirmed YJ-20 hypersonic anti-ship VLS specs and mass-produced swarm drones at Zhuhai.",
+  "summary": "2026-12-12: Pentagon's Dec 12 readout of the 20th US–China DPCT talks (Dec 10–11) revealed a sharper Pacific deterrence tone than Beijing's summary; Peng Liyuan won a 4th CFLAC term after a rare PLA major-general uniform appearance as 5 of 7 CMC seats remain vacant.",
   "current": {
     "status": "As of November 2026, the seven-seat body installed in 2022 remains hollowed out to just two active members—Xi Jinping and Zhang Shengmin—following the January 2026 purges of Zhang Youxia and Liu Zhenli and no operational replacements at October's Fifth Plenum.",
     "dpct_talks": "20th US–China Defense Policy Coordination Talks held in Beijing Dec 10–11",
-    "zhuhai_debuts": "PLAN confirmed YJ-20 skip-glide Mach 5+ VLS profile; CS-200/CS-500 swarm drones showcased"
+    "zhuhai_debuts": "PLAN confirmed YJ-20 skip-glide Mach 5+ VLS profile; CS-200/CS-500 swarm drones showcased",
+    "dpct_readout_delta": "war.gov (Dec 12) reaffirmed Pacific defense readiness & strategic stability—omitted in Beijing's readout",
+    "elite_continuity": "Peng Liyuan re-elected CFLAC vice-chair (Dec 10) after rare PLA major-general uniform appearance"
   },
   "active_triggers": [
     {
@@ -24,16 +26,15 @@
         "type-003-fujian"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-11",
-      "note_2026-12-10": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; Xi signed 60-article Military Strategic Planning Regulations Dec 9 (eff Jan 1, 2027) to keep 2027 force planning on track.",
-      "note_2026-12-11": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; CMC OIMC convened 20th US–China DPCT talks Dec 10–11 ahead of Xi's Miami G20 trip."
+      "last_checked": "2026-12-12",
+      "note_2026-12-12": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; Pentagon's Dec 12 DPCT readout revealed sharper deterrence tone than Beijing's summary."
     }
   ],
   "top_edges": [
     {
       "to": "pla-rocket-force",
       "type": "purge_vs_expansion",
-      "weight": 7.79,
+      "weight": 7.66,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -42,7 +43,7 @@
     {
       "to": "pla-tibetan-xinjiang-lac-infrastructure",
       "type": "frontier_modernization",
-      "weight": 7.79,
+      "weight": 7.66,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -51,7 +52,7 @@
     {
       "to": "type-003-fujian",
       "type": "modernization_continuity",
-      "weight": 7.79,
+      "weight": 7.66,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -60,7 +61,7 @@
     {
       "to": "china-maritime-militia",
       "type": "low_risk_coercion",
-      "weight": 4.67,
+      "weight": 4.6,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -69,6 +70,17 @@
   ],
   "recent_signals": [
     {
+      "date": "2026-12-12",
+      "headline": "Pentagon's Dec 12 DPCT readout exposed sharper US Pacific deterrence framing than Beijing's summary; Peng Liyuan won 4th CFLAC term after rare PLA uniform appearance; 5 of 7 CMC seats remain vacant.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "U.S. Dept of War war.gov (2026-12-12)",
+        "Lianhe Zaobao (2026-12-11)",
+        "The Straits Times (2026-12-10)"
+      ],
+      "significance": "high"
+    },
+    {
       "date": "2026-12-11",
       "headline": "CMC OIMC and Pentagon held 20th Defense Policy Coordination Talks in Beijing (Dec 10–11) ahead of Miami G20; PLAN confirmed YJ-20 hypersonic VLS specs and mass-produced swarm drones at Zhuhai.",
       "epistemic": "CONFIRMED_ACTION",
@@ -76,17 +88,6 @@
         "China MND (2026-12-11)",
         "The Guardian (2026-12-10)",
         "SCMP / Reuters (2026-12-11)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Xi Jinping promulgated 60-article Regulations on Military Strategic Planning Work Dec 9 (eff Jan 1, 2027) codifying CMC strategy and audit control despite 5 vacant seats; Peng Liyuan appeared in PLA uniform with CMC Political Work Dept patch.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "MND / Xinhua (2026-12-09)",
-        "Lianhe Zaobao (2026-12-09)",
-        "SCMP (2026-12-10)"
       ],
       "significance": "high"
     }

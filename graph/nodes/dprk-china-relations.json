@@ -4,19 +4,21 @@
   "type": "arena",
   "cluster": "wider_world",
   "created": "2026-11-30",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "plain_english_explainer": "China is North Korea's economic lifeline and sole treaty ally, but Pyongyang's deepening military partnership with Russia has strained Beijing's leverage. High-level summits between Xi Jinping and Kim Jong-un matter because they signal whether Beijing is reasserting diplomatic influence over the Korean Peninsula ahead of major US–China talks.",
-  "summary": "2026-12-11: North Korea fired short-range ballistic missiles (~900 km) for a second straight day on Dec 10 following US–ROK Nuclear Consultative Group talks, underscoring that Kim Jong-un's Dec 1–3 Beijing visit did not curb Pyongyang's missile tempo.",
+  "summary": "2026-12-12: Following Kim Jong-un's China visit, Daily NK reported a Dandong rush for border-resident IDs (RMB 8,000/day duty-free trade) while NK News spotted two DPRK military attachés at Zhuhai Airshow (REPORTED).",
   "current": {
     "status": "Day 2 of Kim Jong-un Beijing state visit (Dec 2): Zhongnanhai tea chat with Xi, 'important' agreements announced ahead of Miami G20 Trump–Xi talks.",
-    "missile_tempo": "Day-2 ballistic missile launches (~900 km, Dec 10) after ~800 km Dec 9 launches"
+    "missile_tempo": "Day-2 ballistic missile launches (~900 km, Dec 10) after ~800 km Dec 9 launches",
+    "dandong_trade": "Border-resident ID rush in Dandong for RMB 8,000/day duty-free trade (Daily NK, Dec 12, REPORTED)",
+    "zhuhai_attaches": "Two KPA attachés photographed inspecting aero-engine hardware at Zhuhai (NK News, Dec 11, REPORTED)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "xi-jinping",
       "type": "bilateral_summit_leverage",
-      "weight": 2.08,
+      "weight": 2.05,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -24,6 +26,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-12",
+      "headline": "Dandong saw a border-resident ID rush for duty-free trade post-Kim visit (Daily NK, REPORTED) as two KPA attachés were spotted at Zhuhai Airshow (NK News, REPORTED).",
+      "epistemic": "REPORTED",
+      "sources": [
+        "Daily NK (2026-12-12)",
+        "NK News (2026-12-11)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-11",
       "headline": "North Korea fired ballistic missiles (~900 km) for a second straight day Dec 10 after US–ROK NCG talks, a week after Kim Jong-un's Beijing summit; Beijing stayed silent on denuclearization.",
@@ -87,23 +99,17 @@
         "Korea JoongAng Daily / Yonhap (2026-12-02)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "Kim Jong-un arrived in Beijing by armored train Dec 1 for the first formal North Korean state visit since 1982 (with FM Choe Son Hui and Jo Yong Won), positioning Xi ahead of mid-Dec Miami talks with Trump; ROK press (REPORTED) says Kim may ask Xi to convey nuclear-status demands.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Al Jazeera (2026-12-01)",
-        "The Guardian (2026-12-01)",
-        "France 24 (2026-12-01)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "Xinhua and KCNA confirmed Kim Jong-un will pay his first-ever formal 'state visit' to China at Xi Jinping's invitation (armored train Nov 30–Dec 3 per ROK NIS), ahead of mid-December G20 talks.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "Kim Jong-un arrived in Beijing by armored train Dec 1 for the first formal North Korean state visit since 1982 (with FM Choe Son Hui and Jo Yong Won), positioning Xi ahead of mid-D",
       "signal_count": 1
     }
   ]

@@ -4,22 +4,23 @@
   "type": "macro_pillar",
   "cluster": "wider_world",
   "created": "2026-12-10",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "plain_english_explainer": "China is the world's largest crude oil importer, making its fuel demand a primary driver of global oil prices and Middle East geopolitical risk. Sinopec's Economics & Development Research Institute (SEDRI)—the research arm of China's top state refiner—projected in December 2026 that China's oil demand fell a record ~8% in 2026 to 716M metric tons as Iran-war Hormuz disruptions collided with rapid EV adoption, implying Chinese oil demand peaked in 2025 five years ahead of Beijing's 2030 goal.",
-  "summary": "2026-12-11: Brent crude (BZ=F) plunged -6.79% to $84.06/bbl (-20.46% 3M) on US House Iran war-powers vote, Israeli leadership shift, and Sinopec's -8% 2026 China oil-demand forecast (716Mt), while Shandong teapots scrambled to swap Iraqi Basrah cargoes before Dec 31 quota cutoffs.",
+  "summary": "2026-12-12: Brent crude (BZ=F) fell -6.00% 1D to $84.77 (-19.79% 3M) on cooling Middle East risk and Sinopec's -8% 2026 China demand forecast, even as Niger sanctioned CNPC in a $5B Sahel oil stand-off.",
   "current": {
     "demand_2026_proj": "716M metric tons (-8% YoY, steepest drop on record)",
     "demand_2027_proj": "~720M metric tons (slight rebound)",
     "peak_assessment": "2025 (5 years ahead of Beijing's 2030 goal)",
-    "brent_crude": "$84.06/bbl (-6.79% 1D, -8.26% 1W, -20.46% 3M, 2026-12-11)",
-    "teapot_quotas": "Shandong independent refiners swapping Iraqi Basrah cargoes before Dec 31 quota cutoffs"
+    "brent_crude": "$84.77 (-6.00% 1D, -7.49% 1W, -19.79% 3M, 2026-12-11)",
+    "teapot_quotas": "Shandong independent refiners swapping Iraqi Basrah cargoes before Dec 31 quota cutoffs",
+    "africa_supply_risk": "Niger junta sanctioned CNPC over $5B oil proceeds, revoking undeveloped Agadem rights"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "byd",
       "type": "ev_oil_displacement",
-      "weight": 2.46,
+      "weight": 2.42,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 1,
@@ -27,6 +28,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-12",
+      "headline": "Brent crude (BZ=F) fell -6.00% 1D to $84.77 (-19.79% 3M) on cooling Middle East risk and Sinopec's -8% 2026 China demand forecast.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "market-data.json (2026-12-11)",
+        "Desk 09 (2026-12-12)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-11",
       "headline": "Brent (BZ=F) plunged -6.79% to $84.06/bbl (-20.46% 3M) on Iran de-escalation signals and Sinopec's -8% 2026 China demand forecast, forcing Shandong teapots to swap Iraqi cargoes before Dec 31 quota cutoffs.",

@@ -15,7 +15,7 @@
     {
       "to": "eu-hybrid-safeguard-2026-2614",
       "type": "trade_countermeasure",
-      "weight": 4.3,
+      "weight": 4.23,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,

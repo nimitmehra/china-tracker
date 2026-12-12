@@ -4,15 +4,38 @@
   "type": "person",
   "cluster": "wider_world",
   "created": "2026-11-26",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-12",
   "plain_english_explainer": "The Prime Minister of Japan, a conservative leader whose prior remarks on Taiwan and regional security triggered sharp pushback from Beijing. Her diplomatic deep freeze with Xi Jinping illustrates China's willingness to weaponize leader-level access against Tokyo while courting Seoul.",
-  "summary": "Nov 2026 baseline (06-china-wider-world): Faced a frosty reception and zero formal bilateral talks with Xi Jinping at APEC Shenzhen in November 2026, while deepening energy and supply-chain shuttle diplomacy with South Korea's Lee Jae Myung.",
+  "summary": "2026-12-12: PM Sanae Takaichi unveiled a record ¥66.3T ($411B–$413B) FY2027–2031 core defense budget (+54% vs 2022, targeting 3% GDP security outlays) drawing China Daily pushback, while Tokyo targeted ¥1T (~$6.2B) in 'China Plus One' Bangladesh investment anchored by Matarbari port.",
   "current": {
-    "status": "Faced a frosty reception and zero formal bilateral talks with Xi Jinping at APEC Shenzhen in November 2026, while deepening energy and supply-chain shuttle diplomacy with South Korea's Lee Jae Myung."
+    "status": "Faced a frosty reception and zero formal bilateral talks with Xi Jinping at APEC Shenzhen in November 2026, while deepening energy and supply-chain shuttle diplomacy with South Korea's Lee Jae Myung.",
+    "defense_budget_fy27_31": "¥66.3T ($411B–$413B) core defense (+54% vs 2022); ~¥90T broader security targeting 3% GDP by FY2031",
+    "bangladesh_china_plus_one": "JETRO confirmed ¥1T (~$6.2B) 5-yr Bangladesh investment push anchored by Matarbari Deep Sea Port"
   },
   "active_triggers": [],
-  "top_edges": [],
+  "top_edges": [
+    {
+      "to": "china-maritime-militia",
+      "type": "allied_deterrence_buildup",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-12",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Japan set record ¥66.3T FY2027–2031 defense budget and joined US–PH Sama Sama SCS sail."
+    }
+  ],
   "recent_signals": [
+    {
+      "date": "2026-12-12",
+      "headline": "PM Takaichi set record ¥66.3T ($413B) FY2027–2031 core defense budget (+54% vs 2022) and backed ¥1T (~$6.2B) 'China Plus One' Bangladesh investment push.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Nikkei Asia (2026-12-11)",
+        "China Daily (2026-12-12)",
+        "The Daily Star (2026-12-12)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-01",
       "headline": "PLA Daily dedicated a full page (3 articles, Nov 30) attacking Japan's planned revisions to its three core national security documents and Yonaguni missile/ammo buildup (~111 km from Taiwan), as controversial Chinese Consul General in Osaka Xue Jian departed his post Nov 30 without a named successor.",
@@ -53,21 +76,17 @@
         "Crypto Briefing (2026-11-28)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Faced a frosty reception and zero formal bilateral talks with Xi Jinping at APEC Shenzhen in November 2026, while deepening energy and supply-chain shuttle diplomacy with South Korea's Lee Jae Myung.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 06-china-wider-world (2026-11-26)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "Faced a frosty reception and zero formal bilateral talks with Xi Jinping at APEC Shenzhen in November 2026, while deepening energy and supply-chain shuttle diplomacy with South Korea's Lee Jae Myung.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-11",
+      "summary": "Faced a frosty reception and zero formal bilateral talks with Xi Jinping at APEC Shenzhen in November 2026, while deepening energy and supply-chain shuttle diplomacy with South Kor",
       "signal_count": 1
     }
   ]
