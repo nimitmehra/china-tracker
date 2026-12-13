@@ -5,8 +5,8 @@
   "camp_b": "17.2% youth unemployment across 12.7M graduates, sub-8M births, wage compression, and cascading elite purges erode quiet legitimacy and cadre initiative",
   "current_lean": "leaning_b",
   "confidence": "medium",
-  "last_updated": "2026-12-12",
-  "summary": "Weekly audit (Dec 5) maintains leaning_b: Dec 4 education-reform pledges face local fiscal strain, while NRTA's 500,000-microdrama purge under Xi's Qiushi mandate, the Fujian tunnel fire (26 dead), and persistent 'downgraded consumption' sentiment underscore social-contract friction.",
+  "last_updated": "2026-12-13",
+  "summary": "Weekly audit (Dec 12) maintains leaning_b: Qiushi's publication of Xi's cyberspace speech triggered sarcastic netizen backlash (CDT/Zaobao) alongside microdrama censorship, BBC's graduate recruitment-scam investigation, and Weibo diaspora-grief mobilization over Jacky Liang.",
   "evidence_for_a": [
     {
       "date": "2026-11-25",
@@ -62,7 +62,8 @@
         "SCMP / China Daily (2026-12-10/11)"
       ]
     },
-    "2026-12-12: MIIT drafted world-first consumer humanoid ethics rules ('one-click' emotional kill switch, anti-dependency ban) for aging-society care (CONFIRMED_ACTION)."
+    "2026-12-12: MIIT drafted world-first consumer humanoid ethics rules ('one-click' emotional kill switch, anti-dependency ban) for aging-society care (CONFIRMED_ACTION).",
+    "2026-12-13 (CONFIRMED_ACTION): Xi singled out three platform-economy abuses (excessive commissions, forced price cuts, algorithmic inducement) at CEWC to protect merchants and gig workers."
   ],
   "evidence_for_b": [
     {
@@ -148,7 +149,9 @@
         "Lianhe Zaobao / China Daily (2026-12-10)"
       ]
     },
-    "2026-12-12: Vanke's creditor rejection deepened property-wealth drag while China Digital Times documented scrubbing of pre-LNY factory-closure and wage protests (CONFIRMED_ACTION)."
+    "2026-12-12: Vanke's creditor rejection deepened property-wealth drag while China Digital Times documented scrubbing of pre-LNY factory-closure and wage protests (CONFIRMED_ACTION).",
+    "2026-12-12 (Weekly): Qiushi's publication of Xi's cyberspace speech sparked netizen backlash ('banning all online criticism') alongside microdrama censorship, BBC's Dec 10 graduate recruitment-scam expose, and Weibo diaspora-grief mobilization over Jacky Liang (CONFIRMED_ACTION / CORROBORATED_PATTERN).",
+    "2026-12-13 (CONFIRMED_ACTION): Hong Kong Press Freedom Index fell to a record low of 40.2/100 (HKJA)."
   ],
   "falsifiers": {
     "favors_a_if": [

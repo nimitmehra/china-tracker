@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "pla_maritime",
   "created": "2026-12-07",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "plain_english_explainer": "China's eight major state-owned defense conglomerates—including AVIC (aircraft), CETC (electronics), Norinco (land systems), CSSC (shipbuilding), and CASC/CASIC (missiles and space)—that manufacture the PLA's hardware. Tracking their annual revenues shows whether Beijing's military anti-corruption purges are actually slowing factory-floor weapons output.",
   "summary": "2026-12-12: At Zhuhai Airshow, CASIC unveiled an export 'Sea Defence Combat System' linking satellites/drones to YJ-12E/YJ-18E anti-ship missiles, while Weibo photos showed two DPRK attachés inspecting aero-engine hardware (REPORTED).",
   "current": {
@@ -17,7 +17,7 @@
     {
       "to": "central-military-commission",
       "type": "tests",
-      "weight": 4.6,
+      "weight": 4.52,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -26,7 +26,7 @@
     {
       "to": "type-076-sichuan",
       "type": "produces",
-      "weight": 4.6,
+      "weight": 4.52,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -34,6 +34,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-13",
+      "headline": "CASC unveils full-arsenal CH-9 heavy combat drone at Zhuhai; US INDOPACOM warns — CASC debuted the 5-ton, 40+ hr endurance CH-9 drone with anti-ship/strike/A2A weapons alongside CITIC's J-20 hardened shelter; INDOPACOM warned Dec 13 of an 'evolving challenge' (CONFIRMED_ACTION). Separately, Burkina Faso paraded Chinese A200 rockets and LY-80 SAMs (REPORTED).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-12/13)",
+        "The Japan Times (2026-12-13)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-12",
       "headline": "CASIC unveiled an export 'Sea Defence Combat System' (YJ-12E/YJ-18E) at Zhuhai Airshow; Weibo photos showed two DPRK attachés inspecting aero-engine hardware (REPORTED).",

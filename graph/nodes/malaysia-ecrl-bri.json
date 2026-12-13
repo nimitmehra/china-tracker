@@ -1,0 +1,40 @@
+{
+  "id": "malaysia-ecrl-bri",
+  "name": "Malaysia East Coast Rail Link (ECRL)",
+  "type": "infrastructure",
+  "cluster": "wider_world",
+  "importance": "high",
+  "last_updated": "2026-12-13",
+  "plain_english_explainer": "The East Coast Rail Link (ECRL) is an $18 billion, China-built and financed railway connecting Malaysia's east coast to the Kuala Lumpur corridor and Port Klang under Beijing's Belt and Road Initiative (BRI). Cancelled in 2018 over cost concerns and renegotiated, its launch is a major visible BRI infrastructure win in Southeast Asia.",
+  "summary": "Malaysian PM Anwar Ibrahim inaugurated Phase 1 commercial passenger service on the $18B China-backed ECRL (520 km, 16 stations, Gombak to Kota Bharu) on Dec 12, 2026, with >100,000 tickets sold; Phase 2 to Port Klang (665 km) is scheduled for Jan 2028.",
+  "current": {
+    "phase_1_status": "Commercial passenger service launched 2026-12-12",
+    "cost_usd_b": 18,
+    "phase_2_target": "2028-01"
+  },
+  "top_edges": [
+    {
+      "to": "china-merchants-port-holdings",
+      "type": "connects_to",
+      "weight": 3.0,
+      "directness": 2,
+      "last_activated": "2026-12-13",
+      "activation_count": 2,
+      "context": ""
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-13",
+      "headline": "Malaysia's $18B China-backed ECRL begins Phase 1 commercial operations — PM Anwar Ibrahim inaugurated the 520 km Gombak-Kota Bharu line (16 stations, 160 km/h, cutting travel from 7h to ~4h), handing Beijing a visible ASEAN BRI win despite setbacks in Africa.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "The Straits Times (2026-12-12)",
+        "CNA (2026-12-12)",
+        "Xinhua (2026-12-12)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "active_triggers": []
+}

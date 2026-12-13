@@ -1,0 +1,60 @@
+{
+  "id": "uk-china-strategic-thaw",
+  "name": "UK–China Diplomatic & Defense Strategic Thaw",
+  "type": "geopolitical_arena",
+  "cluster": "wider_world",
+  "created": "2026-12-12",
+  "last_updated": "2026-12-13",
+  "plain_english_explainer": "After years of diplomatic freeze over Hong Kong, Xinjiang, and espionage allegations, the UK Labour government is pursuing a pragmatic 'guardrails plus engagement' reset with Beijing ahead of the 55th anniversary of ambassadorial ties in 2027. While London seeks trade, AI, finance, and climate stability to hedge US tariff volatility, British intelligence still flags Chinese-funded university research, creating a sharp gap between Beijing's cooperative rhetoric and London's cautious deconfliction posture.",
+  "summary": "2026-12-12: UK NSA Jonathan Powell met Chinese FM Wang Yi in Beijing on Dec 11 alongside a UK–China Defense Strategic Dialogue; Beijing touted 'expanded defense cooperation' while London downplayed talks as routine deconfliction with no binding commitments.",
+  "current": {
+    "diplomatic_status": "UK NSA Jonathan Powell met FM Wang Yi in Beijing (2026-12-11) ahead of Miami G20",
+    "defense_dialogue": "UK–China Defense Strategic Dialogue held 2026-12-11; London stresses routine deconfliction only",
+    "security_friction": "UK intelligence flagged Chinese-funded university research the same week"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "mss-cgtri-academic-espionage",
+      "type": "security_friction",
+      "weight": 2.42,
+      "directness": 1,
+      "last_activated": "2026-12-11",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): UK intelligence flagged Chinese-funded university research the same week London held diplomatic and defense deconfliction talks in Beijing."
+    },
+    {
+      "to": "xi-jinping",
+      "type": "diplomatic_hedging",
+      "weight": 2.42,
+      "directness": 1,
+      "last_activated": "2026-12-11",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): UK NSA Jonathan Powell met FM Wang Yi in Beijing (Dec 11) alongside a Defense Strategic Dialogue as Beijing locks in European ballast ahead of Xi's Miami G20 meeting with Trump."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-13",
+      "headline": "UK publicly rebuts Beijing's framing of 'new military ties' after Dec 11 talks — On Dec 12, UK defense officials stressed no pacts or new military commitments were made, calling the Dec 11 session a routine Defence Strategic Dialogue to avoid miscalculation.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Al Jazeera (2026-12-12)",
+        "Newswav / Investing.com (2026-12-12)"
+      ],
+      "significance": "high"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "UK NSA Jonathan Powell met FM Wang Yi in Beijing and UK–China defense ministries held a Defense Strategic Dialogue; Beijing framed talks as expanding defense cooperation while London downplayed them as routine deconfliction with no binding commitments.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-12)",
+        "The Straits Times (2026-12-11)",
+        "China Daily (2026-12-11)",
+        "Anadolu Agency (2026-12-11)"
+      ],
+      "significance": "high"
+    }
+  ]
+}

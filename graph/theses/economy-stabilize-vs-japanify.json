@@ -5,8 +5,8 @@
   "camp_b": "Fourth-year property collapse (-21.6%), stalled retail (+0.4%), and 1.62% 10Y CGB yields lock China into a prolonged balance-sheet deflation trap",
   "current_lean": "leaning_b",
   "confidence": "high",
-  "last_updated": "2026-12-12",
-  "summary": "Weekly audit (Dec 5) maintains leaning_b: 10Y CGB deflation pricing (1.55%–1.58%), LGFV freezes, US/EU trade/IP walls (Panasonic USITC suit, EU tyres/thermal paper duties), and retail margin leverage (>RMB 2.2T) outweigh state industrial consolidation and education-reform pledges.",
+  "last_updated": "2026-12-13",
+  "summary": "Weekly audit (Dec 12) maintains leaning_b: 10Y CGB yield at 1.516%–1.518% (2 bps above the 1.50% Japanification trigger), Vanke bondholders rejecting a 3-yr deferral (~80% opposed), and State Council crypto/stablecoin capital-flight curbs (effective Jan 1, 2027) outweigh Hong Kong office/gold-custody inflows and CREA/ISETS clean-energy peaking.",
   "evidence_for_a": [
     {
       "date": "2026-11-26",
@@ -92,7 +92,8 @@
         "market-data.json (2026-12-11)"
       ]
     },
-    "2026-12-12: Brazil priced LatAm's first sovereign Panda bond (RMB 4.5B at 2.60%–2.99%); Meituan (+6.13%) and KWEB (+3.27%) rallied on 2027 income-support pledges (CONFIRMED_ACTION)."
+    "2026-12-12: Brazil priced LatAm's first sovereign Panda bond (RMB 4.5B at 2.60%–2.99%); Meituan (+6.13%) and KWEB (+3.27%) rallied on 2027 income-support pledges (CONFIRMED_ACTION).",
+    "2026-12-08 (Weekly): CREA/ISETS expert survey (>50% say China coal/oil peaked; 83% expect exceeding 2035 NDCs) alongside >2,500 GW installed renewables underscores structural green-industrial scale (CONFIRMED_ACTION)."
   ],
   "evidence_for_b": [
     {
@@ -193,7 +194,9 @@
         "market-data.json (2026-12-11)"
       ]
     },
-    "2026-12-12: Bondholders rejected Vanke's 3-yr MTN004 deferral (~80% opposed, 30-day grace period); 10Y CGB hit 1.516%–1.518%; Chinese aluminum hit 18-month low and copper fell -14.11% 1M on failed winter restocking (CONFIRMED_ACTION)."
+    "2026-12-12: Bondholders rejected Vanke's 3-yr MTN004 deferral (~80% opposed, 30-day grace period); 10Y CGB hit 1.516%–1.518%; Chinese aluminum hit 18-month low and copper fell -14.11% 1M on failed winter restocking (CONFIRMED_ACTION).",
+    "2026-12-09 (Weekly): State Council's first dedicated Cross-Border Gambling Regulations (effective Jan 1, 2027) explicitly target crypto/stablecoins ('U merchants'/USDT) to stem yuan capital flight as 10Y CGB yields hover near 1.50% (CONFIRMED_ACTION).",
+    "2026-12-13 (CONFIRMED_ACTION): MoF authorized 2027 local special bonds to clear overdue corporate arrears, yet 10Y CGB stayed pinned at 1.52%-1.55% and industrial metals flushed (Aluminum -2.95% 1D, Copper -12.92% 1M, Iron Ore <$90/t)."
   ],
   "falsifiers": {
     "favors_a_if": [

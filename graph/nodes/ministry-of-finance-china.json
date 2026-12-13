@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-13",
   "plain_english_explainer": "China's cabinet-level fiscal ministry that manages central government budgets, sovereign and special treasury bond issuance, tax policy, and local government debt quotas. It is the primary institution capable of deploying direct fiscal stimulus or restructuring off-balance-sheet municipal debt when monetary easing loses traction.",
   "summary": "Nov 2026 baseline (02-domestic-economy-sectors): Entering the 15th Five-Year Plan (2026–2030), the MoF is prioritizing execution of previously allocated special treasury bonds and the RMB 10 trillion LGFV hidden-debt swap rather than unveiling a sudden late-2026 headline stimulus package.",
   "current": {
@@ -15,14 +15,33 @@
     {
       "to": "local-government-financing-vehicles",
       "type": "debt_swap",
-      "weight": 9.57,
+      "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-11-26",
-      "activation_count": 5,
+      "last_activated": "2026-12-13",
+      "activation_count": 7,
       "context": "RMB 10T special bond swap cuts LGFV borrowing costs >250 bps while phasing out legacy shells."
+    },
+    {
+      "to": "china-cgb-lgfv-debt-complex",
+      "type": "drives",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-13",
+      "activation_count": 2,
+      "context": ""
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-13",
+      "headline": "MoF authorizes local special-purpose bonds to clear overdue corporate bills in 2027 — Following the Dec 9-10 CEWC, Finance Minister Lan Fo'an's MoF directed local special bonds (normally for infrastructure) to pay off overdue government arrears owed to enterprises while extending ultra-long treasury bonds and maintaining a ban on hidden debt.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "China Daily Asia (2026-12-13)",
+        "Yicai Global (2026-12-13)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-02",
       "headline": "MoF set its sixth 2026 Hong Kong offshore yuan ('dim sum') sovereign bond sale for Dec 9 (RMB 9B / ~$1.35B) as Premier Li Qiang hosted IMF, World Bank, and OECD heads at the Xiamen '1+10' Dialogue.",

@@ -4,7 +4,7 @@
   "type": "state_entity",
   "cluster": "markets_commodities",
   "created": "2026-12-05",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "plain_english_explainer": "China Mineral Resources Group (CMRG) is Beijing's centralized state-owned iron-ore buyer, created to pool Chinese steelmakers' purchasing power against global mining giants like BHP, Rio Tinto, and Fortescue. When CMRG freezes purchases from a miner, it uses China's ~70% share of seaborne iron-ore demand to force price concessions and shift contracts toward yuan settlement.",
   "summary": "2026-12-12: Chinese aluminum hit an 18-month low (ALI=F -10.13% 1M to $2,901/t), copper fell -1.57% 1D / -14.11% 1M ($5.389), and iron ore slipped (SMM) as winter steel restocking failed.",
   "current": {
@@ -12,20 +12,23 @@
     "total_port_iron_ore_mt": "155-167",
     "cfr_iron_ore_usd_t": "90-92",
     "bdry_1d": "-2.88% ($13.48, 2026-12-10)",
-    "iron_ore_62fe": "$88.60–$88.95/t (Dalian 640.50 CNY/t, multi-week low on 2026-12-08)",
+    "iron_ore_62fe": "<$90/t",
     "fortescue_status": "CMRG 5-month shipment freeze intact, yet Fortescue launched RMB 3B Panda bond to tap cheap onshore liquidity.",
     "iron_ore_62fe_sgx": "$88.5–$89.2/t (2026-12-11; Dalian <643 CNY/t)",
     "nov_steel_exports": "10.72Mt (+8.8% MoM; 106.22Mt YTD; GACC Jan 1 compliance rules)",
     "aluminum_futures": "$2,901/t (+0.88% 1D, -10.13% 1M; China spot 18-month low, SMM Dec 12)",
     "copper_futures": "$5.389 (-1.57% 1D, -14.11% 1M, 2026-12-11)",
-    "iron_ore_trend": "Slipped on failed winter steel restocking (SMM, Dec 11)"
+    "iron_ore_trend": "Slipped on failed winter steel restocking (SMM, Dec 11)",
+    "aluminum_usd_t": 2791.0,
+    "copper_usd_lb": 5.464,
+    "nov_steel_exports_mt": 10.72
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "deflation_demand_proxy",
-      "weight": 2.22,
+      "weight": 2.19,
       "directness": 1,
       "last_activated": "2026-12-05",
       "activation_count": 1,
@@ -33,6 +36,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-13",
+      "headline": "Industrial metals flush (Aluminum -2.95% 1D, Copper -12.92% 1M, Iron Ore <$90/t) as steel exports rebound — SHFE led broad selloff on weak winter restocking (port iron ore >156M t, <10% steel mills profitable), while Nov Chinese finished steel exports rebounded +8.8% MoM to 10.72M tonnes.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "market-data.json (2026-12-11)",
+        "Shanghai Metals Market (2026-12-12)",
+        "MEsteel/GACC (2026-12-12)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-12",
       "headline": "Chinese aluminum hit an 18-month low (ALI=F -10.13% 1M), copper fell -1.57% 1D / -14.11% 1M ($5.389), and iron ore slipped as winter restocking fizzled.",

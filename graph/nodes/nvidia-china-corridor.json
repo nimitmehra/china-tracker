@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "plain_english_explainer": "This corridor encompasses US Commerce Department (BIS) export controls governing Nvidia's AI chips—from banned flagship Blackwell processors to contested H20/H200 licenses and overseas cloud rentals—and their spillover onto global partners like TSMC and ASML. It matters because every tightening or loophole in this policy corridor directly dictates both Chinese frontier AI compute access and the pace of Beijing's irreversible pivot to domestic silicon.",
   "summary": "2026-12-12: US Commerce insiders told CBS News (REPORTED) Jensen Huang's clout slowed China chip-smuggling probes, even as Congress folded strict chip-control bills into the FY2027 NDAA; NVDA at $127.53 (+1.56% 1D, -26.59% 1M).",
   "current": {
@@ -15,7 +15,9 @@
     "legal_exposure": "Megaspeed grand jury subpoena + Taiwan shipment fine warning",
     "overseas_policy": "Lease-only Vera Rubin racks for overseas regional clouds with Fleet Intelligence tracking (Dec 10)",
     "black_market_b300": "Reportedly +30% to $2.7M–$3.0M/rack via WeChat/HK warehouses (REPORTED)",
-    "enforcement_friction": "Commerce insiders alleged Nvidia clout slowed China smuggling probes (CBS News, Dec 12, REPORTED)"
+    "enforcement_friction": "Commerce insiders alleged Nvidia clout slowed China smuggling probes (CBS News, Dec 12, REPORTED)",
+    "nvda_usd": 127.53,
+    "nvda_1m": "-26.59%"
   },
   "active_triggers": [],
   "top_edges": [
@@ -31,7 +33,7 @@
     {
       "to": "smic",
       "type": "compute_wall_spillover",
-      "weight": 7.38,
+      "weight": 7.25,
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 3,
@@ -40,7 +42,7 @@
     {
       "to": "megaspeed-international",
       "type": "export_control_leakage",
-      "weight": 7.25,
+      "weight": 7.13,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 3,
@@ -49,7 +51,7 @@
     {
       "to": "deepseek",
       "type": "export_control_escalation",
-      "weight": 4.68,
+      "weight": 4.6,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 2,
@@ -57,6 +59,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-13",
+      "headline": "Nvidia retains physical ownership of regional cloud hardware with location tracking; NVDA -26.59% 1M — Nvidia confirmed ownership-retention shift amid Megaspeed fallout and Lutnick-Bessent cabinet feud (REPORTED), while Wedbush warned black-market China GPU prices may exceed reported levels.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "The Hindu / Taipei Times (2026-12-12)",
+        "market-data.json (2026-12-11)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-12",
       "headline": "US Commerce insiders alleged Jensen Huang's clout slowed China chip-smuggling probes (CBS News, REPORTED) as Congress folded strict chip-control acts into FY2027 NDAA.",
@@ -66,28 +78,6 @@
         "Global Times (2026-12-12)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "Jensen Huang pledged Dec 10 (House Intel) to lease—never sell—Vera Rubin racks to overseas regional clouds with Fleet Intelligence tracking; NVDA fell -5.46% on Nscale financing pause while black-market B300 prices reportedly jumped ~30%.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SCMP (2026-12-11)",
-        "CBS News / NPR (2026-12-10/11)",
-        "Reuters / BBC (2026-12-11)",
-        "market-data.json (2026-12-11)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Nvidia delayed Form 10-Q cut Jensen Huang's salary to $1 through FY2028, disclosed Megaspeed federal grand jury subpoena, and flagged potential material US fines over Taiwan shipments; ex-Supermicro director sued over alleged USTC deal.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Nvidia Form 10-Q / Reuters (2026-12-10)",
-        "CNBC / NBC News (2026-12-09/10)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [

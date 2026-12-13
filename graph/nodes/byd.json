@@ -4,23 +4,25 @@
   "type": "company_champion",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-13",
   "plain_english_explainer": "BYD is China's largest electric-vehicle and plug-in hybrid automaker, vertically integrated from battery cells to finished cars. Its pricing behavior and overseas factory acquisitions serve as a real-time diagnostic of China's domestic auto price war and Beijing's strategy for routing industrial exports around Western tariff barriers.",
   "summary": "2026-12-11: China's Jan–Nov 2026 vehicle exports topped 10.303M units (+62.4% YoY, $190.6B, 50.2% NEV share—first time >10M and >50% NEV); MIIT proposed a mandatory 60-min post-crash 'no fire' EV battery rule (eff. 2028) as BYD's sodium-ion BESS passed UL 9540A-2026 (1211.HK +1.63%).",
   "current": {
     "status": "1211.HK HK$55.75 (-6.93% 1D, -22.94% 1M); Nov sales 500,170 (domestic ~-6% YoY, exports +31% YoY to 172,834); likely to miss 5.0M–5.5M 2026 target.",
-    "hk_price": "HK$53.45 (-2.82% 1D, -25.71% 1M, 2026-12-09)",
+    "hk_price": 56.15,
     "stock_hk": "HK$55.25 (+3.37% 1D, -20.16% 1M, 2026-12-10)",
     "share_price_hkd": "56.15 (+1.63% 1D, -16.88% 1M, 2026-12-11)",
     "china_auto_exports_ytd": "10.303M units Jan–Nov 2026 (+62.4% YoY, $190.6B, 50.2% NEV share)",
-    "sodium_ion_safety": "BYD sodium-ion BESS passed UL 9540A-2026 fire test (2026-12-10)"
+    "sodium_ion_safety": "BYD sodium-ion BESS passed UL 9540A-2026 fire test (2026-12-10)",
+    "change_1d": "+1.63%",
+    "change_1m": "-16.88%"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "byd-global-factories",
       "type": "tariff_bypass_expansion",
-      "weight": 7.66,
+      "weight": 7.53,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -29,7 +31,7 @@
     {
       "to": "eu-hybrid-safeguard-2026-2614",
       "type": "export_surge_friction",
-      "weight": 7.38,
+      "weight": 7.25,
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 3,
@@ -37,6 +39,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-13",
+      "headline": "BYD joins national solid-state battery safety-standard drafting (+1.63% 1D) as EV perks war hits 20% — BYD (1211.HK +1.63% 1D to HK$56.15, -16.88% 1M) joined CATL in SSB safety-standard drafting (CONFIRMED_ACTION) while rivals deployed 18%-20%+ non-cash perks to dodge price-war scrutiny (REPORTED).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "BigGo Finance (2026-12-12)",
+        "SCMP (2026-12-13)",
+        "market-data.json (2026-12-11)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-11",
       "headline": "China Jan–Nov auto exports topped 10.303M units (+62.4% YoY, 50.2% NEV); MIIT proposed mandatory 60-min post-crash 'no fire' battery rule (eff. 2028) and BYD sodium-ion BESS passed UL 9540A-2026.",
@@ -65,16 +78,6 @@
       "sources": [
         "market-data.json (2026-12-09)",
         "Caixin Global (2026-12-09)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-06",
-      "headline": "BYD Energy Storage's 'Magic Cube' sodium-ion grid battery passed UL 9540A-2026 fire-propagation test (zero spread over 22h >1,300°C burn, Dec 4), unlocking export bankability under China's 2026-2028 tax exemption; 1211.HK at HK$54.75 (-27.68% 1M).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "CnEVPost (2026-12-04)",
-        "Automotive World (2026-12-04)"
       ],
       "significance": "high"
     }

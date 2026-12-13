@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,10 +13,10 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-12",
-      "brief_appearances_14d": 15,
+      "last_seen": "2026-12-13",
+      "brief_appearances_14d": 16,
       "urgency": "high",
-      "summary": "KMT and DPP mobilized for 8 March 2027 legislative by-elections as Taiwan MOFA defended €21M Lithuania investment amid Vilnius office-renaming talk; PLA air sorties hit 0 on Dec 12 (7 PLAN + 2 official ships, CONFIRMED_ACTION).",
+      "summary": "Yunlin recount (Dec 12) confirmed DPP's Liu Chien-kuo won by 173 votes; Taiwan MND logged 2nd straight day of 0 PLA air sorties (7 PLAN + 1 official ship) as MAC warned of Xiamen loan-and-ID scheme (CONFIRMED_ACTION).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race."
     },
     {
@@ -24,10 +24,10 @@
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-12",
-      "brief_appearances_14d": 15,
+      "last_seen": "2026-12-13",
+      "brief_appearances_14d": 16,
       "urgency": "high",
-      "summary": "Brent (BZ=F) fell -6.00% 1D to $84.77 (-19.79% 3M) on cooling Middle East risk and Sinopec's -8% 2026 China demand forecast, while US Treasury Sec. Bessent noted cooperative Chinese banking channels on Iranian oil (CONFIRMED_ACTION).",
+      "summary": "US Treasury Sec. Bessent declared Dec 12 the naval blockade halted Iranian crude exports to China (corroborated by Iran International: loadings stopped post-Oct, non-oil trade -70% YoY); Brent plunged -7.92% 1D to $83.04/bbl as Iran's president signaled readiness to end the war (CONFIRMED_ACTION).",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions."
     },
     {
@@ -55,7 +55,7 @@
     {
       "id": "mv-star-line-bay-of-bengal-proliferation",
       "title": "MV Star Line China-to-Bangladesh Rocket-Fuel Oxidizer Seizure",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
       "brief_appearances_14d": 1,
@@ -134,8 +134,8 @@
       "title": "UN High Seas Treaty (BBNJ) Secretariat Contest & Post-COP31 Climate Friction",
       "status": "event_section",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-07",
-      "brief_appearances_14d": 3,
+      "last_seen": "2026-12-12",
+      "brief_appearances_14d": 4,
       "urgency": "high",
       "summary": "Promoted to event_section (3 appearances in 14d): Ahead of UN High Seas Treaty (BBNJ) COP1, Beijing attacked a US-backed merged Chile–Belgium secretariat bid as an 'unauthorized backroom deal' while lobbying for Xiamen (Dec 6, CONFIRMED_ACTION).",
       "china_angle": "Highlights Beijing's bid to anchor multilateral environmental institutions as Washington retreats, and Western-LatAm coordination to block it."
@@ -178,8 +178,8 @@
       "title": "NRTA Purge of ~500,000 AI Microdramas & Xi's Qiushi Cyberspace Mandate",
       "status": "watching",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-12",
+      "brief_appearances_14d": 2,
       "urgency": "medium",
       "summary": "NRTA scrubbed nearly 500,000 'harmful, vulgar' microdramas (>90% of 2026 releases AI-generated) from Douyin, Tencent, Kuaishou, and Hongguo, operationalizing Xi Jinping's Dec 1 Qiushi Issue No. 23 article framing internet ideological control as a core national-security pillar.",
       "china_angle": "Shows how rapidly generative-video AI flooded China's consumer internet and how aggressively Beijing is policing AI content and deepfake likenesses."
@@ -255,10 +255,10 @@
       "title": "China Commercial HTS Fusion Milestone (Energy Singularity HH70)",
       "status": "watching",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-13",
+      "brief_appearances_14d": 2,
       "urgency": "medium",
-      "summary": "Shanghai startup Energy Singularity ran its HH70 high-temperature superconducting tokamak for a record 11,339 seconds (~3h 9m) at 10M C on Dec 8 (CONFIRMED_ACTION)—a magnet/cooling endurance milestone (not net-energy ignition) that sparked Chinese fusion-stock rallies.",
+      "summary": "Energy Singularity's HH70 all-HTS tokamak ran 19,835 seconds (~5.5 hrs) on Dec 11, smashing Japan's 23-year TRIAM-1M world record (18,974s) — first private firm to set the record (CONFIRMED_ACTION).",
       "china_angle": "De-risks China's private superconducting-magnet fusion stack ahead of HH170 and highlights rapid private-capital mobilization in frontier energy."
     },
     {
@@ -266,10 +266,10 @@
       "title": "US House Bipartisan Ban on Chinese Connected Vehicles Through 2042 (H.R. 8730)",
       "status": "event_section",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-13",
+      "brief_appearances_14d": 2,
       "urgency": "high",
-      "summary": "US House passed H.R. 8730 by voice vote Dec 9 barring imports, manufacture, and sales of Chinese-linked connected vehicles, software, and hardware through ~2042 (20%->15% equity cap); bill heads to Senate (CONFIRMED_ACTION).",
+      "summary": "MOFCOM summoned GM and other US automakers on Dec 12 to protest their lobbying for H.R. 8730, warning of 'necessary measures' (CONFIRMED_ACTION).",
       "china_angle": "Locks Chinese automakers (BYD, Geely) out of the US market for a generation and threatens Western OEMs with Chinese software JVs."
     },
     {
@@ -277,8 +277,8 @@
       "title": "State Council Crypto & Cross-Border Gambling Capital-Flight Decree",
       "status": "watching",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-12",
+      "brief_appearances_14d": 2,
       "urgency": "medium",
       "summary": "34-article State Council decree signed by Premier Li Qiang (eff Jan 1, 2027) outlaws crypto/USDT transfers and underground payment channels for cross-border gambling, imposing bank reporting and 6-month to 3-year travel bans (CONFIRMED_ACTION).",
       "china_angle": "Hands Beijing a sharp new statutory tool to choke off stablecoin-based capital flight amid domestic economic stress."
@@ -288,10 +288,10 @@
       "title": "Miami G20 Trump–Xi Summit & Jan 10 Trade-Truce Extension",
       "status": "event_section",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12",
-      "brief_appearances_14d": 2,
+      "last_seen": "2026-12-13",
+      "brief_appearances_14d": 4,
       "urgency": "high",
-      "summary": "MPS announced 26 arrests in cross-border fentanyl-precursor cases (RMB 4.5M) on Dec 12 as a pre-summit deliverable 24h before Xi–Trump Miami talks, while Pentagon's Dec 12 DPCT readout maintained sharp Pacific deterrence framing (CONFIRMED_ACTION).",
+      "summary": "Xi departed Beijing Dec 13 with Cai Qi, Wang Yi, and He Lifeng for Dec 14-15 Miami G20 and Dec 15 Trump dinner, while the White House capped expectations ('no major announcements', CONFIRMED_ACTION).",
       "china_angle": "Preserves tactical tariff calm into 2027 even as structural US tech, connected-vehicle, and supply-chain walls harden."
     },
     {
@@ -299,10 +299,10 @@
       "title": "CEWC 2026 First-Ever AI Job-Displacement Mandate & Income-First Pivot",
       "status": "event_section",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-13",
+      "brief_appearances_14d": 2,
       "urgency": "high",
-      "summary": "Dec 9–10 Central Economic Work Conference paired 'AI Plus' with Beijing's first-ever mandate to monitor and cushion AI/automation job losses alongside 'appropriately accommodative' monetary policy (CONFIRMED_ACTION).",
+      "summary": "AI-bust concerns reached Xi's agenda as state media warned against idle compute hubs and CEWC elevated 'employment-first' amid BBC's 500-applications graduate profile (REPORTED).",
       "china_angle": "Signals rapid AI/robotics adoption is colliding with youth unemployment and weak household spending."
     },
     {
@@ -381,6 +381,39 @@
       "urgency": "medium",
       "summary": "China's CGWIC won Kazakhstan's open international tender to build and launch KazSat-3R on a Long March-4—China's first turnkey telecom satellite export to Central Asia, ending Russia's 20-year KazSat monopoly (CONFIRMED_ACTION).",
       "china_angle": "Demonstrates Chinese state aerospace firms winning competitive commercial tenders in Moscow's traditional backyard."
+    },
+    {
+      "id": "india-canada-cepa-china-diversification",
+      "title": "India–Canada CEPA & North American Tariff Edge Over China",
+      "status": "watching",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "India and Canada concluded CEPA on Dec 12 (Modi-Carney in Ottawa), scrapping 18-20% Canadian tariffs on Indian textiles across 97.77% of tariff lines to gain a cost edge over Chinese rivals (CONFIRMED_ACTION).",
+      "china_angle": "Accelerates North American supply-chain diversification away from Chinese labor-intensive exports."
+    },
+    {
+      "id": "stormbamboo-himalayan-cyber-ops",
+      "title": "StormBamboo China-Nexus Cyber Espionage via Nepal–Tibet Flood Lures",
+      "status": "watching",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "China-linked APT StormBamboo abused a compromised Nepali provincial email and Indian government/academic domains to deploy Sliver against 200+ Nepali/Tibetan targets using flood lures (REPORTED).",
+      "china_angle": "Demonstrates low-attribution Himalayan cyber-espionage targeting Tibetan diaspora and Nepali governance."
+    },
+    {
+      "id": "pla-africa-arms-exports-sahel",
+      "title": "Chinese Precision-Strike & Air-Defense Arms Exports to Sahel Juntas",
+      "status": "watching",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Burkina Faso paraded newly acquired Chinese A200 200km-class guided rockets and LY-80 (export HQ-16) air-defense systems at its National Day parade (REPORTED).",
+      "china_angle": "Shows West African juntas deepening reliance on Chinese military hardware even while pressuring Chinese state oil firms."
     }
   ]
 }

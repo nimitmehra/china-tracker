@@ -19,7 +19,7 @@
     {
       "to": "deepseek",
       "type": "native_compute_stack",
-      "weight": 9.57,
+      "weight": 9.42,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -28,7 +28,7 @@
     {
       "to": "smic",
       "type": "fab_capacity_ceiling",
-      "weight": 2.5,
+      "weight": 2.46,
       "directness": 1,
       "last_activated": "2026-12-12",
       "activation_count": 1,

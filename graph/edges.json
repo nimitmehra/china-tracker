@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "edges": [
     {
       "from": "anti-involution-campaign",
@@ -16,10 +16,11 @@
       "to": "shanghai-municipal-leadership",
       "type": "governance_vacuum",
       "directness": 1,
-      "activation_count": 6,
-      "last_activated": "2026-12-05",
+      "activation_count": 7,
+      "last_activated": "2026-12-13",
       "weight": 10.0,
-      "context": "REPORTED (+0.5): CSRC review of Chen-linked tech funds reportedly halted StepFun and Infinigence HK IPOs."
+      "context": "REPORTED (+0.5): CSRC review of Chen-linked tech funds reportedly halted StepFun and Infinigence HK IPOs.",
+      "note": "WSJ linked Chen purge to AI-policy clashes; CCDI summoning Shanghai AI execs (REPORTED)."
     },
     {
       "from": "china-maritime-militia",
@@ -52,16 +53,6 @@
       "context": "CONFIRMED_ACTION (+2.0): Vanke bondholders rejected 3-yr MTN004 deferral (~80% opposed), granting 30-day grace period as 10Y CGB hit 1.516%."
     },
     {
-      "from": "deepseek",
-      "to": "nvidia-china-corridor",
-      "type": "efficiency_shock",
-      "directness": 1,
-      "activation_count": 5,
-      "last_activated": "2026-11-29",
-      "weight": 10.0,
-      "context": "Near-frontier Chinese MoE efficiency (~3% LiveBench gap) pressures Western AI capex & Nvidia (-34.5% 3M)."
-    },
-    {
       "from": "eu-hybrid-safeguard-2026-2614",
       "to": "byd-global-factories",
       "type": "localization_pressure",
@@ -76,10 +67,22 @@
       "to": "nvidia-china-corridor",
       "type": "smuggling_enforcement",
       "directness": 1,
-      "activation_count": 12,
-      "last_activated": "2026-12-09",
+      "activation_count": 13,
+      "last_activated": "2026-12-13",
       "weight": 10.0,
-      "context": "CONFIRMED_ACTION (+2.0): DOJ Dec 8 superseding indictment charged Megaspeed-linked Shuwei Shao in $2.5B Nvidia B200/H200 smuggling case."
+      "context": "CONFIRMED_ACTION (+2.0): DOJ Dec 8 superseding indictment charged Megaspeed-linked Shuwei Shao in $2.5B Nvidia B200/H200 smuggling case.",
+      "note": "Lutnick-Bessent cabinet feud over Megaspeed smuggling as Nvidia retains regional cloud hardware ownership (REPORTED)."
+    },
+    {
+      "from": "ministry-of-finance-china",
+      "to": "local-government-financing-vehicles",
+      "type": "debt_swap",
+      "directness": 1,
+      "activation_count": 7,
+      "last_activated": "2026-12-13",
+      "weight": 10.0,
+      "context": "RMB 10T special bond swap cuts LGFV borrowing costs >250 bps while phasing out legacy shells.",
+      "note": "MoF authorized 2027 local special-purpose bonds to clear overdue government arrears to enterprises (CONFIRMED_ACTION)."
     },
     {
       "from": "mofcom-critical-mineral-controls",
@@ -122,13 +125,23 @@
       "context": "PBOC fixed USD/CNY ~534 pips weaker than spot (6.7075 vs 6.6541) while holding LPRs flat."
     },
     {
+      "from": "deepseek",
+      "to": "nvidia-china-corridor",
+      "type": "efficiency_shock",
+      "directness": 1,
+      "activation_count": 5,
+      "last_activated": "2026-11-29",
+      "weight": 9.9,
+      "context": "Near-frontier Chinese MoE efficiency (~3% LiveBench gap) pressures Western AI capex & Nvidia (-34.5% 3M)."
+    },
+    {
       "from": "anti-involution-campaign",
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "us_tariff_escalation",
       "directness": 1,
       "activation_count": 5,
       "last_activated": "2026-11-26",
-      "weight": 9.57,
+      "weight": 9.42,
       "context": "Chronic Chinese manufacturing overcapacity triggered USTR's late-Nov proposal for stacked +20% Section 301 tariffs."
     },
     {
@@ -138,7 +151,7 @@
       "directness": 1,
       "activation_count": 5,
       "last_activated": "2026-11-26",
-      "weight": 9.57,
+      "weight": 9.42,
       "context": "Formal CCDI probe launched Nov 24, 2026 against Shanghai Party boss and sitting Politburo member."
     },
     {
@@ -148,18 +161,8 @@
       "directness": 1,
       "activation_count": 5,
       "last_activated": "2026-11-26",
-      "weight": 9.57,
+      "weight": 9.42,
       "context": "DeepSeek V4 preview runs natively on Huawei Ascend clusters, driving domestic hyperscaler Ascend orders."
-    },
-    {
-      "from": "ministry-of-finance-china",
-      "to": "local-government-financing-vehicles",
-      "type": "debt_swap",
-      "directness": 1,
-      "activation_count": 5,
-      "last_activated": "2026-11-26",
-      "weight": 9.57,
-      "context": "RMB 10T special bond swap cuts LGFV borrowing costs >250 bps while phasing out legacy shells."
     },
     {
       "from": "mofcom-critical-mineral-controls",
@@ -168,7 +171,7 @@
       "directness": 1,
       "activation_count": 5,
       "last_activated": "2026-11-26",
-      "weight": 9.57,
+      "weight": 9.42,
       "context": "Beijing uses Jan 27, 2027 gallium/germanium/antimony/graphite cliff as tactical leverage against US tariffs."
     },
     {
@@ -178,7 +181,7 @@
       "directness": 1,
       "activation_count": 5,
       "last_activated": "2026-11-26",
-      "weight": 9.57,
+      "weight": 9.42,
       "context": "SMIC 5nm-class (N+3) DUV multi-patterning sets physical volume ceiling for Ascend AI accelerators."
     },
     {
@@ -188,7 +191,7 @@
       "directness": 1,
       "activation_count": 5,
       "last_activated": "2026-11-26",
-      "weight": 9.57,
+      "weight": 9.42,
       "context": "Xi uses CCDI as primary political-loyalty enforcer ahead of the 2027 21st Party Congress."
     },
     {
@@ -198,14 +201,14 @@
       "directness": 1,
       "activation_count": 5,
       "last_activated": "2026-11-26",
-      "weight": 9.57,
+      "weight": 9.42,
       "context": "Purges of Zhang Youxia and Liu Zhenli hollowed the 7-seat CMC down to Xi and Zhang Shengmin."
     },
     {
       "from": "zhuhai-huafa-group",
       "to": "china-cgb-lgfv-debt-complex",
       "type": "lgfv_contagion",
-      "weight": 9.51,
+      "weight": 9.36,
       "directness": 1,
       "last_activated": "2026-12-09",
       "activation_count": 4,
@@ -218,7 +221,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "Domestic EV price-war curbs and margin compression weigh on BYD (-37.6% 3M) and push overseas expansion."
     },
     {
@@ -228,7 +231,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "India's $105.93B 9M-2026 China deficit triggered intensified DGTR anti-dumping probes & IGCR origin rules."
     },
     {
@@ -238,7 +241,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "Xi and South Korea's Lee Jae Myung concluded FTA Phase 2 in Shenzhen (Nov 18), deepening services/supply ties."
     },
     {
@@ -248,7 +251,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "Xi snubbed Japanese PM Takaichi at APEC Shenzhen over Taiwan remarks while courting Seoul."
     },
     {
@@ -258,7 +261,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "BYD builds Hungary & Brazil complexes (plus INEOS France talks) to bypass EU/LatAm tariffs."
     },
     {
@@ -268,7 +271,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "Brazil pairs phased Chinese EV tariffs with Nov 2026 CIMCE 27-mineral local-refining rules to resist raw-ore dependency."
     },
     {
@@ -278,7 +281,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "CATL's 100 GWh Hungary plant began trial lines Sep 2026 to embed inside BMW/VW/Mercedes supply chains."
     },
     {
@@ -288,7 +291,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "Despite 2023–26 commander purges, PLARF expanded to ~620 nuclear warheads and continuous silo work."
     },
     {
@@ -298,7 +301,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "High-altitude airbases and hardened SAM bays compress PLA mobilization timelines on the LAC."
     },
     {
@@ -308,7 +311,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "Commissioned Nov 2025, Fujian's 2026 EMALS trials show hardware modernization continuing despite CMC vacancies."
     },
     {
@@ -318,7 +321,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "Fourth sitting 20th Politburo member purged since 2022, depleting council to 20 active seats."
     },
     {
@@ -328,7 +331,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "Both CMEC (Kyaukphyu) and CPEC (Gwadar) seek Indian Ocean bypasses of Malacca, yet both face acute insurgent risk."
     },
     {
@@ -338,7 +341,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "China pairs $4B debt rollovers and stalled CPEC 2.0 with 8 AIP Hangor submarines (PNS Hangor commissioned Apr 2026)."
     },
     {
@@ -348,7 +351,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "Nov 25 Shenzhou-24 launch of Pakistan's first astronaut projects strategic solidarity despite CPEC commercial friction."
     },
     {
@@ -358,7 +361,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "CXMT samples HBM3/HBM3E to Huawei at 20–30% yield post-STAR IPO, tackling China's #1 AI memory bottleneck."
     },
     {
@@ -368,7 +371,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "DeepSeek V4's ultra-low pricing intensifies China's AI token price war, forcing Alibaba asset sales ($482M ZTO) to fund Qwen3.8."
     },
     {
@@ -378,7 +381,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "Aims to curb below-cost overcapacity wars across solar, EVs, steel, and platforms."
     },
     {
@@ -388,7 +391,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "State procurement and EDA breakthroughs (Phlexing Nov 24) target 88% domestic AI chip share by 2028."
     },
     {
@@ -398,7 +401,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "Oct 2026 Fifth Plenum ratified 33 senior expulsions and tightened vetting of 2,360 Congress delegates."
     },
     {
@@ -408,7 +411,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "Chinese bathymetric mapping in IOR plus Pakistani AIP submarines tighten maritime pressure in the North Arabian Sea."
     },
     {
@@ -418,7 +421,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "Zhuque-3's Aug 2026 vertical booster recovery unlocks lower-cost deployment for Qianfan (~275 sats) & Guowang."
     },
     {
@@ -428,7 +431,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "Lower LGFV default risk reduces high-yield supply, pushing Chinese banks/insurers into 10Y/30Y CGBs."
     },
     {
@@ -438,7 +441,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "Permanent J-20 basing, HQ-9 shelters & Shiquanhe UAV hub persist alongside Nov Eastern Sector winter patrol talks."
     },
     {
@@ -448,7 +451,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "SAMR enforces RMB 3.6B+ platform fines and Nov 2026 Food Safety Law overhaul against subsidy wars."
     },
     {
@@ -458,7 +461,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "$335.8M Mongla Port loan and Teesta river talks form Beijing's sharpest eastern strategic wedge near India's Siliguri Corridor."
     },
     {
@@ -468,7 +471,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "Sichuan's Oct 30 GJ-21 stealth-drone EMALS catapult launch pairs hybrid drone carriers with Fujian."
     },
     {
@@ -478,7 +481,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "Anchors 2026–2030 pivot from real estate to high-tech 'new quality productive forces'."
     },
     {
@@ -488,7 +491,7 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "Active 60 GW Medog tunneling 40–50 km north of Arunachal creates long-term Brahmaputra leverage."
     },
     {
@@ -498,14 +501,25 @@
       "directness": 1,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 7.66,
+      "weight": 7.53,
       "context": "Elevated to sole uniformed PLA officer on Politburo; enforces loyalty over combat experience."
+    },
+    {
+      "from": "us-connected-vehicle-ban-hr8730",
+      "to": "byd",
+      "type": "market_exclusion_wall",
+      "directness": 1,
+      "activation_count": 3,
+      "last_activated": "2026-12-13",
+      "weight": 7.5,
+      "context": "CONFIRMED_ACTION (+2.0): US House passed H.R. 8730 Dec 9 barring Chinese-linked connected vehicles through ~2042; BYD +3.37% shrugging off US lockout.",
+      "note": "MOFCOM summoned GM and US automakers Dec 12 over H.R. 8730 lobbying (CONFIRMED_ACTION)."
     },
     {
       "from": "byd",
       "to": "eu-hybrid-safeguard-2026-2614",
       "type": "export_surge_friction",
-      "weight": 7.38,
+      "weight": 7.25,
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 3,
@@ -519,7 +533,7 @@
       "activation_count": 3,
       "last_activated": "2026-12-11",
       "context": "CONFIRMED_ACTION (+1.5): Nvidia's lease-only Vera Rubin pledge and Nscale financing rout dragged NVDA (-5.46%) and SMIC (-2.63%) lower.",
-      "weight": 7.38
+      "weight": 7.25
     },
     {
       "from": "nvidia-china-corridor",
@@ -528,14 +542,14 @@
       "directness": 1,
       "activation_count": 3,
       "last_activated": "2026-12-10",
-      "weight": 7.25,
+      "weight": 7.13,
       "context": "CONFIRMED_ACTION (+2.0): Nvidia Form 10-Q disclosed Dec 2025 N.D. Cal. grand jury subpoena on Megaspeed and cut Jensen Huang's salary to $1 through FY2028."
     },
     {
       "from": "pla-asat-orbital-weapons",
       "to": "central-military-commission",
       "type": "strategic_capability",
-      "weight": 6.79,
+      "weight": 6.67,
       "directness": 1,
       "last_activated": "2026-12-06",
       "activation_count": 3,
@@ -548,7 +562,7 @@
       "directness": 1,
       "activation_count": 3,
       "last_activated": "2026-11-26",
-      "weight": 5.74,
+      "weight": 5.65,
       "context": "Energy-storage output cuts and battery-cell glut pushed CATL -47.8% 3M below RMB 1T cap."
     },
     {
@@ -558,7 +572,7 @@
       "directness": 1,
       "activation_count": 3,
       "last_activated": "2026-11-26",
-      "weight": 5.74,
+      "weight": 5.65,
       "context": "Colombo hub exit (Oct 2026) and Sri Lankan scrutiny pushed Chinese survey ship calls toward Maldives."
     },
     {
@@ -568,7 +582,7 @@
       "directness": 1,
       "activation_count": 3,
       "last_activated": "2026-11-26",
-      "weight": 5.74,
+      "weight": 5.65,
       "context": "Beijing backs embodied AI & humanoids to offset sub-8M annual births and a shrinking labor force."
     },
     {
@@ -578,7 +592,7 @@
       "directness": 1,
       "activation_count": 3,
       "last_activated": "2026-11-26",
-      "weight": 5.74,
+      "weight": 5.65,
       "context": "Drone-carrier strike capability heightens pressure on the Luzon Strait/Bashi Channel chokepoint."
     },
     {
@@ -588,8 +602,28 @@
       "directness": 1,
       "activation_count": 3,
       "last_activated": "2026-11-26",
-      "weight": 5.74,
+      "weight": 5.65,
       "context": "EV-maker silicon (XPeng Turing) and STAR-listed Unitree anchor China's global robotics hardware lead."
+    },
+    {
+      "from": "ministry-of-finance-china",
+      "to": "china-cgb-lgfv-debt-complex",
+      "type": "drives",
+      "directness": 1,
+      "activation_count": 2,
+      "last_activated": "2026-12-13",
+      "weight": 5.0,
+      "note": "MoF 2027 arrears pledge left 10Y CGB pinned at 1.52%-1.55% without hard RMB totals (CONFIRMED_ACTION)."
+    },
+    {
+      "from": "xi-jinping",
+      "to": "miami-g20-trump-xi-summit",
+      "type": "leads",
+      "directness": 1,
+      "activation_count": 2,
+      "last_activated": "2026-12-13",
+      "weight": 5.0,
+      "note": "Xi departed Beijing Dec 13 with Cai Qi, Wang Yi, and He Lifeng for Dec 14-15 Miami G20 (CONFIRMED_ACTION)."
     },
     {
       "from": "miami-g20-trump-xi-summit",
@@ -598,14 +632,14 @@
       "directness": 1,
       "last_activated": "2026-12-12",
       "activation_count": 2,
-      "weight": 5.0,
+      "weight": 4.92,
       "context": "CONFIRMED_ACTION (+1.5): MPS announced 26 fentanyl-precursor arrests 24h before Xi–Trump Miami G20 talks."
     },
     {
       "from": "reko-diq-balochistan-security",
       "to": "cpec-2-0",
       "type": "security_spillover",
-      "weight": 4.84,
+      "weight": 4.76,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 2,
@@ -619,7 +653,7 @@
       "last_activated": "2026-12-09",
       "activation_count": 2,
       "context": "CONFIRMED_ACTION (+2.0): Brussels unveiled DiversifyEU/ReadyEU kill-switch on Dec 9 to speed tariffs/bans without national vetoes.",
-      "weight": 4.76
+      "weight": 4.68
     },
     {
       "from": "us-fy2027-ndaa-chip-curbs",
@@ -629,7 +663,7 @@
       "last_activated": "2026-12-09",
       "activation_count": 2,
       "context": "CONFIRMED_ACTION (+2.0): Finalized FY2027 NDAA embeds AI Overwatch Act (18-mo denial) and Chip Security Act (location tracking).",
-      "weight": 4.76
+      "weight": 4.68
     },
     {
       "from": "us-fy2027-ndaa-chip-curbs",
@@ -639,7 +673,7 @@
       "last_activated": "2026-12-09",
       "activation_count": 2,
       "context": "CONFIRMED_ACTION (+2.0): FY2027 NDAA MATCH Act pressures Dutch/Japanese allies to halt advanced tool servicing at Chinese foundries.",
-      "weight": 4.76
+      "weight": 4.68
     },
     {
       "from": "australia-mss-minerals-enforcement",
@@ -649,7 +683,7 @@
       "activation_count": 2,
       "last_activated": "2026-12-08",
       "context": "CONFIRMED_ACTION (+2.0): Australia sued 4 China-linked investors for defying Northern Minerals heavy rare-earth divestment orders.",
-      "weight": 4.68
+      "weight": 4.6
     },
     {
       "from": "comac-c919",
@@ -659,7 +693,7 @@
       "activation_count": 2,
       "last_activated": "2026-12-08",
       "context": "CONFIRMED_ACTION (+2.0): Booked 210 C919 firm orders (250 total jets) at Zhuhai Airshow, underwritten by state bank lessors.",
-      "weight": 4.68
+      "weight": 4.6
     },
     {
       "from": "cpec-2-0",
@@ -669,7 +703,7 @@
       "activation_count": 2,
       "last_activated": "2026-12-08",
       "context": "CONFIRMED_ACTION (+1.5): UNSC/Beijing condemned Reko Diq raid as Pakistan priced $471M London bond to widen non-China liquidity.",
-      "weight": 4.68
+      "weight": 4.6
     },
     {
       "from": "nvidia-china-corridor",
@@ -679,7 +713,7 @@
       "activation_count": 2,
       "last_activated": "2026-12-08",
       "context": "CONFIRMED_ACTION (+2.0): Dec 7 House transcripts exposed 2020 SAMR Mellanox pact, accelerating 3-bill NDAA curb push & NVDA -5.72%.",
-      "weight": 4.68
+      "weight": 4.6
     },
     {
       "from": "zhang-guoqing",
@@ -689,7 +723,7 @@
       "activation_count": 2,
       "last_activated": "2026-12-08",
       "context": "CONFIRMED_ACTION (+2.0): Replaced purged Shanghai Party Secretary Chen Jining after 13-day vacancy.",
-      "weight": 4.68
+      "weight": 4.6
     },
     {
       "from": "zhang-guoqing",
@@ -699,7 +733,7 @@
       "activation_count": 2,
       "last_activated": "2026-12-08",
       "context": "CONFIRMED_ACTION (+2.0): Dispatched Dec 7–8 as concurrent Shanghai Party Secretary via 2012 Chongqing playbook.",
-      "weight": 4.68
+      "weight": 4.6
     },
     {
       "from": "zhang-guoqing",
@@ -709,7 +743,7 @@
       "activation_count": 2,
       "last_activated": "2026-12-08",
       "context": "CONFIRMED_ACTION (+2.0): Concurrent Vice Premier + Shanghai role positions Zhang for 21st Party Congress PBSC elevation.",
-      "weight": 4.68
+      "weight": 4.6
     },
     {
       "from": "central-military-commission",
@@ -718,14 +752,14 @@
       "directness": 2,
       "activation_count": 4,
       "last_activated": "2026-11-26",
-      "weight": 4.6,
+      "weight": 4.52,
       "context": "CMC leadership caution favors persistent below-threshold maritime militia coercion over kinetic war."
     },
     {
       "from": "china-defense-industrial-base-sipri",
       "to": "central-military-commission",
       "type": "tests",
-      "weight": 4.6,
+      "weight": 4.52,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -735,7 +769,7 @@
       "from": "china-defense-industrial-base-sipri",
       "to": "type-076-sichuan",
       "type": "produces",
-      "weight": 4.6,
+      "weight": 4.52,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -745,7 +779,7 @@
       "from": "moore-threads",
       "to": "nvidia-china-corridor",
       "type": "substitutes",
-      "weight": 4.6,
+      "weight": 4.52,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -755,7 +789,7 @@
       "from": "pboc-cfets-fx-regime",
       "to": "china-cgb-lgfv-debt-complex",
       "type": "anchors",
-      "weight": 4.6,
+      "weight": 4.52,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -765,7 +799,7 @@
       "from": "taiwan-cross-strait-politics",
       "to": "nvidia-china-corridor",
       "type": "enforces",
-      "weight": 4.6,
+      "weight": 4.52,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -775,7 +809,7 @@
       "from": "twentieth-politburo",
       "to": "ccdi",
       "type": "directs",
-      "weight": 4.6,
+      "weight": 4.52,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -785,7 +819,7 @@
       "from": "twentieth-politburo",
       "to": "china-cgb-lgfv-debt-complex",
       "type": "steers",
-      "weight": 4.6,
+      "weight": 4.52,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -795,7 +829,7 @@
       "from": "us-china-biotech-coins-curbs",
       "to": "china-biomanufacturing-15th-fyp",
       "type": "constrains",
-      "weight": 4.6,
+      "weight": 4.52,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -809,13 +843,13 @@
       "activation_count": 3,
       "last_activated": "2026-12-11",
       "context": "CONFIRMED_ACTION (+1.5): 1.53% 10Y CGB enabled Fortescue's 2.5% RMB 3B Panda bond even as iron ore slipped to $88.5–$89.2/t on muted CEWC stimulus.",
-      "weight": 4.43
+      "weight": 4.35
     },
     {
       "from": "china-eu-cbam-probe",
       "to": "eu-hybrid-safeguard-2026-2614",
       "type": "trade_countermeasure",
-      "weight": 4.23,
+      "weight": 4.16,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,
@@ -825,7 +859,7 @@
       "from": "deepseek",
       "to": "huawei-ascend-ecosystem",
       "type": "native_inference_stack",
-      "weight": 4.23,
+      "weight": 4.16,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,
@@ -835,7 +869,7 @@
       "from": "mofcom-critical-mineral-controls",
       "to": "thailand-myanmar-hree-chemical-ban",
       "type": "upstream_vulnerability",
-      "weight": 4.23,
+      "weight": 4.16,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,
@@ -845,7 +879,7 @@
       "from": "zhuhai-huafa-group",
       "to": "local-government-financing-vehicles",
       "type": "credit_contagion",
-      "weight": 4.23,
+      "weight": 4.16,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,
@@ -858,7 +892,7 @@
       "directness": 1,
       "activation_count": 2,
       "last_activated": "2026-12-01",
-      "weight": 4.16,
+      "weight": 4.09,
       "context": "First dedicated Biomanufacturing 5-Year Plan (2026-2030) targets 2x output and 30+ regional clusters."
     },
     {
@@ -868,7 +902,7 @@
       "directness": 1,
       "activation_count": 2,
       "last_activated": "2026-12-01",
-      "weight": 4.16,
+      "weight": 4.09,
       "context": "MOFCOM Announcement No. 63 (eff. Dec 29) targets heavy legged robots & embodied-AI software, knocking Unitree down 8%-9% intraday."
     },
     {
@@ -878,7 +912,7 @@
       "directness": 1,
       "activation_count": 2,
       "last_activated": "2026-12-01",
-      "weight": 4.16,
+      "weight": 4.09,
       "context": "Beijing extended dual-use export licensing from critical minerals into physical AI/robotics hardware ahead of mid-Dec US-China talks."
     },
     {
@@ -888,7 +922,7 @@
       "directness": 1,
       "activation_count": 2,
       "last_activated": "2026-12-01",
-      "weight": 4.16,
+      "weight": 4.09,
       "context": "US advisory warns firms of Chinese retaliation for obeying US export controls as Nvidia freezes ASEAN AI-server shipments."
     },
     {
@@ -898,7 +932,7 @@
       "directness": 1,
       "activation_count": 2,
       "last_activated": "2026-12-01",
-      "weight": 4.16,
+      "weight": 4.09,
       "context": "Joint US State/DHS/USTR advisory on Chinese Decrees 834/835/837 sparked Dec 1 HK tech/semi selloff (SMIC -4.31%)."
     },
     {
@@ -909,7 +943,7 @@
       "activation_count": 2,
       "last_activated": "2026-11-29",
       "context": "CSC 2026-2027 Male maritime & cyber roadmap aligns India, Maldives, Sri Lanka, and Bangladesh against China's dual-use IOR footprint.",
-      "weight": 4.03
+      "weight": 3.96
     },
     {
       "from": "fifteenth-five-year-plan",
@@ -919,7 +953,7 @@
       "activation_count": 2,
       "last_activated": "2026-11-29",
       "context": "Nov 26 6.2B kWh unified green-power trade and draft NPC Renewable Energy Law shift renewables from fixed tariffs to market dispatch.",
-      "weight": 4.03
+      "weight": 3.96
     },
     {
       "from": "gfex-lithium-hydroxide-futures",
@@ -929,7 +963,7 @@
       "activation_count": 2,
       "last_activated": "2026-11-29",
       "context": "GFEX lithium hydroxide futures debuted -7.2% to CNY 69,600/t (Nov 26), pricing severe EV battery-chain oversupply.",
-      "weight": 4.03
+      "weight": 3.96
     },
     {
       "from": "russia-china-financial-dialogue",
@@ -939,7 +973,7 @@
       "activation_count": 2,
       "last_activated": "2026-11-29",
       "context": "Rosatom TVEL delivered initial fuel load to Jiangsu's Tianwan-8 (Nov 27), putting the Sino-Russian plant on track for 9.1 GW in 2027.",
-      "weight": 4.03
+      "weight": 3.96
     },
     {
       "from": "xi-jinping",
@@ -949,7 +983,7 @@
       "activation_count": 2,
       "last_activated": "2026-11-29",
       "context": "Beijing's TAO rejected Taiwan's Nov 28 DPP local seat doubling (5->10) and Taichung flip, insisting reunification remains unstoppable.",
-      "weight": 4.03
+      "weight": 3.96
     },
     {
       "from": "china-mofcom-rare-earth-controls",
@@ -959,7 +993,7 @@
       "activation_count": 2,
       "last_activated": "2026-11-28",
       "context": "Nov 18 TBM controls & Global Times pushback on India's ₹11,000-cr TBM localization scheme.",
-      "weight": 3.96
+      "weight": 3.89
     },
     {
       "from": "chinese-ior-dual-use-survey-fleet",
@@ -968,7 +1002,7 @@
       "directness": 2,
       "activation_count": 3,
       "last_activated": "2026-11-26",
-      "weight": 3.45,
+      "weight": 3.39,
       "context": "Sustained IOR seabed/telemetry sweeps (pivoting to Maldives) complement permanent northern border hardening."
     },
     {
@@ -978,7 +1012,7 @@
       "directness": 2,
       "activation_count": 3,
       "last_activated": "2026-11-26",
-      "weight": 3.45,
+      "weight": 3.39,
       "context": "July 2026 Civil Aviation Law formalizes Beijing's push to commercialize low-altitude eVTOL airspace."
     },
     {
@@ -988,7 +1022,7 @@
       "directness": 2,
       "activation_count": 3,
       "last_activated": "2026-11-26",
-      "weight": 3.45,
+      "weight": 3.39,
       "context": "105-qubit Zuchongzhi 3.0/3.2 sustains China's state-funded quantum race with US labs."
     },
     {
@@ -998,7 +1032,7 @@
       "directness": 2,
       "activation_count": 3,
       "last_activated": "2026-11-26",
-      "weight": 3.45,
+      "weight": 3.39,
       "context": "Weak domestic retail (+0.4%) drove onshore ETFs into Moutai (+15.4% 3M) for defensive cash-flow shelter."
     },
     {
@@ -1008,7 +1042,7 @@
       "directness": 2,
       "activation_count": 3,
       "last_activated": "2026-11-26",
-      "weight": 3.45,
+      "weight": 3.39,
       "context": "Stronger yuan management (~6.66) resists competitive devaluation despite stacked US tariff threats."
     },
     {
@@ -1018,7 +1052,7 @@
       "directness": 2,
       "activation_count": 3,
       "last_activated": "2026-11-26",
-      "weight": 3.45,
+      "weight": 3.39,
       "context": "China's orbital expansion extends dual-use space diplomacy to Pakistan's SUPARCO."
     },
     {
@@ -1028,7 +1062,7 @@
       "directness": 2,
       "activation_count": 3,
       "last_activated": "2026-11-26",
-      "weight": 3.45,
+      "weight": 3.39,
       "context": "12th Russia-China Financial Dialogue expands non-Western payment rails amid G7 dual-use warnings."
     },
     {
@@ -1038,8 +1072,48 @@
       "directness": 2,
       "activation_count": 3,
       "last_activated": "2026-11-26",
-      "weight": 3.45,
+      "weight": 3.39,
       "context": "AI-augmented Spamouflage campaigns target Tibetan exile elections and Indian domestic fault lines alongside Global South messaging."
+    },
+    {
+      "from": "chinese-ior-dual-use-survey-fleet",
+      "to": "cmec-kyaukphyu",
+      "type": "monitors",
+      "directness": 2,
+      "activation_count": 2,
+      "last_activated": "2026-12-13",
+      "weight": 3.0,
+      "note": "Indian Navy Chief warned nations aiding Chinese forces in conflict will be treated as belligerents and dual-use ports targeted (CONFIRMED_ACTION)."
+    },
+    {
+      "from": "energy-singularity-hh70-fusion",
+      "to": "china-unified-green-power-market",
+      "type": "supports",
+      "directness": 2,
+      "activation_count": 2,
+      "last_activated": "2026-12-13",
+      "weight": 3.0,
+      "note": "Private all-HTS fusion endurance milestone (19,835s) validates China's frontier clean-energy supply chain (CONFIRMED_ACTION)."
+    },
+    {
+      "from": "india-canada-cepa-china-diversification",
+      "to": "india-dgtr-igcr-trade-remedies",
+      "type": "complements",
+      "directness": 2,
+      "activation_count": 2,
+      "last_activated": "2026-12-13",
+      "weight": 3.0,
+      "note": "CEPA 18-20% textile tariff edge complements India's domestic trade remedies against Chinese imports (CONFIRMED_ACTION)."
+    },
+    {
+      "from": "malaysia-ecrl-bri",
+      "to": "china-merchants-port-holdings",
+      "type": "connects_to",
+      "directness": 2,
+      "activation_count": 2,
+      "last_activated": "2026-12-13",
+      "weight": 3.0,
+      "note": "$18B China-backed ECRL links Malaysia's east coast to Port Klang, reinforcing ASEAN BRI logistics (CONFIRMED_ACTION)."
     },
     {
       "from": "eu-diversifyeu-readyeu-kill-switch",
@@ -1049,7 +1123,7 @@
       "last_activated": "2026-12-09",
       "activation_count": 2,
       "context": "CONFIRMED_ACTION (+1.5): EU paired DiversifyEU with 19 non-EU mineral projects and >40% single-source limits ahead of Jan 2027 MOFCOM cliffs.",
-      "weight": 2.85
+      "weight": 2.81
     },
     {
       "from": "india-rule144-chinese-tanker-waiver",
@@ -1059,7 +1133,7 @@
       "last_activated": "2026-12-09",
       "activation_count": 2,
       "context": "CONFIRMED_ACTION (+1.5): India waived post-Galwan Rule 144(xi) for 6 months on Gulf tankers while keeping DGTR industrial trade defenses.",
-      "weight": 2.85
+      "weight": 2.81
     },
     {
       "from": "australia-mss-minerals-enforcement",
@@ -1069,13 +1143,13 @@
       "activation_count": 2,
       "last_activated": "2026-12-08",
       "context": "CONFIRMED_ACTION (+1.5): AFP arrested Sydney accountant Yixin Shen for MSS espionage targeting exiled HK lawmaker Ted Hui.",
-      "weight": 2.81
+      "weight": 2.76
     },
     {
       "from": "moore-threads",
       "to": "huawei-ascend-ecosystem",
       "type": "complements",
-      "weight": 2.76,
+      "weight": 2.71,
       "directness": 2,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -1085,7 +1159,7 @@
       "from": "twentieth-politburo",
       "to": "china-vanke",
       "type": "supports",
-      "weight": 2.76,
+      "weight": 2.71,
       "directness": 2,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -1095,7 +1169,7 @@
       "from": "us-china-biotech-coins-curbs",
       "to": "us-china-business-advisory-2026",
       "type": "reinforces",
-      "weight": 2.76,
+      "weight": 2.71,
       "directness": 2,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -1108,7 +1182,7 @@
       "directness": 1,
       "activation_count": 1,
       "last_activated": "2026-12-12",
-      "weight": 2.5,
+      "weight": 2.46,
       "context": "CONFIRMED_ACTION (+1.5): Niger junta sanctioned CNPC over $5B oil proceeds, exposing China's African energy assets."
     },
     {
@@ -1118,7 +1192,7 @@
       "directness": 1,
       "activation_count": 1,
       "last_activated": "2026-12-12",
-      "weight": 2.5,
+      "weight": 2.46,
       "context": "CONFIRMED_ACTION (+1.5): Huawei topped 1M Ascend shipments in 2026, but Eric Xu warned wafer-fab capacity and equipment remain binding constraints."
     },
     {
@@ -1128,7 +1202,7 @@
       "directness": 1,
       "activation_count": 1,
       "last_activated": "2026-12-12",
-      "weight": 2.5,
+      "weight": 2.46,
       "context": "CONFIRMED_ACTION (+1.5): Japan set record ¥66.3T FY2027–2031 defense budget and joined US–PH Sama Sama SCS sail."
     },
     {
@@ -1138,7 +1212,7 @@
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 1,
-      "weight": 2.46,
+      "weight": 2.42,
       "context": "CONFIRMED_ACTION (+1.5): CEWC pledged 'appropriately accommodative' RRR/rate cuts but withheld fiscal-deficit totals, keeping 10Y CGB at 1.53%."
     },
     {
@@ -1148,7 +1222,7 @@
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 1,
-      "weight": 2.46,
+      "weight": 2.42,
       "context": "CONFIRMED_ACTION (+2.0): Xi chaired Dec 9–10 CEWC elevating AI job-displacement monitoring and income-first demand for 2027."
     },
     {
@@ -1158,7 +1232,7 @@
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 1,
-      "weight": 2.46,
+      "weight": 2.42,
       "context": "CONFIRMED_ACTION (+1.5): India's Midwest Energy launches 500 t/yr Hyderabad magnet plant Dec 14 (~12.5% of demand) ahead of MOFCOM's Jan 10 curb cliff."
     },
     {
@@ -1168,8 +1242,28 @@
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 1,
-      "weight": 2.46,
+      "weight": 2.42,
       "context": "CONFIRMED_ACTION (+1.5): CMC OIMC and Pentagon held 20th DPCT talks in Beijing Dec 10–11 to stabilize mil-to-mil ties before Miami G20."
+    },
+    {
+      "from": "uk-china-strategic-thaw",
+      "to": "mss-cgtri-academic-espionage",
+      "type": "security_friction",
+      "directness": 1,
+      "last_activated": "2026-12-11",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): UK intelligence flagged Chinese-funded university research the same week London held diplomatic and defense deconfliction talks in Beijing.",
+      "weight": 2.42
+    },
+    {
+      "from": "uk-china-strategic-thaw",
+      "to": "xi-jinping",
+      "type": "diplomatic_hedging",
+      "directness": 1,
+      "last_activated": "2026-12-11",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): UK NSA Jonathan Powell met FM Wang Yi in Beijing (Dec 11) alongside a Defense Strategic Dialogue as Beijing locks in European ballast ahead of Xi's Miami G20 meeting with Trump.",
+      "weight": 2.42
     },
     {
       "from": "china-cgb-lgfv-debt-complex",
@@ -1178,7 +1272,7 @@
       "directness": 1,
       "activation_count": 1,
       "last_activated": "2026-12-10",
-      "weight": 2.42,
+      "weight": 2.38,
       "context": "CONFIRMED_ACTION (+1.5): Zhuhai Huafa contagion pushed ~14% of China's RMB 34T bank WMPs below NAV and LGFV spreads to 73 bps as 10Y CGB slipped to 1.54%."
     },
     {
@@ -1188,7 +1282,7 @@
       "directness": 1,
       "activation_count": 1,
       "last_activated": "2026-12-10",
-      "weight": 2.42,
+      "weight": 2.38,
       "context": "CONFIRMED_ACTION (+2.0): Sinopec SEDRI projected record ~8% 2026 Chinese oil-demand drop (2025 peak) driven by rapid EV adoption and Iran-war Hormuz disruptions."
     },
     {
@@ -1199,7 +1293,7 @@
       "activation_count": 2,
       "last_activated": "2026-11-29",
       "context": "Ending guaranteed renewable tariffs exposes overbuilt solar/wind developers to spot-price competition while cutting industrial power costs.",
-      "weight": 2.42
+      "weight": 2.38
     },
     {
       "from": "colombo-security-conclave-2026",
@@ -1209,7 +1303,7 @@
       "activation_count": 2,
       "last_activated": "2026-11-29",
       "context": "Regional IOR maritime-security roadmap gains urgency after Indonesia seized China-origin MV Star Line carrying 405t rocket-fuel oxidizer for Bangladesh.",
-      "weight": 2.42
+      "weight": 2.38
     },
     {
       "from": "eu-battery-black-mass-ban",
@@ -1218,7 +1312,7 @@
       "directness": 1,
       "activation_count": 1,
       "last_activated": "2026-12-10",
-      "weight": 2.42,
+      "weight": 2.38,
       "context": "CONFIRMED_ACTION (+2.0): EU Decision 2025/934 banned non-OECD battery black-mass exports Dec 9, cutting ~60% (€150M/yr) of EU recycled feedstock to Chinese refiners."
     },
     {
@@ -1228,7 +1322,7 @@
       "directness": 1,
       "activation_count": 1,
       "last_activated": "2026-12-10",
-      "weight": 2.42,
+      "weight": 2.38,
       "context": "CONFIRMED_ACTION (+1.5): Brussels closed secondary battery-mineral outflows to China ahead of Beijing's Jan 2027 rare-earth/mineral cliffs."
     },
     {
@@ -1239,7 +1333,7 @@
       "activation_count": 2,
       "last_activated": "2026-11-29",
       "context": "Live onshore pricing for both LFP and NCM battery routes confirms persistent EV supply-chain margin compression.",
-      "weight": 2.42
+      "weight": 2.38
     },
     {
       "from": "taiwan-cross-strait-politics",
@@ -1249,17 +1343,7 @@
       "activation_count": 2,
       "last_activated": "2026-11-29",
       "context": "Taiwan's Nov 28 nuclear referendum (~7.4M 'yes') overturns Nuclear-Free Homeland policy, bolstering fab and blockade energy resilience.",
-      "weight": 2.42
-    },
-    {
-      "from": "us-connected-vehicle-ban-hr8730",
-      "to": "byd",
-      "type": "market_exclusion_wall",
-      "directness": 1,
-      "activation_count": 1,
-      "last_activated": "2026-12-10",
-      "weight": 2.42,
-      "context": "CONFIRMED_ACTION (+2.0): US House passed H.R. 8730 Dec 9 barring Chinese-linked connected vehicles through ~2042; BYD +3.37% shrugging off US lockout."
+      "weight": 2.38
     },
     {
       "from": "us-connected-vehicle-ban-hr8730",
@@ -1268,8 +1352,18 @@
       "directness": 1,
       "activation_count": 1,
       "last_activated": "2026-12-10",
-      "weight": 2.42,
+      "weight": 2.38,
       "context": "CONFIRMED_ACTION (+1.5): US 2042 connected-car ban reinforces Europe's Reg 2026/2614 hybrid cap against Chinese EV overcapacity."
+    },
+    {
+      "from": "china-peak-oil-iran-shock",
+      "to": "china-unified-green-power-market",
+      "type": "energy_transition_link",
+      "directness": 1,
+      "last_activated": "2026-12-08",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): CREA/ISETS Dec 8 survey (>50% see coal/oil peak; 83% see 2035 NDC beat) links >2,500 GW renewable buildout to structural oil/coal peaking.",
+      "weight": 2.3
     },
     {
       "from": "spamouflage-dragonbridge",
@@ -1278,14 +1372,14 @@
       "directness": 2,
       "activation_count": 2,
       "last_activated": "2026-11-26",
-      "weight": 2.3,
+      "weight": 2.26,
       "context": "State-media syndication and narrative laundering seek to soften Global South pushback in Africa and Brazil."
     },
     {
       "from": "mps-ai-data-compliance-crackdown",
       "to": "alibaba-qwen-cloud",
       "type": "regulatory_constraint",
-      "weight": 2.26,
+      "weight": 2.22,
       "directness": 1,
       "last_activated": "2026-12-06",
       "activation_count": 1,
@@ -1295,7 +1389,7 @@
       "from": "mps-ai-data-compliance-crackdown",
       "to": "deepseek",
       "type": "regulatory_constraint",
-      "weight": 2.26,
+      "weight": 2.22,
       "directness": 1,
       "last_activated": "2026-12-06",
       "activation_count": 1,
@@ -1305,7 +1399,7 @@
       "from": "plan-uncrewed-trimaran-usv",
       "to": "central-military-commission",
       "type": "strategic_capability",
-      "weight": 2.26,
+      "weight": 2.22,
       "directness": 1,
       "last_activated": "2026-12-06",
       "activation_count": 1,
@@ -1318,7 +1412,7 @@
       "directness": 1,
       "activation_count": 1,
       "last_activated": "2026-12-05",
-      "weight": 2.22,
+      "weight": 2.19,
       "context": "Growing PLAN IOR deployments accelerated India's sea-based second-strike S-5 SSBN confirmation."
     },
     {
@@ -1328,7 +1422,7 @@
       "directness": 1,
       "activation_count": 1,
       "last_activated": "2026-12-05",
-      "weight": 2.22,
+      "weight": 2.19,
       "context": "CMRG's 5-month Fortescue freeze swelled port stocks to 16.94M t amid weak property-steel demand."
     },
     {
@@ -1338,7 +1432,7 @@
       "directness": 1,
       "activation_count": 1,
       "last_activated": "2026-12-05",
-      "weight": 2.22,
+      "weight": 2.19,
       "context": "India publicly confirmed S-5 SSBN program citing PLAN IOR expansion and Pakistan's Chinese-built Hangor-class subs."
     },
     {
@@ -1348,7 +1442,7 @@
       "directness": 1,
       "activation_count": 1,
       "last_activated": "2026-12-05",
-      "weight": 2.22,
+      "weight": 2.19,
       "context": "SPC-backed Shanghai court blocked UiPath's $70M US arbitration award on data-sovereignty/MOFCOM grounds."
     },
     {
@@ -1358,7 +1452,7 @@
       "directness": 1,
       "activation_count": 1,
       "last_activated": "2026-12-04",
-      "weight": 2.19,
+      "weight": 2.15,
       "context": "AZSPACE DEAR-6/11 orbital-station prototype expands China's private space infrastructure."
     },
     {
@@ -1368,7 +1462,7 @@
       "directness": 1,
       "activation_count": 1,
       "last_activated": "2026-12-04",
-      "weight": 2.19,
+      "weight": 2.15,
       "context": "MiniMax M4 runs natively on Alibaba T-Head Zhenwu M890 chips while competing in China's LLM market."
     },
     {
@@ -1378,7 +1472,7 @@
       "directness": 1,
       "activation_count": 1,
       "last_activated": "2026-12-04",
-      "weight": 2.19,
+      "weight": 2.15,
       "context": "MiniMax M4 (2.74T MoE) engineered natively for Huawei Ascend 950DT via MSA2 and MFlashKV SSD offloading."
     },
     {
@@ -1388,7 +1482,7 @@
       "directness": 1,
       "activation_count": 1,
       "last_activated": "2026-12-04",
-      "weight": 2.19,
+      "weight": 2.15,
       "context": "Explicit US–ROK anti-China war-planning complicates Seoul's economic engagement with Beijing."
     },
     {
@@ -1398,14 +1492,14 @@
       "directness": 1,
       "activation_count": 1,
       "last_activated": "2026-12-04",
-      "weight": 2.19,
+      "weight": 2.15,
       "context": "Disclosed Dec 4 hours after Kim Jong-un's China visit to deter Chinese/Russian entry in a peninsula war."
     },
     {
       "from": "china-nuclear-clock-metrology",
       "to": "ustc-zuchongzhi-quantum",
       "type": "quantum_metrology_synergy",
-      "weight": 2.15,
+      "weight": 2.12,
       "directness": 1,
       "last_activated": "2026-12-03",
       "activation_count": 1,
@@ -1415,7 +1509,7 @@
       "from": "china-specialty-chemicals-group",
       "to": "fifteenth-five-year-plan",
       "type": "industrial_self_reliance",
-      "weight": 2.15,
+      "weight": 2.12,
       "directness": 1,
       "last_activated": "2026-12-03",
       "activation_count": 1,
@@ -1425,7 +1519,7 @@
       "from": "shen-xiaoming",
       "to": "ccdi",
       "type": "anti_graft_investigation",
-      "weight": 2.15,
+      "weight": 2.12,
       "directness": 1,
       "last_activated": "2026-12-03",
       "activation_count": 1,
@@ -1435,7 +1529,7 @@
       "from": "shen-xiaoming",
       "to": "xi-jinping",
       "type": "pre_congress_cadre_vetting",
-      "weight": 2.15,
+      "weight": 2.12,
       "directness": 1,
       "last_activated": "2026-12-03",
       "activation_count": 1,
@@ -1448,7 +1542,7 @@
       "directness": 1,
       "activation_count": 1,
       "last_activated": "2026-11-30",
-      "weight": 2.05,
+      "weight": 2.01,
       "context": "CAC-PBOC DID rules (eff Mar 1, 2027) integrate e-CNY into finance, tax, and customs."
     },
     {
@@ -1458,7 +1552,7 @@
       "directness": 1,
       "activation_count": 1,
       "last_activated": "2026-11-30",
-      "weight": 2.05,
+      "weight": 2.01,
       "context": "Xi invited Kim Jong-un for his first formal state visit to China (Nov 30 announcement) ahead of G20."
     },
     {
@@ -1468,7 +1562,7 @@
       "directness": 1,
       "activation_count": 1,
       "last_activated": "2026-11-30",
-      "weight": 2.05,
+      "weight": 2.01,
       "context": "Big banks cut interbank demand deposit rate 1.4%->1.25% (eff Dec 1) to protect NIMs and align with PBOC's 1.25% anchor."
     },
     {
@@ -1478,7 +1572,7 @@
       "directness": 1,
       "activation_count": 1,
       "last_activated": "2026-11-30",
-      "weight": 2.05,
+      "weight": 2.01,
       "context": "CCG Zhujiajian task group patrolled east of Taiwan (Nov 30) while PLA air sorties dropped near zero post-election."
     },
     {
@@ -1488,7 +1582,7 @@
       "directness": 1,
       "activation_count": 1,
       "last_activated": "2026-11-30",
-      "weight": 2.05,
+      "weight": 2.01,
       "context": "Thailand's Nov 30 ban on Shan State rare-earth chemicals squeezes China's upstream HREE refining pipeline."
     },
     {
@@ -1498,7 +1592,7 @@
       "directness": 2,
       "activation_count": 1,
       "last_activated": "2026-12-12",
-      "weight": 1.5,
+      "weight": 1.48,
       "context": "CONFIRMED_ACTION (+1.5): Xi Jinping sent a conciliatory message to Niger's Gen. Tiani seeking talks after CNPC sanctions."
     },
     {
@@ -1508,7 +1602,7 @@
       "directness": 2,
       "activation_count": 1,
       "last_activated": "2026-12-12",
-      "weight": 1.5,
+      "weight": 1.48,
       "context": "CONFIRMED_ACTION (+1.5): CGWIC won Kazakhstan's open tender for KazSat-3R, China's first turnkey GEO telecom satellite export to Central Asia."
     },
     {
@@ -1518,7 +1612,7 @@
       "directness": 2,
       "activation_count": 1,
       "last_activated": "2026-12-12",
-      "weight": 1.5,
+      "weight": 1.48,
       "context": "CONFIRMED_ACTION (+1.5): KazSat-3R breaks Russia's 20-year monopoly over Kazakhstan's satellite fleet."
     },
     {
@@ -1528,7 +1622,7 @@
       "directness": 2,
       "activation_count": 1,
       "last_activated": "2026-12-12",
-      "weight": 1.5,
+      "weight": 1.48,
       "context": "CONFIRMED_ACTION (+1.5): OpenAI registered Shanghai FTZ hardware supply-chain unit even as US–China AI chip/software walls harden."
     },
     {
@@ -1538,8 +1632,18 @@
       "directness": 2,
       "activation_count": 1,
       "last_activated": "2026-12-12",
-      "weight": 1.5,
+      "weight": 1.48,
       "context": "CONFIRMED_ACTION (+1.5): OpenAI's Shanghai hardware unit creates a new US–China supply-chain pinch point."
+    },
+    {
+      "from": "type-003-fujian",
+      "to": "central-military-commission",
+      "type": "carrier_foc_milestone",
+      "directness": 2,
+      "last_activated": "2026-12-12",
+      "activation_count": 1,
+      "context": "REPORTED (+0.5): SCMP Dec 12 reported first footage of No. 3 waist EMALS catapult launch with adjacent-track queuing.",
+      "weight": 1.48
     },
     {
       "from": "cewc-2026-ai-employment",
@@ -1548,7 +1652,7 @@
       "directness": 2,
       "last_activated": "2026-12-11",
       "activation_count": 1,
-      "weight": 1.48,
+      "weight": 1.45,
       "context": "CONFIRMED_ACTION (+1.5): CEWC paired 'AI Plus' industrial push with first-ever AI job-risk guardrails to cushion labor-market friction."
     },
     {
@@ -1558,7 +1662,7 @@
       "directness": 2,
       "last_activated": "2026-12-11",
       "activation_count": 1,
-      "weight": 1.48,
+      "weight": 1.45,
       "context": "CONFIRMED_ACTION (+1.5): US–China tariff truce extension contrasts with French FM Barrot's Dec 10 €1B/day EU deficit warning in Beijing."
     },
     {
@@ -1568,7 +1672,7 @@
       "directness": 2,
       "last_activated": "2026-12-11",
       "activation_count": 1,
-      "weight": 1.48,
+      "weight": 1.45,
       "context": "CONFIRMED_ACTION (+1.5): MSS-linked CGTRI funding of Western AI/quantum/crypto labs reinforces US export-control and lease-only hardware tightening."
     },
     {
@@ -1578,14 +1682,24 @@
       "directness": 2,
       "last_activated": "2026-12-11",
       "activation_count": 1,
-      "weight": 1.48,
+      "weight": 1.45,
       "context": "CONFIRMED_ACTION (+1.5): MI5/Reuters exposed MSS-linked CGTRI funding 260+ Western dual-use papers alongside US Senate testimony linking $312B cartel laundering to MSS/UFWD."
+    },
+    {
+      "from": "china-unified-green-power-market",
+      "to": "china-eu-cbam-probe",
+      "type": "climate_trade_leverage",
+      "directness": 2,
+      "last_activated": "2026-12-08",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Structural fossil-fuel peaking strengthens Beijing's climate-diplomacy leverage ahead of EU CBAM friction.",
+      "weight": 1.38
     },
     {
       "from": "plan-uncrewed-trimaran-usv",
       "to": "type-076-sichuan",
       "type": "operational_synergy",
-      "weight": 1.36,
+      "weight": 1.33,
       "directness": 2,
       "last_activated": "2026-12-06",
       "activation_count": 1,
@@ -1598,14 +1712,14 @@
       "directness": 2,
       "activation_count": 1,
       "last_activated": "2026-12-04",
-      "weight": 1.31,
+      "weight": 1.29,
       "context": "Commercial automated orbital docking tests face dual-use scrutiny after China's Oct LEO kinetic ASAT test."
     },
     {
       "from": "china-nuclear-clock-metrology",
       "to": "pla-asat-orbital-weapons",
       "type": "dual_use_pnt_resilience",
-      "weight": 1.29,
+      "weight": 1.27,
       "directness": 2,
       "last_activated": "2026-12-03",
       "activation_count": 1,
@@ -1615,7 +1729,7 @@
       "from": "china-specialty-chemicals-group",
       "to": "smic",
       "type": "upstream_semiconductor_materials",
-      "weight": 1.29,
+      "weight": 1.27,
       "directness": 2,
       "last_activated": "2026-12-03",
       "activation_count": 1,
@@ -1625,7 +1739,7 @@
       "from": "shen-xiaoming",
       "to": "chen-jining",
       "type": "shanghai_cadre_purge_wave",
-      "weight": 1.29,
+      "weight": 1.27,
       "directness": 2,
       "last_activated": "2026-12-03",
       "activation_count": 1,
@@ -1635,7 +1749,7 @@
       "from": "pla-asat-orbital-weapons",
       "to": "qianfan-guowang-constellations",
       "type": "orbital_domain_synergy",
-      "weight": 1.27,
+      "weight": 1.25,
       "directness": 2,
       "last_activated": "2026-12-02",
       "activation_count": 1,

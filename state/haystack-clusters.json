@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -126,6 +126,14 @@
           "weight": 0.0,
           "detail": "Times of India (Dec 10) reported a Chinese national with an expired Nepal visa was detained filming near the Uttar Pradesh border; intent remains unconfirmed.",
           "source": "Times of India / Desk 08 (2026-12-10)"
+        },
+        {
+          "date": "2026-12-13",
+          "channel": "Cybersecurity Threat Disclosure (The Hacker News / TokenPost)",
+          "epistemic": "REPORTED",
+          "weight": 0.0,
+          "detail": "China-nexus APT StormBamboo abused a compromised Nepali Bagmati Provincial Government email and Indian government/academic web servers to deploy Sliver via Nepal-Tibet flood lures against 200+ targets.",
+          "source": "The Hacker News / TokenPost / Desk 07 & 08 (2026-12-13)"
         }
       ],
       "falsifier": "Independent attribution showing campaigns are purely commercial click-farms unrelated to CCP United Front / MPS networks."
@@ -431,6 +439,14 @@
           "weight": 0.0,
           "detail": "Intelligence Online (Dec 11) profiled Nouvelles d'Europe / Viginum 'borrowed mouths' EU proxy media; Business in Vancouver (Dec 11) flagged BC Premier Eby meeting UFWD/CPAFFC-linked group; The Times (Dec 11) flagged Russia–China cognitive war (zhinaoquan); NK News (Dec 11, REPORTED) spotted two KPA attachés inspecting Guangdong Hongda aero-engine hardware at Zhuhai.",
           "source": "Desk 05 & 08 (2026-12-11/12)"
+        },
+        {
+          "date": "2026-12-13",
+          "channel": "Cross-Strait Political / Financial Coercion Allegation (DPP/MAC)",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "Undercover exposures cited by DPP/MAC (Dec 12-13) allege cross-strait syndicates use 'no-repayment' Xiamen bank loans and mainland IDs to coerce indebted Taiwanese into espionage/influence work; logged at 0.0 weight pending indictments.",
+          "source": "Taiwan News / Desk 06 (2026-12-12/13)"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

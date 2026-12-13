@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-13",
+  "edition": "daily",
+  "status": "PASS",
+  "claims_checked": 58,
+  "critical_issues": [],
+  "minor_issues": [
+    "Markets table listed Copper Futures (HG=F) at $5.46/lb instead of verbatim $5.464/lb from market_data_compact; updated inline to $5.464/lb.",
+    "Section IV bullet 3 used 'routine deconfliction' without a brief plain-English gloss; clarified inline as 'routine deconfliction (avoiding accidental clashes)'.",
+    "Python linter noted 8 cards slightly over the 185-word target (188-211 words) and total length at 3,440 words vs. 3,200 target (non-blocking warnings; prose remains crisp and scannable)."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9.5,
+  "word_count": 3442,
+  "render_stats": {
+    "total_words": 3440,
+    "total_points": 12,
+    "max_point_words": 211,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 9
+  },
+  "elapsed_s": 417.2
+}

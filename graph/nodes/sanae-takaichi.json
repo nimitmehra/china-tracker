@@ -4,7 +4,7 @@
   "type": "person",
   "cluster": "wider_world",
   "created": "2026-11-26",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "plain_english_explainer": "The Prime Minister of Japan, a conservative leader whose prior remarks on Taiwan and regional security triggered sharp pushback from Beijing. Her diplomatic deep freeze with Xi Jinping illustrates China's willingness to weaponize leader-level access against Tokyo while courting Seoul.",
   "summary": "2026-12-12: PM Sanae Takaichi unveiled a record ¥66.3T ($411B–$413B) FY2027–2031 core defense budget (+54% vs 2022, targeting 3% GDP security outlays) drawing China Daily pushback, while Tokyo targeted ¥1T (~$6.2B) in 'China Plus One' Bangladesh investment anchored by Matarbari port.",
   "current": {
@@ -17,7 +17,7 @@
     {
       "to": "china-maritime-militia",
       "type": "allied_deterrence_buildup",
-      "weight": 2.5,
+      "weight": 2.46,
       "directness": 1,
       "last_activated": "2026-12-12",
       "activation_count": 1,
@@ -25,6 +25,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-13",
+      "headline": "Vice-Premier Liu Guozhong warns against 'Japanese militarism' at Nanjing Massacre ceremony — At the Dec 13 89th anniversary ceremony, Politburo member Liu Guozhong delivered a sharp warning amid frozen Tokyo-Beijing ties over PM Takaichi's Taiwan remarks and defense budget; trilateral CJK culture talks remain stalled.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Chosunbiz (2026-12-13)",
+        "Lianhe Zaobao (2026-12-13)",
+        "China Daily (2026-12-13)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-12",
       "headline": "PM Takaichi set record ¥66.3T ($413B) FY2027–2031 core defense budget (+54% vs 2022) and backed ¥1T (~$6.2B) 'China Plus One' Bangladesh investment push.",

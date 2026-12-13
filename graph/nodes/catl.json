@@ -4,24 +4,26 @@
   "type": "company_champion",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "plain_english_explainer": "CATL is the world's largest electric-vehicle and grid energy-storage battery manufacturer, anchoring China's global dominance across lithium refining and cell production. Its equity performance and production schedules act as a leading indicator for global EV demand, battery-chemical pricing, and industrial overcapacity pressure.",
   "summary": "2026-12-12: Beijing kicked off drafting its national safety standard for solid-state lithium batteries Dec 10 with CATL, BYD, Gotion, CALB, and Sunwoda (REPORTED); CATL also began first global deliveries of sodium-ion BESS (300750.SZ +2.09% 1D).",
   "current": {
     "status": "300750.SZ RMB 205.02 (-3.13% 1D, -22.36% 1M, -43.61% 3M, Dec 4) amid EV/battery margin squeeze and escalating US/EU IP & passport walls.",
     "equity_300750_sz": "RMB 205.02 (-3.13% 1D, -22.36% 1M, -43.61% 3M, 2026-12-04)",
-    "sz_price": "RMB 199.58 (-0.83% 1D, -20.15% 1M, 2026-12-09)",
+    "sz_price": 206.34,
     "lithium_carbonate_cny_t": "85k-91k",
     "share_price_cny": "206.34 (+2.09% 1D, -14.03% 1M, 2026-12-11)",
     "miit_battery_rule": "Mandatory 60-min post-crash no-fire/no-explosion standard proposed (eff. Jan 1, 2028)",
-    "solid_state_standard": "Dec 10 kickoff for national solid-state battery safety standard with BYD/Gotion/CALB/Sunwoda (REPORTED)"
+    "solid_state_standard": "Dec 10 kickoff for national solid-state battery safety standard with BYD/Gotion/CALB/Sunwoda (REPORTED)",
+    "change_1d": "+2.09%",
+    "change_1m": "-14.03%"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "catl-debrecen",
       "type": "eu_localization",
-      "weight": 7.66,
+      "weight": 7.53,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -29,6 +31,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-13",
+      "headline": "China kicks off national solid-state battery safety standards with CATL & BYD; CATL +2.09% 1D — Drafting national SSB safety standards ahead of 2027 pilots lifted CATL (300750.SZ +2.09% 1D to CNY 206.34, -14.03% 1M) despite lithium carbonate spot near 1-year lows (CNY 85k-87k/t).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "BigGo Finance (2026-12-12)",
+        "market-data.json (2026-12-11)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-12",
       "headline": "Beijing kicked off national solid-state lithium battery safety standards Dec 10 with CATL, BYD, Gotion, CALB, and Sunwoda ahead of 2027 pilots.",
@@ -67,25 +79,6 @@
       "epistemic": "CONFIRMED_ACTION",
       "sources": [
         "Market-data-china.py / SZSE (2026-12-04)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "CATL sued a Fuzhou used-car dealer for RMB 100M+ over patents in used EVs with rival Sunwoda batteries, as CATL shares sat -16.30% 1M amid battery overcapacity.",
-      "epistemic": "REPORTED",
-      "sources": [
-        "Caixin Global (2026-12-02)",
-        "Market Data Snapshot (2026-12-03)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "CATL (300750.SZ) slid -3.27% to RMB 212.80 (-14.65% 1M) alongside BYD (-6.93%) and Xiaomi (-2.88%) on China EV domestic demand contraction and EU hybrid-cap friction.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Market Data Snapshot (2026-12-02)"
       ],
       "significance": "medium"
     }

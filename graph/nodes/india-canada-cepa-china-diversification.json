@@ -1,0 +1,39 @@
+{
+  "id": "india-canada-cepa-china-diversification",
+  "name": "India–Canada CEPA (China Supply-Chain Diversification)",
+  "type": "policy",
+  "cluster": "india_direct",
+  "importance": "high",
+  "last_updated": "2026-12-13",
+  "plain_english_explainer": "The India–Canada Comprehensive Economic Partnership Agreement (CEPA) is a bilateral free-trade pact concluded in December 2026 that slashes Canadian tariffs on Indian labor-intensive goods like textiles and footwear. It gives Indian exporters a direct 18–20% tariff advantage over Chinese competitors in North America as Ottawa diversifies supply chains.",
+  "summary": "India and Canada formally concluded CEPA negotiations on Dec 12, 2026 (PM Modi & PM Mark Carney in Ottawa), targeting CAD 70B bilateral trade by 2030 and eliminating 18–20% Canadian tariffs on Indian textiles, apparel, and footwear across 97.77% of tariff lines from day one.",
+  "current": {
+    "status": "Negotiations concluded 2026-12-12; signing/implementation expected 2027",
+    "tariff_elimination": "97.77% of Canadian tariff lines (99.64% trade value)"
+  },
+  "top_edges": [
+    {
+      "to": "india-dgtr-igcr-trade-remedies",
+      "type": "complements",
+      "weight": 3.0,
+      "directness": 2,
+      "last_activated": "2026-12-13",
+      "activation_count": 2,
+      "context": ""
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-13",
+      "headline": "India and Canada conclude CEPA, giving Indian textiles 18–20% tariff edge over China — Concluded during PM Modi's Ottawa visit with PM Mark Carney; targets CAD 70B trade by 2030 and positions Indian labor-intensive exporters to displace Chinese rivals in North America.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "PIB India (2026-12-12)",
+        "SCMP (2026-12-13)",
+        "Moneycontrol (2026-12-13)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "active_triggers": []
+}

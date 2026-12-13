@@ -4,7 +4,7 @@
   "type": "person",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-12-13",
   "plain_english_explainer": "A four-star PLA general and head of the military's anti-corruption discipline commission, Zhang Shengmin is a political commissar rather than a battlefield commander. His rise signals that Xi Jinping currently prioritizes political loyalty and internal purge enforcement over operational combat experience at the top of the Chinese military.",
   "summary": "Nov 2026 baseline (05-pla-cmc-maritime): As of November 2026, he serves as CMC Vice Chairman and the sole uniformed PLA officer on the 24-member Politburo following his October 29 Fifth Plenum elevation, effectively acting as Xi Jinping's chief military vetting enforcer.",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "central-military-commission",
       "type": "political_vetting",
-      "weight": 7.66,
+      "weight": 7.53,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -23,6 +23,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-13",
+      "headline": "CMC Vice-Chairman Zhang Shengmin meets lecture delegation in 101,000-troop liudu cleanup — As the sole remaining uniformed CMC Vice-Chairman, Zhang is prioritizing deep political vetting down to theater level ahead of the 2027 PLA centenary.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "The Star / SCMP (2026-12-13)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-26",
       "headline": "As of November 2026, he serves as CMC Vice Chairman and the sole uniformed PLA officer on the 24-member Politburo following his October 29 Fifth Plenum elevation, effectively acting as Xi Jinping's chief military vetting enforcer.",

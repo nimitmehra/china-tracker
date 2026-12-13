@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
   "summary": "2026-12-12: US, Japanese, and Philippine warships held a Sama Sama SCS group sail as USS George Washington (CVN-73) returned to Yokosuka; CSIS AMTI flagged Beijing's defense of Tan Suo 2 as 'legitimate MSR' inside Philippine EEZ as an UNCLOS-defying 'historic rights' doctrine.",
   "current": {
@@ -25,7 +25,8 @@
       ],
       "added": "2026-11-26",
       "last_checked": "2026-12-12",
-      "note_2026-12-12": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or cable disruption in 36h; US–Japan–PH held Sama Sama SCS sail and AMTI flagged Beijing's Tan Suo 2 MSR doctrine."
+      "note_2026-12-12": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or cable disruption in 36h; US–Japan–PH held Sama Sama SCS sail and AMTI flagged Beijing's Tan Suo 2 MSR doctrine.",
+      "note_2026-12-13": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption in 36h."
     }
   ],
   "top_edges": [

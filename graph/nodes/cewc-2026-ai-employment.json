@@ -4,7 +4,7 @@
   "type": "policy_initiative",
   "cluster": "economy",
   "created": "2026-12-11",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-13",
   "plain_english_explainer": "The Central Economic Work Conference (CEWC) is the CCP's annual closed-door December conclave chaired by Xi Jinping that sets China's economic priorities for the coming year. In December 2026, Beijing paired its 'AI Plus' industrial push with its first-ever mandate to monitor and cushion AI-driven job displacement, signaling that automation is colliding with fragile youth employment and weak household spending.",
   "summary": "2026-12-11: Concluding Dec 9–10, the CEWC pledged 'appropriately accommodative' monetary policy (RRR/rate cuts), an income-first domestic demand pivot, and—for the first time—state systems to evaluate and mitigate AI/automation job losses alongside 'AI Plus', while withholding concrete fiscal-deficit totals.",
   "current": {
@@ -17,7 +17,7 @@
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "macro_policy_signal",
-      "weight": 2.46,
+      "weight": 2.42,
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 1,
@@ -26,7 +26,7 @@
     {
       "to": "xi-jinping",
       "type": "policy_directive",
-      "weight": 2.46,
+      "weight": 2.42,
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 1,
@@ -35,7 +35,7 @@
     {
       "to": "anti-involution-campaign",
       "type": "labor_industrial_tension",
-      "weight": 1.48,
+      "weight": 1.45,
       "directness": 2,
       "last_activated": "2026-12-11",
       "activation_count": 1,
@@ -43,6 +43,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-13",
+      "headline": "AI-bust anxiety reaches Xi's agenda as Beijing warns against idle compute hubs and elevates employment-first — State media warned against 'blind pursuit' of idle data centers amid STAR 50 drawdowns, while BBC profiled a top graduate with 500 rejected applications highlighting acute white-collar job scarcity.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "Bloomberg via The Edge/Fortune (2026-12-13)",
+        "BBC News (2026-12-13)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-11",
       "headline": "Dec 9–10 CEWC chaired by Xi Jinping elevated an 'employment priority strategy' alongside domestic demand and ordered state organs to evaluate and mitigate AI/automation job losses for the first time, while omitting shock-and-awe fiscal deficit totals.",

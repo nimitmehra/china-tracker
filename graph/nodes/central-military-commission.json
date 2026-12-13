@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "plain_english_explainer": "The Central Military Commission is the Chinese Communist Party's supreme command organ that directly controls the People's Liberation Army, meaning the armed forces answer to the Party rather than the state. Watching CMC vacancies and PLA Daily loyalty editorials is the primary barometer of Xi Jinping's trust in his senior generals and Beijing's appetite for high-risk military operations.",
   "summary": "2026-12-12: Pentagon's Dec 12 readout of the 20th US–China DPCT talks (Dec 10–11) revealed a sharper Pacific deterrence tone than Beijing's summary; Peng Liyuan won a 4th CFLAC term after a rare PLA major-general uniform appearance as 5 of 7 CMC seats remain vacant.",
   "current": {
@@ -27,14 +27,15 @@
       ],
       "added": "2026-11-26",
       "last_checked": "2026-12-12",
-      "note_2026-12-12": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; Pentagon's Dec 12 DPCT readout revealed sharper deterrence tone than Beijing's summary."
+      "note_2026-12-12": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; Pentagon's Dec 12 DPCT readout revealed sharper deterrence tone than Beijing's summary.",
+      "note_2026-12-13": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; Zhang Shengmin oversaw a 101,000-troop liudu loyalty drive (REPORTED)."
     }
   ],
   "top_edges": [
     {
       "to": "pla-rocket-force",
       "type": "purge_vs_expansion",
-      "weight": 7.66,
+      "weight": 7.53,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -43,7 +44,7 @@
     {
       "to": "pla-tibetan-xinjiang-lac-infrastructure",
       "type": "frontier_modernization",
-      "weight": 7.66,
+      "weight": 7.53,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -52,7 +53,7 @@
     {
       "to": "type-003-fujian",
       "type": "modernization_continuity",
-      "weight": 7.66,
+      "weight": 7.53,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -61,7 +62,7 @@
     {
       "to": "china-maritime-militia",
       "type": "low_risk_coercion",
-      "weight": 4.6,
+      "weight": 4.52,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -70,26 +71,25 @@
   ],
   "recent_signals": [
     {
-      "date": "2026-12-12",
-      "headline": "Pentagon's Dec 12 DPCT readout exposed sharper US Pacific deterrence framing than Beijing's summary; Peng Liyuan won 4th CFLAC term after rare PLA uniform appearance; 5 of 7 CMC seats remain vacant.",
-      "epistemic": "CONFIRMED_ACTION",
+      "date": "2026-12-13",
+      "headline": "PLA rolls out 101,000-troop liudu loyalty drive under Zhang Shengmin; 5 of 7 CMC seats still vacant — Following the expulsion of 16 senior generals, Eastern/Central Theater Commands, Tibet MD, and PAP intensified campaigns against 'pernicious influence' (liudu) rather than filling vacant CMC seats.",
+      "epistemic": "REPORTED",
       "sources": [
-        "U.S. Dept of War war.gov (2026-12-12)",
-        "Lianhe Zaobao (2026-12-11)",
-        "The Straits Times (2026-12-10)"
+        "The Star / SCMP (2026-12-13)"
       ],
       "significance": "high"
     },
     {
-      "date": "2026-12-11",
-      "headline": "CMC OIMC and Pentagon held 20th Defense Policy Coordination Talks in Beijing (Dec 10–11) ahead of Miami G20; PLAN confirmed YJ-20 hypersonic VLS specs and mass-produced swarm drones at Zhuhai.",
+      "date": "2026-12-10",
+      "headline": "Peng Liyuan reappeared in PLA Major General uniform wearing the CMC Political Work Department sleeve badge at the 12th CFLAC Congress (Dec 8) and won a fourth term as CFLAC Vice Chair (Dec 10), signaling continuity in Xi's ideological oversight amid 5 vacant CMC seats.",
       "epistemic": "CONFIRMED_ACTION",
       "sources": [
-        "China MND (2026-12-11)",
-        "The Guardian (2026-12-10)",
-        "SCMP / Reuters (2026-12-11)"
+        "Lianhe Zaobao (2026-12-08, 2026-12-10)",
+        "The Straits Times (2026-12-10)",
+        "The Print (2026-12-10)",
+        "SBS News (2026-12-12)"
       ],
-      "significance": "high"
+      "significance": "medium"
     }
   ],
   "historical_summaries": [

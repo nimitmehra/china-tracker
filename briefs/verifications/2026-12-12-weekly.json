@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-12",
+  "edition": "weekly",
+  "status": "FAIL",
+  "claims_checked": 145,
+  "critical_issues": [
+    "[V1 \u2014 Python Linter Hard Cap] Big Story: Transatlantic Auto, Trade & Battery Walls [card #1] (\"Europe unveils a veto-proof emergency trade weapon and bans battery-waste exports to China\") is 348 words (hard cap 340 for weekly; what_happened is 154 words vs. 115 target). Tighten what_happened and backstory in the JSON by ~60\u201375 words so the card lands under 280 words.",
+    "[V1 \u2014 Python Linter Total Brief Word Cap] Total rendered brief is 7,974 words (hard cap 6,500; +10% ceiling 7,150). Cut ~1,500\u20131,700 words across the JSON so the rendered brief lands safely under 6,500 words: specifically tighten the 12 cards flagged in Python warnings where what_happened runs 131\u2013159 words (trim each to <=105\u2013110 words) and total card length runs 282\u2013334 words (trim each to ~220\u2013255 words), and trim ~150\u2013200 words across big_picture and watching_next without dropping key facts or cold-reader backstories.",
+    "[V2 \u2014 Factual Attribution Error] In Section V (theses_scorecard, Debate #6: \"China's Military: Surging Hardware vs. Purge Drag on Command\"), the brief states \"China confirmed orbital weapon progress.\" Per Stage-1 ground truth, US Indo-Pacific Commander Admiral Samuel Paparo confirmed China's late-October Shiyan-33 orbital anti-missile test on the record\u2014China did not confirm it. Change to \"The US confirmed China's orbital anti-missile test, Chinese defense sales rebounded to $98 billion...\""
+  ],
+  "minor_issues": [
+    "[V2 \u2014 Markets Table Verbatim Precision] In Section IV (Markets table), China Vanke (2202.HK) is displayed as \"HK$1.90\" instead of the verbatim market_data_compact price \"HK$1.895\". Update to \"HK$1.895\".",
+    "[V5 \u2014 Minor Wording Polish] In Section VIII (Deep-Dive #3), \"India's Magnet Counter-Play\" is slightly jargon-y; consider \"India's Magnet Push\" or \"India's New Magnet Plant\"."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9,
+  "word_count": 7974,
+  "render_stats": {
+    "total_words": 7974,
+    "total_points": 18,
+    "max_point_words": 348,
+    "market_rows": 10,
+    "critical_lint_count": 2,
+    "warning_lint_count": 24
+  },
+  "elapsed_s": 932.1
+}

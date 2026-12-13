@@ -4,7 +4,7 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-13",
   "plain_english_explainer": "Megaspeed International is a Singapore-based data-center operator and Nvidia hardware partner investigated by US authorities as a potential conduit for diverting restricted AI GPUs into China. It matters because its blacklisting—and CEO Jensen Huang's ties to former Megaspeed executive Alice Huang—became the flashpoint triggering bipartisan US congressional legislation to mandate chip location-verification and seal Southeast Asian smuggling routes.",
   "summary": "2026-12-08: US DOJ unsealed a superseding criminal indictment charging Megaspeed-linked Chinese executive Shuwei 'Sam' Shao and Super Micro co-founder Yih-Shyan Liaw in a $2.5B Nvidia B200/H200 diversion scheme to China.",
   "current": {
@@ -17,12 +17,22 @@
       "type": "smuggling_enforcement",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-12-09",
-      "activation_count": 12,
+      "last_activated": "2026-12-13",
+      "activation_count": 13,
       "context": "CONFIRMED_ACTION (+2.0): DOJ Dec 8 superseding indictment charged Megaspeed-linked Shuwei Shao in $2.5B Nvidia B200/H200 smuggling case."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-13",
+      "headline": "US Cabinet feud: Lutnick privately blames Bessent for Nvidia smuggling ahead of Dec 17 hearing — Punchbowl/WSJ reported Commerce Sec. Lutnick urged GOP senators to blame Treasury Sec. Bessent for Megaspeed chip-smuggling lapses (both agencies denied); Nvidia overhauled regional cloud sales to retain hardware ownership.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "Punchbowl News / WSJ via Times of India & AI Weekly (2026-12-12/13)",
+        "The Hindu (2026-12-12)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-09",
       "headline": "US DOJ unsealed a Dec 8 superseding indictment charging Chinese executive Shuwei 'Sam' Shao (Megaspeed) alongside Super Micro co-founder Yih-Shyan Liaw and Ruei-Tsang Chang in a $2.5B Nvidia B200/H200 smuggling scheme to China.",
@@ -81,17 +91,6 @@
         "Tom's Hardware (2026-11-28)",
         "Anadolu Agency (2026-11-29)",
         "PBS (2026-11-29)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "Chinese bank-loan filings documented restricted Nvidia Blackwell GB200/GB300 NVL72 racks pledged as collateral in a Shanghai data center tied to blacklisted Megaspeed International.",
-      "epistemic": "CORROBORATED_PATTERN",
-      "sources": [
-        "Chosun Ilbo (2026-11-27)",
-        "Free Malaysia Today (2026-11-26)",
-        "Bloomberg / Benzinga (2026-11-27)"
       ],
       "significance": "high"
     }

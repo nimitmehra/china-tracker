@@ -4,7 +4,7 @@
   "type": "person",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-13",
   "plain_english_explainer": "General Secretary of the Chinese Communist Party, President of China, and Chairman of the Central Military Commission, serving as China's paramount leader since 2012. His governance relies on centralized ideological discipline and relentless anti-corruption purges that increasingly target even senior technocrats and military officers he personally promoted.",
   "summary": "Xi's pre-2027 governance combines tightened legal/ideological control—moving US scholar Min Zin to criminal detention in Yunnan, cracking down on AI microdramas, and purging former Hunan/Hainan chief Shen Xiaoming—with a Dec 4 CPC/State Council 2030 education-expansion blueprint to cushion middle-class pressure.",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "ccdi",
       "type": "institutional_control",
-      "weight": 9.57,
+      "weight": 9.42,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -24,7 +24,7 @@
     {
       "to": "central-military-commission",
       "type": "command_purge",
-      "weight": 9.57,
+      "weight": 9.42,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -33,16 +33,25 @@
     {
       "to": "fifteenth-five-year-plan",
       "type": "strategic_direction",
-      "weight": 7.66,
+      "weight": 7.53,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
       "context": "Anchors 2026–2030 pivot from real estate to high-tech 'new quality productive forces'."
     },
     {
+      "to": "miami-g20-trump-xi-summit",
+      "type": "leads",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-13",
+      "activation_count": 2,
+      "context": ""
+    },
+    {
       "to": "taiwan-cross-strait-politics",
       "type": "cross_strait_coercion",
-      "weight": 4.03,
+      "weight": 3.96,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -50,6 +59,28 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-13",
+      "headline": "Xi departs for Miami G20 with core troika (Cai Qi, Wang Yi, He Lifeng); targets 3 platform abuses at CEWC — Xi left Beijing Dec 13 for Dec 14-15 Miami G20 and Dec 15 Trump dinner with Cai Qi, Wang Yi, and He Lifeng (CONFIRMED_ACTION). Separately, CEWC readouts showed Xi singling out excessive platform commissions, forced price cuts, and algorithmic inducement (CONFIRMED_ACTION), while warning against disorderly AI development (REPORTED).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Xinhua (2026-12-13)",
+        "SCMP (2026-12-13)",
+        "Pekingnology (2026-12-12)"
+      ],
+      "significance": "high"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "Qiushi published Xi's Nov 2025 cyberspace speech ordering tighter oversight of bloggers and MCNs, aligning with the microdrama crackdown and sparking sarcastic netizen backlash documented by China Digital Times and Lianhe Zaobao.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Qiushi / Xinhua (2026-12-01)",
+        "China Digital Times (2026-12-08, 2026-12-12)",
+        "Lianhe Zaobao (2026-12-08)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-06",
       "headline": "US and China traded rival UN human-rights statements (Dec 6; Beijing mobilized ~88-nation counter-statement); Zhejiang cities deployed 'tidal schools' under Dec 2026 CCP/State Council demographic directives.",
@@ -60,41 +91,6 @@
         "SCMP / Straits Times (2026-12-06)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "Beijing moved US citizen/Myanmar scholar Min Zin from secretive RSDL to formal criminal detention in Yunnan (likely prosecution ahead of Miami Trump–Xi talks); separately, CPC/State Council issued a 2030 free-education/high-school blueprint while NRTA launched an AI microdrama crackdown.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Reuters (2026-12-04)",
-        "HKFP (2026-12-04)",
-        "gov.cn / Caixin (2026-12-04)",
-        "The Guardian (2026-12-03)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "CCDI probed former Hunan/Hainan chief Shen Xiaoming 26 days after his NPC transfer and Wang Lixia received life (with leniency for implicating peers), while Xi pitched 'CPC certainty' to foreign delegates in Guangzhou.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Caixin Global (2026-12-02)",
-        "Xinhua (2026-12-02)",
-        "FMPRC (2026-12-02)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "Renewed CCP anti-corruption austerity sweep shut or bulldozed 18+ golf courses nationwide (Beijing, Shanghai, Shenzhen, Hainan), while Hong Kong's High Court reserved judgment up to 6 months on Jimmy Lai's HK$123M+ NSL asset-forfeiture bid amid the 94th INTERPOL General Assembly.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SCMP (2026-12-01)",
-        "Philstar (2026-12-01)",
-        "Dimsum Daily (2026-12-01)",
-        "Internazionale (2026-12-01)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [

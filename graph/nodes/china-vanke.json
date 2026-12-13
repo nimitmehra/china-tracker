@@ -4,7 +4,7 @@
   "type": "company_champion",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "plain_english_explainer": "One of China's largest and historically most financially conservative property developers, backed by state-owned Shenzhen Metro Group. Because markets long viewed Vanke as a bellwether for surviving state-affiliated developers, its recurring debt extensions signal how deeply the property slump continues to drain sector liquidity.",
   "summary": "2026-12-12: Bondholders rejected China Vanke's 3-year deferral (5% upfront / 95% deferred) on its RMB 1.2B 22 Vanke MTN004 note due Dec 15 (~80% opposed, 0% in favor), granting a 30-working-day grace period (Dec 16–late Jan 2027) as a second onshore bond vote looms Dec 21–23.",
   "current": {
@@ -12,7 +12,10 @@
     "stock_hk": "HK$1.95 (+3.45% 1D, -10.76% 1M, 2026-12-10)",
     "mtn004_vote": "Concluding Dec 10 (>90% bar); tally pending",
     "share_price_hkd": "1.895 (2026-12-11, -2.82% 1D, -12.27% 1M)",
-    "mtn004_status": "3-yr deferral REJECTED Dec 11 (~80% opposed, 0% in favor); 30-working-day grace period granted (Dec 16–late Jan 2027)"
+    "mtn004_status": "3-yr deferral REJECTED Dec 11 (~80% opposed, 0% in favor); 30-working-day grace period granted (Dec 16–late Jan 2027)",
+    "hk_price": 1.895,
+    "change_1d": "-2.82%",
+    "change_1m": "-12.27%"
   },
   "active_triggers": [
     {
@@ -26,7 +29,8 @@
       ],
       "added": "2026-11-26",
       "last_checked": "2026-12-12",
-      "note_2026-12-12": "ACTIVE (MATERIAL UPDATE): Bondholders rejected 3-yr deferral on RMB 1.2B MTN004 (~80% opposed, 0% in favor) on Dec 11, granting a 30-working-day grace period (avoiding immediate Dec 15 default); second bond vote set Dec 21–23."
+      "note_2026-12-12": "ACTIVE (MATERIAL UPDATE): Bondholders rejected 3-yr deferral on RMB 1.2B MTN004 (~80% opposed, 0% in favor) on Dec 11, granting a 30-working-day grace period (avoiding immediate Dec 15 default); second bond vote set Dec 21–23.",
+      "note_2026-12-13": "UNCHANGED (ACTIVE): No new creditor filings or Shenzhen Metro cash injection in 36h; 30-working-day grace period starts Dec 15 and second bond vote is set Dec 21-23 (2202.HK -2.82% 1D to HK$1.895)."
     }
   ],
   "top_edges": [
@@ -41,6 +45,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-13",
+      "headline": "China Vanke (2202.HK) drops -2.82% 1D to HK$1.895 ahead of Dec 15 grace period — No new creditor filings or Shenzhen Metro cash injection in 36h; 30-working-day grace period starts Dec 15 with second bond vote set Dec 21-23.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "market-data.json (2026-12-11 settlement)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-12",
       "headline": "Bondholders rejected China Vanke's 3-year deferral on RMB 1.2B 22 Vanke MTN004 due Dec 15 (~80% opposed, 0% in favor), granting a 30-working-day grace period; second bond vote set Dec 21–23.",

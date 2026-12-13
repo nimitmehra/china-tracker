@@ -4,7 +4,7 @@
   "type": "macro_pillar",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-13",
   "plain_english_explainer": "Beijing's cross-ministerial policy campaign aimed at halting destructive, zero-sum price wars ('involution' or neijuan) driven by chronic overcapacity across Chinese manufacturing and internet platforms. Its success or failure determines whether Chinese firms restore domestic profitability and reduce the export dumping fueling U.S. and European tariff retaliation.",
   "summary": "Beijing's anti-involution drive faces acute industrial resistance: Caixin reported Dec 3 that Chinese battery makers announced ~100 expansion projects totaling 2,608.5 GWh in Jan–Jul 2026 (~1.5x 2025 output), while NIO's Q3 operating loss more than doubled to RMB 750.2M on chip/material inflation and price wars.",
   "current": {
@@ -26,7 +26,7 @@
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "us_tariff_escalation",
-      "weight": 9.57,
+      "weight": 9.42,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -35,7 +35,7 @@
     {
       "to": "byd",
       "type": "margin_pressure",
-      "weight": 7.66,
+      "weight": 7.53,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -44,7 +44,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "dumping_countermeasure",
-      "weight": 7.66,
+      "weight": 7.53,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -53,7 +53,7 @@
     {
       "to": "catl",
       "type": "overcapacity_adjustment",
-      "weight": 5.74,
+      "weight": 5.65,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -61,6 +61,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-13",
+      "headline": "Xi targets 3 platform abuses at CEWC; automakers bypass price-war rules with 18%-20%+ perks — Xi singled out excessive commissions, forced price reductions, and algorithmic inducement (CONFIRMED_ACTION, backing NDRC/SAMR/CAC). Meanwhile, Tesla, Leapmotor, and Li Auto rolled out 0% loans and perks worth 18%-20%+ of sticker price (REPORTED).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Pekingnology (2026-12-12)",
+        "SCMP (2026-12-13)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-08",
       "headline": "11M trade surplus hit record $1.16T (IC export value +112.1% vs +3.1% volume), while domestic distress deepened: Jinke neared delisting (<RMB 1), GAC sold 51% of logistics arm (~RMB 2.2B), and BYD (-2.57%)/CATL (-2.21%)/Aluminum (-2.11%) fell.",
@@ -81,28 +91,6 @@
         "NIO Q3 2026 Filing (2026-12-02)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "S&P Global/Mysteel confirm 'new infrastructure' steel demand cannot offset -24.4% YoY Jan-Oct housing starts (<12% Chinese steel mills profitable, ~156Mt port iron ore); consumer trade-down deepens (Reuters Nov 28 puffer-jacket resistance; LV China CEO exit REPORTED Nov 29).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "S&P Global (2026-11-28)",
-        "Mysteel (2026-11)",
-        "Reuters (2026-11-28)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-04",
-      "epistemic": "CORROBORATED_PATTERN",
-      "significance": "HIGH",
-      "detail": "Renewed battery-plant announcements triggered licensing freezes, US Section 232 solar tariffs hit Dec 4 (TAN -2.62%, polysilicon CNY 35k-43k/t), and electric heavy trucks (57% Oct share) hit an insurance-cost wall.",
-      "sources": [
-        "Caixin Global (2026-12-04)",
-        "SCMP (2026-12-04/05)",
-        "PV Magazine (2026-12-04)"
-      ]
     }
   ],
   "historical_summaries": [

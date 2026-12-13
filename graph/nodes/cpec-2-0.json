@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "plain_english_explainer": "CPEC is China's flagship Belt and Road overland corridor connecting Xinjiang to Pakistan's Arabian Sea port of Gwadar via highways, energy grids, and planned railways. Its \"CPEC 2.0\" rebrand shifts focus from debt-heavy infrastructure toward agriculture, IT, and Balochistan minerals, but it remains critical as a strategic bypass of the Malacca Strait and a barometer of Beijing's debt exposure in Islamabad.",
   "summary": "2026-12-12: The IMF Executive Board approved $1.2B for Pakistan ($1B EFF + $205M RSF, ~$6B total), easing near-term external pressure and giving Islamabad leverage in Chinese debt-rollover talks; ML-1 remains unsigned.",
   "current": {
@@ -24,14 +24,15 @@
       ],
       "added": "2026-11-26",
       "last_checked": "2026-12-12",
-      "note_2026-12-12": "UNCHANGED ON TRIGGER (WATCHING): No insurgent halt of Chinese CPEC workforces and no bilateral Chinese ML-1 rail financing close; IMF approved $1.2B disbursement Dec 12."
+      "note_2026-12-12": "UNCHANGED ON TRIGGER (WATCHING): No insurgent halt of Chinese CPEC workforces and no bilateral Chinese ML-1 rail financing close; IMF approved $1.2B disbursement Dec 12.",
+      "note_2026-12-13": "UNCHANGED ON TRIGGER (WATCHING): No insurgent halt of Chinese CPEC workforces and no bilateral ML-1 rail financing close; Defense Minister confirmed J-35 plan without signed contract/financing amid persistent dollar shortages."
     }
   ],
   "top_edges": [
     {
       "to": "hangor-class-submarines",
       "type": "iron_brother_security",
-      "weight": 7.66,
+      "weight": 7.53,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -40,7 +41,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "space_diplomacy",
-      "weight": 7.66,
+      "weight": 7.53,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -49,7 +50,7 @@
     {
       "to": "reko-diq-balochistan-security",
       "type": "corridor_security_spillover",
-      "weight": 4.68,
+      "weight": 4.6,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 2,
@@ -58,23 +59,23 @@
   ],
   "recent_signals": [
     {
+      "date": "2026-12-13",
+      "headline": "Pakistan Defense Minister confirms J-35 stealth fighter plan without signed contract or financing — Khawaja Asif confirmed J-35 acquisition plans on ARY News (Dec 11, reported Dec 12-13) while dismissing end-2026 delivery rumors; Beijing stayed silent and Dawn (Dec 13) reported persistent interbank dollar shortages.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Times of India (2026-12-13)",
+        "The Week (2026-12-12/13)",
+        "Defence Security Asia (2026-12-12)"
+      ],
+      "significance": "high"
+    },
+    {
       "date": "2026-12-12",
       "headline": "IMF Executive Board approved $1.2B disbursement for Pakistan ($1B EFF + $205M RSF), easing near-term external pressure and strengthening Islamabad's hand in Chinese debt-rollover talks.",
       "epistemic": "CONFIRMED_ACTION",
       "sources": [
         "Dawn (2026-12-12)",
         "The Diplomatic Insight / IMF (2026-12-12)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "Pakistan FM Aurangzeb said Islamabad is 'very close' to a US tariff/trade and critical-minerals pact (EXIM/DFC), expanding multi-vector leverage ahead of CPEC Phase 2 talks.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Dawn (2026-12-11)",
-        "Arab News Pakistan (2026-12-11)",
-        "Thursday Times (2026-12-11)"
       ],
       "significance": "high"
     }

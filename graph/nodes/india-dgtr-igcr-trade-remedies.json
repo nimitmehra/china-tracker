@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "plain_english_explainer": "DGTR is the investigative arm of India's Ministry of Commerce that recommends anti-dumping and anti-subsidy duties to protect domestic industry from underpriced imports, paired with Customs origin-verification rules (IGCR). As India's China trade deficit passed $105.93B in 9M 2026, DGTR has become New Delhi's primary legal shield against Chinese industrial overcapacity dumping.",
   "summary": "2026-12-12: Union IT Minister Ashwini Vaishnaw announced India's electronic component and module exports (including to China) crossed ₹35,000 crore (~$4.1B), making electronics India's 3rd-largest export category despite a >$112B China deficit.",
   "current": {
@@ -14,6 +14,16 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-13",
+      "headline": "India's DRI busts ₹19 crore syndicates smuggling 668 MT of banned Chinese agricultural produce — DRI intercepted 33 refrigerated containers across two operations concealing prohibited Chinese garlic, apples, pears, kiwi, and walnuts behind declared fruit.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "PIB India PRID 2348972 (2026-12-12)",
+        "Rediff (2026-12-12)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-12",
       "headline": "IT Minister Ashwini Vaishnaw announced India's electronic component exports (including to China) crossed ₹35,000 crore (~$4.1B), lifting electronics to India's 3rd-largest export category.",
@@ -76,15 +86,6 @@
         "ANI News (2026-11-26)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Throughout 2026, DGTR stepped up anti-dumping and countervailing probes on Chinese chemicals, copper tubes, optical lenses, titanium dioxide, and PCB tools, reinforced by Customs Notification No. 28/2026 enforcing strict IGCR and origin rules.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 07-india-china-direct (2026-11-26)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [

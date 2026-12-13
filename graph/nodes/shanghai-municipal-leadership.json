@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-13",
   "plain_english_explainer": "The Party and municipal governing apparatus overseeing China's premier financial, shipping, and foreign-investment hub. Because Shanghai's top leadership serves as both a barometer for international business predictability and a stepping stone to Beijing's highest offices, simultaneous vacancies at the top signal acute governance stress.",
   "summary": "Vice Premier and Politburo member Zhang Guoqing was dispatched Dec 7–8, 2026 as concurrent Shanghai Party Secretary to stabilize governance and markets after Chen Jining's Nov 24 CCDI ouster.",
   "current": {
@@ -14,6 +14,15 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-13",
+      "headline": "CCDI summons Shanghai AI executives in Chen Jining probe; StepFun & Infinigence halt HK IPOs — Investigators reportedly questioned Shanghai AI executives over local subsidies and restricted foreign chips, freezing IPO liquidity in China's second-largest AI hub.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "WSJ via MLQ.ai & AIWeekly (2026-12-13)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-08",
       "headline": "Vice Premier Zhang Guoqing appointed concurrent Shanghai Party Secretary (Dec 7–8), mirroring Zhang Dejiang's 2012 Chongqing crisis-stabilization posting.",

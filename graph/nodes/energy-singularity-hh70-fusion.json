@@ -1,0 +1,40 @@
+{
+  "id": "energy-singularity-hh70-fusion",
+  "name": "Energy Singularity (HH70 HTS Fusion Tokamak)",
+  "type": "company",
+  "cluster": "hardtech_space",
+  "importance": "high",
+  "last_updated": "2026-12-13",
+  "plain_english_explainer": "Energy Singularity is a Shanghai-based private commercial nuclear-fusion startup building compact donut-shaped reactors (tokamaks) using all-high-temperature superconducting (all-HTS) magnets. Unlike legacy state-run fusion labs, it leverages China's private superconducting-magnet supply chain to rapidly iterate toward net-energy reactors (HH170).",
+  "summary": "On Dec 11, 2026, Energy Singularity sustained steady-state plasma in its HH70 all-HTS tokamak for 19,835 seconds (~5.5 hours), breaking Japan's 23-year-old TRIAM-1M world record (18,974s) — the first private firm to hold the record. While run at ~10M C (below ignition), it validates China's private HTS magnet endurance ahead of HH170.",
+  "current": {
+    "latest_record_seconds": 19835,
+    "plasma_temp_c": "10M C (0.9 keV)",
+    "next_reactor": "HH170 (targeting Q>10)"
+  },
+  "top_edges": [
+    {
+      "to": "china-unified-green-power-market",
+      "type": "supports",
+      "weight": 3.0,
+      "directness": 2,
+      "last_activated": "2026-12-13",
+      "activation_count": 2,
+      "context": ""
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-13",
+      "headline": "Energy Singularity HH70 smashes 23-year world fusion duration record (19,835 seconds) — Experiment #10,699 on Dec 11 ran 19,835s (~5.5 hrs), beating its own Dec 8 mark (11,339s) and Japan's 2003 TRIAM-1M record (18,974s); first private firm to set world plasma-duration record.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "New Scientist (2026-12-12)",
+        "Global Times (2026-12-12)",
+        "Pandaily (2026-12-12)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "active_triggers": []
+}

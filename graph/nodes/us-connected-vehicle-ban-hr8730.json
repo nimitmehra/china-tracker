@@ -4,7 +4,7 @@
   "type": "regulatory_chokepoint",
   "cluster": "wider_world",
   "created": "2026-12-10",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-13",
   "plain_english_explainer": "The Connected Vehicle Security Act of 2026 (H.R. 8730) is bipartisan US legislation passed by the House on Dec 9, 2026, that bars the import, manufacture, sale, or resale of internet-connected vehicles, software, and connectivity hardware tied to China (plus Russia, Iran, and North Korea) through at least 2042. By capping Chinese equity in covered automakers at 20% (dropping to 15% from 2030), it closes Mexican and domestic-plant workarounds for Chinese EV makers like BYD and Geely while raising compliance risks for Western OEMs with Chinese software joint ventures.",
   "summary": "2026-12-10: US House passed bipartisan H.R. 8730 by voice vote Dec 9 barring Chinese-linked connected vehicles, software, and hardware through ~2042 (20%->15% equity cap); bill heads to a tight Senate window while BYD (+3.37%) shrugged off the vote.",
   "current": {
@@ -18,16 +18,16 @@
     {
       "to": "byd",
       "type": "market_exclusion_wall",
-      "weight": 2.42,
+      "weight": 7.5,
       "directness": 1,
-      "last_activated": "2026-12-10",
-      "activation_count": 1,
+      "last_activated": "2026-12-13",
+      "activation_count": 3,
       "context": "CONFIRMED_ACTION (+2.0): US House passed H.R. 8730 Dec 9 barring Chinese-linked connected vehicles through ~2042; BYD +3.37% shrugging off US lockout."
     },
     {
       "to": "eu-hybrid-safeguard-2026-2614",
       "type": "transatlantic_auto_wall",
-      "weight": 2.42,
+      "weight": 2.38,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 1,
@@ -35,6 +35,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-13",
+      "headline": "MOFCOM summons GM and US automakers over backing of H.R. 8730 connected-vehicle ban — On Dec 12, MOFCOM summoned GM and other US automakers to protest their lobbying for H.R. 8730, warning Beijing will take 'necessary measures' to defend Chinese firms.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Reuters via Investing.com / Economic Times (2026-12-12)",
+        "CarNewsChina (2026-12-12)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-10",
       "headline": "US House passed bipartisan Connected Vehicle Security Act (H.R. 8730) Dec 9 banning Chinese-linked connected cars, software, and hardware through ~2042 (20%->15% equity cap).",

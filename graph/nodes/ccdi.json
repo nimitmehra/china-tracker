@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-13",
   "plain_english_explainer": "The Chinese Communist Party's powerful internal anti-corruption and political-loyalty watchdog, operating outside the regular court system to detain and investigate Party officials. Its standard phrase—\"suspected serious violations of discipline and law\"—serves as the definitive public signal that a senior official's political career is over.",
   "summary": "2026-12-10: China executed ex-Nanjing official Yang Youlin Dec 9 (RMB 2.21B graft); on Dec 10 CCDI expelled ex-SASTIND deputy Bian Zhigang (civilian defense regulator) and ex-Chongqing official Luo Lin (citing 'politically problematic books').",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "chen-jining",
       "type": "purge_investigation",
-      "weight": 9.57,
+      "weight": 9.42,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-13",
+      "headline": "Provincial congresses bend age-63 ceilings for loyalists while CCDI enforces zero immunity — Across ~13 late-2026 provincial congresses ahead of the 2027 21st Party Congress, loyalists stayed past age 63 while Shen Xiaoming's Dec 2 detention and Shanghai AI executive questioning underscored strict discipline.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "SCMP (2026-12-13)",
+        "Lianhe Zaobao (2026-12-13)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-10",
       "headline": "China executed ex-Nanjing official Yang Youlin Dec 9 (RMB 2.21B graft); CCDI expelled ex-SASTIND deputy Bian Zhigang and ex-Chongqing official Luo Lin Dec 10 (citing 'politically problematic books').",

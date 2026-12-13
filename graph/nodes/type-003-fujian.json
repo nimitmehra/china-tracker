@@ -4,25 +4,43 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-12",
   "plain_english_explainer": "China's third and most advanced aircraft carrier, the Fujian is the first Chinese flattop equipped with an Electromagnetic Aircraft Launch System (EMALS) rather than a ski-jump ramp. Electromagnetic catapults allow the carrier to launch heavier stealth fighters and fixed-wing radar planes, closing a decades-long gap with U.S. Navy supercarriers.",
-  "summary": "Nov 2026 baseline (05-pla-cmc-maritime): Commissioned on November 5, 2025, the Fujian spent 2026 executing intensive cross-theater sea trials and catapult integration work-ups with its J-35, J-15T, and KJ-600 air wing ahead of full combat capability.",
+  "summary": "2026-12-12: First footage released of a fighter jet launching from Fujian's No. 3 (waist) electromagnetic catapult while a second jet queued on an adjacent track, signaling progression toward multi-track combat sortie generation.",
   "current": {
-    "status": "Commissioned on November 5, 2025, the Fujian spent 2026 executing intensive cross-theater sea trials and catapult integration work-ups with its J-35, J-15T, and KJ-600 air wing ahead of full combat capability."
+    "status": "Commissioned Nov 5, 2025; Dec 12, 2026 footage showed first No. 3 waist EMALS launch with adjacent-track queuing ahead of FOC."
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "type-076-sichuan",
       "type": "carrier_doctrine",
-      "weight": 7.66,
+      "weight": 7.53,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
       "context": "Sichuan's Oct 30 GJ-21 stealth-drone EMALS catapult launch pairs hybrid drone carriers with Fujian."
+    },
+    {
+      "to": "central-military-commission",
+      "type": "carrier_foc_milestone",
+      "weight": 1.48,
+      "directness": 2,
+      "last_activated": "2026-12-12",
+      "activation_count": 1,
+      "context": "REPORTED (+0.5): SCMP Dec 12 reported first footage of No. 3 waist EMALS catapult launch with adjacent-track queuing."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-12",
+      "headline": "China released first footage of a fighter jet launching from the Fujian's No. 3 (waist) electromagnetic catapult while a second jet stood ready on an adjacent track, marking a step toward high-tempo multi-track deck operations.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "SCMP (2026-12-12)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-02",
       "headline": "Operational, serial-numbered PLAN J-15T catapult-capable carrier fighters arrived ahead of the Dec 7–13 Zhuhai Airshow powered by domestic WS-10H ('Sea Taihang') engines instead of Russian AL-31F powerplants.",
