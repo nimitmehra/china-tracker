@@ -4,37 +4,25 @@
   "type": "institution",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "plain_english_explainer": "The PBOC is China's central bank, which manages the onshore yuan through the China Foreign Exchange Trade System (CFETS) by setting a daily midpoint fixing with a strict plus-or-minus 2% trading band. Monitoring the gap between the daily fix, onshore CNY, and freely traded offshore CNH reveals whether Beijing is absorbing capital-flight pressure or actively steering currency expectations.",
   "summary": "2026-12-12: USD/CNY held at 6.6762 (-0.03% 1D) vs offshore USD/CNH 6.684 (+0.03% 1D)—a tight ~78-pip gap after a softer PBOC fix (~6.7088) against DXY 105.51—while PBOC kept overnight reverse repo at 1.25%.",
   "current": {
-    "usdcny_fix": "6.7050 (2026-12-04)",
-    "usdcny_spot": "6.6689 (+0.12% 1D)",
-    "usdcnh_offshore": "6.666 (+0.15% 1D)",
-    "dxy": 105.51,
-    "usd_cny_spot": "6.6762 (2026-12-12, -0.03% 1D)",
-    "usd_cnh_spot": 6.662,
-    "pboc_fix_2026_12_04": 6.705,
-    "usd_cny": 6.6762,
-    "usd_cnh": 6.684,
-    "fx_and_gold": "FX reserves $3.384T (-$21.5B Nov); gold 78.94M oz (25th straight month); Dec 7 fix 6.7073 vs spot 6.6654 / CNH 6.6620",
-    "usd_cny_fix": "6.7081 (~336 pips weaker than spot)",
-    "usd_cnh_futures": "6.684 (2026-12-11, +0.03% 1D; ~78-pip gap)",
-    "policy_rates": "O/N reverse repo 1.25%, 7D 1.40%, 1Y/5Y LPR 3.00%/3.50%",
-    "pboc_gold_reserves": "78.94M oz / 2,455.3t ($288.4B, #3 globally; +19.9t in Nov, 25th straight month)",
-    "pboc_fix": "6.7053 (2026-12-10)",
     "cny_spot": "6.6728 (-0.02% 1D)",
     "cnh_spot": "6.6730 (-0.02% 1D)",
     "fix_spot_gap_pips": "+325 pips weaker fix",
-    "pboc_midpoint_fix": "6.7088 (~318 pips weaker than spot, 2026-12-11)",
-    "overnight_repo_anchor": "1.25% (replacing 7-day 1.40% benchmark)"
+    "pboc_midpoint_fix": "6.7057 (+31 pips vs 6.7088 prior; ~215 pips weaker than model, 2026-12-14)",
+    "overnight_repo_anchor": "1.25% (replacing 7-day 1.40% benchmark)",
+    "usd_cny_onshore": "6.6898 (+0.18% 1D, 2026-12-14)",
+    "usd_cnh_offshore": "6.6540 (+0.05% 1D, ~442 pips firmer)",
+    "usd_cny_midpoint": "6.7066 (2026-12-15, vs. 6.7057 prior)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "anchors",
-      "weight": 4.52,
+      "weight": 4.38,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -43,7 +31,7 @@
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "tariff_fx_tension",
-      "weight": 3.39,
+      "weight": 3.28,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -52,6 +40,27 @@
   ],
   "recent_signals": [
     {
+      "date": "2026-12-15",
+      "headline": "PBOC sets USD/CNY midpoint at 6.7066 and injects RMB 900B in single-day liquidity; onshore spot at 6.6982 (+0.30%) while offshore CNH holds firmer at 6.6540 despite DXY at 105.927.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "market-data.json (2026-12-15)",
+        "BigGo / Asian Banker (2026-12-15)"
+      ],
+      "significance": "medium"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "PBOC set USD/CNY midpoint at 6.7057 (~215 pips weaker than Reuters' 6.6842 model) while offshore USD/CNH (CNH=F) strengthened -0.57% 1D to 6.646 (~440 pips stronger than onshore 6.6898) on G20 truce hopes.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "PBOC / Xinhua (2026-12-14)",
+        "TradingPedia (2026-12-14)",
+        "market-data.json (2026-12-14)"
+      ],
+      "significance": "medium"
+    },
+    {
       "date": "2026-12-13",
       "headline": "USD/CNY holds 6.6762 (78 pips stronger than offshore CNH 6.684) despite DXY +2.53% 1M — PBOC kept tight yuan stability (DXY at 105.51) while holding O/N reverse repo at 1.25% and using 3-month outright reverse repos for year-end liquidity.",
       "epistemic": "CONFIRMED_ACTION",
@@ -59,39 +68,9 @@
         "market-data.json (2026-12-13)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-12-12",
-      "headline": "USD/CNY sat at 6.6762 vs USD/CNH 6.684 (~78-pip gap) after softer PBOC fix (~6.7088) against DXY 105.51; PBOC held overnight reverse repo at 1.25%.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "market-data.json (2026-12-12)",
-        "CFETS (2026-12-11)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
-    {
-      "period": "2026-12",
-      "summary": "PBOC set the Dec 2 CNY midpoint fix at 6.7079 (~590 pips weaker than onshore spot 6.6489) to cap yuan gains; Argentina's government said it has no plans to spend the $5B PBOC yuan swap it asked Beijing to release.",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
-      "summary": "PBOC fixed USD/CNY at 6.7052 (~472 pips weaker than 6.658 spot / 6.655 CNH), leaning against yuan strength despite DXY at 104.97.",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
-      "summary": "Weekend USD/CNY held 6.6693 (Dec 6) vs USD/CNH 6.662 (~73-pip gap) despite US 10Y yields at 5.022% and DXY at 104.9, backed by trade-surplus flows and managed fixings.",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
-      "summary": "Nov FX reserves dipped $21.5B to $3.384T while PBOC bought gold for 25th straight month (+640k oz to 78.94M oz) and fixed USD/CNY at 6.7073 (>410 pips weaker than spot 6.6654).",
-      "signal_count": 1
-    },
     {
       "period": "2026-12",
       "summary": "PBOC set USD/CNY fix at 6.7062 (~330 pips weaker than 6.6734 spot) to cap yuan strength; HKMA launched PBOC-backed 7-day RMB 10B weekly offshore yuan facility starting Dec 23.",

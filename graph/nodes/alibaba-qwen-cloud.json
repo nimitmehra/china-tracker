@@ -4,13 +4,13 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "plain_english_explainer": "Alibaba Cloud is China's largest cloud infrastructure provider, and its Qwen research team produces one of the world's most widely adopted families of open-weight large language models. It matters because Alibaba sits at the intersection of China's global open-source AI influence and the severe capital-allocation strain of funding massive power-intensive data centers amid a brutal domestic token price war.",
   "summary": "Nov 2026 baseline (03-ai-compute-semis): On 2026-11-26, Alibaba sold $482M in ZTO Express shares—its second major divestment in two months—to sharpen capital focus on its Qwen3.8 model family, proprietary Zhenwu V900 silicon, and 20 GW global data-center buildout.",
   "current": {
     "status": "On 2026-11-26, Alibaba sold $482M in ZTO Express shares—its second major divestment in two months—to sharpen capital focus on its Qwen3.8 model family, proprietary Zhenwu V900 silicon, and 20 GW global data-center buildout.",
     "equity_9988_hk": "HK$83.75 (-2.84% 1D, -23.24% 1M, 2026-12-04)",
-    "hk_price": 84.4,
+    "hk_price": "HK$83.75 (-1.70% 1D, -7.10% 1M, 2026-12-15)",
     "hk_share_price": "HK$85.80 (+1.48% 1D, -17.97% 1M on 2026-12-08)",
     "latest_release": "HappyWan 45-second single-pass 1080p AI video model launched Dec 7–8 on Alibaba Cloud and Western platforms (fal, ComfyUI, Runway, Pika).",
     "change_1m": "-10.02%"
@@ -18,6 +18,16 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-15",
+      "headline": "Apple Intelligence launches in mainland China on iOS 27.3 using Alibaba's Qwen (without Siri AI agents), while ByteDance kills its Doubao Phone AI agent after 150+ Chinese apps block screen automation.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Tech Times / MacRumors (2026-12-15)",
+        "Yicai Global / Caixin Global (2026-12-14)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-13",
       "headline": "Upper-tier Qwen shifts to custom commercial licenses; SCMP audit finds 20x video AI 'retry tax' — Alibaba joined peers in gating flagship weights under custom commercial terms (CORROBORATED_PATTERN), while an SCMP audit of HappyWan/Seedance found sub-20% usable yields creating up to 20x effective cost (REPORTED). BABA 9988.HK -10.02% 1M.",
@@ -59,33 +69,22 @@
         "Alibaba Cloud (2026-12-07)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "Alibaba released open-weight Qwen4-35B-A3B (Apache 2.0, 3B active, 1M context, day-0 llama.cpp/vLLM support for 24GB GPUs) while MiniMax M4 added Alibaba T-Head Zhenwu M890 support; 9988.HK fell -2.84% to HK$83.75 (-23.24% 1M) in offshore tech selling.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Hugging Face PR #51678 (2026-12-03)",
-        "Artificial Analysis (2026-12-04)",
-        "Market-data-china.py (2026-12-04)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "Alibaba stood as the sole major global tech signatory to COP31's voluntary Antalya AI Pledge (pairing compute loads with renewable grids) while US hyperscalers abstained; 9988.HK rose +7.03% 1D to HK$88.30.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SCMP (2026-11-29)",
-        "Dialogue Earth (2026-11-28)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "On 2026-11-26, Alibaba sold $482M in ZTO Express shares—its second major divestment in two months—to sharpen capital focus on its Qwen3.8 model family, proprietary Zhenwu V900 silicon, and 20 GW global data-center buildout.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "Alibaba released open-weight Qwen4-35B-A3B (Apache 2.0, 3B active, 1M context, day-0 llama.cpp/vLLM support for 24GB GPUs) while MiniMax M4 added Alibaba T-Head Zhenwu M890 support; 9988.HK fell -2.84% to HK$83.75 (-23.2",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-11",
+      "summary": "Alibaba stood as the sole major global tech signatory to COP31's voluntary Antalya AI Pledge (pairing compute loads with renewable grids) while US hyperscalers abstained; 9988.HK rose +7.03% 1D to HK$88.30.",
       "signal_count": 1
     }
   ]

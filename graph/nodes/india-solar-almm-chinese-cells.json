@@ -1,0 +1,39 @@
+{
+  "id": "india-solar-almm-chinese-cells",
+  "name": "India Solar ALMM List-II Localization Cliff (Chinese Cells)",
+  "type": "supply_chain_chokepoint",
+  "cluster": "india_direct",
+  "created": "2026-12-14",
+  "last_updated": "2026-12-14",
+  "plain_english_explainer": "India's Approved List of Models and Manufacturers (ALMM List-II) is a domestic-sourcing mandate enforced by the Ministry of New and Renewable Energy (MNRE) whose exemption for imported (mostly Chinese) solar cells expires December 31, 2026. Because India has ~135–235 GW of module assembly capacity but only ~23.7–49 GW of domestic cell capacity (~3.7 GW open-market), the cliff exposes the upstream 'missing middle' in India's solar decoupling from China.",
+  "summary": "2026-12-14: Indian solar-module makers (REMAI) petitioned New Delhi for a 1-year extension past the Dec 31, 2026 ALMM List-II ban on imported Chinese solar cells, citing an acute upstream cell bottleneck (~3.7 GW open-market), while MNRE signals resistance (CONFIRMED_ACTION).",
+  "current": {
+    "status": "Dec 31, 2026 imported-cell exemption cliff pending; REMAI seeking 1-year extension to Dec 31, 2027; MNRE resisting",
+    "module_capacity_gw": "135-235 GW",
+    "domestic_cell_capacity_gw": "23.7-49 GW (~3.7 GW open-market)"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "india-dgtr-igcr-trade-remedies",
+      "type": "upstream_dependency_pinch",
+      "weight": 2.46,
+      "directness": 1,
+      "last_activated": "2026-12-14",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.8): REMAI petitioned to extend Chinese solar-cell imports 1 year past Dec 31 ALMM List-II cliff, exposing upstream cell gap (~3.7 GW open-market)."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-14",
+      "headline": "Indian solar-module makers (REMAI) petition New Delhi to extend Chinese solar-cell imports 1 year past Dec 31 ALMM List-II cliff; MNRE resists.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "The China-Global South Project (2026-12-14)",
+        "Livemint / Business Standard (2026-12-14)"
+      ],
+      "significance": "high"
+    }
+  ]
+}

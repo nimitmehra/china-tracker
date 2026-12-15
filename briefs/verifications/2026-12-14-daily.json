@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-14",
+  "edition": "daily",
+  "status": "FAIL",
+  "claims_checked": 64,
+  "critical_issues": [
+    "[V1 Python Linter \u2014 Word Cap Overflow] Total rendered brief is 3,591 words (hard cap 3,200; +10% ceiling 3,520). Trim ~400\u2013450 words across the brief JSON so the rendered output lands at <= 3,200 words (and strictly <= 3,520). Surgical cuts: (1) Trim the 4 over-budget cards flagged by Python warnings first: 'AI and Semiconductors: Compute Leaks vs. Domestic Limits' card #2 (SMIC/MATCH Act: 211 words, what_happened 98 words \u2014 cut ~35\u201340 words, bringing what_happened <= 75 and card <= 185); 'Miami G20 Diplomacy and Europe's Trade-Tech Split' card #1 (194 words \u2014 cut ~20\u201325 words); 'AI and Semiconductors' card #1 (Baidu logs: 193 words \u2014 cut ~20\u201325 words); 'Weak Demand at Home, Global Push Abroad' card #1 (Copper/Aluminum/Fitch: 193 words \u2014 cut ~20\u201325 words). (2) Tighten the remaining 10 cards by ~15\u201325 words each (especially backstory and why_it_matters) and trim 5\u201310 words per row in the Markets table and Inside China bullets, preserving all verified numbers, dates, epistemic hedges, and plain-English explanations."
+  ],
+  "minor_issues": [
+    "[V2 Unit Precision] In 'Weak Demand at Home, Global Push Abroad' card #3 (CATL Indonesia), 'What happened today' says 'scaling to 15 gigawatts in 2027' \u2014 change to 'scaling to 15 gigawatt-hours in 2027' to match Stage-1 (15 GWh) and the card's own 'What happens next'.",
+    "[V5 Plain English] In the Markets table row for 'China 10-Year Government Bond Yield', replace '~335 bps below US 10Y' with '~3.35 percentage points below US 10Y' to avoid finance shorthand ('bps').",
+    "[V2 Table Consistency] In the Markets table row for 'Offshore Yuan (USD/CNH Futures)', the column header is 'Move (1D / 1M)' \u2014 add '/ -0.20% (1M)' alongside '-0.57% (1D, stronger yuan)' to match market_data_compact."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9,
+  "word_count": 3591,
+  "render_stats": {
+    "total_words": 3591,
+    "total_points": 14,
+    "max_point_words": 211,
+    "market_rows": 8,
+    "critical_lint_count": 1,
+    "warning_lint_count": 5
+  },
+  "elapsed_s": 595.2
+}

@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-15",
+  "edition": "daily",
+  "status": "PASS",
+  "claims_checked": 76,
+  "critical_issues": [],
+  "minor_issues": [
+    "Card 13 used the watch-list acronym 'IREL' with only 'state-owned IREL'; glossed inline to 'state-owned rare-earth supplier IREL' in corrected_brief_markdown."
+  ],
+  "unexplained_china_jargon": [
+    "IREL (Card 13: glossed inline as 'state-owned rare-earth supplier IREL')"
+  ],
+  "tone_score": 9.5,
+  "word_count": 3035,
+  "render_stats": {
+    "total_words": 3034,
+    "total_points": 14,
+    "max_point_words": 167,
+    "market_rows": 7,
+    "critical_lint_count": 0,
+    "warning_lint_count": 0
+  },
+  "elapsed_s": 474.5
+}

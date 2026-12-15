@@ -5,7 +5,7 @@
   "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "summary": "Weekly audit (Dec 12) maintains leaning_a: domestic stack momentum (DeepSeek/Huawei Ascend runs, SMIC resilience) and Hong Kong AI-finance infrastructure investment continue to offset Western compute curbs and sector valuation drawdowns (NVDA -26.59% 1M, Baidu -19.01% 1M).",
   "evidence_for_a": [
     {
@@ -112,7 +112,16 @@
       ]
     },
     "2026-12-12: Huawei Ascend 2026 shipments topped 1M units with RMB 1T revenue; ByteDance Seed offered $588k base pay for AI safety researchers (CONFIRMED_ACTION).",
-    "2026-12-13 (CONFIRMED_ACTION): Shanghai private startup Energy Singularity broke a 23-year world fusion duration record (19,835s in all-HTS HH70); ByteDance pays 22.5% AI safety salary premium in US."
+    "2026-12-13 (CONFIRMED_ACTION): Shanghai private startup Energy Singularity broke a 23-year world fusion duration record (19,835s in all-HTS HH70); ByteDance pays 22.5% AI safety salary premium in US.",
+    {
+      "date": "2026-12-14",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Huawei VP Zhang Xiwei projected 10x Ascend shipment growth in 5 years and 10T-parameter models on domestic silicon by 2027.",
+      "sources": [
+        "Desk 03 (2026-12-14)"
+      ]
+    },
+    "2026-12-15: DeepSeek-V4.1-Flash-1214 disclosed first hybrid Nvidia + Huawei Ascend 950DT training run; Hygon unveiled multi-chiplet DCU-4G & supernode cluster (CONFIRMED_ACTION)."
   ],
   "evidence_for_b": [
     {
@@ -217,7 +226,16 @@
       ]
     },
     "2026-12-12: Huawei's Eric Xu warned fab/equipment bottlenecks remain binding; MIIT drafted humanoid ethics curbs; US Congress folded chip-control acts into FY2027 NDAA and MiniMax pushed back on TRACE Act KYC (CONFIRMED_ACTION).",
-    "2026-12-13 (CORROBORATED_PATTERN): Five Chinese flagship models (incl. MiniMax M4, Kimi K3.1 Pro) debuted without day-one open weights amid 10-30 day lags and custom commercial licenses (Qwen, GLM-5.3)."
+    "2026-12-13 (CORROBORATED_PATTERN): Five Chinese flagship models (incl. MiniMax M4, Kimi K3.1 Pro) debuted without day-one open weights amid 10-30 day lags and custom commercial licenses (Qwen, GLM-5.3).",
+    {
+      "date": "2026-12-14",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "SMIC co-founder Xie Zhifeng admitted a 5-6 yr lag behind TSMC under EUV/EDA/inspection curbs; H3C halved Nvidia credit backing to $1B; Dutch PM shifted to MATCH Act damage control.",
+      "sources": [
+        "Desk 03 (2026-12-14)"
+      ]
+    },
+    "2026-12-15: Apple Intelligence launched in China on Qwen without Siri AI agents while ByteDance killed Doubao Phone agent after 150+ Chinese apps blocked automation (CONFIRMED_ACTION)."
   ],
   "falsifiers": {
     "favors_a_if": [

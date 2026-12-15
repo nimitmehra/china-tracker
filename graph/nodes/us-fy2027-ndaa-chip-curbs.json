@@ -4,9 +4,9 @@
   "type": "policy_instrument",
   "cluster": "ai_semis",
   "created": "2026-12-09",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-14",
   "plain_english_explainer": "The finalized Fiscal Year 2027 US National Defense Authorization Act (NDAA) embeds three bipartisan export-control laws—the AI Overwatch Act, MATCH Act, and Chip Security Act—into federal statute. It matters because it locks in an 18-month license denial for top AI chips, mandates chip location-tracking, and pressures Dutch and Japanese allies to halt advanced tool servicing at Chinese foundries like SMIC, limiting executive waivers.",
-  "summary": "Finalized FY2027 NDAA text released Dec 8, 2026 codifies 18-month top-AI-chip denials, allied tool-servicing curbs (with Samsung/SK Hynix China-fab carve-outs), and chip location-tracking; Dutch tech lobby FME (ASML) urged an EU pushback.",
+  "summary": "2026-12-14: Dutch PM Rob Jetten shifted to damage control at Miami G20 on the FY2027 NDAA MATCH Act (150-day DUV-servicing ultimatum), while US lawmakers pushed a 1-millisecond chip geolocation test (CONFIRMED_ACTION).",
   "current": {
     "status": "Finalized bicameral text released 2026-12-08; heading to House Rules Committee 2026-12-09.",
     "key_provisions": "AI Overwatch Act (18-mo denial), MATCH Act (allied tool servicing), Chip Security Act (KYC/geolocation)"
@@ -14,25 +14,35 @@
   "active_triggers": [],
   "top_edges": [
     {
+      "to": "smic",
+      "type": "tool_servicing_squeeze",
+      "weight": 7.38,
+      "directness": 1,
+      "last_activated": "2026-12-14",
+      "activation_count": 3,
+      "context": "CONFIRMED_ACTION (+1.5): Dutch PM Jetten pivoted to MATCH Act damage control while SMIC co-founder Xie Zhifeng admitted a 5-6 yr TSMC gap."
+    },
+    {
       "to": "nvidia-china-corridor",
       "type": "statutory_export_ban",
-      "weight": 4.68,
+      "weight": 4.52,
       "directness": 1,
       "last_activated": "2026-12-09",
       "activation_count": 2,
       "context": "CONFIRMED_ACTION (+2.0): Finalized FY2027 NDAA embeds AI Overwatch Act (18-mo denial) and Chip Security Act (location tracking)."
-    },
-    {
-      "to": "smic",
-      "type": "tool_servicing_squeeze",
-      "weight": 4.68,
-      "directness": 1,
-      "last_activated": "2026-12-09",
-      "activation_count": 2,
-      "context": "CONFIRMED_ACTION (+2.0): FY2027 NDAA MATCH Act pressures Dutch/Japanese allies to halt advanced tool servicing at Chinese foundries."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-14",
+      "headline": "Dutch PM Rob Jetten pivoted to damage control at Miami G20 on Washington's MATCH Act (150-day ally ultimatum on DUV servicing in China) as US lawmakers pushed a 1-millisecond chip geolocation test.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-14)",
+        "The Hill (2026-12-13/14)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-09",
       "headline": "US House and Senate negotiators released finalized FY2027 NDAA text codifying AI Overwatch, MATCH, and Chip Security Acts with foreign-fab carve-outs; Dutch lobby FME (ASML) urged joint EU response.",

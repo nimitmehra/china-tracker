@@ -4,7 +4,7 @@
   "type": "person",
   "cluster": "wider_world",
   "created": "2026-11-26",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "plain_english_explainer": "The Prime Minister of Japan, a conservative leader whose prior remarks on Taiwan and regional security triggered sharp pushback from Beijing. Her diplomatic deep freeze with Xi Jinping illustrates China's willingness to weaponize leader-level access against Tokyo while courting Seoul.",
   "summary": "2026-12-12: PM Sanae Takaichi unveiled a record ¥66.3T ($411B–$413B) FY2027–2031 core defense budget (+54% vs 2022, targeting 3% GDP security outlays) drawing China Daily pushback, while Tokyo targeted ¥1T (~$6.2B) in 'China Plus One' Bangladesh investment anchored by Matarbari port.",
   "current": {
@@ -17,7 +17,7 @@
     {
       "to": "china-maritime-militia",
       "type": "allied_deterrence_buildup",
-      "weight": 2.46,
+      "weight": 2.38,
       "directness": 1,
       "last_activated": "2026-12-12",
       "activation_count": 1,
@@ -25,6 +25,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-15",
+      "headline": "Japanese PM Sanae Takaichi approaches Xi Jinping for a Miami G20 handshake and Gansu condolences (Dec 14), then immediately critiques Chinese subsidies, overcapacity, and mineral curbs.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-15)",
+        "Japan Times (2026-12-15)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-13",
       "headline": "Vice-Premier Liu Guozhong warns against 'Japanese militarism' at Nanjing Massacre ceremony — At the Dec 13 89th anniversary ceremony, Politburo member Liu Guozhong delivered a sharp warning amid frozen Tokyo-Beijing ties over PM Takaichi's Taiwan remarks and defense budget; trilateral CJK culture talks remain stalled.",
@@ -67,26 +77,6 @@
         "Anadolu Agency (2026-11-30)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "Japan's Genron NPO and China's SIIS resumed their first in-person Shanghai Track-2 talks (Nov 27-28) since Takaichi's Nov 2025 Taiwan remark, even as Beijing condemned Tokyo's JPY 4.3B Philippine radar/drone transfer.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SCMP (2026-11-29)",
-        "Nippon.com (2026-11-28)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-11-28",
-      "headline": "Despite Beijing's APEC Shenzhen freeze-out of PM Takaichi, China joined Japan, South Korea, and ASEAN in Kyoto (Nov 26–28) to launch an AMRO-backed ASEAN+3 digital payments & stablecoin working group.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "The Block (2026-11-27)",
-        "Crypto Briefing (2026-11-28)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
@@ -98,6 +88,16 @@
     {
       "period": "2026-11",
       "summary": "Faced a frosty reception and zero formal bilateral talks with Xi Jinping at APEC Shenzhen in November 2026, while deepening energy and supply-chain shuttle diplomacy with South Kor",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-11",
+      "summary": "Japan's Genron NPO and China's SIIS resumed their first in-person Shanghai Track-2 talks (Nov 27-28) since Takaichi's Nov 2025 Taiwan remark, even as Beijing condemned Tokyo's JPY 4.3B Philippine radar/drone transfer.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-11",
+      "summary": "Despite Beijing's APEC Shenzhen freeze-out of PM Takaichi, China joined Japan, South Korea, and ASEAN in Kyoto (Nov 26–28) to launch an AMRO-backed ASEAN+3 digital payments & stablecoin working group.",
       "signal_count": 1
     }
   ]

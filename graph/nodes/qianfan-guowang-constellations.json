@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "hardtech_space",
   "created": "2026-11-26",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-15",
   "plain_english_explainer": "Qianfan (backed by the Shanghai municipal government) and Guowang (directed by China's central state) are China's two planned low-Earth orbit broadband satellite mega-constellations intended to rival SpaceX's Starlink. Together they represent tens of thousands of planned satellites aimed at securing global communications sovereignty and dual-use orbital infrastructure.",
   "summary": "Nov 2026 baseline (04-hardtech-robotics-space): Qianfan reached roughly 275 active satellites in low-Earth orbit by late November 2026, while Guowang continues procurement and early deployment pending higher-cadence reusable rocket capacity.",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "aerospace_ecosystem",
-      "weight": 3.39,
+      "weight": 3.28,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -23,6 +23,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-15",
+      "headline": "China executes its 94th orbital launch of 2026 on Dec 14 via Long March-12 from Hainan, orbiting the 31st batch of Guowang LEO internet satellites (~250 active vs. ~13,000 ITU filing).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "CGTN (2026-12-14)",
+        "China Daily (2026-12-14)",
+        "Orbital Radar (2026-12-14)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-10",
       "headline": "China orbited six Yaogan-56 remote-sensing satellites Dec 10 (684th Long March flight) as private LEO rival GalaxySpace cleared CSRC pre-IPO tutoring with Huatai United Securities.",
@@ -64,18 +75,14 @@
         "KeepTrack / Tech Times (2026-11-27)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Qianfan reached roughly 275 active satellites in low-Earth orbit by late November 2026, while Guowang continues procurement and early deployment pending higher-cadence reusable rocket capacity.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 04-hardtech-robotics-space (2026-11-26)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Qianfan reached roughly 275 active satellites in low-Earth orbit by late November 2026, while Guowang continues procurement and early deployment pending higher-cadence reusable rocket capacity.",
+      "signal_count": 1
+    },
     {
       "period": "2026-11",
       "summary": "Qianfan reached roughly 275 active satellites in low-Earth orbit by late November 2026, while Guowang continues procurement and early deployment pending higher-cadence reusable rocket capacity.",

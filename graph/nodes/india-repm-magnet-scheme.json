@@ -4,27 +4,40 @@
   "type": "commodity_chokepoint",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-15",
   "plain_english_explainer": "The REPM scheme and accompanying coastal Rare Earth Corridors in Odisha, Kerala, and Tamil Nadu represent New Delhi's flagship industrial policy to build domestic rare-earth separation and magnet-manufacturing capacity. It directly targets India's acute midstream vulnerability to Chinese magnet export controls across EVs, renewables, and defense systems.",
-  "summary": "2026-12-11: Union Minister G. Kishan Reddy announced Dec 10 that India's first commercial rare-earth permanent magnet plant (Midwest Energy, Hyderabad, 500 t/yr, ₹250 cr, IREL feedstock) will begin production Dec 14, 2026 (~12.5% of India's ~4,000 t/yr demand) ahead of MOFCOM's Jan 10 curb cliff.",
+  "summary": "2026-12-15: India inaugurated its first commercial NdFeB rare-earth magnet plant (Midwest Energy, Hyderabad, 500 TPA) on Dec 14 using IREL oxides, but a 25–30% cost premium over Chinese imports leaves OEMs exposed ahead of MOFCOM's Jan 10, 2027 cliff.",
   "current": {
     "status": "In late November 2026, five Indian corporate challengers—Coal India, ReNew, Midwest Energy, Prozeal Green Energy, and GMDC (with NMDC)—alongside state-run IREL advanced domestic rare-earth permanent magnet initiatives to chip away at China's ~85% import share.",
     "commercial_launch": "Midwest Energy Hyderabad plant (500 t/yr NdFeB, ₹250 cr) starts production 2026-12-14; commercial sales Jan 2027",
-    "demand_coverage": "~12.5% of India's ~4,000 t/yr demand (China still holds 85–90% import share)"
+    "demand_coverage": "~12.5% of India's ~4,000 t/yr demand (China still holds 85–90% import share)",
+    "hyderabad_plant": "Inaugurated Dec 14 (500 TPA; commercial sales Jan–Feb 2027)",
+    "cost_gap": "25–30% above Chinese imports until 5,000 TPA scale (~2029)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "china-mofcom-rare-earth-controls",
       "type": "supply_chain_derisking",
-      "weight": 2.42,
+      "weight": 5.0,
       "directness": 1,
-      "last_activated": "2026-12-11",
-      "activation_count": 1,
-      "context": "CONFIRMED_ACTION (+1.5): India's Midwest Energy launches 500 t/yr Hyderabad magnet plant Dec 14 (~12.5% of demand) ahead of MOFCOM's Jan 10 curb cliff."
+      "last_activated": "2026-12-15",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+1.5): Hyderabad 500-TPA REPM plant launched Dec 14 ahead of Jan 10 cliff, though 25–30% cost gap persists."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-15",
+      "headline": "India inaugurates Midwest Energy's 500-TPA NdFeB magnet plant in Hyderabad (Dec 14) using IREL oxides, exposing a 25–30% cost gap vs. Chinese imports ahead of MOFCOM's Jan 10, 2027 cliff.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "New Indian Express (2026-12-14)",
+        "Economic Times (2026-12-14)",
+        "Indian Express (2026-12-15)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-11",
       "headline": "Union Minister G. Kishan Reddy announced India's first commercial rare-earth magnet plant (Midwest Energy, Hyderabad, 500 t/yr) starts production Dec 14, 2026 ahead of MOFCOM's Jan 10 curb cliff.",

@@ -1,0 +1,30 @@
+{
+  "id": "pboc-iso-13133-cbdc-standard",
+  "name": "PBOC-Led ISO 13133:2026 CBDC Hardware Wallet Standard",
+  "type": "regulatory_standard",
+  "cluster": "economy",
+  "created": "2026-12-14",
+  "last_updated": "2026-12-14",
+  "plain_english_explainer": "ISO 13133:2026 is the world's first international security standard for central bank digital currency (CBDC) hardware wallets, led by China's central bank (PBOC) with experts from 20+ countries including the U.S., UK, Germany, and Japan. Embedding China's e-CNY hardware-wallet architecture into a global ISO baseline lowers compliance costs for Chinese fintech/chip-card exporters and gives Beijing rule-setting leverage in sovereign digital payments.",
+  "summary": "2026-12-14: ISO approved and published ISO 13133:2026, the first global CBDC hardware-wallet security standard, led by the PBOC with 20+ countries covering 11 threat categories and offline retail payments (CONFIRMED_ACTION).",
+  "current": {
+    "status": "Published by ISO (2026-12-14)",
+    "scope": "11 threat categories; offline/power-outage retail CBDC hardware wallets",
+    "participating_countries": "20+ (incl. China, US, UK, Germany, Japan, Australia, Brazil)"
+  },
+  "active_triggers": [],
+  "top_edges": [],
+  "recent_signals": [
+    {
+      "date": "2026-12-14",
+      "headline": "ISO approves and publishes PBOC-led ISO 13133:2026, the world's first international CBDC hardware-wallet security standard.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Xinhua / PBOC (2026-12-14)",
+        "Caixin Global (2026-12-14)",
+        "TokenPost (2026-12-14)"
+      ],
+      "significance": "high"
+    }
+  ]
+}

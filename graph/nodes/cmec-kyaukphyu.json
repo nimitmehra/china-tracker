@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "plain_english_explainer": "CMEC is China's strategic corridor linking landlocked Yunnan province to the Bay of Bengal via oil-gas pipelines, planned railways, and the Kyaukphyu deep-sea port and Special Economic Zone in Myanmar's Rakhine State. It gives Beijing vital Indian Ocean access bypassing the Malacca Strait, making Myanmar's civil war a direct threat to Chinese energy security.",
   "summary": "2026-12-12: Mandalay anti-junta fighters (Myingyan PDF) destroyed a regime guard post protecting a China–Myanmar oil/gas pipeline offtake station near Taung Tha (Irrawaddy, REPORTED), triggering junta airstrikes; no Arakan Army breach at Kyaukphyu.",
   "current": {
@@ -22,16 +22,18 @@
         "chinese-ior-dual-use-survey-fleet"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-12",
+      "last_checked": "2026-12-15",
       "note_2026-12-12": "UNCHANGED ON ARAKAN ARMY / RAKHINE BREACH (WATCHING): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines in 36h; Mandalay PDF raided an inland pipeline-offtake guard post (REPORTED).",
-      "note_2026-12-13": "UNCHANGED ON ARAKAN ARMY / RAKHINE BREACH (WATCHING): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines in 36h; Myanmar envoy pushed BCM corridor in Dhaka."
+      "note_2026-12-13": "UNCHANGED ON ARAKAN ARMY / RAKHINE BREACH (WATCHING): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines in 36h; Myanmar envoy pushed BCM corridor in Dhaka.",
+      "note_2026-12-14": "UNCHANGED ON ARAKAN ARMY / RAKHINE BREACH (WATCHING): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines in 36h.",
+      "note_2026-12-15": "UNCHANGED ON ARAKAN ARMY / RAKHINE BREACH (WATCHING): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines in 36h; KIA reportedly repelled junta advance at Bhamo near Yunnan (REPORTED)."
     }
   ],
   "top_edges": [
     {
       "to": "cpec-2-0",
       "type": "malacca_bypass_pair",
-      "weight": 7.53,
+      "weight": 7.29,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -39,6 +41,24 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-15",
+      "headline": "Mongabay consortium reports 50+ Thai middlemen funneling unregulated conflict tin from southern Myanmar's Tanintharyi region to China amid toxic river runoff.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "Mongabay / Dawei Watch / Lighthouse Reports (2026-12-15)"
+      ],
+      "significance": "medium"
+    },
+    {
+      "date": "2026-12-15",
+      "headline": "Kachin Independence Army (KIA) reportedly repels two-pronged Myanmar junta offensive around Bhamo near Yunnan border as 44+ foreign firms exit Myanmar.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "The Irrawaddy (2026-12-14 & 2026-12-15)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-13",
       "headline": "Myanmar envoy pushes Bangladesh–China–Myanmar (BCM) corridor in Dhaka as India flags dual-use ports — At a Dec 12 Dhaka roundtable, Myanmar's envoy urged direct Yangon-Chattogram-Matarbari shipping and BCM corridor talks, though Arakan Army control in Rakhine keeps overland routes unviable.",

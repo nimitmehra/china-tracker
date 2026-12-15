@@ -4,7 +4,7 @@
   "type": "infrastructure",
   "cluster": "hardtech",
   "created": "2026-11-29",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-15",
   "plain_english_explainer": "Tianwan in Jiangsu province is China's flagship Sino-Russian civil nuclear complex, built jointly by state-owned CNNC and Russia's Rosatom using Generation III+ VVER-1200 reactors. Once Unit 8 enters commercial operation in 2027, Tianwan will reach ~9.1 GW—surpassing Japan's Kashiwazaki-Kariwa to become the world's largest nuclear power plant and proving Sino-Russian baseload energy cooperation is insulated from Western sanctions.",
   "summary": "China's operational nuclear capacity passed ~63–64 GW in early Dec 2026—officially surpassing France for #2 globally behind the US—driven by indigenous Hualong One builds (San'ao-2 critical Dec 2) and Tianwan Unit 7 entering commercial operation Dec 1.",
   "current": {
@@ -14,6 +14,17 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-15",
+      "headline": "CGN's San'ao Unit 2 in Zhejiang—first indigenous Gen-III Hualong One (1.1 GW) reactor in the Yangtze River Delta—connects to the grid Dec 13 (reported Dec 14), China's 6th new reactor grid connection in 2026.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "World Nuclear News (2026-12-14)",
+        "Global Times (2026-12-14)",
+        "NucNet (2026-12-14)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-05",
       "headline": "China's operational nuclear power capacity climbed past ~63–64 GW, officially surpassing France to take second place globally behind the US, driven by rapid indigenous Hualong One builds.",

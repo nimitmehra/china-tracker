@@ -4,7 +4,7 @@
   "type": "macro_pillar",
   "cluster": "wider_world",
   "created": "2026-11-26",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "plain_english_explainer": "This European Commission trade regulation imposes strict quantitative border caps on imported hybrid vehicles (HEVs, PHEVs, and MHEVs) entering the EU under WTO safeguard rules. It matters because it closes the major tariff loophole Chinese automakers used after Brussels levied up to 45% anti-subsidy duties on pure electric cars, blocking excess units outright rather than merely taxing them.",
   "summary": "2026-12-11: French FM Jean-Noël Barrot warned Wang Yi in Beijing (Dec 10) that the EU's ~€1B/day China trade deficit is 'unsustainable' and pressed on Ukraine and Strait of Hormuz reopening; MOFCOM has still issued no retaliatory duties.",
   "current": {
@@ -23,9 +23,11 @@
         "byd"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-12",
+      "last_checked": "2026-12-15",
       "note_2026-12-12": "UNCHANGED ON RETALIATION (ACTIVE): No new MOFCOM retaliatory duties in 36h; Beijing limited its response to rhetorical pushback on DiversifyEU.",
-      "note_2026-12-13": "UNCHANGED ON RETALIATION (ACTIVE): No new MOFCOM retaliatory duties in 36h."
+      "note_2026-12-13": "UNCHANGED ON RETALIATION (ACTIVE): No new MOFCOM retaliatory duties in 36h.",
+      "note_2026-12-14": "UNCHANGED ON RETALIATION (ACTIVE): No new MOFCOM retaliatory duties in 36h; Xi-EU Miami G20 talks yielded no tariff rollback.",
+      "note_2026-12-15": "UNCHANGED ON RETALIATION (ACTIVE): Xi–Macron Miami G20 talks yielded no EU tariff rollback and no new MOFCOM retaliatory duties in 36h."
     }
   ],
   "top_edges": [

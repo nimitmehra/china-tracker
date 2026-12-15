@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
   "summary": "2026-12-12: US, Japanese, and Philippine warships held a Sama Sama SCS group sail as USS George Washington (CVN-73) returned to Yokosuka; CSIS AMTI flagged Beijing's defense of Tan Suo 2 as 'legitimate MSR' inside Philippine EEZ as an UNCLOS-defying 'historic rights' doctrine.",
   "current": {
@@ -24,9 +24,9 @@
         "type-076-sichuan"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-12",
-      "note_2026-12-12": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or cable disruption in 36h; US–Japan–PH held Sama Sama SCS sail and AMTI flagged Beijing's Tan Suo 2 MSR doctrine.",
-      "note_2026-12-13": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption in 36h."
+      "last_checked": "2026-12-15",
+      "note_2026-12-14": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption; CCG held Scarborough Shoal memorial (CONFIRMED_ACTION) and Apiiro disclosed PCG cyberespionage (REPORTED).",
+      "note_2026-12-15": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption in 36h; CSIS/Lowy OSINT highlighted a new ~3 km military runway on Antelope Reef (Paracels) and Manila–Hanoi signed a Mutual Logistics Support MOU (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -42,6 +42,27 @@
   ],
   "recent_signals": [
     {
+      "date": "2026-12-15",
+      "headline": "Satellite OSINT (CSIS/Lowy) highlights China's new ~3 km military runway and ~680 m deep-water wharf on Antelope Reef in the Paracels; Manila and Hanoi sign Mutual Logistics Support MOU.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "UPI (2026-12-14)",
+        "Lianhe Zaobao (2026-12-14)",
+        "The Straits Times (2026-12-15)"
+      ],
+      "significance": "high"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "CCG vessels held Dec 13 memorial near Scarborough Shoal (CONFIRMED_ACTION); Apiiro Research disclosed a China-linked GitHub cyberespionage campaign made the Philippine Coast Guard its #1 target across 23 countries (REPORTED).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP / Lianhe Zaobao (2026-12-13)",
+        "The Philippine Star / Apiiro Research (2026-12-14)"
+      ],
+      "significance": "high"
+    },
+    {
       "date": "2026-12-12",
       "headline": "US–Japan–PH held Sama Sama SCS group sail as CVN-73 returned to Yokosuka; CSIS AMTI flagged Beijing's Tan Suo 2 defense as UNCLOS-defying 'historic rights' doctrine (CORROBORATED_PATTERN).",
       "epistemic": "CONFIRMED_ACTION",
@@ -49,17 +70,6 @@
         "U.S. Pacific Fleet (2026-12-12)",
         "USNI News (2026-12-11/12)",
         "CSIS AMTI (2026-12-11)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "Philippines and Vietnam signed Manila's first ASEAN Mutual Logistics Support MOU during a US–Japan–PH SCS group sail; Japan deployed Type 25 HVGP hypersonic missiles on Hokkaido and US Navy stood up 9th Fleet.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Inquirer.net / ABS-CBN (2026-12-10/11)",
-        "DVIDS (2026-12-11)",
-        "USNI News (2026-12-10)"
       ],
       "significance": "high"
     }

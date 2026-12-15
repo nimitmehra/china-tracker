@@ -4,14 +4,18 @@
   "type": "institution",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-15",
   "plain_english_explainer": "China's central government agency responsible for collecting and publishing official macroeconomic statistics including GDP, inflation, retail sales, investment, and industrial output. Its monthly releases set the official baseline for Beijing's economic narrative and are cross-checked by analysts against corporate earnings and private surveys for real-economy truth.",
-  "summary": "NBS Nov 2026 Manufacturing PMI stayed in contraction at 49.4 (4th contraction in 5 months) with ex-factory output prices plunging to a 17-month low of 46.3 and input prices dropping to 49.5, even as production edged to 50.5 and high-tech manufacturing expanded for a 22nd straight month (50.9).",
+  "summary": "2026-12-15: NBS reported broad November misses (retail +0.5% YoY, auto sales -20.5%, IP +4.6%, Jan–Nov FAI -8.9%), while MIIT's CAICT reported Nov mainland smartphone shipments plunged 30.7% YoY to 20.9M units.",
   "current": {
     "status": "Stark two-speed macro split: Oct industrial profits +20.1% YoY on AI/electronics (+100.9%), while auto profits fell -26.0% YoY and Jan-Oct import logistics contracted -0.6%.",
     "nov_mfg_pmi": "49.4",
     "nov_ex_factory_prices": "46.3 (17-month low)",
-    "nov_non_mfg_pmi": "49.7"
+    "nov_non_mfg_pmi": "49.7",
+    "nov_retail_yoy": "+0.5% (auto sales -20.5%)",
+    "nov_ip_yoy": "+4.6% (high-tech +18.3%)",
+    "jan_nov_fai_yoy": "-8.9%",
+    "nov_handsets_yoy": "-30.7% (20.9M units, CAICT)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -20,14 +24,14 @@
       "type": "macro_deflation_signal",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-11-30",
-      "activation_count": 6,
-      "context": "Nov NBS PMI 49.4 and 17-month-low 46.3 ex-factory prices kept 10Y CGB pinned at 1.60% despite equity rescue."
+      "last_activated": "2026-12-15",
+      "activation_count": 7,
+      "context": "CONFIRMED_ACTION (+2.0): Nov retail +0.5% and Jan–Nov FAI -8.9% pinned 10Y CGB at ~1.50%–1.52% despite RMB 900B PBOC injection."
     },
     {
       "to": "kweichow-moutai",
       "type": "defensive_rotation",
-      "weight": 3.39,
+      "weight": 3.28,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -35,6 +39,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-15",
+      "headline": "NBS Nov data misses across the board (retail +0.5%, IP +4.6%, Jan–Nov FAI -8.9%); CAICT reports Nov mainland smartphone shipments plunged 30.7% YoY to 20.9M units.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "NBS / Global Times (2026-12-15)",
+        "SCMP (2026-12-14 & 2026-12-15)",
+        "Trading Economics / RTHK (2026-12-15)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-01",
       "headline": "Private RatingDog Manufacturing PMI (formerly Caixin) printed 51.6 on Dec 1 (12th straight expansion vs NBS 49.4), yet factories cut jobs for the first time since May and slashed selling prices at the fastest pace since July 2025; NDRC also enforced stricter Outbound Investment Management Measures on capital, IP, and talent.",
@@ -78,18 +93,14 @@
         "CFLP / Xinhua (2026-11-28)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Released October 2026 macro prints in November showing a stark split between +17.6% high-tech industrial growth and +5.7% PPI versus +0.4% retail sales, -8.1% FAI, and a contracting 49.3 Manufacturing PMI.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 02-domestic-economy-sectors (2026-11-26)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
+    {
+      "period": "2026-11",
+      "summary": "Released October 2026 macro prints in November showing a stark split between +17.6% high-tech industrial growth and +5.7% PPI versus +0.4% retail sales, -8.1% FAI, and a contracting 49.3 Manufacturing PMI.",
+      "signal_count": 1
+    },
     {
       "period": "2026-11",
       "summary": "Released October 2026 macro prints in November showing a stark split between +17.6% high-tech industrial growth and +5.7% PPI versus +0.4% retail sales, -8.1% FAI, and a contracting 49.3 Manufacturing PMI.",

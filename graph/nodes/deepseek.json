@@ -4,12 +4,13 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "plain_english_explainer": "DeepSeek is a Hangzhou frontier AI laboratory spun out of a quantitative hedge fund that specializes in ultra-low-cost, open-weight Mixture-of-Experts and reasoning models. It matters because its aggressive open releases and low API pricing repeatedly compress global AI monetization margins while demonstrating China's ability to train near-frontier models despite US GPU export controls.",
-  "summary": "2026-12-11: DeepSeek is reportedly targeting a $250B valuation in a Shanghai STAR Market IPO (filing early Feb 2027, ~3x Oct valuation), while full V4 open weights and independent Huawei Ascend cost-parity audits remain unpublished.",
+  "summary": "2026-12-15: DeepSeek released MIT-licensed DeepSeek-V4.1-Flash-1214 (~763B MoE, native MXFP4) jointly trained on Nvidia GPUs and Huawei Ascend 950DT chips (83.3 OSWorld V2.1, 61.1 Terminal-Bench 4.1); full flagship V4 Ascend-only audit still pending.",
   "current": {
     "status": "3-tier safety policy (Dec 3) raises closed-source bar for L3 frontier models; DeepInfer live on Ascend 950DT; full V4 open weights still pending.",
-    "ipo_report": "Reportedly preparing Shanghai STAR Market IPO at $250B valuation (early Feb 2027 filing, REPORTED)"
+    "ipo_report": "Reportedly preparing Shanghai STAR Market IPO at $250B valuation (early Feb 2027 filing, REPORTED)",
+    "latest_release": "DeepSeek-V4.1-Flash-1214 (2026-12-14, MIT license, hybrid Nvidia + Huawei Ascend 950DT training)"
   },
   "active_triggers": [
     {
@@ -23,41 +24,54 @@
         "alibaba-qwen-cloud"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-12",
+      "last_checked": "2026-12-15",
       "note_2026-12-12": "UNCHANGED (WATCHING): No full V4 open weights or independent Huawei Ascend cost-parity audit in 36h.",
-      "note_2026-12-13": "UNCHANGED (WATCHING): No full V4 open weights or independent Huawei Ascend cost-parity audit in 36h."
+      "note_2026-12-13": "UNCHANGED (WATCHING): No full V4 open weights or independent Huawei Ascend cost-parity audit in 36h.",
+      "note_2026-12-14": "UNCHANGED (WATCHING): No full V4 open weights or independent Huawei Ascend cost-parity audit in 36h.",
+      "note_2026-12-15": "UNCHANGED ON FORMAL TRIGGER (WATCHING): DeepSeek released MIT-licensed V4.1-Flash-1214 trained on a hybrid Nvidia + Huawei Ascend 950DT cluster (CONFIRMED_ACTION), but full flagship V4 weights and an independent Ascend-only inference-cost audit remain pending."
     }
   ],
   "top_edges": [
     {
       "to": "nvidia-china-corridor",
       "type": "efficiency_shock",
-      "weight": 9.9,
+      "weight": 9.57,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 5,
       "context": "Near-frontier Chinese MoE efficiency (~3% LiveBench gap) pressures Western AI capex & Nvidia (-34.5% 3M)."
     },
     {
+      "to": "huawei-ascend-ecosystem",
+      "type": "native_inference_stack",
+      "weight": 7.5,
+      "directness": 1,
+      "last_activated": "2026-12-15",
+      "activation_count": 3,
+      "context": "CONFIRMED_ACTION (+2.0): DeepSeek-V4.1-Flash-1214 disclosed first hybrid Nvidia GPU + Huawei Ascend 950DT training run."
+    },
+    {
       "to": "alibaba-qwen-cloud",
       "type": "open_weight_competition",
-      "weight": 7.53,
+      "weight": 7.29,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
       "context": "DeepSeek V4's ultra-low pricing intensifies China's AI token price war, forcing Alibaba asset sales ($482M ZTO) to fund Qwen3.8."
-    },
-    {
-      "to": "huawei-ascend-ecosystem",
-      "type": "native_inference_stack",
-      "weight": 4.16,
-      "directness": 1,
-      "last_activated": "2026-12-02",
-      "activation_count": 2,
-      "context": "DeepSeek open-sourced DeepInfer (Apache 2.0) running live V4.1-Flash traffic on Huawei Ascend 950DT (277 ms TTFT)."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-15",
+      "headline": "DeepSeek publishes MIT-licensed DeepSeek-V4.1-Flash-1214 on Hugging Face, disclosing first hybrid Nvidia GPU + Huawei Ascend 950DT training run and early RSI kernel optimization.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "DeepSeek / Hugging Face (2026-12-14)",
+        "SCMP (2026-12-14)",
+        "VentureBeat / WSJ / Bloomberg (2026-12-14/15)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-11",
       "headline": "DeepSeek is reportedly preparing a Shanghai STAR Market IPO at a $250B valuation (early Feb 2027 filing, ~3x its Oct 2026 valuation) to fund domestic compute clusters.",

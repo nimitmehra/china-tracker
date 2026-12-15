@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "plain_english_explainer": "The Central Military Commission is the Chinese Communist Party's supreme command organ that directly controls the People's Liberation Army, meaning the armed forces answer to the Party rather than the state. Watching CMC vacancies and PLA Daily loyalty editorials is the primary barometer of Xi Jinping's trust in his senior generals and Beijing's appetite for high-risk military operations.",
   "summary": "2026-12-12: Pentagon's Dec 12 readout of the 20th US–China DPCT talks (Dec 10–11) revealed a sharper Pacific deterrence tone than Beijing's summary; Peng Liyuan won a 4th CFLAC term after a rare PLA major-general uniform appearance as 5 of 7 CMC seats remain vacant.",
   "current": {
@@ -26,16 +26,17 @@
         "type-003-fujian"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-12",
-      "note_2026-12-12": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; Pentagon's Dec 12 DPCT readout revealed sharper deterrence tone than Beijing's summary.",
-      "note_2026-12-13": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; Zhang Shengmin oversaw a 101,000-troop liudu loyalty drive (REPORTED)."
+      "last_checked": "2026-12-15",
+      "note_2026-12-13": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; Zhang Shengmin oversaw a 101,000-troop liudu loyalty drive (REPORTED).",
+      "note_2026-12-14": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; Xi's remote Miami CMC order smoothly mobilized PLA Gansu forces for Dec 14's quake (CONFIRMED_ACTION).",
+      "note_2026-12-15": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant with no new appointments or purges in 36h."
     }
   ],
   "top_edges": [
     {
       "to": "pla-rocket-force",
       "type": "purge_vs_expansion",
-      "weight": 7.53,
+      "weight": 7.29,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -44,7 +45,7 @@
     {
       "to": "pla-tibetan-xinjiang-lac-infrastructure",
       "type": "frontier_modernization",
-      "weight": 7.53,
+      "weight": 7.29,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -53,7 +54,7 @@
     {
       "to": "type-003-fujian",
       "type": "modernization_continuity",
-      "weight": 7.53,
+      "weight": 7.29,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -62,7 +63,7 @@
     {
       "to": "china-maritime-militia",
       "type": "low_risk_coercion",
-      "weight": 4.52,
+      "weight": 4.37,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -71,6 +72,16 @@
   ],
   "recent_signals": [
     {
+      "date": "2026-12-14",
+      "headline": "Xi issued CMC Chairman orders from Miami mobilizing PLA Gansu Provincial Military Command for Dec 14's 5.8-mag quake (61+ dead), showing intact C2 despite 5/7 vacancies; PLA Daily (Dec 13) targeted Japan over AI revisionism.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "China Daily / China Military Online (2026-12-14)",
+        "SCMP / Lianhe Zaobao (2026-12-13)"
+      ],
+      "significance": "medium"
+    },
+    {
       "date": "2026-12-13",
       "headline": "PLA rolls out 101,000-troop liudu loyalty drive under Zhang Shengmin; 5 of 7 CMC seats still vacant — Following the expulsion of 16 senior generals, Eastern/Central Theater Commands, Tibet MD, and PAP intensified campaigns against 'pernicious influence' (liudu) rather than filling vacant CMC seats.",
       "epistemic": "REPORTED",
@@ -78,18 +89,6 @@
         "The Star / SCMP (2026-12-13)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Peng Liyuan reappeared in PLA Major General uniform wearing the CMC Political Work Department sleeve badge at the 12th CFLAC Congress (Dec 8) and won a fourth term as CFLAC Vice Chair (Dec 10), signaling continuity in Xi's ideological oversight amid 5 vacant CMC seats.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Lianhe Zaobao (2026-12-08, 2026-12-10)",
-        "The Straits Times (2026-12-10)",
-        "The Print (2026-12-10)",
-        "SBS News (2026-12-12)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [

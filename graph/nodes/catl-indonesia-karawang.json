@@ -1,0 +1,30 @@
+{
+  "id": "catl-indonesia-karawang",
+  "name": "CATL Indonesia Karawang Battery JV (CATIB)",
+  "type": "industrial_asset",
+  "cluster": "hardtech_space",
+  "created": "2026-12-14",
+  "last_updated": "2026-12-14",
+  "plain_english_explainer": "PT Contemporary Amperex Technology Indonesia Battery (CATIB) is CATL's $670 million joint-venture battery plant in Karawang, West Java with Indonesian state miners ANTAM and IBC. It is CATL's first Southeast Asian cell factory, anchoring a $6 billion integrated nickel-to-battery supply chain that lets China's battery champion bypass Western tariffs on direct Chinese exports while locking in ASEAN downstreaming.",
+  "summary": "2026-12-14: CATL's $670M Karawang, Indonesia JV (CATIB) began active LFP cell production at 6.9 GWh initial annual capacity (scaling to 15 GWh in 2027) for EVs, e-motorcycles, vessels, and grid storage, following President Prabowo's Dec 9 inauguration (CONFIRMED_ACTION).",
+  "current": {
+    "status": "Active production started (6.9 GWh/yr initial LFP capacity; scaling to 15 GWh in 2027)",
+    "investment_usd": "$670M plant anchoring $6B integrated nickel-to-battery project",
+    "partners": "CATL, PT Aneka Tambang (ANTAM), Indonesia Battery Corporation (IBC)"
+  },
+  "active_triggers": [],
+  "top_edges": [],
+  "recent_signals": [
+    {
+      "date": "2026-12-14",
+      "headline": "CATL begins LFP battery cell production at $670M Karawang, Indonesia JV (6.9 GWh initial, scaling to 15 GWh in 2027).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Caixin Global (2026-12-14)",
+        "The Star / PV Magazine Australia (2026-12-09/14)",
+        "Xinhua (2026-12-09)"
+      ],
+      "significance": "high"
+    }
+  ]
+}

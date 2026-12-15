@@ -1,0 +1,48 @@
+{
+  "id": "hygon-dcu-ai-chips",
+  "name": "Hygon Information Technology (DCU AI Chips)",
+  "type": "company_champion",
+  "cluster": "ai_semis",
+  "created": "2026-12-15",
+  "last_updated": "2026-12-15",
+  "plain_english_explainer": "A leading Chinese domestic chip designer building x86-compatible server CPUs and Deep Computing Unit (DCU) AI accelerators for China's cloud and state data centers. Because US export controls block Chinese firms from TSMC's leading-edge fabs, Hygon uses multi-chiplet packaging and high-speed 'supernode' cluster interconnects to compensate for older domestic manufacturing nodes and broaden China's AI hardware stack beyond Huawei.",
+  "summary": "2026-12-15: Hygon unveiled its multi-chiplet DCU-4G AI accelerator (288GB memory, 7.2TB/s bandwidth, ~60% of Nvidia B300 raw compute) and 'supernode' cluster in Beijing to offset domestic fab limits.",
+  "current": {
+    "flagship_chip": "DCU-4G (multi-chiplet, 288GB memory, 7.2TB/s bandwidth, FP16/FP8/MXFP4/NVFP4)",
+    "architecture": "Supernode cluster interconnect to offset SMIC fab-node lag"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "nvidia-china-corridor",
+      "type": "domestic_ai_substitution",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-15",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): DCU-4G (~60% B300 raw compute) broadens China's domestic AI silicon push beyond Huawei."
+    },
+    {
+      "to": "smic",
+      "type": "domestic_fab_constraint",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-15",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): Hygon DCU-4G uses multi-chiplet packaging and supernode interconnects to offset domestic fab limits."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-15",
+      "headline": "Hygon unveils multi-chiplet DCU-4G AI accelerator and 'supernode' cluster in Beijing, claiming ~60% of Nvidia B300 raw compute with higher interconnect bandwidth.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-15)",
+        "Pandaily (2026-12-15)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

@@ -1,0 +1,50 @@
+{
+  "id": "india-us-interim-trade-deal-2026",
+  "name": "India–US Interim Bilateral Trade Agreement (2026)",
+  "type": "geopolitical_event",
+  "cluster": "india_direct",
+  "created": "2026-12-15",
+  "last_updated": "2026-12-15",
+  "plain_english_explainer": "An interim trade pact announced by PM Narendra Modi and President Donald Trump on the sidelines of the December 2026 Miami G20 summit, targeting $500 billion in bilateral trade by 2030. By setting a 17% US tariff on eligible Indian goods—undercutting 20%+ rates on China and Vietnam—and exempting 1,850+ export categories, the deal sharpens India's 'China-plus-one' manufacturing advantage in US markets.",
+  "summary": "2026-12-15: Announced Dec 14 at Miami G20, the India–US Interim Bilateral Trade Agreement sets a 17% US tariff on eligible Indian goods (vs. 20%+ on China/Vietnam) and exempts 1,850+ categories (~$16B in exports).",
+  "current": {
+    "us_tariff_rate": "17% on eligible Indian goods (vs. 20%+ China/Vietnam, 18% Bangladesh/Indonesia)",
+    "exemptions": "1,850+ categories (~$16B exports: gems/jewelry, apparel, toys, footwear, machinery)",
+    "trade_target": "$500B by 2030"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "miami-g20-trump-xi-summit",
+      "type": "g20_bilateral_outcome",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-15",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): Modi & Trump announced India–US interim trade pact at Miami G20 (17% tariff vs. 20%+ China)."
+    },
+    {
+      "to": "ustr-section-301-excess-capacity-2026",
+      "type": "china_plus_one_tariff_wedge",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-15",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): 1,850+ exempted categories (~$16B) sharpen India's US tariff advantage over Chinese rivals."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-15",
+      "headline": "Modi and Trump announce substantial conclusion of India–US Interim Bilateral Trade Agreement at Miami G20 (17% tariff vs. 20%+ on China; 1,850+ categories exempt).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "PIB India (2026-12-15)",
+        "New Indian Express / ET Retail / Telegraph India (2026-12-14 & 2026-12-15)",
+        "ANI News (2026-12-15)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

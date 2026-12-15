@@ -4,14 +4,14 @@
   "type": "macro_pillar",
   "cluster": "wider_world",
   "created": "2026-12-10",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "plain_english_explainer": "China is the world's largest crude oil importer, making its fuel demand a primary driver of global oil prices and Middle East geopolitical risk. Sinopec's Economics & Development Research Institute (SEDRI)—the research arm of China's top state refiner—projected in December 2026 that China's oil demand fell a record ~8% in 2026 to 716M metric tons as Iran-war Hormuz disruptions collided with rapid EV adoption, implying Chinese oil demand peaked in 2025 five years ahead of Beijing's 2030 goal.",
-  "summary": "2026-12-12: First-ever majority (>50%) of energy experts in a Dec 8 CREA/ISETS survey said China's coal and oil consumption have peaked (83% expect exceeding 2035 NDCs), reinforcing Sinopec's -8% 2026 oil demand forecast as Brent fell -6.00% 1D to $84.77.",
+  "summary": "2026-12-15: US Hormuz blockade and Operation Economic Outcast squeeze Iran-to-China oil flows as Trump pitches US crude to Xi at G20, yet Brent fell -1.96% to $83.12 (-13.27% 1M) despite 5 mined tankers as weak China demand and 2027 surplus forecasts dominate.",
   "current": {
     "demand_2026_proj": "716M metric tons (-8% YoY, steepest drop on record)",
     "demand_2027_proj": "~720M metric tons (slight rebound)",
     "peak_assessment": "2025 (5 years ahead of Beijing's 2030 goal)",
-    "brent_crude": "$84.77 (-6.00% 1D, -7.49% 1W, -19.79% 3M, 2026-12-11)",
+    "brent_crude": "$83.12 (-1.96% 1D, -13.27% 1M, 2026-12-15)",
     "teapot_quotas": "Shandong independent refiners swapping Iraqi Basrah cargoes before Dec 31 quota cutoffs",
     "africa_supply_risk": "Niger junta sanctioned CNPC over $5B oil proceeds, revoking undeveloped Agadem rights",
     "expert_consensus": ">50% in CREA/ISETS Dec 8 survey say China coal & oil peaked; 83% expect exceeding 2035 NDC",
@@ -24,7 +24,7 @@
     {
       "to": "byd",
       "type": "ev_oil_displacement",
-      "weight": 2.38,
+      "weight": 2.3,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 1,
@@ -33,7 +33,7 @@
     {
       "to": "china-unified-green-power-market",
       "type": "energy_transition_link",
-      "weight": 2.3,
+      "weight": 2.22,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 1,
@@ -41,6 +41,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-15",
+      "headline": "Brent drops -1.96% to $83.12 despite 5 tankers striking mines in Hormuz, as weak Chinese demand and 2027 glut forecasts override US blockade/Operation Economic Outcast sanctions; Trump pitches US crude to Xi.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "market-data.json (2026-12-15)",
+        "gCaptain (2026-12-15)",
+        "The Star / Trading Economics (2026-12-15)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-13",
       "headline": "US naval blockade halts Iranian crude to China; Brent plunges -7.92% 1D to $83.04/bbl — US Treasury Sec. Bessent declared Dec 12 the blockade cut off Iranian oil to China; Iran International (Dec 13) corroborated loadings stopped after Oct and non-oil trade fell ~70% YoY. Brent fell -7.92% 1D (-21.42% 3M) as Iran's president signaled readiness to end the war.",
@@ -84,16 +95,13 @@
         "Bloomberg / Business Standard (2026-12-10)"
       ],
       "significance": "high"
-    },
+    }
+  ],
+  "historical_summaries": [
     {
-      "date": "2026-12-10",
-      "headline": "Sinopec SEDRI projected China's 2026 oil demand will fall a record ~8% to 716M metric tons (gasoline -9.5%, diesel -12%) amid Iran-war Hormuz disruptions and EV adoption, signaling a 2025 peak.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Rigzone (2026-12-10)",
-        "Investing.com (2026-12-10)"
-      ],
-      "significance": "high"
+      "period": "2026-12",
+      "summary": "Sinopec SEDRI projected China's 2026 oil demand will fall a record ~8% to 716M metric tons (gasoline -9.5%, diesel -12%) amid Iran-war Hormuz disruptions and EV adoption, signaling a 2025 peak.",
+      "signal_count": 1
     }
   ]
 }

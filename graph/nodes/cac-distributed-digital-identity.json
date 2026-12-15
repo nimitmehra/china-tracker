@@ -4,7 +4,7 @@
   "type": "policy",
   "cluster": "ccp",
   "created": "2026-11-30",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-15",
   "plain_english_explainer": "The Cyberspace Administration of China (CAC)—Beijing's powerful internet regulator—and 10 ministries including the central bank (PBOC) and police (MPS) are building a state-backed blockchain digital ID system. It matters because it curbs private tech giants' data hoarding while centralizing verifiable identity and digital yuan (e-CNY) rails under state oversight.",
   "summary": "Beijing tightened sovereign internet and AI-content governance in early Dec 2026: NRTA scrubbed nearly 500,000 'harmful, vulgar' AI microdramas (>90% of 2026 releases) operationalizing Xi's Dec 1 Qiushi cyberspace-control article, alongside CAC's finalized Distributed Digital Identity rules (eff Mar 1, 2027).",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "peoples-bank-of-china",
       "type": "ecny_infrastructure_integration",
-      "weight": 2.01,
+      "weight": 1.95,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -23,6 +23,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-15",
+      "headline": "China reportedly launches state digital identity service (DCID) inside the Digital Yuan (e-CNY) app on Dec 14 ahead of March 1, 2027 Identity Chain mandate.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "Caixin Global (2026-12-14)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-05",
       "headline": "NRTA removed nearly 500,000 'harmful, vulgar' AI microdramas (>90% of 2026 releases were AI-generated) from Douyin, Tencent, Kuaishou, and Hongguo, operationalizing Xi Jinping's Dec 1 Qiushi Issue No. 23 cyberspace-ideology mandate.",

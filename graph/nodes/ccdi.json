@@ -4,9 +4,9 @@
   "type": "institution",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "plain_english_explainer": "The Chinese Communist Party's powerful internal anti-corruption and political-loyalty watchdog, operating outside the regular court system to detain and investigate Party officials. Its standard phrase—\"suspected serious violations of discipline and law\"—serves as the definitive public signal that a senior official's political career is over.",
-  "summary": "2026-12-10: China executed ex-Nanjing official Yang Youlin Dec 9 (RMB 2.21B graft); on Dec 10 CCDI expelled ex-SASTIND deputy Bian Zhigang (civilian defense regulator) and ex-Chongqing official Luo Lin (citing 'politically problematic books').",
+  "summary": "2026-12-14: CCDI reinforced Xi's 'no safe retirement' rule by expelling ex-Hubei Gov. Wang Xiaodong and ex-Xinjiang police chief Zhu Changjie and probing recently retired Jiangxi publicity chief Lu Xiaoqing (CONFIRMED_ACTION).",
   "current": {
     "status": "Post-Fifth Plenum anti-graft and counter-espionage deterrence actively targeting Politburo technocrats (Chen Jining), central-ministry officials, and Tier-1 central SOE executives (CR Land)."
   },
@@ -15,7 +15,7 @@
     {
       "to": "chen-jining",
       "type": "purge_investigation",
-      "weight": 9.42,
+      "weight": 9.11,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -23,6 +23,28 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-15",
+      "headline": "Chinese Academy of Sciences (CAS) quietly scrubs two prominent academicians—optical physicist Xu Hongxing and polymer chemist Chen Xuesi—from its active roster, signaling Party discipline probes into civilian science networks.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Caixin Global (2026-12-14)",
+        "SCMP (2026-12-14)",
+        "Lianhe Zaobao (2026-12-14)"
+      ],
+      "significance": "high"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "CCDI expels pandemic-era Hubei Gov. Wang Xiaodong and ex-Xinjiang police chief Zhu Changjie; places recently retired Jiangxi publicity chief Lu Xiaoqing under formal graft probe.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Caixin Global (2026-12-14)",
+        "Lianhe Zaobao (2026-12-13/14)",
+        "China Daily (2026-12-14)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-13",
       "headline": "Provincial congresses bend age-63 ceilings for loyalists while CCDI enforces zero immunity — Across ~13 late-2026 provincial congresses ahead of the 2027 21st Party Congress, loyalists stayed past age 63 while Shen Xiaoming's Dec 2 detention and Shanghai AI executive questioning underscored strict discipline.",
@@ -53,56 +75,32 @@
         "SCMP (2026-12-09)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-07",
-      "headline": "CCDI/NSC placed retired Public Security Vice Minister Meng Qingfeng (69, former Operation Fox Hunt chief) under formal corruption probe six years after retirement.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "CCDI / China Daily (2026-12-07)",
-        "SCMP (2026-12-07)",
-        "Lianhe Zaobao (2026-12-07)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "CCDI detained former Hunan/Hainan chief Shen Xiaoming (26 days post-NPC transfer) as former Inner Mongolia chair Wang Lixia received life with leniency for implicating other officials.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Caixin Global (2026-12-02/03)",
-        "Xinhua (2026-12-02)",
-        "SCMP (2026-12-03)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Former Guangxi chairman Lan Tianli was sentenced to death with a 2-year reprieve (commuting to life without parole) for taking RMB 587M (~$88M) in bribes; HKSAR gazetted immediate civil-service disciplinary & 50% pay-forfeiture rules (Dec 2).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Xinhua (2026-11-27)",
-        "Caixin Global (2026-12-01)",
-        "HKSAR Gazette / The Standard (2026-12-02)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "Anti-graft and counter-espionage deterrence widened: Gold Wall Press publicized a rare espionage death sentence for former central-ministry official 'Ma' (Nov 23), while CR Land President Xu Rong resigned (Nov 25) amid Caixin-reported official questioning.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Gold Wall Press / Global Times (2026-11-23)",
-        "The Guardian (2026-11-24)",
-        "Caixin Global (2026-11-28)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "Spearheading the November 2026 probe into Chen Jining after driving the expulsion of 33 senior officials ratified at October's Fifth Plenum.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "CCDI/NSC placed retired Public Security Vice Minister Meng Qingfeng (69, former Operation Fox Hunt chief) under formal corruption probe six years after retirement.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "CCDI detained former Hunan/Hainan chief Shen Xiaoming (26 days post-NPC transfer) as former Inner Mongolia chair Wang Lixia received life with leniency for implicating other officials.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "Former Guangxi chairman Lan Tianli was sentenced to death with a 2-year reprieve (commuting to life without parole) for taking RMB 587M (~$88M) in bribes; HKSAR gazetted immediate civil-service disciplinary & 50% pay-for",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-11",
+      "summary": "Anti-graft and counter-espionage deterrence widened: Gold Wall Press publicized a rare espionage death sentence for former central-ministry official 'Ma' (Nov 23), while CR Land President Xu Rong resigned (Nov 25) amid C",
       "signal_count": 1
     }
   ]

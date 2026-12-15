@@ -5,7 +5,7 @@
   "camp_b": "Local sovereignty politics, IMF debt guardrails, active civil war in Myanmar, and Indian counter-diplomacy sharply cap Beijing's durable control",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "summary": "Weekly audit (Dec 12) maintains balanced: Beijing secured UK–China diplomatic and defense deconfliction talks (Dec 11) ahead of Miami G20 and gained climate leverage from CREA/ISETS fossil-peaking consensus, counterbalanced by London's refusal of binding defense commitments, UK university-espionage scrutiny, and US–Japan–PH Sama Sama SCS drills.",
   "evidence_for_a": [
     {
@@ -85,7 +85,16 @@
     },
     "2026-12-12: CGWIC won Kazakhstan's open tender for KazSat-3R, breaking Russia's 20-year satellite monopoly in Central Asia (CONFIRMED_ACTION).",
     "2026-12-11 (Weekly): UK NSA Jonathan Powell met FM Wang Yi in Beijing alongside a UK–China Defense Strategic Dialogue, giving Beijing European diplomatic ballast ahead of Miami G20 (CONFIRMED_ACTION).",
-    "2026-12-13 (CONFIRMED_ACTION): Malaysia inaugurated Phase 1 of the $18B China-backed East Coast Rail Link (ECRL), handing Beijing a visible ASEAN BRI win."
+    "2026-12-13 (CONFIRMED_ACTION): Malaysia inaugurated Phase 1 of the $18B China-backed East Coast Rail Link (ECRL), handing Beijing a visible ASEAN BRI win.",
+    {
+      "date": "2026-12-14",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Astellas Pharma exec served full 3.5-yr China spy sentence; KMT lawmakers revolted over 'red, not blue' China optics; Russia-DPRK-China pushed back on Japan's Hokkaido HVGP deployment; Global Times rebutted Indian Navy Chief's IOR port warning.",
+      "sources": [
+        "Desk 06 & 07 (2026-12-14)"
+      ]
+    },
+    "2026-12-15: Brazil's Lula joined China & AU at Miami G20 to block US Doral Declaration overcapacity/MFN language; Malaysia's CCCC-built ECRL Phase 1 opened commercially (CONFIRMED_ACTION)."
   ],
   "evidence_for_b": [
     {
@@ -186,7 +195,16 @@
     },
     "2026-12-12: Japan set record ¥66.3T defense budget and ¥1T Bangladesh Matarbari push; US–Japan–PH held Sama Sama SCS sail as CVN-73 returned; Niger sanctioned CNPC ($5B) and Kenya picked US consortium for $63B Mrima Hill (CONFIRMED_ACTION).",
     "2026-12-11 (Weekly): London explicitly downplayed the UK–China Defense Strategic Dialogue as routine deconfliction with no binding commitments while UK intelligence flagged Chinese-funded university research (CONFIRMED_ACTION).",
-    "2026-12-13 (CONFIRMED_ACTION): UK publicly rebutted Beijing's framing of Dec 11 defense talks; Indian Navy Chief warned nations aiding Chinese forces in wartime will be treated as belligerents; India-Canada concluded CEPA giving Indian textiles an 18-20% tariff edge over China."
+    "2026-12-13 (CONFIRMED_ACTION): UK publicly rebutted Beijing's framing of Dec 11 defense talks; Indian Navy Chief warned nations aiding Chinese forces in wartime will be treated as belligerents; India-Canada concluded CEPA giving Indian textiles an 18-20% tariff edge over China.",
+    {
+      "date": "2026-12-14",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "MOFCOM delisted German ASML supplier Sindlhauser Materials hours after Xi-Merz Miami G20 talks, demonstrating targeted relief for Berlin.",
+      "sources": [
+        "Desk 03 & 06 (2026-12-14)"
+      ]
+    },
+    "2026-12-15: Amnesty International published Dec 15 Xinjiang report; Manila and Hanoi signed Mutual Logistics Support MOU; Japan's Takaichi critiqued Chinese overcapacity/mineral curbs at G20 (CONFIRMED_ACTION)."
   ],
   "falsifiers": {
     "favors_a_if": [

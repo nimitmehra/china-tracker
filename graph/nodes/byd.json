@@ -4,12 +4,12 @@
   "type": "company_champion",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "plain_english_explainer": "BYD is China's largest electric-vehicle and plug-in hybrid automaker, vertically integrated from battery cells to finished cars. Its pricing behavior and overseas factory acquisitions serve as a real-time diagnostic of China's domestic auto price war and Beijing's strategy for routing industrial exports around Western tariff barriers.",
   "summary": "2026-12-11: China's Jan–Nov 2026 vehicle exports topped 10.303M units (+62.4% YoY, $190.6B, 50.2% NEV share—first time >10M and >50% NEV); MIIT proposed a mandatory 60-min post-crash 'no fire' EV battery rule (eff. 2028) as BYD's sodium-ion BESS passed UL 9540A-2026 (1211.HK +1.63%).",
   "current": {
     "status": "1211.HK HK$55.75 (-6.93% 1D, -22.94% 1M); Nov sales 500,170 (domestic ~-6% YoY, exports +31% YoY to 172,834); likely to miss 5.0M–5.5M 2026 target.",
-    "hk_price": 56.15,
+    "hk_price": "HK$58.15 (-2.10% 1D, -10.68% 1M, 2026-12-15)",
     "stock_hk": "HK$55.25 (+3.37% 1D, -20.16% 1M, 2026-12-10)",
     "share_price_hkd": "56.15 (+1.63% 1D, -16.88% 1M, 2026-12-11)",
     "china_auto_exports_ytd": "10.303M units Jan–Nov 2026 (+62.4% YoY, $190.6B, 50.2% NEV share)",
@@ -22,7 +22,7 @@
     {
       "to": "byd-global-factories",
       "type": "tariff_bypass_expansion",
-      "weight": 7.53,
+      "weight": 7.29,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -31,7 +31,7 @@
     {
       "to": "eu-hybrid-safeguard-2026-2614",
       "type": "export_surge_friction",
-      "weight": 7.25,
+      "weight": 7.02,
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 3,
@@ -39,6 +39,27 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-15",
+      "headline": "BYD (1211.HK) falls -2.10% 1D (-10.68% 1M) to HK$58.15 after NBS Nov auto sales plunged 20.5% YoY; MIIT drafts mandatory 60-min post-crash EV battery 'no fire' rule for Jan 2028 (REPORTED).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "market-data.json (2026-12-15)",
+        "NBS (2026-12-15)",
+        "SCMP (2026-12, MIIT draft REPORTED)"
+      ],
+      "significance": "medium"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "BYD (1211.HK) jumped +5.79% 1D to HK$59.4 (-8.62% 1M) leading offshore HK EV/tech bounce (Xiaomi +4.56%, Baidu +3.62%, 3033.HK +2.07%) amid stealth >20% auto-perk price wars (REPORTED).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "market-data.json (2026-12-14)",
+        "SCMP (2026-12-13)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-13",
       "headline": "BYD joins national solid-state battery safety-standard drafting (+1.63% 1D) as EV perks war hits 20% — BYD (1211.HK +1.63% 1D to HK$56.15, -16.88% 1M) joined CATL in SSB safety-standard drafting (CONFIRMED_ACTION) while rivals deployed 18%-20%+ non-cash perks to dodge price-war scrutiny (REPORTED).",
@@ -49,58 +70,17 @@
         "market-data.json (2026-12-11)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "China Jan–Nov auto exports topped 10.303M units (+62.4% YoY, 50.2% NEV); MIIT proposed mandatory 60-min post-crash 'no fire' battery rule (eff. 2028) and BYD sodium-ion BESS passed UL 9540A-2026.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "CAAM / Caixin Global (2026-12-11)",
-        "SCMP / CarNewsChina (2026-12-10)",
-        "TaiyangNews (2026-12-10)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "BYD (1211.HK) rallied +3.37% to HK$55.25 Dec 10, shrugging off US House passage of H.R. 8730 banning Chinese-linked connected vehicles through ~2042 as markets priced out US access.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "market-data-summary.md (2026-12-10)",
-        "SCMP (2026-12-10)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "BYD (1211.HK) fell -2.82% 1D (-25.71% 1M, -34.66% 3M) to HK$53.45 amid domestic EV slump, gasoline car sales plunging 48%–55% YoY, and Brussels' Dec 9 DiversifyEU/ReadyEU trade kill-switch.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "market-data.json (2026-12-09)",
-        "Caixin Global (2026-12-09)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
-      "period": "2026-11",
-      "summary": "In late November 2026, BYD shares traded near HK$56.90 (-37.64% 3M) amid domestic EV price-war pressure as the automaker entered exclusive talks with INEOS Automotive to acquire its Hambach, France manufacturing plant.",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-11",
-      "summary": "BYD (1211.HK) bounced +3.69% 1D to HK$59.00 (-14.06% 1M, -35.83% 3M) as it pursued exclusive talks for INEOS's Hambach, France plant ahead of Dec 1 EU hybrid cap.",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
-      "summary": "EU Regulation 2026/2614's 191,780-unit hybrid cap took effect Dec 1 (accelerating BYD's Hungary/Europe localization push); BYD (1211.HK) closed HK$59.90 (+0.50% 1D, -14.98% 1M) as Chinese NEV peers XP",
-      "signal_count": 1
-    },
-    {
       "period": "2026-12",
       "summary": "BYD (1211.HK) fell -6.93% to HK$55.75 (-22.94% 1M) after Nov deliveries (500,170; 4.12M YTD) signaled an annual target miss and ~6% YoY domestic China retail decline masked by +31% YoY exports.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "BYD (1211.HK) fell -2.82% 1D (-25.71% 1M, -34.66% 3M) to HK$53.45 amid domestic EV slump, gasoline car sales plunging 48%–55% YoY, and Brussels' Dec 9 DiversifyEU/ReadyEU trade kill-switch.",
       "signal_count": 1
     }
   ]

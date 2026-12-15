@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-14",
   "plain_english_explainer": "The Special Representatives channel—led by Indian NSA Ajit Doval and Chinese Foreign Minister Wang Yi—is the highest political dialogue for managing the India–China boundary dispute, supported operationally by local military Corps Commander talks. In 2026, expanding Corps Commander negotiations into the Eastern Sector created a formal crisis-management valve to prevent accidental clashes ahead of winter.",
   "summary": "Nov 2026 baseline (07-india-china-direct): Following the 25th SR Talks eight-point consensus in Beijing (Aug 25, 2026), Indian and Chinese military teams completed a second, nearly 10-day round of Eastern Sector Corps Commander talks in early-to-mid November 2026 to establish winter patrol protocols in Arunachal Pradesh.",
   "current": {
@@ -13,6 +13,16 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-14",
+      "headline": "Indian Army deployed offline AI Mandarin translator DAO Bhasha Setu along the LAC; Indian Embassy in Beijing convened China consuls general Dec 14 ahead of BRICS handover as MEA reiterated 'three mutuals.'",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "The Defense Post / Economic Times (2026-12-13)",
+        "ANI News / DD News (2026-12-14)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-11-29",
       "headline": "India and China concluded a nearly 10-day 2nd Eastern Sector Corps Commander round (Nov 8-24, Lt. Gen. Girish Kalia) setting winter protocols for Upper Subansiri/Taksing (MEA Nov 25), while China's MND (Nov 26) reiterated its 'Zangnan' claim.",

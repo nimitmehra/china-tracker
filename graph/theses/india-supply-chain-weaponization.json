@@ -5,7 +5,7 @@
   "camp_b": "Commercial interdependence keeps trade flowing ($105.93B 9M-2026 deficit) while tactical border/flight normalization stabilizes bilateral business",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-15",
   "summary": "Weekly audit (Dec 12) maintains leaning_a: MOFCOM's Jan 10 and Jan 27, 2027 critical-mineral cliffs remain intact with no new waivers ahead of India's Dec 14 Hyderabad magnet plant launch, even as allied rare-earth projects advance.",
   "evidence_for_a": [
     {
@@ -61,7 +61,15 @@
     "2026-12-04: USTR Jamieson Greer said India and partners flagged subsidized Chinese inputs routed via Vietnam and Indonesia even as US Section 301 probes target India's own reliance on Chinese chemical, pharma, and tech inputs.",
     "2026-12-05: India's FY26 imports from China reached $131.63B widening the deficit past $112B despite +36.7% export growth; Pentagon case-by-case waivers past Jan 1, 2027 validated China's critical-mineral processing leverage (REMX -4.78%) (CONFIRMED_ACTION).",
     "2026-12-06 [CONFIRMED_ACTION]: India's DGTR recommended 5-year anti-dumping duties on Chinese halobutyl rubber ($358/MT) and sublimation paper ($10.89/1,000 sq m) to counter Chinese industrial deflation.",
-    "2026-12-08 (CONFIRMED_ACTION): China's record $1.16T 11M trade surplus (+30.2% Nov exports) sharpened India's >$112B 'assembly trap' dilemma as >70% of India's China imports remain intermediate inputs."
+    "2026-12-08 (CONFIRMED_ACTION): China's record $1.16T 11M trade surplus (+30.2% Nov exports) sharpened India's >$112B 'assembly trap' dilemma as >70% of India's China imports remain intermediate inputs.",
+    {
+      "date": "2026-12-14",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Indian solar makers (REMAI) petitioned to extend Chinese cell imports 1 year past Dec 31 ALMM List-II cliff; MOFCOM's surgical Sindlhauser yttrium delisting confirms selective mineral weaponization.",
+      "sources": [
+        "Desk 07 & 09 (2026-12-14)"
+      ]
+    }
   ],
   "evidence_for_b": [
     {
@@ -124,7 +132,8 @@
         "The New Indian Express / PSU Watch / DW (2026-12-10)"
       ]
     },
-    "2026-12-12: India's electronic component exports (incl. to China) crossed ₹35,000 crore (~$4.1B); allied rare-earth supply chains broke out via LS Group/Vietnam samarium, EU Wicheeda, and Kenya Mrima Hill (CONFIRMED_ACTION)."
+    "2026-12-12: India's electronic component exports (incl. to China) crossed ₹35,000 crore (~$4.1B); allied rare-earth supply chains broke out via LS Group/Vietnam samarium, EU Wicheeda, and Kenya Mrima Hill (CONFIRMED_ACTION).",
+    "2026-12-15: India–US Interim Trade Agreement (17% tariff vs. 20%+ China; 1,850+ categories exempt) and Hyderabad 500-TPA REPM plant launch (Dec 14) build hedges, though a 25–30% magnet cost premium preserves near-term Chinese leverage (CONFIRMED_ACTION)."
   ],
   "falsifiers": {
     "favors_a_if": [

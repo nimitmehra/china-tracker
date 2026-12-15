@@ -4,7 +4,7 @@
   "type": "arena",
   "cluster": "wider_world",
   "created": "2026-11-30",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-15",
   "plain_english_explainer": "China is North Korea's economic lifeline and sole treaty ally, but Pyongyang's deepening military partnership with Russia has strained Beijing's leverage. High-level summits between Xi Jinping and Kim Jong-un matter because they signal whether Beijing is reasserting diplomatic influence over the Korean Peninsula ahead of major US–China talks.",
   "summary": "2026-12-12: Following Kim Jong-un's China visit, Daily NK reported a Dandong rush for border-resident IDs (RMB 8,000/day duty-free trade) while NK News spotted two DPRK military attachés at Zhuhai Airshow (REPORTED).",
   "current": {
@@ -18,7 +18,7 @@
     {
       "to": "xi-jinping",
       "type": "bilateral_summit_leverage",
-      "weight": 2.01,
+      "weight": 1.95,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -26,6 +26,27 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-15",
+      "headline": "North Korea announces nuclear defense 'reset' and faster weapons buildup ahead of late-Dec plenum, naming Japan's counterstrike sites as targets and complicating Beijing's G20 stability messaging.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "France 24 (2026-12-15)",
+        "Al Jazeera (2026-12-15)",
+        "SCMP (2026-12-15)"
+      ],
+      "significance": "high"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "Russia, North Korea (KCNA), and China's MFA issued coordinated diplomatic/targeting warnings against Japan's Dec 11 Hokkaido Type-25 HVGP missile deployment.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP / Lianhe Zaobao (2026-12-13)",
+        "Stars and Stripes / Korea JoongAng Daily (2026-12-14)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-12",
       "headline": "Dandong saw a border-resident ID rush for duty-free trade post-Kim visit (Daily NK, REPORTED) as two KPA attachés were spotted at Zhuhai Airshow (NK News, REPORTED).",
@@ -57,37 +78,6 @@
         "SCMP (2026-12-09)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-07",
-      "headline": "Third consecutive Xi–Kim readout omission of 'denuclearization' after Dec 1–3 Beijing summit drew South Korean presidential office alarm (Dec 6).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Korea JoongAng Daily / Korea Herald (2026-12-06)",
-        "Reuters / Straits Times (2026-12-06)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-06",
-      "headline": "North Korean state media (KCNA/Rodong Sinmun, Dec 6) hailed Kim Jong-un's Dec 1-3 Beijing summit as concluding 'the most significant year' in DPRK-China ties.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "The Straits Times (2026-12-06)",
-        "U.S. News (2026-12-06)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Kim Jong-un concluded his 3-day China visit in Tianjin (with Wang Huning) and departed late Dec 2; Seoul denied Beijing accepted DPRK nuclear status as a senior DPRK official left for Russia.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SCMP (2026-12-03)",
-        "Japan Times / Yonhap (2026-12-03)",
-        "NK News (2026-12-03)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
@@ -99,6 +89,21 @@
     {
       "period": "2026-12",
       "summary": "Kim Jong-un arrived in Beijing by armored train Dec 1 for the first formal North Korean state visit since 1982 (with FM Choe Son Hui and Jo Yong Won), positioning Xi ahead of mid-D",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "Third consecutive Xi–Kim readout omission of 'denuclearization' after Dec 1–3 Beijing summit drew South Korean presidential office alarm (Dec 6).",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "North Korean state media (KCNA/Rodong Sinmun, Dec 6) hailed Kim Jong-un's Dec 1-3 Beijing summit as concluding 'the most significant year' in DPRK-China ties.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "Kim Jong-un concluded his 3-day China visit in Tianjin (with Wang Huning) and departed late Dec 2; Seoul denied Beijing accepted DPRK nuclear status as a senior DPRK official left for Russia.",
       "signal_count": 1
     }
   ]

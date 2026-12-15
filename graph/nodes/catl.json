@@ -4,33 +4,63 @@
   "type": "company_champion",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "plain_english_explainer": "CATL is the world's largest electric-vehicle and grid energy-storage battery manufacturer, anchoring China's global dominance across lithium refining and cell production. Its equity performance and production schedules act as a leading indicator for global EV demand, battery-chemical pricing, and industrial overcapacity pressure.",
-  "summary": "2026-12-12: Beijing kicked off drafting its national safety standard for solid-state lithium batteries Dec 10 with CATL, BYD, Gotion, CALB, and Sunwoda (REPORTED); CATL also began first global deliveries of sodium-ion BESS (300750.SZ +2.09% 1D).",
+  "summary": "2026-12-14: CATL began LFP cell production at its $670M Karawang, Indonesia JV (6.9 GWh initial, scaling to 15 GWh in 2027) to hedge Western tariffs and domestic price wars; 300750.SZ +0.73% 1D to CNY 207.84 (CONFIRMED_ACTION).",
   "current": {
     "status": "300750.SZ RMB 205.02 (-3.13% 1D, -22.36% 1M, -43.61% 3M, Dec 4) amid EV/battery margin squeeze and escalating US/EU IP & passport walls.",
     "equity_300750_sz": "RMB 205.02 (-3.13% 1D, -22.36% 1M, -43.61% 3M, 2026-12-04)",
-    "sz_price": 206.34,
-    "lithium_carbonate_cny_t": "85k-91k",
-    "share_price_cny": "206.34 (+2.09% 1D, -14.03% 1M, 2026-12-11)",
+    "sz_price": "CNY 205.30 (-1.22% 1D, -14.64% 1M, 2026-12-15)",
+    "lithium_carbonate_cny_t": "83k-87k",
+    "share_price_cny": "207.84 (+0.73% 1D, -12.56% 1M, 2026-12-14)",
     "miit_battery_rule": "Mandatory 60-min post-crash no-fire/no-explosion standard proposed (eff. Jan 1, 2028)",
     "solid_state_standard": "Dec 10 kickoff for national solid-state battery safety standard with BYD/Gotion/CALB/Sunwoda (REPORTED)",
-    "change_1d": "+2.09%",
-    "change_1m": "-14.03%"
+    "change_1d": "+0.73%",
+    "change_1m": "-12.56%"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "catl-debrecen",
       "type": "eu_localization",
-      "weight": 7.53,
+      "weight": 7.29,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
       "context": "CATL's 100 GWh Hungary plant began trial lines Sep 2026 to embed inside BMW/VW/Mercedes supply chains."
+    },
+    {
+      "to": "catl-indonesia-karawang",
+      "type": "asean_localization",
+      "weight": 2.46,
+      "directness": 1,
+      "last_activated": "2026-12-14",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): CATL began LFP cell production at its $670M Karawang, Indonesia JV (6.9 GWh initial, scaling to 15 GWh in 2027)."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-15",
+      "headline": "CATL (300750.SZ) slips -1.22% 1D (-14.64% 1M) to CNY 205.3 as Albemarle reportedly explores selling four China lithium refineries (~100k t LCE) with lithium carbonate near 86,900 CNY/t.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "Bloomberg via Mining.com / Seeking Alpha (2026-12-14/15)",
+        "market-data.json (2026-12-15)"
+      ],
+      "significance": "medium"
+    },
+    {
+      "date": "2026-12-14",
+      "headline": "CATL began LFP cell production at its $670M Karawang, Indonesia JV (CATIB, 6.9 GWh initial capacity scaling to 15 GWh in 2027); 300750.SZ +0.73% 1D / -12.56% 1M to CNY 207.84.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Caixin Global (2026-12-14)",
+        "PV Magazine Australia (2026-12-14)",
+        "market-data.json (2026-12-14)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-13",
       "headline": "China kicks off national solid-state battery safety standards with CATL & BYD; CATL +2.09% 1D — Drafting national SSB safety standards ahead of 2027 pilots lifted CATL (300750.SZ +2.09% 1D to CNY 206.34, -14.03% 1M) despite lithium carbonate spot near 1-year lows (CNY 85k-87k/t).",
@@ -61,26 +91,6 @@
         "market-data.json (2026-12-11)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "CATL (300750.SZ) dipped -0.83% 1D (-20.15% 1M, -42.90% 3M) to RMB 199.58 as China's EV slump eroded pricing power—automakers shifted orders to Gotion/EVE/in-house lines, prompting 5% direct LFP discounts on CATL Mall (REPORTED).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "market-data.json (2026-12-09)",
-        "Caixin Global (2026-12-09)",
-        "CarNewsChina (2026-12-08)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "CATL (300750.SZ) fell -3.13% to RMB 205.02 (-22.36% 1M, -43.61% 3M) on Dec 4 amid Q4 battery margin concerns and broader offshore/EV tech selling, even as domestic lithium carbonate rebounded +4.7% weekly.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Market-data-china.py / SZSE (2026-12-04)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [

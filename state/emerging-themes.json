@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,22 +13,24 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-13",
-      "brief_appearances_14d": 16,
+      "last_seen": "2026-12-15",
+      "brief_appearances_14d": 18,
       "urgency": "high",
-      "summary": "Yunlin recount (Dec 12) confirmed DPP's Liu Chien-kuo won by 173 votes; Taiwan MND logged 2nd straight day of 0 PLA air sorties (7 PLAN + 1 official ship) as MAC warned of Xiamen loan-and-ID scheme (CONFIRMED_ACTION).",
-      "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race."
+      "summary": "MAC barred Shanghai TAO leaders ahead of Dec 16 Twin-City Forum; Taiwan Democracy Foundation tightened >NT$1M grant vetting over KMT Chair Cheng Li-wun's China-trip bid amid KMT 'red, not blue' revolt (CONFIRMED_ACTION).",
+      "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race.",
+      "latest_development": "Taipei opened probe into 47 rooftop GEODNET/BeiDou RTK stations; Shanghai Vice Mayor Lu Shan arrived for Twin-City Forum."
     },
     {
       "id": "iran-us-conflict-china-oil-sanctions",
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-13",
-      "brief_appearances_14d": 16,
+      "last_seen": "2026-12-15",
+      "brief_appearances_14d": 17,
       "urgency": "high",
       "summary": "US Treasury Sec. Bessent declared Dec 12 the naval blockade halted Iranian crude exports to China (corroborated by Iran International: loadings stopped post-Oct, non-oil trade -70% YoY); Brent plunged -7.92% 1D to $83.04/bbl as Iran's president signaled readiness to end the war (CONFIRMED_ACTION).",
-      "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions."
+      "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions.",
+      "latest_development": "US Hormuz blockade & Operation Economic Outcast squeeze Iran-China oil; Brent fell to $83.12 despite 5 mined tankers; Trump pitched US crude to Xi."
     },
     {
       "id": "china-antitrust-foreign-mncs",
@@ -46,11 +48,12 @@
       "title": "Kim Jong-un First Formal State Visit to China (Nov 30–Dec 3)",
       "status": "event_section",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-12",
-      "brief_appearances_14d": 11,
+      "last_seen": "2026-12-15",
+      "brief_appearances_14d": 12,
       "urgency": "high",
       "summary": "Daily NK (Dec 12) reported a Dandong rush for border-resident IDs (RMB 8,000/day duty-free trade) post-Kim visit while NK News (Dec 11) spotted two KPA attachés inspecting aero-engine hardware at Zhuhai Airshow (REPORTED).",
-      "china_angle": "Tests Beijing's effort to reassert diplomatic leverage over Pyongyang amid deepening DPRK-Russia alignment ahead of 2027 US-China talks."
+      "china_angle": "Tests Beijing's effort to reassert diplomatic leverage over Pyongyang amid deepening DPRK-Russia alignment ahead of 2027 US-China talks.",
+      "latest_development": "North Korea announced nuclear posture 'reset' targeting Japan ahead of late-Dec plenum."
     },
     {
       "id": "mv-star-line-bay-of-bengal-proliferation",
@@ -77,7 +80,7 @@
     {
       "id": "china-sovereign-did-and-ai-energy-infra",
       "title": "China Sovereign Digital Identity (DID) & Hydrogen/Nuclear-for-AI Energy Plan",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
       "brief_appearances_14d": 1,
@@ -189,11 +192,12 @@
       "title": "BLF Reko Diq Siege & Balochistan Mineral-Corridor Security Spillover",
       "status": "event_section",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-08",
-      "brief_appearances_14d": 2,
+      "last_seen": "2026-12-15",
+      "brief_appearances_14d": 3,
       "urgency": "high",
       "summary": "UNSC, Australia, and Beijing condemned the Reko Diq mine raid (9 dead); PM Sharif assured Australian PM Albanese of foreign-worker safety (Dec 8, CONFIRMED_ACTION) as Islamabad priced a $471M London bond.",
-      "china_angle": "Exposes acute Chagai kinetic fragility next to China's Saindak mine and elevates security conditions on CPEC Phase-II financing."
+      "china_angle": "Exposes acute Chagai kinetic fragility next to China's Saindak mine and elevates security conditions on CPEC Phase-II financing.",
+      "latest_development": "Amb. Jiang Zaidong pressed Pakistan DPM Ishaq Dar in Islamabad Dec 15 on Reko Diq security."
     },
     {
       "id": "russia-china-far-eastern-gas-route",
@@ -222,10 +226,10 @@
       "title": "EU Dual Visits to Beijing (Tusk & Wadephul) Linking Trade to Ukraine",
       "status": "event_section",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-11",
-      "brief_appearances_14d": 3,
+      "last_seen": "2026-12-14",
+      "brief_appearances_14d": 4,
       "urgency": "high",
-      "summary": "Promoted to event_section (3 appearances in 14d): French FM Jean-Noël Barrot warned Wang Yi in Beijing (Dec 10) that the EU's ~€1B/day China deficit is 'unsustainable' and pressed on Ukraine restraint and Hormuz reopening (CONFIRMED_ACTION).",
+      "summary": "Xi clashed with von der Leyen and Costa at Miami G20 over Europe's €1B/day deficit and Ukraine while MOFCOM surgically delisted German ASML supplier Sindlhauser after Xi-Merz talks (CONFIRMED_ACTION).",
       "china_angle": "Tests whether Beijing can wedge European capitals bilaterally while withholding MOFCOM tariff retaliation."
     },
     {
@@ -288,21 +292,22 @@
       "title": "Miami G20 Trump–Xi Summit & Jan 10 Trade-Truce Extension",
       "status": "event_section",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-13",
-      "brief_appearances_14d": 4,
+      "last_seen": "2026-12-15",
+      "brief_appearances_14d": 6,
       "urgency": "high",
-      "summary": "Xi departed Beijing Dec 13 with Cai Qi, Wang Yi, and He Lifeng for Dec 14-15 Miami G20 and Dec 15 Trump dinner, while the White House capped expectations ('no major announcements', CONFIRMED_ACTION).",
-      "china_angle": "Preserves tactical tariff calm into 2027 even as structural US tech, connected-vehicle, and supply-chain walls harden."
+      "summary": "Xi met Chancellor Merz (yielding MOFCOM's Sindlhauser delisting) and clashed with EU chiefs von der Leyen/Costa on trade/Ukraine (CONFIRMED_ACTION), while China & Brazil led a Global South revolt against US WTO MFN text risking no joint G20 declaration (REPORTED).",
+      "china_angle": "Preserves tactical tariff calm into 2027 even as structural US tech, connected-vehicle, and supply-chain walls harden.",
+      "latest_development": "Brazil joined China & AU to block US Doral Declaration overcapacity/MFN language; Xi met Burnham, shook hands with Takaichi, shared optics with Modi."
     },
     {
       "id": "cewc-2026-ai-employment",
       "title": "CEWC 2026 First-Ever AI Job-Displacement Mandate & Income-First Pivot",
       "status": "event_section",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-13",
-      "brief_appearances_14d": 2,
+      "last_seen": "2026-12-14",
+      "brief_appearances_14d": 3,
       "urgency": "high",
-      "summary": "AI-bust concerns reached Xi's agenda as state media warned against idle compute hubs and CEWC elevated 'employment-first' amid BBC's 500-applications graduate profile (REPORTED).",
+      "summary": "Xi Jinping, PBOC Gov. Pan Gongsheng, and Premier Li Qiang synchronized warnings that a US AI investment bust could hit China's electronics exports alongside idle domestic data-center warnings (REPORTED).",
       "china_angle": "Signals rapid AI/robotics adoption is colliding with youth unemployment and weak household spending."
     },
     {
@@ -414,6 +419,68 @@
       "urgency": "medium",
       "summary": "Burkina Faso paraded newly acquired Chinese A200 200km-class guided rockets and LY-80 (export HQ-16) air-defense systems at its National Day parade (REPORTED).",
       "china_angle": "Shows West African juntas deepening reliance on Chinese military hardware even while pressuring Chinese state oil firms."
+    },
+    {
+      "id": "gansu-huining-earthquake-2026",
+      "title": "Deadly 5.8-Magnitude Gansu Earthquake & Xi's Remote Miami Crisis Command",
+      "status": "event_section",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
+      "brief_appearances_14d": 2,
+      "urgency": "high",
+      "summary": "Shallow 5.8-mag quake struck Huining County, Gansu at 5:13 a.m. Dec 14, killing 61+ and injuring 120+ in sub-zero snow; Xi issued all-out rescue and CMC mobilization orders from Miami G20 (CONFIRMED_ACTION).",
+      "china_angle": "Exposes rural northwest seismic-safety gaps, tests Beijing's disaster-response legitimacy while Xi is abroad, and strains winter reconstruction budgets.",
+      "latest_development": "Gansu quake searches wrapped up (62 dead, 7,500+ relocated, 6,300+ homes damaged) amid central China blizzard."
+    },
+    {
+      "id": "japan-hokkaido-hvgp-trilateral-backlash",
+      "title": "Russia–DPRK–China Coordinated Backlash Against Japan's Hokkaido HVGP Missiles",
+      "status": "watching",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Following Japan's Dec 11 Hokkaido Type-25 HVGP counterstrike missile deployment, DPRK designated sites as 'major targets,' Russia vowed countermeasures, and China's MFA censured Tokyo (CONFIRMED_ACTION).",
+      "china_angle": "Crystallizes synchronized diplomatic and targeting pushback from Moscow, Pyongyang, and Beijing against Tokyo's long-range deterrence."
+    },
+    {
+      "id": "tehran-afghan-contact-group-2026",
+      "title": "Tehran 4-Nation Afghan Contact Group (China–Russia–Iran–Pakistan)",
+      "status": "watching",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Special envoys from China, Russia, Iran, and Pakistan met in Tehran Dec 14 on cross-border militancy post-Reko Diq and unified Taliban engagement (CONFIRMED_ACTION).",
+      "china_angle": "Beijing is leaning on multilateral regional security coordination to shield Chinese personnel and CPEC corridors in western Pakistan."
+    },
+    {
+      "id": "india-us-interim-trade-deal-2026",
+      "title": "India–US Interim Trade Deal (17% vs. 20%+ China Tariff Wedge)",
+      "status": "event_section",
+      "urgency": "high",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "brief_appearances_14d": 1,
+      "linked_nodes": [
+        "india-us-interim-trade-deal-2026",
+        "miami-g20-trump-xi-summit"
+      ],
+      "latest_development": "Modi and Trump announced India–US Interim Bilateral Trade Agreement at Miami G20 (17% US tariff vs. 20%+ China; 1,850+ categories exempt)."
+    },
+    {
+      "id": "xinjiang-amnesty-institutional-control",
+      "title": "Amnesty International 2026 Xinjiang Institutional Control Report",
+      "status": "watching",
+      "urgency": "medium",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "brief_appearances_14d": 1,
+      "linked_nodes": [
+        "xi-jinping",
+        "miami-g20-trump-xi-summit"
+      ],
+      "latest_development": "Amnesty International published 2023–2026 Xinjiang report Dec 15 during Miami G20, concluding ongoing crimes against humanity."
     }
   ]
 }

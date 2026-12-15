@@ -4,7 +4,7 @@
   "type": "person",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "plain_english_explainer": "A 62-year-old UK-trained environmental scientist who rose from Tsinghua University President and Beijing Mayor to become Shanghai Communist Party Secretary and a sitting member of China's 24-seat Politburo. Because the Shanghai Party chief post is a traditional launching pad to China's supreme Politburo Standing Committee, his sudden purge jolts both 2027 succession math and foreign business confidence.",
   "summary": "Placed under formal CCDI investigation on 2026-11-24; Beijing ended the 13-day Shanghai Party Secretary vacancy on Dec 7–8 by dispatching Vice Premier Zhang Guoqing concurrently, while probe-expansion risk to municipal/Tsinghua technocrats remains open.",
   "current": {
@@ -21,9 +21,11 @@
         "xi-jinping"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-12",
+      "last_checked": "2026-12-15",
       "note_2026-12-12": "UNCHANGED (WATCHING): No new secondary CCDI probes in 36h; Vice-Premier Zhang Guoqing remains concurrent Shanghai Party Secretary.",
-      "note_2026-12-13": "UNCHANGED ON FORMAL TRIGGER (WATCHING): Vice-Premier Zhang Guoqing remains concurrent Shanghai Party Secretary with no permanent replacement or official secondary CCDI probes, though Dec 13 WSJ report linked Chen's purge to AI-policy clashes (REPORTED)."
+      "note_2026-12-13": "UNCHANGED ON FORMAL TRIGGER (WATCHING): Vice-Premier Zhang Guoqing remains concurrent Shanghai Party Secretary with no permanent replacement or official secondary CCDI probes, though Dec 13 WSJ report linked Chen's purge to AI-policy clashes (REPORTED).",
+      "note_2026-12-14": "UNCHANGED ON FORMAL TRIGGER (WATCHING): Vice-Premier Zhang Guoqing remains concurrent Shanghai Party Secretary with no permanent replacement or new Shanghai CCDI charges (Dec 14 CCDI purges hit Hubei/Xinjiang/Jiangxi).",
+      "note_2026-12-15": "UNCHANGED ON FORMAL TRIGGER (WATCHING): Vice-Premier Zhang Guoqing remains concurrent Shanghai Party Secretary with no permanent replacement or new Shanghai CCDI charges through Dec 15."
     }
   ],
   "top_edges": [
@@ -39,7 +41,7 @@
     {
       "to": "twentieth-politburo",
       "type": "elite_attrition",
-      "weight": 7.53,
+      "weight": 7.29,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
