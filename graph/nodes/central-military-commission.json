@@ -26,17 +26,16 @@
         "type-003-fujian"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-15",
-      "note_2026-12-13": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; Zhang Shengmin oversaw a 101,000-troop liudu loyalty drive (REPORTED).",
-      "note_2026-12-14": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; Xi's remote Miami CMC order smoothly mobilized PLA Gansu forces for Dec 14's quake (CONFIRMED_ACTION).",
-      "note_2026-12-15": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant with no new appointments or purges in 36h."
+      "last_checked": "2026-12-17",
+      "note_2026-12-16": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant with no new appointments or purges in 36h.",
+      "note_2026-12-17": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant with no new appointments or purges in 36h."
     }
   ],
   "top_edges": [
     {
       "to": "pla-rocket-force",
       "type": "purge_vs_expansion",
-      "weight": 7.29,
+      "weight": 7.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -45,7 +44,7 @@
     {
       "to": "pla-tibetan-xinjiang-lac-infrastructure",
       "type": "frontier_modernization",
-      "weight": 7.29,
+      "weight": 7.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -54,7 +53,7 @@
     {
       "to": "type-003-fujian",
       "type": "modernization_continuity",
-      "weight": 7.29,
+      "weight": 7.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -63,7 +62,7 @@
     {
       "to": "china-maritime-militia",
       "type": "low_risk_coercion",
-      "weight": 4.37,
+      "weight": 4.23,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 4,

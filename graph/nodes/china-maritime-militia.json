@@ -4,9 +4,9 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-17",
   "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
-  "summary": "2026-12-12: US, Japanese, and Philippine warships held a Sama Sama SCS group sail as USS George Washington (CVN-73) returned to Yokosuka; CSIS AMTI flagged Beijing's defense of Tan Suo 2 as 'legitimate MSR' inside Philippine EEZ as an UNCLOS-defying 'historic rights' doctrine.",
+  "summary": "2026-12-17: Windward AIS OSINT showed 4 CCG cutters off Kinmen operating as one synchronized 'dark-to-light' task group (CORROBORATED_PATTERN) while Taiwan NSB probed 630+ sites near bases for PLA targeting links (CONFIRMED_ACTION); formal kinetic red-line unchanged.",
   "current": {
     "status": "In November 2026, the CMM sustained 240+ daily average hulls in the South China Sea—contributing to a post-ASEAN rebound to 48 Chinese maritime/naval vessels in the West Philippine Sea—while expanding gray-zone patrols near Taiwan's eastern and southwestern coasts.",
     "regional_deterrence": "PH–Vietnam non-lethal MLSA signed Dec 9–10; US–Japan–PH SCS sail; Japan Type 25 HVGP on Hokkaido; US 9th Fleet stood up",
@@ -24,9 +24,9 @@
         "type-076-sichuan"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-15",
-      "note_2026-12-14": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption; CCG held Scarborough Shoal memorial (CONFIRMED_ACTION) and Apiiro disclosed PCG cyberespionage (REPORTED).",
-      "note_2026-12-15": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption in 36h; CSIS/Lowy OSINT highlighted a new ~3 km military runway on Antelope Reef (Paracels) and Manila–Hanoi signed a Mutual Logistics Support MOU (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-17",
+      "note_2026-12-16": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption in 36h; AFP confirmed integrated PLAN/CCG/militia expansion to Philippine Rise & northern islands (CONFIRMED_ACTION).",
+      "note_2026-12-17": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption in 36h; Windward OSINT flagged synchronized 4-cutter 'dark-to-light' CCG group off Kinmen (CORROBORATED_PATTERN)."
     }
   ],
   "top_edges": [
@@ -35,12 +35,23 @@
       "type": "gray_zone_coercion",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-12-07",
-      "activation_count": 12,
-      "context": "Three dual-use Chinese survey ships entered Philippine EEZ off Luzon (Bei Diao 996 lingering NW of Itbayat, Dec 7)."
+      "last_activated": "2026-12-16",
+      "activation_count": 13,
+      "context": "CONFIRMED_ACTION (+1.5): AFP confirmed China expanded integrated PLAN/CCG/militia/bomber ops to the Philippine Rise and northern islands near Luzon Strait."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-16",
+      "headline": "AFP confirmed China expanded integrated PLAN/CCG/militia/bomber ops to the Philippine Rise (east of Luzon) and northern islands near Luzon Strait; US–PH wrapped Sama Sama with thinner US hull footprint.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "ABS-CBN News (2026-12-16)",
+        "GMA Network (2026-12-16)",
+        "PNA / USNI News (2026-12-15)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-15",
       "headline": "Satellite OSINT (CSIS/Lowy) highlights China's new ~3 km military runway and ~680 m deep-water wharf on Antelope Reef in the Paracels; Manila and Hanoi sign Mutual Logistics Support MOU.",
@@ -61,17 +72,6 @@
         "The Philippine Star / Apiiro Research (2026-12-14)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-12",
-      "headline": "US–Japan–PH held Sama Sama SCS group sail as CVN-73 returned to Yokosuka; CSIS AMTI flagged Beijing's Tan Suo 2 defense as UNCLOS-defying 'historic rights' doctrine (CORROBORATED_PATTERN).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "U.S. Pacific Fleet (2026-12-12)",
-        "USNI News (2026-12-11/12)",
-        "CSIS AMTI (2026-12-11)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
@@ -84,6 +84,20 @@
       "period": "2026-12",
       "summary": "CCG warned off Japanese fishing boat Zuihoumaru off Senkaku/Diaoyu Dec 9 (consecutive armed entries) as Manila's NMC and Defense Sec. Teodoro condemned Dec 5 CCG-4304 water-cannon ",
       "signal_count": 1
+    }
+  ],
+  "signals": [
+    {
+      "date": "2026-12-17",
+      "epistemic": "CORROBORATED_PATTERN",
+      "significance": "HIGH",
+      "headline": "Windward OSINT flags synchronized 4-cutter 'dark-to-light' CCG group off Kinmen; Taiwan NSB probes 630+ sites",
+      "detail": "Four CCG cutters leave Xiamen/Jinjiang AIS-dark and switch transponders on simultaneously ~10 nm from Kinmen; Taiwan NSB simultaneously probed 630+ commercial sites near bases for PLA targeting links (CONFIRMED_ACTION).",
+      "sources": [
+        "Windward (2026-12-17)",
+        "Taipei Times (2026-12-17)",
+        "Focus Taiwan / CNA (2026-12-16)"
+      ]
     }
   ]
 }

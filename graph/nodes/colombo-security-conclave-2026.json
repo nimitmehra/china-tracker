@@ -4,9 +4,9 @@
   "type": "institution",
   "cluster": "sasia_influence",
   "created": "2026-11-29",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-17",
   "plain_english_explainer": "The Colombo Security Conclave is an India-anchored Indian Ocean security grouping bringing together the National Security Advisers of India, the Maldives, Sri Lanka, Bangladesh, and Mauritius. It matters because its new 2026-2027 maritime and cybersecurity roadmap creates a formal regional counterweight to China's dual-use ports, survey vessels, and illicit maritime corridors across the Indian Ocean.",
-  "summary": "2026-12-11: Cyclone Kaani struck the central Maldives Dec 11 (first cyclone in 150 years) with India's IMD leading early warnings and relief offers while Beijing stayed quiet; separately, India's BSF seized 10 smuggled Chinese DJI drones at the Bangladesh border (Dec 9–10).",
+  "summary": "2026-12-17: China and Sri Lanka held their inaugural Dialogue on Maritime Cooperation in Colombo (Dec 15, anchored in UNCLOS by Colombo) with CCP envoy Qu Qingshan set for Jan 7–9, 2027, while Chinese state crane-maker ZPMC signed its first Maldivian port-equipment deal at Thilafushi (CONFIRMED_ACTION).",
   "current": {
     "status": "2026-2027 Maritime & Cyber Roadmap adopted in Male (Nov 25) by India, Maldives, Sri Lanka, and Bangladesh.",
     "maldives_cyclone": "Cyclone Kaani hit Maldives Dec 11; India IMD led early warnings/relief offer",
@@ -17,7 +17,7 @@
     {
       "to": "china-merchants-port-holdings",
       "type": "ior_counterweight",
-      "weight": 3.83,
+      "weight": 3.7,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -26,7 +26,7 @@
     {
       "to": "chinese-ior-dual-use-survey-fleet",
       "type": "maritime_domain_awareness",
-      "weight": 2.3,
+      "weight": 2.22,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -77,5 +77,19 @@
       "significance": "high"
     }
   ],
-  "historical_summaries": []
+  "historical_summaries": [],
+  "signals": [
+    {
+      "date": "2026-12-17",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "China–Sri Lanka institutionalize maritime dialogue; ZPMC enters Maldives port market at Thilafushi",
+      "detail": "Co-chaired by MFA's Hou Yanqi, Colombo and Beijing institutionalized a bilateral maritime dialogue (2nd round 2027) while Colombo stressed UNCLOS; separately, ZPMC won its first Maldives contract supplying reach stackers for Thilafushi Port.",
+      "sources": [
+        "Sri Lanka MFA (2026-12-16)",
+        "The Week / Daily News (2026-12-16)",
+        "ZPMC / PR Newswire (2026-12-16)"
+      ]
+    }
+  ]
 }

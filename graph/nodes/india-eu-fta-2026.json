@@ -1,0 +1,40 @@
+{
+  "id": "india-eu-fta-2026",
+  "name": "India–EU Free Trade Agreement & TTC (2026)",
+  "type": "trade_agreement",
+  "cluster": "india_direct",
+  "created": "2026-12-17",
+  "last_updated": "2026-12-17",
+  "plain_english_explainer": "The India–EU Free Trade Agreement signed in Brussels on December 16, 2026 eliminates or sharply cuts tariffs on over 99% of Indian exports and 96–97% of EU exports while upgrading the bilateral Trade and Technology Council (TTC). It matters because it pairs European industrial capital with Indian manufacturing scale as a formal 'China-plus-one' hedge in solar, batteries, pharmaceuticals, and engineering goods ahead of China's January 2027 export-control cliffs.",
+  "summary": "2026-12-17: PM Modi and EU chief von der Leyen signed the landmark India–EU FTA in Brussels (Dec 16), cutting tariffs on >99% of Indian exports and upgrading the TTC to build non-China clean-tech and pharma value chains (CONFIRMED_ACTION); Beijing's Global Times dismissed replacing China as 'wishful thinking.'",
+  "current": {
+    "status": "Signed in Brussels on 2026-12-16; awaiting ratification and phased implementation",
+    "scope": ">99% Indian exports to EU, 96-97% EU exports to India; upgraded TTC for solar/battery/pharma supply chains"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "china-mofcom-rare-earth-controls",
+      "type": "supply_chain_diversification",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-17",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): India–EU FTA & upgraded TTC (Dec 16) build non-China solar, battery, and pharma value chains ahead of Jan 2027 MOFCOM cliffs."
+    }
+  ],
+  "signals": [
+    {
+      "date": "2026-12-17",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "India and EU sign landmark FTA in Brussels targeting non-China supply chains",
+      "detail": "On Dec 16, PM Modi and EC President von der Leyen signed the India–EU FTA slashing tariffs on >99% of Indian exports and 96–97% of EU exports while upgrading the TTC for non-China solar, battery, and pharma value chains. Global Times dismissed replacing China's factory ecosystem as 'wishful thinking.'",
+      "sources": [
+        "PIB India (2026-12-16)",
+        "The Hindu (2026-12-16)",
+        "POLITICO Europe (2026-12-16)"
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "plain_english_explainer": "CMEC is China's strategic corridor linking landlocked Yunnan province to the Bay of Bengal via oil-gas pipelines, planned railways, and the Kyaukphyu deep-sea port and Special Economic Zone in Myanmar's Rakhine State. It gives Beijing vital Indian Ocean access bypassing the Malacca Strait, making Myanmar's civil war a direct threat to Chinese energy security.",
   "summary": "2026-12-12: Mandalay anti-junta fighters (Myingyan PDF) destroyed a regime guard post protecting a China–Myanmar oil/gas pipeline offtake station near Taung Tha (Irrawaddy, REPORTED), triggering junta airstrikes; no Arakan Army breach at Kyaukphyu.",
   "current": {
@@ -22,18 +22,16 @@
         "chinese-ior-dual-use-survey-fleet"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-15",
-      "note_2026-12-12": "UNCHANGED ON ARAKAN ARMY / RAKHINE BREACH (WATCHING): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines in 36h; Mandalay PDF raided an inland pipeline-offtake guard post (REPORTED).",
-      "note_2026-12-13": "UNCHANGED ON ARAKAN ARMY / RAKHINE BREACH (WATCHING): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines in 36h; Myanmar envoy pushed BCM corridor in Dhaka.",
-      "note_2026-12-14": "UNCHANGED ON ARAKAN ARMY / RAKHINE BREACH (WATCHING): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines in 36h.",
-      "note_2026-12-15": "UNCHANGED ON ARAKAN ARMY / RAKHINE BREACH (WATCHING): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines in 36h; KIA reportedly repelled junta advance at Bhamo near Yunnan (REPORTED)."
+      "last_checked": "2026-12-17",
+      "note_2026-12-16": "UNCHANGED ON ARAKAN ARMY / RAKHINE BREACH (WATCHING): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines in 36h despite intensified junta airstrikes; US DOJ/OFAC targeted Chinese telecom enablers of Myanmar's Tai Chang scam hubs (CONFIRMED_ACTION).",
+      "note_2026-12-17": "UNCHANGED ON ARAKAN ARMY / RAKHINE BREACH (WATCHING): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines in 36h; AA tightened Sittwe siege and rejected junta disarmament call Dec 16."
     }
   ],
   "top_edges": [
     {
       "to": "cpec-2-0",
       "type": "malacca_bypass_pair",
-      "weight": 7.29,
+      "weight": 7.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -41,6 +39,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-16",
+      "headline": "US DOJ indicted & OFAC sanctioned Chinese national Wu Huagang and Laos Mobile Communications for bridging telecom/VPNs into Myanmar's Tai Chang scam hubs; Myanmar topped 2026 Global Conflict Index.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "US DOJ (2026-12-15)",
+        "The Record (2026-12-16)",
+        "The Irrawaddy (2026-12-15)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-15",
       "headline": "Mongabay consortium reports 50+ Thai middlemen funneling unregulated conflict tin from southern Myanmar's Tanintharyi region to China amid toxic river runoff.",
@@ -58,47 +67,17 @@
         "The Irrawaddy (2026-12-14 & 2026-12-15)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "Myanmar envoy pushes Bangladesh–China–Myanmar (BCM) corridor in Dhaka as India flags dual-use ports — At a Dec 12 Dhaka roundtable, Myanmar's envoy urged direct Yangon-Chattogram-Matarbari shipping and BCM corridor talks, though Arakan Army control in Rakhine keeps overland routes unviable.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "The Business Standard BD (2026-12-12)",
-        "The Daily Star BD (2026-12-13)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-12",
-      "headline": "Mandalay resistance fighters destroyed a junta guard post protecting a China–Myanmar pipeline offtake station near Taung Tha, triggering airstrikes (REPORTED; no confirmed flow halt).",
-      "epistemic": "REPORTED",
-      "sources": [
-        "The Irrawaddy (2026-12-11)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "Thai immigration detained ULA/Arakan Army second vice-chairman Kyaw Han in Bangkok on Dec 5 (reported Dec 8) on a Myanmar junta warrant; Czech refugee status complicates extradition while raising diplomatic stakes around Rakhine/Kyaukphyu.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "The Irrawaddy (2026-12-08)",
-        "Bangkok Post (2026-12-08)",
-        "DVB (2026-12-08)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
-      "summary": "Thai PBS trade data (Dec 2) showed China was Myanmar's top 2015–2025 mining-chemical exporter (now squeezed by Thailand's Nov 30 ban), while Myanmar's junta reportedly received Russian T-90S battle tanks.",
+      "summary": "Mandalay resistance fighters destroyed a junta guard post protecting a China–Myanmar pipeline offtake station near Taung Tha, triggering airstrikes (REPORTED; no confirmed flow halt).",
       "signal_count": 1
     },
     {
       "period": "2026-12",
-      "summary": "Chinese-owned Spring Moon Garment announced its Yangon factory closure amid blackouts and FX controls, joining foreign business exits from Myanmar.",
+      "summary": "Thai immigration detained ULA/Arakan Army second vice-chairman Kyaw Han in Bangkok on Dec 5 (reported Dec 8) on a Myanmar junta warrant; Czech refugee status complicates extradition while raising dipl",
       "signal_count": 1
     }
   ]

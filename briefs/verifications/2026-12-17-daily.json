@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-17",
+  "edition": "daily",
+  "status": "FLAG",
+  "claims_checked": 107,
+  "critical_issues": [],
+  "minor_issues": [
+    "Takeaway 4 & Card 8 headline (China Vanke): Changed plural 'credit raters' to singular 'Fitch' / 'credit agency Fitch', as only Fitch is cited in Stage 1 for the reported Restricted Default downgrade.",
+    "Card 1 (Connected cars): Clarified ambiguous wording 'raised allowed minority Chinese ownership above 20% starting in 2030' to 'raised the allowed minority foreign-ownership cap to 25% through 2029 and 20% starting in 2030 (up from a proposed 15%), sparing Mercedes-Benz' to match Stage 1's >25% / >20% thresholds.",
+    "Card 4 (Taiwan\u2013Japan EFA): Restored the omitted fifth dialogue pillar ('trade facilitation') and grouped 'computer chips and artificial intelligence supply chains' together so all five pillars match Stage 1.",
+    "Card 7 (Property bond rules): Added missing 'in the first 11 months of 2026' timeframe to the 22.1% YoY property-investment drop.",
+    "Card 7 (Property bond rules): Glossed 'working capital' inline as 'working capital (day-to-day operating costs)' for cold-reader clarity.",
+    "Card 2 (AI lawsuit): Glossed 'injunction hearings' inline as 'court-order (injunction) hearings' for consistency with 'court orders rather than cash damages'.",
+    "Card 9 (Brazil rare earths): Broadened 'Brazilian media reported' to 'Media reported', since Stage 1 cites both CNN Brasil and Mining.com.",
+    "Markets table (China Vanke): Added missing italic category label '*(Property)*' for formatting consistency with the other 8 rows.",
+    "Python linter warning (non-critical): Total rendered brief is 3,475 words, slightly above the 3,200-word target cap."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9,
+  "word_count": 3498,
+  "render_stats": {
+    "total_words": 3475,
+    "total_points": 14,
+    "max_point_words": 179,
+    "market_rows": 9,
+    "critical_lint_count": 0,
+    "warning_lint_count": 1
+  },
+  "elapsed_s": 470.4
+}

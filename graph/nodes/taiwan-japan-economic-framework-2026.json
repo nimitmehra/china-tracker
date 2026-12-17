@@ -1,0 +1,49 @@
+{
+  "id": "taiwan-japan-economic-framework-2026",
+  "name": "Taiwan–Japan Economic Framework Agreement (EFA)",
+  "type": "bilateral_pact",
+  "cluster": "wider_world",
+  "created": "2026-12-17",
+  "last_updated": "2026-12-17",
+  "plain_english_explainer": "The Taiwan–Japan Economic Framework Agreement (EFA) signed in Tokyo on December 16, 2026 via quasi-official bodies establishes a five-pillar bilateral dialogue on semiconductors, AI supply chains, economic resilience, digital trade, and disaster risk. It matters because it institutionalizes Tokyo–Taipei tech and supply-chain integration hours after Xi Jinping's G20 icebreaker with Japanese PM Sanae Takaichi, drawing an immediate formal protest from Beijing's Foreign Ministry.",
+  "summary": "2026-12-17: Taiwan and Japan signed the five-pillar Economic Framework Agreement (EFA) on chips, AI, and supply chains on Dec 16; China's MFA lodged 'solemn representations' on Dec 17 citing its one-China principle (CONFIRMED_ACTION).",
+  "current": {
+    "status": "Signed 2026-12-16 in Tokyo; Beijing lodged formal MFA protest 2026-12-17",
+    "pillars": "Semiconductors/AI supply chains, economic resilience, digital trade, disaster risk, trade facilitation"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "sanae-takaichi",
+      "type": "strategic_alignment",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-17",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Signed hours after Xi–Takaichi G20 exchange, confirming Tokyo's Taiwan tech alignment."
+    },
+    {
+      "to": "taiwan-cross-strait-politics",
+      "type": "diplomatic_friction",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-17",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): Taiwan–Japan EFA (Dec 16) deepens chip/AI alignment, drawing formal Beijing MFA protest Dec 17."
+    }
+  ],
+  "signals": [
+    {
+      "date": "2026-12-17",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "Taiwan and Japan sign five-pillar Economic Framework Agreement; Beijing protests",
+      "detail": "Signed Dec 16 in Tokyo via quasi-official bodies (Taiwan-Japan Relations Association & Japan-Taiwan Exchange Association) covering chips, AI, and resilience; China's MFA lodged formal representations Dec 17.",
+      "sources": [
+        "Taipei Times (2026-12-16)",
+        "Nikkei Asia (2026-12-16)",
+        "Reuters / CNA (2026-12-17)"
+      ]
+    }
+  ]
+}

@@ -4,9 +4,9 @@
   "type": "capability",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "plain_english_explainer": "Huawei's Ascend processor line and CloudMatrix super-clusters form China's primary domestic alternative to Nvidia's restricted AI graphics chips, backed by Huawei semiconductor chief He Tingbo's Tau Scaling Law (optimizing signal delay and 3D packaging rather than shrinking transistors). It matters because Huawei anchors Beijing's effort to build an end-to-end, sanctions-proof AI hardware and software stack spanning EDA tools, accelerators, and optical interconnects.",
-  "summary": "2026-12-12: Rotating Chairman Eric Xu announced 2026 Huawei Ascend AI chip shipments topped 1 million units (targeting 10x in 5 years) and revenue will cross RMB 1 trillion (~$150B), while warning fab capacity and equipment remain binding bottlenecks.",
+  "summary": "2026-12-16: China Mobile reportedly shortlisted Huawei Ascend server partners (incl. Digital China Kuntai) for a ~$4B AI 'supernode' tender covering 52,160 accelerator cards (>2x its prior batch; REPORTED), backstopping domestic silicon demand as Nvidia's China corridor freezes.",
   "current": {
     "hisilicon_q3_share": "6% global smartphone AP-SoC share (doubled from 3% YoY, Counterpoint Q3 2026)",
     "riscv_projection": "China RISC-V market projected to triple from $24B (2025) to $86.4B by 2031 (CAS)",
@@ -19,16 +19,25 @@
     {
       "to": "deepseek",
       "type": "native_compute_stack",
-      "weight": 9.11,
+      "weight": 8.81,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
       "context": "DeepSeek V4 preview runs natively on Huawei Ascend clusters, driving domestic hyperscaler Ascend orders."
     },
     {
+      "to": "nvidia-china-corridor",
+      "type": "domestic_substitution",
+      "weight": 2.46,
+      "directness": 1,
+      "last_activated": "2026-12-16",
+      "activation_count": 1,
+      "context": "REPORTED (+0.5): China Mobile shortlisted Huawei Ascend partners for a ~$4B, 52,160-card AI 'supernode' tender as Nvidia's China corridor froze."
+    },
+    {
       "to": "smic",
       "type": "fab_capacity_ceiling",
-      "weight": 2.38,
+      "weight": 2.3,
       "directness": 1,
       "last_activated": "2026-12-12",
       "activation_count": 1,
@@ -36,6 +45,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-16",
+      "headline": "China Mobile shortlisted Huawei Ascend server partners (incl. Digital China Kuntai) for a ~$4B AI 'supernode' tender covering 52,160 accelerator cards (>2x prior batch).",
+      "epistemic": "REPORTED",
+      "sources": [
+        "Caixin Global (2026-12-16)",
+        "SCMP / Nomura (2026-12-15)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-15",
       "headline": "DeepSeek discloses first hybrid Nvidia GPU + Huawei Ascend 950DT training run for DeepSeek-V4.1-Flash-1214, using early RSI to write faster compute kernels for Huawei silicon.",
@@ -66,16 +85,6 @@
         "DigiTimes (2026-12-12)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "Huawei HiSilicon doubled its Q3 2026 global smartphone AP-SoC share to 6% (Kirin 9050 Pro); CAS projected China's RISC-V chip market will triple to $86.4B by 2031.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Counterpoint Research / SCMP (2026-12-10)",
-        "SCMP (2026-12-11)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
@@ -87,6 +96,11 @@
     {
       "period": "2026-12",
       "summary": "DeepSeek's Apache 2.0 DeepInfer release validated commercial inference on Huawei Ascend 950DT (CANN 9.3/HCCL), while Reuters reported Tencent, Alibaba, and ByteDance are shifting 2",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "Huawei HiSilicon doubled its Q3 2026 global smartphone AP-SoC share to 6% (Kirin 9050 Pro); CAS projected China's RISC-V chip market will triple to $86.4B by 2031.",
       "signal_count": 1
     }
   ]

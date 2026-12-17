@@ -4,9 +4,9 @@
   "type": "institution",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-17",
   "plain_english_explainer": "The Chinese Communist Party's powerful internal anti-corruption and political-loyalty watchdog, operating outside the regular court system to detain and investigate Party officials. Its standard phrase—\"suspected serious violations of discipline and law\"—serves as the definitive public signal that a senior official's political career is over.",
-  "summary": "2026-12-14: CCDI reinforced Xi's 'no safe retirement' rule by expelling ex-Hubei Gov. Wang Xiaodong and ex-Xinjiang police chief Zhu Changjie and probing recently retired Jiangxi publicity chief Lu Xiaoqing (CONFIRMED_ACTION).",
+  "summary": "2026-12-17: CCDI placed Jilin United Front chief Qiu Jiang (former Yunnan vice-governor) under disciplinary probe on Dec 16—the 65th centrally managed official probed in 2026 (CONFIRMED_ACTION), confirming pre-21st Party Congress anti-graft pressure across ideological and provincial organs.",
   "current": {
     "status": "Post-Fifth Plenum anti-graft and counter-espionage deterrence actively targeting Politburo technocrats (Chen Jining), central-ministry officials, and Tier-1 central SOE executives (CR Land)."
   },
@@ -15,7 +15,7 @@
     {
       "to": "chen-jining",
       "type": "purge_investigation",
-      "weight": 9.11,
+      "weight": 8.81,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -102,6 +102,19 @@
       "period": "2026-11",
       "summary": "Anti-graft and counter-espionage deterrence widened: Gold Wall Press publicized a rare espionage death sentence for former central-ministry official 'Ma' (Nov 23), while CR Land President Xu Rong resigned (Nov 25) amid C",
       "signal_count": 1
+    }
+  ],
+  "signals": [
+    {
+      "date": "2026-12-17",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "Jilin UFWD chief Qiu Jiang placed under CCDI probe (65th centrally managed official in 2026)",
+      "detail": "CCDI and National Commission of Supervision announced Dec 16 that Jilin United Front Work Department head Qiu Jiang is under investigation for serious violations of discipline and law.",
+      "sources": [
+        "China Daily (2026-12-16)",
+        "Caixin Global (2026-12-17)"
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-17",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,24 +13,24 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-15",
-      "brief_appearances_14d": 18,
+      "last_seen": "2026-12-17",
+      "brief_appearances_14d": 20,
       "urgency": "high",
       "summary": "MAC barred Shanghai TAO leaders ahead of Dec 16 Twin-City Forum; Taiwan Democracy Foundation tightened >NT$1M grant vetting over KMT Chair Cheng Li-wun's China-trip bid amid KMT 'red, not blue' revolt (CONFIRMED_ACTION).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race.",
-      "latest_development": "Taipei opened probe into 47 rooftop GEODNET/BeiDou RTK stations; Shanghai Vice Mayor Lu Shan arrived for Twin-City Forum."
+      "latest_development": "Taiwan and Japan signed 5-pillar Economic Framework Agreement (Dec 16) drawing Beijing MFA protest Dec 17; KMT's Lu Shiow-yen met Chair Cheng Li-wun."
     },
     {
       "id": "iran-us-conflict-china-oil-sanctions",
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-15",
-      "brief_appearances_14d": 17,
+      "last_seen": "2026-12-17",
+      "brief_appearances_14d": 19,
       "urgency": "high",
       "summary": "US Treasury Sec. Bessent declared Dec 12 the naval blockade halted Iranian crude exports to China (corroborated by Iran International: loadings stopped post-Oct, non-oil trade -70% YoY); Brent plunged -7.92% 1D to $83.04/bbl as Iran's president signaled readiness to end the war (CONFIRMED_ACTION).",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions.",
-      "latest_development": "US Hormuz blockade & Operation Economic Outcast squeeze Iran-China oil; Brent fell to $83.12 despite 5 mined tankers; Trump pitched US crude to Xi."
+      "latest_development": "US Treasury Sec. Bessent claimed China's Iranian oil imports hit 'zero' (unverified); Dec 16 Hormuz tanker strikes lifted LNG/freight stress (BZ=F $85.95, NG=F +21.51% 1M, BDRY +3.07% 1D)."
     },
     {
       "id": "china-antitrust-foreign-mncs",
@@ -48,12 +48,12 @@
       "title": "Kim Jong-un First Formal State Visit to China (Nov 30–Dec 3)",
       "status": "event_section",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-15",
-      "brief_appearances_14d": 12,
+      "last_seen": "2026-12-17",
+      "brief_appearances_14d": 14,
       "urgency": "high",
       "summary": "Daily NK (Dec 12) reported a Dandong rush for border-resident IDs (RMB 8,000/day duty-free trade) post-Kim visit while NK News (Dec 11) spotted two KPA attachés inspecting aero-engine hardware at Zhuhai Airshow (REPORTED).",
       "china_angle": "Tests Beijing's effort to reassert diplomatic leverage over Pyongyang amid deepening DPRK-Russia alignment ahead of 2027 US-China talks.",
-      "latest_development": "North Korea announced nuclear posture 'reset' targeting Japan ahead of late-Dec plenum."
+      "latest_development": "DPRK fired ballistic missile toward Yellow Sea Dec 16 (CONFIRMED_ACTION) as North Korean traders court Chinese buyers on WeChat/Pinduoduo (REPORTED)."
     },
     {
       "id": "mv-star-line-bay-of-bengal-proliferation",
@@ -91,7 +91,7 @@
     {
       "id": "us-china-business-advisory-dual-compliance",
       "title": "US Joint China Business Advisory & Dual-Compliance Trap (Decrees 834/835/837)",
-      "status": "event_section",
+      "status": "retired",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
       "brief_appearances_14d": 1,
@@ -102,7 +102,7 @@
     {
       "id": "china-india-space-isr-pahalgam",
       "title": "China–India Space-ISR Friction Over Pahalgam Satellite Maneuvers",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
       "brief_appearances_14d": 1,
@@ -192,12 +192,12 @@
       "title": "BLF Reko Diq Siege & Balochistan Mineral-Corridor Security Spillover",
       "status": "event_section",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-15",
-      "brief_appearances_14d": 3,
+      "last_seen": "2026-12-16",
+      "brief_appearances_14d": 4,
       "urgency": "high",
       "summary": "UNSC, Australia, and Beijing condemned the Reko Diq mine raid (9 dead); PM Sharif assured Australian PM Albanese of foreign-worker safety (Dec 8, CONFIRMED_ACTION) as Islamabad priced a $471M London bond.",
       "china_angle": "Exposes acute Chagai kinetic fragility next to China's Saindak mine and elevates security conditions on CPEC Phase-II financing.",
-      "latest_development": "Amb. Jiang Zaidong pressed Pakistan DPM Ishaq Dar in Islamabad Dec 15 on Reko Diq security."
+      "latest_development": "Balochistan militancy killed 10 civilians (Dec 16, REPORTED), underscoring persistent CPEC corridor risk."
     },
     {
       "id": "russia-china-far-eastern-gas-route",
@@ -270,11 +270,12 @@
       "title": "US House Bipartisan Ban on Chinese Connected Vehicles Through 2042 (H.R. 8730)",
       "status": "event_section",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-13",
-      "brief_appearances_14d": 2,
+      "last_seen": "2026-12-17",
+      "brief_appearances_14d": 3,
       "urgency": "high",
       "summary": "MOFCOM summoned GM and other US automakers on Dec 12 to protest their lobbying for H.R. 8730, warning of 'necessary measures' (CONFIRMED_ACTION).",
-      "china_angle": "Locks Chinese automakers (BYD, Geely) out of the US market for a generation and threatens Western OEMs with Chinese software JVs."
+      "china_angle": "Locks Chinese automakers (BYD, Geely) out of the US market for a generation and threatens Western OEMs with Chinese software JVs.",
+      "latest_development": "US Senate unanimously passed amended H.R. 8730 banning Chinese-linked connected vehicles through 2042 (sparing Mercedes-Benz); returns to House (CONFIRMED_ACTION)."
     },
     {
       "id": "state-council-crypto-gambling-rules",
@@ -292,12 +293,12 @@
       "title": "Miami G20 Trump–Xi Summit & Jan 10 Trade-Truce Extension",
       "status": "event_section",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-15",
-      "brief_appearances_14d": 6,
+      "last_seen": "2026-12-16",
+      "brief_appearances_14d": 7,
       "urgency": "high",
       "summary": "Xi met Chancellor Merz (yielding MOFCOM's Sindlhauser delisting) and clashed with EU chiefs von der Leyen/Costa on trade/Ukraine (CONFIRMED_ACTION), while China & Brazil led a Global South revolt against US WTO MFN text risking no joint G20 declaration (REPORTED).",
       "china_angle": "Preserves tactical tariff calm into 2027 even as structural US tech, connected-vehicle, and supply-chain walls harden.",
-      "latest_development": "Brazil joined China & AU to block US Doral Declaration overcapacity/MFN language; Xi met Burnham, shook hands with Takaichi, shared optics with Modi."
+      "latest_development": "China signed G20 Doral Declaration (Brazil sole holdout) after stripping anti-overcapacity/WTO clauses; Xinhua Xi–Trump dinner readout claimed US chip-export openness while omitting AI guardrails."
     },
     {
       "id": "cewc-2026-ai-employment",
@@ -481,6 +482,102 @@
         "miami-g20-trump-xi-summit"
       ],
       "latest_development": "Amnesty International published 2023–2026 Xinjiang report Dec 15 during Miami G20, concluding ongoing crimes against humanity."
+    },
+    {
+      "id": "canada-blocks-china-argentina-lithium",
+      "title": "Canada Blocks China Union Holdings' $175M Argentine Lithium Buyout",
+      "status": "watching",
+      "urgency": "medium",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "brief_appearances_14d": 1,
+      "summary": "Ottawa blocked Calgary-based Lithium Chile from selling its Argentine Salar de Arizaro lithium subsidiary to China Union Holdings for $175M under the Investment Canada Act on national security grounds (CONFIRMED_ACTION).",
+      "china_angle": "Closes the Canadian-listed junior-miner loophole Beijing used to acquire South American battery metals.",
+      "latest_development": "Canada blocked $175M Salar de Arizaro sale on national-security grounds despite assets being in Argentina."
+    },
+    {
+      "id": "myanmar-chinese-scam-telecom-enablers",
+      "title": "US DOJ/OFAC Target Chinese Telecom Enablers of Myanmar Scam Compounds",
+      "status": "watching",
+      "urgency": "medium",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "brief_appearances_14d": 1,
+      "summary": "US DOJ indicted and OFAC sanctioned Chinese national Wu Huagang and Laos Mobile Communications for bridging internet/VPNs into Myanmar's Tai Chang scam compounds (CONFIRMED_ACTION).",
+      "china_angle": "Escalates US secondary-sanctions pressure on Chinese-run cross-border telecom infrastructure in Southeast Asia's borderlands.",
+      "latest_development": "DOJ unsealed indictment and OFAC sanctioned Wu Huagang and Laos Mobile Communications (Dec 15–16)."
+    },
+    {
+      "id": "zimbabwe-lithium-export-ban",
+      "title": "Chinese Miners Seek Reprieve on Zimbabwe's Jan 1 Raw Lithium Export Ban",
+      "status": "watching",
+      "urgency": "medium",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "brief_appearances_14d": 1,
+      "summary": "Chinese miners supplying ~15% of China's spodumene imports petitioned Harare for a 9-month delay to Oct 2027 on Zimbabwe's Jan 1 raw lithium concentrate export ban (REPORTED).",
+      "china_angle": "Tests Chinese miners' upstream African feedstock security amid rising resource nationalism.",
+      "latest_development": "Chinese miners requested 9-month reprieve ahead of Jan 1, 2027 ban while China lithium carbonate held near 1-yr lows."
+    },
+    {
+      "id": "us-state-ai-safety-litigation",
+      "title": "Four US States Sue Alibaba, DeepSeek, Moonshot AI & Z.ai Over Frontier AI Safety",
+      "status": "event_section",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "brief_appearances_14d": 1,
+      "urgency": "high",
+      "summary": "Attorneys general from KY, NH, NM, and RI sued 9 AI labs including Alibaba, DeepSeek, Moonshot AI, and Z.ai in federal court (Dec 16) seeking injunctions halting frontier releases without third-party safety audits (CONFIRMED_ACTION).",
+      "china_angle": "First coordinated US state-level legal bid to impose binding safety injunctions on Chinese open-weight AI labs and their US cloud/API distributors.",
+      "latest_development": "Suit filed Dec 16 in Rhode Island federal court; analysts report Beijing is 'not ready' for bilateral AI guardrail talks."
+    },
+    {
+      "id": "us-cecc-labubu-uflpa-consumer-brands",
+      "title": "US CECC Flags Pop Mart Labubu Dolls for Xinjiang Forced-Labor (UFLPA) Scrutiny",
+      "status": "watching",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "US CECC's 25th annual report (Dec 17) flagged viral Pop Mart Labubu dolls over isotopic testing linking cotton to Xinjiang under UFLPA (CONFIRMED_ACTION).",
+      "china_angle": "Extends US forced-labor enforcement scrutiny from bulk industrial inputs to China's fastest-growing consumer-culture soft-power exports.",
+      "latest_development": "CECC 25th annual report released Dec 17 recommending broader UFLPA import bans."
+    },
+    {
+      "id": "china-nuclear-tech-2035-policy",
+      "title": "13-Ministry 2035 Nuclear-Tech Application Blueprint & Xeonova $149M Fusion Round",
+      "status": "watching",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "CAEA and 12 ministries issued 2030/2035 nuclear-technology application policy (medical isotopes, radiation detectors, ray sources; CONFIRMED_ACTION) alongside Xeonova's $149M FRC fusion Series A (REPORTED).",
+      "china_angle": "Extends Beijing's localization push beyond power reactors into medical radioisotopes and alternative commercial fusion pathways.",
+      "latest_development": "Directive published Dec 17; CGN Nuclear Technology (000881.SZ) hit limit-up."
+    },
+    {
+      "id": "brazil-us-rare-earth-export-curbs",
+      "title": "Brazil Weighs US-Bound Rare-Earth Export Curbs (Serra Verde)",
+      "status": "watching",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Brazil's Lula government is reportedly weighing export-license curbs or taxes on US-bound rare earths from Serra Verde's Pela Ema mine over Trump's 37.5% tariffs (REPORTED).",
+      "china_angle": "Tightens ex-China magnet supply weeks before Beijing's Jan 10 and Jan 27, 2027 MOFCOM critical-mineral cliffs.",
+      "latest_development": "CNN Brasil / Mining.com reported deliberations Dec 16–17; REMX rose +1.73% 1D."
+    },
+    {
+      "id": "csis-pla-recruitment-duggan-extradition",
+      "title": "Five Eyes Counter-PLA Recruitment Crackdown (Duggan Extradition & CSIS Speech)",
+      "status": "watching",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Australia extradited ex-US Marine pilot Daniel Duggan to the US (Dec 17) over alleged PLA pilot training, while Canada's CSIS chief disclosed disrupted PLA recruitment of Western veterans (Dec 16, CONFIRMED_ACTION).",
+      "china_angle": "Reinforces Five Eyes enforcement against PLA recruitment of Western military talent and dual-use tech espionage.",
+      "latest_development": "Duggan extradited Dec 17; CSIS Director Dan Rogers delivered annual threat speech Dec 16."
     }
   ]
 }

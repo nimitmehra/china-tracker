@@ -1,0 +1,54 @@
+{
+  "id": "bytedance-doubao-enterprise-ai",
+  "name": "ByteDance Doubao Work & Feishu Enterprise AI Platform",
+  "type": "tech_platform",
+  "cluster": "ai_semis",
+  "created": "2026-12-16",
+  "last_updated": "2026-12-17",
+  "plain_english_explainer": "Doubao Work is ByteDance's enterprise AI 'digital employee' office-agent platform integrated with its Feishu (Lark) workplace suite. It matters because after mobile-app rivals blocked ByteDance's consumer phone agent, Doubao Work's rapid paid adoption shows Chinese AI labs can generate recurring enterprise software revenue to help fund domestic AI infrastructure.",
+  "summary": "2026-12-17: ByteDance CEO Liang Rubo disclosed Dec 16 repurposing 5-year-old non-HBM chips ($30/unit) for Seedance video AI (just 1.4% of inference tokens) to preserve restricted HBM-equipped silicon for Doubao LLM training (CONFIRMED_ACTION).",
+  "current": {
+    "workday_active_users": "12M+ (113 days post-Aug 25 launch)",
+    "combined_arr": ">RMB 6.5B (~$970M, Feishu + Doubao Work)",
+    "anchor_clients": "SAIC, Bosch, Hisense, Luckin Coffee, MINISO, Master Kong"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "alibaba-qwen-cloud",
+      "type": "enterprise_ai_competition",
+      "weight": 2.46,
+      "directness": 1,
+      "last_activated": "2026-12-16",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): ByteDance Doubao Work hit 12M workday users (>RMB 6.5B ARR) as Alibaba launched HappyOyster 1.5 world model."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-16",
+      "headline": "ByteDance CEO Liang Rubo announced Doubao Work topped 12M workday active users in 113 days, with combined Feishu + Doubao Work ARR exceeding RMB 6.5B (~$970M).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Caixin Global (2026-12-16)",
+        "36Kr (2026-12-16)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": [],
+  "signals": [
+    {
+      "date": "2026-12-17",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "ByteDance CEO discloses repurposing 5-year-old non-HBM chips ($30/unit) for video AI",
+      "detail": "At Volcano Engine FORCE in Shanghai (Dec 16), Liang Rubo confirmed retired search/recommendation chips handle Seedance video inference (1.4% of tokens) so advanced HBM clusters stay focused on Doubao LLM training.",
+      "sources": [
+        "SCMP (2026-12-16)",
+        "Pekingnology (2026-12-16)",
+        "Caixin Global (2026-12-16)"
+      ]
+    }
+  ]
+}

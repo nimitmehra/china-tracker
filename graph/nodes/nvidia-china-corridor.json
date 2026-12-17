@@ -4,9 +4,9 @@
   "type": "corridor_zone",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-17",
   "plain_english_explainer": "This corridor encompasses US Commerce Department (BIS) export controls governing Nvidia's AI chips—from banned flagship Blackwell processors to contested H20/H200 licenses and overseas cloud rentals—and their spillover onto global partners like TSMC and ASML. It matters because every tightening or loophole in this policy corridor directly dictates both Chinese frontier AI compute access and the pace of Beijing's irreversible pivot to domestic silicon.",
-  "summary": "2026-12-15: Reuters reported Nvidia halted China shipments of four US-compliant AI chips (L20, RTX Pro 5000/6000D) and canceled Dec RTX Pro 5500 deliveries ($35B+ backlog) as bipartisan senators urged revoking China/ASEAN licenses; NVDA fell -3.07% (-25.62% 1M) to $123.62.",
+  "summary": "2026-12-17: Leaked June 2026 AIT State Dept cable exposed a $1.2B+ Taiwan-routed Nvidia Blackwell Ultra smuggling network (12 Entity List referrals ignored by BIS); Commerce Sec. Lutnick faced Senate grilling and White House confirmed 'no change' in chip policy; NVDA +3.41% 1D ($123.28) (CONFIRMED_ACTION).",
   "current": {
     "congressional_curbs": "Dec 7 House transcripts exposed 2020 SAMR Mellanox terms; Vance cleared Huang of DOJ probe; 3-bill NDAA push (AI Overwatch, MATCH Act, Chip Security Act); Dutch FME/ASML oppose MATCH Act.",
     "legal_exposure": "Megaspeed grand jury subpoena + Taiwan shipment fine warning",
@@ -15,7 +15,11 @@
     "enforcement_friction": "Commerce insiders alleged Nvidia clout slowed China smuggling probes (CBS News, Dec 12, REPORTED)",
     "nvda_usd": 127.53,
     "nvda_1m": "-26.59%",
-    "compliant_chip_status": "L20, RTX Pro 5000, RTX Pro 6000D halted; Dec RTX Pro 5500 deliveries canceled (REPORTED)"
+    "compliant_chip_status": "L20, RTX Pro 5000, RTX Pro 6000D halted; Dec RTX Pro 5500 deliveries canceled (REPORTED)",
+    "nvda_price": "$123.28 (+3.41% 1D, -21.05% 1M, -43.80% 3M, 2026-12-16)",
+    "senate_diversion_probe": "10 Asia-Pacific markets probed (ROK, SG, MY, ID, TH, PH, TW, IN, VN, AU) for H200 & HBM diversion",
+    "pla_tenders": "Strider/Jamestown: 304 PLA-linked Nvidia procurement projects (64 restricted GPUs + Jetson AGX Orin edge AI)",
+    "policy_status": "White House confirmed 'no change' in US chip policy (2026-12-17)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -31,7 +35,7 @@
     {
       "to": "smic",
       "type": "compute_wall_spillover",
-      "weight": 10.0,
+      "weight": 9.67,
       "directness": 1,
       "last_activated": "2026-12-15",
       "activation_count": 4,
@@ -40,7 +44,7 @@
     {
       "to": "megaspeed-international",
       "type": "export_control_leakage",
-      "weight": 6.9,
+      "weight": 6.67,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 3,
@@ -49,7 +53,7 @@
     {
       "to": "deepseek",
       "type": "export_control_escalation",
-      "weight": 4.45,
+      "weight": 4.3,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 2,
@@ -77,17 +81,6 @@
         "market-data.json (2026-12-14)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "H3C halved Nvidia-purchase credit backing from $2B to $1B (Apr 2027-May 2029) and US lawmakers pushed a '1-millisecond' chip geolocation test (CONFIRMED_ACTION); scrubbed Baidu PaddlePaddle GitHub logs pointed to a 6,144-GPU 'B30Z' (B300-spec) cluster (REPORTED).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "TradersUnion / FT (2026-12-14)",
-        "The Hill / Inc.com (2026-12-14)",
-        "Tom's Hardware (2026-12-13)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
@@ -100,6 +93,20 @@
       "period": "2026-12",
       "summary": "DOJ indicted Megaspeed-linked executive Shuwei Shao in $2.5B Nvidia smuggling case (Dec 8) hours before Congress released finalized FY2027 NDAA text codifying 18-month top-AI-chip denials and location",
       "signal_count": 1
+    }
+  ],
+  "signals": [
+    {
+      "date": "2026-12-17",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "Leaked AIT cable exposes $1.2B+ Taiwan-routed Blackwell smuggling as White House confirms 'no change' in chip policy",
+      "detail": "CBS News revealed a June 2026 AIT cable warning of $1.2B+ in banned Nvidia Blackwell Ultra chips diverted to China over 18 months while BIS ignored 12 Entity List referrals; Lutnick faced Senate grilling and a US official told ABC News chip policy is unchanged.",
+      "sources": [
+        "CBS News (2026-12-16)",
+        "ABC News (2026-12-17)",
+        "PBS NewsHour (2026-12-16)"
+      ]
     }
   ]
 }

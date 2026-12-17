@@ -4,9 +4,9 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-17",
   "plain_english_explainer": "China's third and most advanced aircraft carrier, the Fujian is the first Chinese flattop equipped with an Electromagnetic Aircraft Launch System (EMALS) rather than a ski-jump ramp. Electromagnetic catapults allow the carrier to launch heavier stealth fighters and fixed-wing radar planes, closing a decades-long gap with U.S. Navy supercarriers.",
-  "summary": "2026-12-12: First footage released of a fighter jet launching from Fujian's No. 3 (waist) electromagnetic catapult while a second jet queued on an adjacent track, signaling progression toward multi-track combat sortie generation.",
+  "summary": "2026-12-17: PLAN carrier Liaoning (CV-16) crossed 60+ consecutive days at sea (PLAN record), while CCTV and Janes confirmed KJ-700 AEW&C, J-15T fighters with YJ-15 supersonic anti-ship missiles, and Z-20F/Yu-12 ASW torpedoes closing carrier kill-chain gaps (CONFIRMED_ACTION).",
   "current": {
     "status": "Commissioned Nov 5, 2025; Dec 12, 2026 footage showed first No. 3 waist EMALS launch with adjacent-track queuing ahead of FOC."
   },
@@ -15,7 +15,7 @@
     {
       "to": "type-076-sichuan",
       "type": "carrier_doctrine",
-      "weight": 7.29,
+      "weight": 7.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -24,7 +24,7 @@
     {
       "to": "central-military-commission",
       "type": "carrier_foc_milestone",
-      "weight": 1.43,
+      "weight": 1.38,
       "directness": 2,
       "last_activated": "2026-12-12",
       "activation_count": 1,
@@ -77,6 +77,20 @@
       "period": "2026-11",
       "summary": "Commissioned on November 5, 2025, the Fujian spent 2026 executing intensive cross-theater sea trials and catapult integration work-ups with its J-35, J-15T, and KJ-600 air wing ahead of full combat capability.",
       "signal_count": 1
+    }
+  ],
+  "signals": [
+    {
+      "date": "2026-12-17",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "Liaoning sets 60+ day PLAN endurance record; CCTV/Janes confirm KJ-700, J-15T/YJ-15, and Yu-12 air-wing systems",
+      "detail": "Carrier Liaoning surpassed 60 consecutive days at sea with Type 055 and Type 901 escorts; separately, CCTV and Janes confirmed KJ-700 AEW&C, YJ-15 supersonic anti-ship missiles on J-15T, and Yu-12 ASW torpedoes.",
+      "sources": [
+        "SCMP (2026-12-17)",
+        "Global Times (2026-12-16)",
+        "Janes (2026-12-16)"
+      ]
     }
   ]
 }

@@ -1,0 +1,39 @@
+{
+  "id": "aciti-trilateral-supply-chain",
+  "name": "Australia–Canada–India Technology & Innovation Partnership (ACITI)",
+  "type": "supply_chain_alliance",
+  "cluster": "india_direct",
+  "created": "2026-12-16",
+  "last_updated": "2026-12-16",
+  "plain_english_explainer": "ACITI is a trilateral technology and supply-chain partnership among Australia, Canada, and India launched in November 2025 and elevated to its first Leaders' Summit on December 15, 2026. It pairs Australian and Canadian critical-mineral and tech bases with Indian industrial scale to map non-China semiconductor and critical-mineral supply chains ahead of Beijing's January 2027 export-control cliffs.",
+  "summary": "2026-12-16: PM Modi hosted the inaugural ACITI Leaders' Summit on the Miami G20 sidelines (Dec 15), committing Australia, Canada, and India to semiconductor supply-chain mapping, trusted AI, and critical-minerals circularity.",
+  "current": {
+    "status": "Inaugural Leaders' Summit held Dec 15, 2026 (Miami G20 sidelines)",
+    "focus_areas": "Semiconductor supply-chain mapping, critical-minerals circularity, trusted AI, ACITI Innovates startup platform"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "china-mofcom-rare-earth-controls",
+      "type": "supply_chain_hedge",
+      "weight": 2.46,
+      "directness": 1,
+      "last_activated": "2026-12-16",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Inaugural ACITI Leaders' Summit (Dec 15) committed Australia, Canada, and India to non-China semiconductor & critical-mineral mapping ahead of Jan 10 cliff."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-15",
+      "headline": "PM Modi hosted inaugural Australia–Canada–India (ACITI) Leaders' Summit at Miami G20, committing to semiconductor supply-chain mapping, trusted AI, and Global South critical-minerals circularity.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "PIB / MEA (2026-12-15)",
+        "ANI News / NewsOnAir (2026-12-15)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

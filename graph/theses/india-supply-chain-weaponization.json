@@ -5,7 +5,7 @@
   "camp_b": "Commercial interdependence keeps trade flowing ($105.93B 9M-2026 deficit) while tactical border/flight normalization stabilizes bilateral business",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-17",
   "summary": "Weekly audit (Dec 12) maintains leaning_a: MOFCOM's Jan 10 and Jan 27, 2027 critical-mineral cliffs remain intact with no new waivers ahead of India's Dec 14 Hyderabad magnet plant launch, even as allied rare-earth projects advance.",
   "evidence_for_a": [
     {
@@ -69,7 +69,8 @@
       "sources": [
         "Desk 07 & 09 (2026-12-14)"
       ]
-    }
+    },
+    "2026-12-16 (CONFIRMED_ACTION): India's Ministry of Finance imposed a 5-year, $86/km anti-dumping duty on Chinese structured copper data cables (including third-country routed goods)."
   ],
   "evidence_for_b": [
     {
@@ -133,7 +134,9 @@
       ]
     },
     "2026-12-12: India's electronic component exports (incl. to China) crossed ₹35,000 crore (~$4.1B); allied rare-earth supply chains broke out via LS Group/Vietnam samarium, EU Wicheeda, and Kenya Mrima Hill (CONFIRMED_ACTION).",
-    "2026-12-15: India–US Interim Trade Agreement (17% tariff vs. 20%+ China; 1,850+ categories exempt) and Hyderabad 500-TPA REPM plant launch (Dec 14) build hedges, though a 25–30% magnet cost premium preserves near-term Chinese leverage (CONFIRMED_ACTION)."
+    "2026-12-15: India–US Interim Trade Agreement (17% tariff vs. 20%+ China; 1,850+ categories exempt) and Hyderabad 500-TPA REPM plant launch (Dec 14) build hedges, though a 25–30% magnet cost premium preserves near-term Chinese leverage (CONFIRMED_ACTION).",
+    "2026-12-16 (CONFIRMED_ACTION): India hosted the inaugural Australia–Canada–India (ACITI) Leaders' Summit at Miami G20 to map non-China semiconductor and critical-mineral supply chains.",
+    "2026-12-17 [CONFIRMED_ACTION]: India and EU signed landmark FTA in Brussels (Dec 16) slashing tariffs on >99% of Indian exports and upgrading the TTC to build non-China solar, battery, and pharma supply chains."
   ],
   "falsifiers": {
     "favors_a_if": [

@@ -5,7 +5,7 @@
   "camp_b": "Fourth-year property collapse (-21.6%), stalled retail (+0.4%), and 1.62% 10Y CGB yields lock China into a prolonged balance-sheet deflation trap",
   "current_lean": "leaning_b",
   "confidence": "high",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-17",
   "summary": "Weekly audit (Dec 12) maintains leaning_b: 10Y CGB yield at 1.516%–1.518% (2 bps above the 1.50% Japanification trigger), Vanke bondholders rejecting a 3-yr deferral (~80% opposed), and State Council crypto/stablecoin capital-flight curbs (effective Jan 1, 2027) outweigh Hong Kong office/gold-custody inflows and CREA/ISETS clean-energy peaking.",
   "evidence_for_a": [
     {
@@ -102,7 +102,9 @@
         "Desk 02 & 04 (2026-12-14)"
       ]
     },
-    "2026-12-15: MoF/GAC/STA announced landmark Jan 1, 2027 retail-stage consumption tax reform on cars/luxury goods; San'ao-2 Hualong One connected to grid (CONFIRMED_ACTION)."
+    "2026-12-15: MoF/GAC/STA announced landmark Jan 1, 2027 retail-stage consumption tax reform on cars/luxury goods; San'ao-2 Hualong One connected to grid (CONFIRMED_ACTION).",
+    "2026-12-16 (CONFIRMED_ACTION): Beijing completed its 'new property development model' framework (Dec 15) as Nov NBS Tier-1 new home prices rose +0.4% YoY (first annual gain in 35 months; Shanghai +3.1%).",
+    "2026-12-17 [CONFIRMED_ACTION]: China's 3 stock exchanges eased developer bond rules (Dec 16) to fund residential construction; record 1.453B kW winter power load met without blackouts (~30d coal buffer)."
   ],
   "evidence_for_b": [
     {
@@ -214,7 +216,9 @@
         "Desk 02 & 09 (2026-12-14)"
       ]
     },
-    "2026-12-15: Nov macro missed across board (retail +0.5%, IP +4.6%, Jan–Nov FAI -8.9%, TSF -36% YoY, handsets -30.7%), pinning 10Y CGB at ~1.50%–1.52% despite RMB 900B PBOC injection; Vanke entered 30-day grace period to Jan 27 (CONFIRMED_ACTION)."
+    "2026-12-15: Nov macro missed across board (retail +0.5%, IP +4.6%, Jan–Nov FAI -8.9%, TSF -36% YoY, handsets -30.7%), pinning 10Y CGB at ~1.50%–1.52% despite RMB 900B PBOC injection; Vanke entered 30-day grace period to Jan 27 (CONFIRMED_ACTION).",
+    "2026-12-16 (CONFIRMED_ACTION): 10Y CGB yield broke below 1.50% intraday for the first time on record (~1.485%–1.49%), BofA's Dec FMS flagged 'China recession' as a top tail risk (~4.2% 2027 GDP), iron ore entered a bear market ($85.45–$86.90/t), aluminum plunged -5.43%, and solar hit an L-shaped bottom (~40% polysilicon utilization).",
+    "2026-12-17 [CONFIRMED_ACTION]: PBOC flipped to 154-pip firmer 6.7087 FX defense while 10Y CGB stayed pinned at 1.49%–1.52% (~338 bps below US 10Y); aluminum plunged -4.64% 1D on overcapacity and iron ore languished near 4-yr lows ($86.50–$87/t)."
   ],
   "falsifiers": {
     "favors_a_if": [

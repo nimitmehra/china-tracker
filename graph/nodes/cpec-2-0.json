@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "plain_english_explainer": "CPEC is China's flagship Belt and Road overland corridor connecting Xinjiang to Pakistan's Arabian Sea port of Gwadar via highways, energy grids, and planned railways. Its \"CPEC 2.0\" rebrand shifts focus from debt-heavy infrastructure toward agriculture, IT, and Balochistan minerals, but it remains critical as a strategic bypass of the Malacca Strait and a barometer of Beijing's debt exposure in Islamabad.",
   "summary": "2026-12-12: The IMF Executive Board approved $1.2B for Pakistan ($1B EFF + $205M RSF, ~$6B total), easing near-term external pressure and giving Islamabad leverage in Chinese debt-rollover talks; ML-1 remains unsigned.",
   "current": {
@@ -23,16 +23,16 @@
         "shenzhou-24-suparco"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-15",
-      "note_2026-12-14": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No bilateral ML-1 rail financing close and no confirmed official workforce halt (Indian media Gwadar-to-Karachi shift remains REPORTED); 4-nation Tehran Afghan talks held Dec 14.",
-      "note_2026-12-15": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No bilateral ML-1 rail financing close and no confirmed official workforce halt (Gwadar-to-Karachi shift remains REPORTED); Amb. Jiang pressed DPM Ishaq Dar on Reko Diq security Dec 15 (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-17",
+      "note_2026-12-16": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No ML-1 rail financing close and no confirmed Chinese workforce halt (Gwadar-to-Karachi COPHC shift remains REPORTED); Balochistan militancy killed 10 civilians Dec 16 (REPORTED).",
+      "note_2026-12-17": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No ML-1 rail financing close or confirmed Chinese workforce halt in 36h."
     }
   ],
   "top_edges": [
     {
       "to": "hangor-class-submarines",
       "type": "iron_brother_security",
-      "weight": 7.29,
+      "weight": 7.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -41,7 +41,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "space_diplomacy",
-      "weight": 7.29,
+      "weight": 7.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -50,7 +50,7 @@
     {
       "to": "reko-diq-balochistan-security",
       "type": "corridor_security_spillover",
-      "weight": 4.45,
+      "weight": 4.3,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 2,
@@ -58,6 +58,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-16",
+      "headline": "Balochistan militancy killed 10 civilians (REPORTED), underscoring persistent CPEC security risk; Gwadar COPHC management shift to Karachi remains unconfirmed by Islamabad/Beijing.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "Anadolu Agency (2026-12-16)",
+        "Maritime Executive (2026-12-16)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-15",
       "headline": "Chinese Ambassador Jiang Zaidong presses Pakistan DPM Ishaq Dar in Islamabad on Dec 15 for tighter security after Dec 5 Reko Diq attack; Indian press reports unconfirmed COPHC Gwadar-to-Karachi management shift.",
@@ -77,17 +87,6 @@
         "Pakistan MOFA (2026-12-14)",
         "Dunya News / Arab News PK (2026-12-14)",
         "NDTV / WION (2026-12-14)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "Pakistan Defense Minister confirms J-35 stealth fighter plan without signed contract or financing — Khawaja Asif confirmed J-35 acquisition plans on ARY News (Dec 11, reported Dec 12-13) while dismissing end-2026 delivery rumors; Beijing stayed silent and Dawn (Dec 13) reported persistent interbank dollar shortages.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Times of India (2026-12-13)",
-        "The Week (2026-12-12/13)",
-        "Defence Security Asia (2026-12-12)"
       ],
       "significance": "high"
     }

@@ -4,9 +4,9 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-17",
   "plain_english_explainer": "DeepSeek is a Hangzhou frontier AI laboratory spun out of a quantitative hedge fund that specializes in ultra-low-cost, open-weight Mixture-of-Experts and reasoning models. It matters because its aggressive open releases and low API pricing repeatedly compress global AI monetization margins while demonstrating China's ability to train near-frontier models despite US GPU export controls.",
-  "summary": "2026-12-15: DeepSeek released MIT-licensed DeepSeek-V4.1-Flash-1214 (~763B MoE, native MXFP4) jointly trained on Nvidia GPUs and Huawei Ascend 950DT chips (83.3 OSWorld V2.1, 61.1 Terminal-Bench 4.1); full flagship V4 Ascend-only audit still pending.",
+  "summary": "2026-12-17: DeepSeek was named a defendant alongside Alibaba, Moonshot AI, and Z.ai in a Dec 16 four-state US federal lawsuit seeking safety-audit injunctions on frontier AI models (CONFIRMED_ACTION); full flagship V4 Ascend-only open-weight release remains pending.",
   "current": {
     "status": "3-tier safety policy (Dec 3) raises closed-source bar for L3 frontier models; DeepInfer live on Ascend 950DT; full V4 open weights still pending.",
     "ipo_report": "Reportedly preparing Shanghai STAR Market IPO at $250B valuation (early Feb 2027 filing, REPORTED)",
@@ -24,18 +24,16 @@
         "alibaba-qwen-cloud"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-15",
-      "note_2026-12-12": "UNCHANGED (WATCHING): No full V4 open weights or independent Huawei Ascend cost-parity audit in 36h.",
-      "note_2026-12-13": "UNCHANGED (WATCHING): No full V4 open weights or independent Huawei Ascend cost-parity audit in 36h.",
-      "note_2026-12-14": "UNCHANGED (WATCHING): No full V4 open weights or independent Huawei Ascend cost-parity audit in 36h.",
-      "note_2026-12-15": "UNCHANGED ON FORMAL TRIGGER (WATCHING): DeepSeek released MIT-licensed V4.1-Flash-1214 trained on a hybrid Nvidia + Huawei Ascend 950DT cluster (CONFIRMED_ACTION), but full flagship V4 weights and an independent Ascend-only inference-cost audit remain pending."
+      "last_checked": "2026-12-17",
+      "note_2026-12-16": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No full flagship V4 open-weight release or independent Ascend-only inference-cost audit in 36h.",
+      "note_2026-12-17": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No full flagship V4 open-weight release or independent Ascend-only inference-cost audit in 36h; DeepSeek was named defendant in Dec 16 four-state US AI safety lawsuit (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "nvidia-china-corridor",
       "type": "efficiency_shock",
-      "weight": 9.57,
+      "weight": 9.26,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 5,
@@ -44,7 +42,7 @@
     {
       "to": "huawei-ascend-ecosystem",
       "type": "native_inference_stack",
-      "weight": 7.5,
+      "weight": 7.25,
       "directness": 1,
       "last_activated": "2026-12-15",
       "activation_count": 3,
@@ -53,7 +51,7 @@
     {
       "to": "alibaba-qwen-cloud",
       "type": "open_weight_competition",
-      "weight": 7.29,
+      "weight": 7.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -103,6 +101,20 @@
       "period": "2026-12",
       "summary": "ASPI (Dec 7) found Australian 'sovereign' defense AI Agentaus 1 reuses DeepSeek's MIT tokenizer and 15/15 Tiananmen refusals; Dec 3 L3 safety policy signals potential future frontier weight-gating.",
       "signal_count": 1
+    }
+  ],
+  "signals": [
+    {
+      "date": "2026-12-17",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "DeepSeek named defendant in four-state US federal AI safety lawsuit",
+      "detail": "Attorneys general of KY, NH, NM, and RI sued DeepSeek, Alibaba, Moonshot AI, Z.ai, and 5 US labs on Dec 16 seeking injunctions halting frontier model releases without third-party safety audits.",
+      "sources": [
+        "CBS News (2026-12-16)",
+        "NPR / Reuters (2026-12-16)",
+        "SCMP (2026-12-16)"
+      ]
     }
   ]
 }

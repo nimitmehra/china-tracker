@@ -1,0 +1,54 @@
+{
+  "id": "us-state-ai-safety-litigation",
+  "name": "US Four-State Frontier AI Safety Lawsuit (2026)",
+  "type": "legal_action",
+  "cluster": "ai_semis",
+  "created": "2026-12-17",
+  "last_updated": "2026-12-17",
+  "plain_english_explainer": "A federal lawsuit filed in Rhode Island on December 16, 2026 by the attorneys general of Kentucky, New Hampshire, New Mexico, and Rhode Island against nine US and Chinese frontier AI developers—including Alibaba, DeepSeek, Moonshot AI, and Z.ai (Zhipu). It matters because it is the first coordinated US state-level legal bid to classify frontier AI as an 'abnormally dangerous activity' and seek court injunctions halting model releases without independent safety audits, threatening US cloud hosting and enterprise use of Chinese open-weight models.",
+  "summary": "2026-12-17: Four US state AGs sued nine AI labs including Alibaba, DeepSeek, Moonshot AI, and Z.ai in federal court (Dec 16) seeking injunctions halting frontier model releases without third-party safety audits (CONFIRMED_ACTION), as analysts report Beijing is 'not ready' for bilateral AI guardrail talks.",
+  "current": {
+    "status": "Filed in US federal court (Rhode Island) on 2026-12-16",
+    "chinese_defendants": [
+      "Alibaba",
+      "DeepSeek",
+      "Moonshot AI",
+      "Z.ai (Zhipu)"
+    ]
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "alibaba-qwen-cloud",
+      "type": "regulatory_litigation",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-17",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): Alibaba named defendant in four-state US federal frontier AI safety lawsuit."
+    },
+    {
+      "to": "deepseek",
+      "type": "regulatory_litigation",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-17",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): Four US state AGs sued DeepSeek, Alibaba, Moonshot AI, and Z.ai in federal court seeking safety-audit injunctions."
+    }
+  ],
+  "signals": [
+    {
+      "date": "2026-12-17",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "Four US states sue Alibaba, DeepSeek, Moonshot AI, and Z.ai over 'abnormally dangerous' AI models",
+      "detail": "Attorneys general from KY, NH, NM, and RI sued 9 AI labs in Rhode Island federal court on Dec 16, seeking injunctions requiring court-approved safety audits and curbs on recursive self-improvement rather than cash damages.",
+      "sources": [
+        "CBS News (2026-12-16)",
+        "NPR / Reuters (2026-12-16)",
+        "SCMP (2026-12-16)"
+      ]
+    }
+  ]
+}

@@ -4,9 +4,9 @@
   "type": "state_entity",
   "cluster": "markets_commodities",
   "created": "2026-12-05",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-17",
   "plain_english_explainer": "China Mineral Resources Group (CMRG) is Beijing's centralized state-owned iron-ore buyer, created to pool Chinese steelmakers' purchasing power against global mining giants like BHP, Rio Tinto, and Fortescue. When CMRG freezes purchases from a miner, it uses China's ~70% share of seaborne iron-ore demand to force price concessions and shift contracts toward yuan settlement.",
-  "summary": "2026-12-12: Chinese aluminum hit an 18-month low (ALI=F -10.13% 1M to $2,901/t), copper fell -1.57% 1D / -14.11% 1M ($5.389), and iron ore slipped (SMM) as winter steel restocking failed.",
+  "summary": "2026-12-17: Industrial metals split—Copper (HG=F) surged +4.47% 1D ($5.456/lb) on an SHFE delivery squeeze despite weak North China spot, while Aluminum (ALI=F) plunged -4.64% ($2,765/t, -19.78% 3M) on Chinese smelter overcapacity and iron ore stayed near 4-yr lows ($86.50–$87/t SGX, 628.50 CNY/t DCE) (CONFIRMED_ACTION).",
   "current": {
     "fortescue_port_stocks_mt": 16.94,
     "total_port_iron_ore_mt": "155-167",
@@ -22,14 +22,17 @@
     "aluminum_usd_t": 2791.0,
     "copper_usd_lb": 5.464,
     "nov_steel_exports_mt": 10.72,
-    "sgx_62fe_iron_ore": "$90-$91/t (156Mt+ port stocks, 2026-12-14)"
+    "sgx_62fe_iron_ore": "$90-$91/t (156Mt+ port stocks, 2026-12-14)",
+    "iron_ore_sgx": "$86.50–$87/t (4-yr lows, 2026-12-17)",
+    "copper_hg": "$5.456/lb (+4.47% 1D, SHFE squeeze)",
+    "aluminum_ali": "$2,765/t (-4.64% 1D, -19.78% 3M)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "deflation_demand_proxy",
-      "weight": 2.12,
+      "weight": 2.05,
       "directness": 1,
       "last_activated": "2026-12-05",
       "activation_count": 1,
@@ -101,5 +104,19 @@
       ]
     }
   ],
-  "historical_summaries": []
+  "historical_summaries": [],
+  "signals": [
+    {
+      "date": "2026-12-17",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "Copper surges +4.47% on SHFE squeeze while Aluminum plunges -4.64% and iron ore languishes near 4-yr lows",
+      "detail": "SHFE intervened in a fog-delayed copper delivery squeeze even as SMM reported sluggish North China spot trading; meanwhile aluminum fell -4.64% on Chinese overcapacity and SGX iron ore held $86.50–$87/t under heavy port stocks.",
+      "sources": [
+        "Market Data Snapshot (2026-12-17)",
+        "SMM (2026-12-17)",
+        "The Edge Singapore (2026-12-16)"
+      ]
+    }
+  ]
 }

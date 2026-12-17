@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-17",
   "policy": "Principal-triggered ONLY via /deep-dive-china <slug>. Never auto-runs.",
   "queue": [
     {
@@ -52,6 +52,18 @@
         "us-china-business-advisory-2026"
       ],
       "pitch": "Maps how leaked Megaspeed–Alibaba/Inspur Blackwell deals triggered Nvidia's four-country ASEAN server pause and 'Fleet Intelligence' geolocation, closing China's offshore compute corridor."
+    },
+    {
+      "slug": "china-cgb-sub-150-japanification",
+      "title": "Sub-1.50% 10Y CGB Yields, LGFV Contagion & China's Balance-Sheet Deflation Trap",
+      "template": "Template D (Macro / Sovereign Debt & Property)",
+      "linked_nodes": [
+        "china-cgb-lgfv-debt-complex",
+        "china-vanke",
+        "zhuhai-huafa-group",
+        "pboc-cfets-fx-regime"
+      ],
+      "pitch": "Examines whether China's first-ever intraday breach below 1.50% 10Y CGB yields, Guangzhou LGFV bond deferrals, and Vanke's Jan 27 cliff mark entrenched Japanification despite Tier-1 home-price stabilization."
     }
   ]
 }

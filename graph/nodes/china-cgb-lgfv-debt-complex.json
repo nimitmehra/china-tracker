@@ -4,53 +4,55 @@
   "type": "macro_pillar",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-17",
   "plain_english_explainer": "Chinese Government Bonds are Beijing's sovereign debt benchmarks and serve as the cleanest real-time gauge of domestic deflation expectations, while Local Government Financing Vehicles (LGFVs) are off-balance-sheet municipal borrowing arms used to fund infrastructure. Beijing's multi-year program swapping opaque LGFV debt into official municipal bonds lowers systemic default risk but channels cautious banks and insurers heavily into long-dated sovereign bonds.",
-  "summary": "2026-12-15: Broad November macro misses (retail +0.5% YoY, IP +4.6%, Jan–Nov FAI -8.9%, TSF RMB 1.6T) pinned China's 10Y CGB yield at ~1.50%–1.52% (~335 bps below US 10Y at 4.859%) despite PBOC's RMB 900B single-day liquidity injection.",
+  "summary": "2026-12-17: 10Y CGB yield held 1.49%–1.52% (close ~1.52%, 30Y ~1.95%) vs US 10Y 4.895% (~338 bps gap) with no decisive close <1.50% yet (CONFIRMED_ACTION); ex-Minmetals Capital chair Ren Zhufeng reportedly detained over Mintrust LGFV/property defaults (REPORTED).",
   "current": {
     "onshore_fund_stress": "Bridgewater China All Weather Plus logged 3rd straight monthly loss (>3% YTD)",
-    "cgb_10y_yield": "~1.50%–1.52% (2026-12-15, brushing 1.50% Japanification line)",
-    "cgb_30y_yield": "1.97%–1.99% (2026-12-15)",
-    "us_10y_yield": "4.883%",
-    "us_10y_spread_bps": "-335 bps (US 10Y 4.883%)",
+    "cgb_10y_yield": "1.49%–1.52% (close ~1.52%, 2026-12-17)",
+    "cgb_30y_yield": "~1.95% (2026-12-17)",
+    "us_10y_yield": "4.859%",
+    "us_10y_spread_bps": "-337 bps (US 10Y 4.859%)",
     "fitch_2027_gdp_forecast": "4.4% (down from 4.6% in 2026)",
-    "pboc_injection": "RMB 900B ($134.6B) single-day injection (RMB 400B 14d + RMB 500B 6m outright reverse repos)",
-    "nov_tsf": "RMB 1.6T (vs. RMB 2.49T YoY; -36% YoY)"
+    "pboc_injection": "PBOC restarted 14-day reverse repos (RMB 400B) while holding 7d rate at 1.40%",
+    "nov_tsf": "RMB 1.6T (vs. RMB 2.49T YoY; -36% YoY)",
+    "bofa_fms_2027_gdp": "~4.2% ('China recession' back on top tail-risk radar after >10 years)",
+    "us_cn_10y_spread": "~338 bps (US 10Y 4.895%)"
   },
   "active_triggers": [
     {
       "id": "cgb-10y-below-150",
       "condition": "China 10-year sovereign bond yield breaks decisively below 1.50% (signaling entrenched Japanification pricing)",
-      "status": "watching",
+      "status": "active",
       "cascade": [
         "china-cgb-lgfv-debt-complex",
         "pboc-cfets-fx-regime",
         "anti-involution-campaign"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-15",
-      "note_2026-12-14": "UNCHANGED ON <1.50% TRIGGER (WATCHING): 10Y CGB pinned at 1.52%-1.53% (2 bps above <1.50% Japanification line) despite PBOC net RMB 63B injection and Fitch's 4.4% 2027 GDP forecast.",
-      "note_2026-12-15": "WATCHING (EDGE / UNCHANGED ON DECISIVE <1.50% CLOSE): 10Y CGB touched ~1.50%–1.52% Dec 15 despite RMB 900B PBOC injection after Nov retail (+0.5%), FAI (-8.9%), and TSF (-36% YoY) misses (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-17",
+      "note_2026-12-16": "ACTIVE (INTRADAY BREACH): 10Y CGB broke below 1.50% intraday for the first time on record (~1.485%–1.49%) on Dec 16 despite RMB 400B 14d reverse repos; watching for a decisive close below 1.50% to fire (CONFIRMED_ACTION).",
+      "note_2026-12-17": "ACTIVE (HOLDING FLOOR): 10Y CGB held 1.49%–1.52% (close ~1.52%, 30Y ~1.95%) on Dec 17; no decisive close <1.50% yet (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
+      "to": "zhuhai-huafa-group",
+      "type": "credit_contagion",
+      "weight": 4.92,
+      "directness": 1,
+      "last_activated": "2026-12-16",
+      "activation_count": 2,
+      "context": "REPORTED (+0.5): Zhuhai Huafa contagion reportedly forced Guangzhou Huangpu district SOEs to defer bond sales into 2027 as 10Y CGB broke below 1.50% intraday."
+    },
+    {
       "to": "cmrg-iron-ore-leverage",
       "type": "deflation_liquidity_divergence",
-      "weight": 4.21,
+      "weight": 4.07,
       "directness": 2,
       "last_activated": "2026-12-11",
       "activation_count": 3,
       "context": "CONFIRMED_ACTION (+1.5): 1.53% 10Y CGB enabled Fortescue's 2.5% RMB 3B Panda bond even as iron ore slipped to $88.5–$89.2/t on muted CEWC stimulus."
-    },
-    {
-      "to": "zhuhai-huafa-group",
-      "type": "credit_contagion",
-      "weight": 2.3,
-      "directness": 1,
-      "last_activated": "2026-12-10",
-      "activation_count": 1,
-      "context": "CONFIRMED_ACTION (+1.5): Zhuhai Huafa contagion pushed ~14% of China's RMB 34T bank WMPs below NAV and LGFV spreads to 73 bps as 10Y CGB slipped to 1.54%."
     }
   ],
   "recent_signals": [
@@ -75,17 +77,6 @@
         "market-data.json (2026-12-14)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "10Y CGB stays pinned at 1.52%-1.55% (30Y 1.98%-2.03%) despite MoF 2027 arrears-clearing pledge — Without hard RMB fiscal totals, bond traders stayed in sovereign debt (~336 bps below US 10Y 4.883%); PBOC held O/N reverse repo at 1.25% and 1Y LPR at 3.00%.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "market-data.json (2026-12-13)",
-        "China Daily (2026-12-13)",
-        "Bastille Post (2026-12-13)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
@@ -98,6 +89,19 @@
       "period": "2026-12",
       "summary": "Nov NBS CPI eased to +0.6% YoY (-0.2% MoM; food -3.7%, AI hardware surging) and PPI to +5.3% YoY (-0.3% MoM); 10Y CGB held 1.55%–1.56% (~345 bps below US 10Y 5.004%) as Zhuhai Huafa contagion cancelle",
       "signal_count": 1
+    }
+  ],
+  "signals": [
+    {
+      "date": "2026-12-17",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "10Y CGB holds 1.49%–1.52% floor as ex-Minmetals Capital chair reportedly detained over LGFV trust defaults",
+      "detail": "China 10Y CGB yield traded 1.49%–1.52% (close ~1.52%) on Dec 17 with PBOC holding overnight reverse repo at 1.25% while injecting 14d/outright liquidity; separately, Caixin reported ex-Minmetals Capital chair Ren Zhufeng was detained amid Mintrust LGFV/property defaults (REPORTED).",
+      "sources": [
+        "TradingEconomics / ChinaMoney (2026-12-17)",
+        "Caixin Global (2026-12-16)"
+      ]
     }
   ]
 }

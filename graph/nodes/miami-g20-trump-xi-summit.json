@@ -4,31 +4,51 @@
   "type": "diplomatic_forum",
   "cluster": "wider_world",
   "created": "2026-12-11",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "plain_english_explainer": "The December 13–16, 2026 Miami G20 at Trump National Doral hosts Xi Jinping's fourth 2026 meeting with President Donald Trump. It matters because both leaders are using the summit to extend the bilateral tariff truce expiring January 10, 2027 and maintain military crisis guardrails, even as structural US tech, connected-vehicle, and supply-chain walls harden.",
-  "summary": "2026-12-15: At Miami G20 (Dec 14–15), Brazil's Lula joined China and the AU to block US Doral Declaration overcapacity/MFN language; Xi shook hands with Japan's Takaichi, met UK PM Burnham (who raised Jimmy Lai), and shared optics with Modi without a formal bilateral.",
+  "summary": "2026-12-16: G20 adopted the US-drafted 'Doral Declaration' (19 members incl. China, Russia, India; Brazil sole holdout) after Beijing/Brasilia stripped anti-overcapacity & WTO clauses; Xinhua's Dec 16 readout of Xi's 2.5-hr dinner with Trump claimed US openness to more chip exports and unchanged Taiwan policy while omitting AI guardrails and the Jan 10 tariff cliff.",
   "current": {
     "summit_dates": "2026-12-13 to 2026-12-16 (Trump National Doral, Miami)",
     "trade_truce_status": "Trump signaled Dec 10 extension of Jan 10, 2027 trade truce; Beijing omitted soybean claims",
     "mil_guardrails": "20th US–China DPCT held in Beijing Dec 10–11 ahead of summit",
     "fentanyl_deliverable": "MPS announced 26 arrests across 4 cross-border fentanyl-precursor cases (RMB 4.5M) on Dec 12",
-    "military_optics": "PLA Taiwan air sorties hit 0 on Dec 12; Pentagon DPCT readout (Dec 12) maintained sharp deterrence tone"
+    "military_optics": "PLA Taiwan air sorties hit 0 on Dec 12; Pentagon DPCT readout (Dec 12) maintained sharp deterrence tone",
+    "doral_declaration": "Adopted Dec 15 (19 members incl. China; Brazil sole holdout) after anti-overcapacity & WTO MFN clauses stripped",
+    "xi_trump_dinner": "2.5-hr dinner Dec 15; Xinhua claimed US chip-export openness & anti-DPP Taiwan phrasing (no White House readout yet)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "xi-jinping",
       "type": "leader_diplomacy",
-      "weight": 4.76,
+      "weight": 4.6,
       "directness": 1,
       "last_activated": "2026-12-12",
       "activation_count": 2,
       "context": "CONFIRMED_ACTION (+1.5): MPS announced 26 fentanyl-precursor arrests 24h before Xi–Trump Miami G20 talks."
     },
     {
+      "to": "nvidia-china-corridor",
+      "type": "tech_control_divergence",
+      "weight": 2.46,
+      "directness": 1,
+      "last_activated": "2026-12-16",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Xinhua's Xi–Trump dinner readout claimed US chip-export openness while Nvidia fell to $119.22 and US senators probed 10 APAC markets for H200/HBM diversion."
+    },
+    {
+      "to": "taiwan-cross-strait-politics",
+      "type": "diplomatic_framing",
+      "weight": 2.46,
+      "directness": 1,
+      "last_activated": "2026-12-16",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Xinhua's Xi–Trump readout claimed US non-support for Taiwan's leader hours before the 17th Taipei–Shanghai Twin-City Forum proceeded Dec 16."
+    },
+    {
       "to": "central-military-commission",
       "type": "crisis_guardrails",
-      "weight": 2.34,
+      "weight": 2.26,
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 1,
@@ -37,7 +57,7 @@
     {
       "to": "brazil-cimce-mineral-list",
       "type": "g20_global_south_alignment",
-      "weight": 1.5,
+      "weight": 1.45,
       "directness": 2,
       "last_activated": "2026-12-15",
       "activation_count": 1,
@@ -46,7 +66,7 @@
     {
       "to": "eu-hybrid-safeguard-2026-2614",
       "type": "trade_wall_divergence",
-      "weight": 1.4,
+      "weight": 1.36,
       "directness": 2,
       "last_activated": "2026-12-11",
       "activation_count": 1,
@@ -54,6 +74,18 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-16",
+      "headline": "China signed G20 'Doral Declaration' (Brazil sole holdout) after stripping anti-overcapacity/WTO clauses; Xinhua's Xi–Trump dinner readout claimed US openness to chip exports while omitting AI guardrails and Jan 10 tariff cliff.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Xinhua / FMPRC (2026-12-16)",
+        "SCMP (2026-12-16)",
+        "The Guardian (2026-12-16)",
+        "Anadolu Agency (2026-12-16)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-15",
       "headline": "Brazil's Lula aligns with China and AU at Miami G20 to reject US Doral Declaration overcapacity and WTO MFN-dilution language; Modi, Trump, and Xi share optics with no Modi–Xi bilateral.",
@@ -64,51 +96,18 @@
         "Times of India / DD India (2026-12-15)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "Xi met German Chancellor Merz (yielding MOFCOM's Sindlhauser delisting) and clashed with EU chiefs von der Leyen/Costa over €1B/day deficit & Ukraine (CONFIRMED_ACTION); China & Brazil lead Global South revolt against US WTO MFN draft (REPORTED).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SCMP (2026-12-14)",
-        "European Council / EEAS (2026-12-14)",
-        "People's Daily (2026-12-14)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "Xi departs Beijing for Miami G20 with Cai Qi, Wang Yi & He Lifeng as White House caps expectations — Xi's high-level troika signals centralized control over the Dec 15 Trump dinner, while the White House said Dec 12 'no major announcements' are expected and Trump plans a Vietnam trade deal.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SCMP (2026-12-13)",
-        "Anadolu Agency (2026-12-13)",
-        "CNBC (2026-12-13)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-12",
-      "headline": "China's MPS announced 26 arrests in cross-border fentanyl-precursor cases (RMB 4.5M) on Dec 12—a timed deliverable 24h before Xi–Trump Miami G20 talks.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Xinhua (2026-12-12)",
-        "Bloomberg (2026-12-12)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "MFA spokeswoman Mao Ning confirmed Dec 11 Xi Jinping will attend the Miami G20 (Dec 13–16) after Trump's Dec 10 call signaling extension of the Jan 10 trade truce; 'Free Jimmy Lai' billboards went up across Miami.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SCMP (2026-12-11)",
-        "Politico (2026-12-10)",
-        "RTHK (2026-12-11)",
-        "WLRN (2026-12-11)"
-      ],
-      "significance": "high"
     }
   ],
-  "historical_summaries": []
+  "historical_summaries": [
+    {
+      "period": "2026-12",
+      "summary": "China's MPS announced 26 arrests in cross-border fentanyl-precursor cases (RMB 4.5M) on Dec 12—a timed deliverable 24h before Xi–Trump Miami G20 talks.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "MFA spokeswoman Mao Ning confirmed Dec 11 Xi Jinping will attend the Miami G20 (Dec 13–16) after Trump's Dec 10 call signaling extension of the Jan 10 trade truce; 'Free Jimmy Lai' billboards went up ",
+      "signal_count": 1
+    }
+  ]
 }

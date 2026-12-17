@@ -4,9 +4,9 @@
   "type": "policy",
   "cluster": "economy",
   "created": "2026-11-29",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-17",
   "plain_english_explainer": "China's unified green electricity trading system merges inter- and intra-provincial power grids so wind and solar from western provinces can be sold directly to eastern industrial hubs under market-clearing prices. It matters because it cuts renewable curtailment and lowers power costs for AI data centers and export factories, while exposing overbuilt solar/wind developers to spot-price competition.",
-  "summary": "2026-12-12: With installed renewables exceeding 2,500 GW, >50% of experts in a Dec 8 CREA/ISETS survey say China's coal and oil demand have peaked, though Agora Energiewende and Climate Home News warn a lingering coal glut and grid-storage bottlenecks still constrain peak-load clean power.",
+  "summary": "2026-12-17: Cold wave pushed national electricity load to an all-time winter high of 1.453B kW (1.45 TW) on Dec 15 across 11 record-breaking grids; ~30 days of thermal coal stockpiles and cross-regional transfers prevented blackouts (CONFIRMED_ACTION).",
   "current": {
     "status": "Inaugural 6.2B kWh unified green-power trade cleared Nov 26; NPC draft Renewable Energy Law and Jan 2027 NDRC spot-power rules shifting renewables from subsidies to market dispatch.",
     "renewable_capacity": ">2,500 GW installed; bottleneck shifted to grid flexibility, storage & provincial coal-plant politics"
@@ -16,7 +16,7 @@
     {
       "to": "anti-involution-campaign",
       "type": "subsidy_discipline",
-      "weight": 2.3,
+      "weight": 2.22,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -25,7 +25,7 @@
     {
       "to": "china-eu-cbam-probe",
       "type": "climate_trade_leverage",
-      "weight": 1.33,
+      "weight": 1.29,
       "directness": 2,
       "last_activated": "2026-12-08",
       "activation_count": 1,
@@ -66,5 +66,19 @@
       "significance": "high"
     }
   ],
-  "historical_summaries": []
+  "historical_summaries": [],
+  "signals": [
+    {
+      "date": "2026-12-17",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "MEDIUM",
+      "headline": "Cold wave drives national power load to record winter high of 1.453B kW",
+      "detail": "NEA reported Dec 16 that national power load hit 1.453B kW on Dec 15, breaking 11 regional/provincial grid records 44 times; ~30-day coal buffers prevented outages.",
+      "sources": [
+        "NEA / China Daily (2026-12-16)",
+        "Yicai Global (2026-12-16)",
+        "Lianhe Zaobao (2026-12-16)"
+      ]
+    }
+  ]
 }

@@ -5,7 +5,7 @@
   "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-17",
   "summary": "Weekly audit (Dec 12) maintains leaning_a: domestic stack momentum (DeepSeek/Huawei Ascend runs, SMIC resilience) and Hong Kong AI-finance infrastructure investment continue to offset Western compute curbs and sector valuation drawdowns (NVDA -26.59% 1M, Baidu -19.01% 1M).",
   "evidence_for_a": [
     {
@@ -121,7 +121,9 @@
         "Desk 03 (2026-12-14)"
       ]
     },
-    "2026-12-15: DeepSeek-V4.1-Flash-1214 disclosed first hybrid Nvidia + Huawei Ascend 950DT training run; Hygon unveiled multi-chiplet DCU-4G & supernode cluster (CONFIRMED_ACTION)."
+    "2026-12-15: DeepSeek-V4.1-Flash-1214 disclosed first hybrid Nvidia + Huawei Ascend 950DT training run; Hygon unveiled multi-chiplet DCU-4G & supernode cluster (CONFIRMED_ACTION).",
+    "2026-12-16 (CONFIRMED_ACTION): ByteDance Doubao Work hit 12M workday users (Feishu + Doubao ARR >RMB 6.5B), Alibaba launched HappyOyster 1.5 world model, UK AISI flagged Moonshot's Kimi K3.1 Pro matching Western frontier models on cyber tests, and CAS Space completed its 2nd Kinetica-1 sea launch in 15 days.",
+    "2026-12-17 [CONFIRMED_ACTION]: ByteDance CEO Liang Rubo disclosed repurposing 5-yr-old non-HBM chips ($30/unit) for Seedance video AI to protect Doubao LLM compute; ChiNext (CNXT) rallied +2.18% 1D on CNY 4.81B CPO/compute inflows."
   ],
   "evidence_for_b": [
     {
@@ -235,7 +237,9 @@
         "Desk 03 (2026-12-14)"
       ]
     },
-    "2026-12-15: Apple Intelligence launched in China on Qwen without Siri AI agents while ByteDance killed Doubao Phone agent after 150+ Chinese apps blocked automation (CONFIRMED_ACTION)."
+    "2026-12-15: Apple Intelligence launched in China on Qwen without Siri AI agents while ByteDance killed Doubao Phone agent after 150+ Chinese apps blocked automation (CONFIRMED_ACTION).",
+    "2026-12-16 (CONFIRMED_ACTION): Nvidia fell to $119.22 (-50.2% from Oct peak) amid halted China chips, while US senators probed 10 Asia-Pacific markets for H200/HBM diversion.",
+    "2026-12-17 [CONFIRMED_ACTION]: Four US state AGs sued Alibaba, DeepSeek, Moonshot AI, and Z.ai seeking frontier-AI injunctions; leaked AIT cable exposed $1.2B+ Blackwell Ultra smuggling while White House confirmed 'no change' in chip policy."
   ],
   "falsifiers": {
     "favors_a_if": [

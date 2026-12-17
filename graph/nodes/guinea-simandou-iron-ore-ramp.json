@@ -1,0 +1,39 @@
+{
+  "id": "guinea-simandou-iron-ore-ramp",
+  "name": "Guinea Simandou Iron-Ore Ramp & Seaborne Pricing Shift",
+  "type": "commodity_chokepoint",
+  "cluster": "markets_commodities",
+  "created": "2026-12-16",
+  "last_updated": "2026-12-16",
+  "plain_english_explainer": "Simandou is a massive, high-grade iron-ore deposit in Guinea backed heavily by Chinese state and private steelmakers. Its faster-than-expected 2026 export ramp gives Beijing a direct non-Australian source of seaborne ore, structurally weakening Australian and Brazilian miners' pricing leverage over China's steel industry.",
+  "summary": "2026-12-16: Faster-than-expected 2026 shipments (5–10Mt) from Guinea's China-backed Simandou mine combined with slowing Chinese steel output to push 62% Fe seaborne iron ore into a bear market ($85.45–$86.90/t, lowest since late 2022).",
+  "current": {
+    "iron_ore_62fe_spot": "$85.45–$86.90/t (Platts/SGX bear market, late-2022 lows)",
+    "simandou_2026_shipments": "5–10Mt (ahead of consensus schedule)"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "cmrg-iron-ore-leverage",
+      "type": "supply_diversification",
+      "weight": 2.46,
+      "directness": 1,
+      "last_activated": "2026-12-16",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Simandou's 5–10Mt 2026 ramp pushed 62% Fe iron ore into a bear market ($85.45–$86.90/t), strengthening Beijing's buyer leverage."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-16",
+      "headline": "Seaborne 62% Fe iron ore entered a bear market ($85.45–$86.90/t, lowest since late 2022) on slowing Chinese steel output and faster-than-expected 5–10Mt 2026 shipments from Guinea's China-backed Simandou mine.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Mining.com / S&P Global Platts (2026-12-16)",
+        "Mining Weekly (2026-12-16)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

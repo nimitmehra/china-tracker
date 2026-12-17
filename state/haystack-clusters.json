@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-17",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -233,6 +233,14 @@
           "weight": 0.0,
           "detail": "CGTN (Dec 13) amplified a viral drone night-shot of Taipei's skyline, a recurring gray-zone psychological framing tactic projecting aerial proximity over Taiwan's capital.",
           "source": "CGTN / Desk 05 (2026-12-13)"
+        },
+        {
+          "date": "2026-12-17",
+          "channel": "Taiwan Counter-Intelligence (NSB)",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "Taiwan NSB's probe of 630+ commercial sites near military bases flagged whether commercial satellite-positioning nodes (e.g., GEODNET) could feed PLA precision targeting; no confirmed compromise.",
+          "source": "Taipei Times / Desk 05 (2026-12-17)"
         }
       ],
       "falsifier": "No official MFA/CCG echo and absence of CMM/CCG patrol expansion north of Luzon over next 90 days."
@@ -469,6 +477,22 @@
           "source": "ASPI The Strategist (2026-12-15)",
           "epistemic": "ALLEGED_NARRATIVE_OP",
           "summary": "ASPI analyst Geoff Wade mapped ties between Indonesia's Tanoto Foundation (RGE) and CCP's IDCPC via Huaqiao University Belt and Road scholarships; logged at 0.0 edge weight for pattern accumulation."
+        },
+        {
+          "date": "2026-12-16",
+          "channel": "Taiwan Independent Media / Disinfo Monitor",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "New Bloom (2026-12-15) alleged Chinese AI-generated disinformation narratives were echoed by KMT politicians in Taiwan; logged at 0.0 weight alongside US CECC China Monitor.",
+          "source": "New Bloom / Desk 08 (2026-12-15)"
+        },
+        {
+          "date": "2026-12-17",
+          "channel": "Philippine Disinfo Research (Rappler)",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "Rappler's 2026 review (Dec 17) flagged revival of Duterte-linked online manipulation machinery and AI-enabled digital threats in the Philippines; no direct Beijing attribution verified, logged at 0.0 weight.",
+          "source": "Rappler / Desk 08 (2026-12-17)"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

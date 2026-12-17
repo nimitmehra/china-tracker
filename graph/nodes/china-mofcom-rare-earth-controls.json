@@ -21,11 +21,13 @@
         "india-dgtr-igcr-trade-remedies"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-17",
       "note_2026-12-12": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular in 36h; Jan 10, 2027 cliff intact ahead of Dec 14 Hyderabad magnet plant launch.",
       "note_2026-12-13": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular in 36h; Jan 10, 2027 cliff intact ahead of Dec 14 Hyderabad magnet plant launch.",
       "note_2026-12-14": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular in 36h; Jan 10, 2027 cliff intact as Hyderabad magnet plant hits scheduled Dec 14 launch.",
-      "note_2026-12-15": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular in 36h; Jan 10, 2027 cliff intact as India inaugurated its 500-TPA Hyderabad REPM plant Dec 14 (25–30% cost premium vs. China)."
+      "note_2026-12-15": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular in 36h; Jan 10, 2027 cliff intact as India inaugurated its 500-TPA Hyderabad REPM plant Dec 14 (25–30% cost premium vs. China).",
+      "note_2026-12-16": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular in 36h; Jan 10, 2027 suspension cliff intact as India hosted inaugural ACITI summit Dec 15.",
+      "note_2026-12-17": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular in 36h; Jan 10, 2027 suspension cliff intact (Brazil weighing US-bound rare-earth curbs REPORTED; India–EU FTA signed Dec 16 CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -41,7 +43,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "export_control_escalation",
-      "weight": 3.77,
+      "weight": 3.64,
       "directness": 1,
       "last_activated": "2026-11-28",
       "activation_count": 2,

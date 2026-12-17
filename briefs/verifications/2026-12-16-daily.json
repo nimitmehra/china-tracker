@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-16",
+  "edition": "daily",
+  "status": "FAIL",
+  "claims_checked": 68,
+  "critical_issues": [
+    "V1 Python Linter Critical Error: Total rendered brief is 3,745 words (hard cap 3,200, +10% ceiling 3,520). Surgical fix for Stage 2 Writer JSON: trim ~550\u2013650 words total to land <= 3,200 words (strictly < 3,520) while keeping all 14 cards, all 4 parts per card, and all plain-English definitions. Specifically: (1) cut Big Story Card #2 (Xi\u2013Trump dinner) from 194 to <=160 words; (2) cut Deflation/Bonds Card #1 from 206 to <=160 words and its `what_happened` from 92 to <=70 words; (3) cut Iron Ore/Aluminum Card #2 from 189 to <=160 words; (4) cut Philippine Sea Card #1 from 191 to <=160 words; (5) tighten the remaining 10 cards by ~25\u201335 words each and trim Takeaways, `Taken together` lines, and Markets commentary by ~15% without losing core numbers or cold-reader clarity."
+  ],
+  "minor_issues": [
+    "Takeaway #4 factual precision: Change \"launched a new semiconductor and critical-minerals partnership with Australia and Canada\" to \"elevated its tech partnership with Australia and Canada to the leaders' level to map non-China semiconductor and critical-mineral supply chains\" (ACITI was originally launched in Nov 2025, not newly launched on Dec 15).",
+    "Epistemic attribution consistency (REPORTED): Add \"reported\" before Guangzhou state-firm bond delays in Takeaway #2 and the Hang Seng row of Section III (it is already attributed to Caixin in Card #3), and add \"reportedly\" to \"as Chinese miners reportedly seek a nine-month delay\" in the Jan 1, 2027 What to Watch Next bullet.",
+    "Card #12 (India copper data cables) precision: Align the transshipment clause with India's Finance Ministry notification\u2014specify that the duty covers Chinese cables as well as third-country goods routed through China (rather than only \"shipments rerouted through third countries\").",
+    "Section III Markets Table (USD/CNY row): Optionally add `/ +0.74% (1M)` next to `+0.53% (1D, weaker yuan)` for consistent 1D/1M formatting across rows."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9,
+  "word_count": 3745,
+  "render_stats": {
+    "total_words": 3745,
+    "total_points": 14,
+    "max_point_words": 206,
+    "market_rows": 8,
+    "critical_lint_count": 1,
+    "warning_lint_count": 5
+  },
+  "elapsed_s": 616.2
+}

@@ -4,9 +4,9 @@
   "type": "macro_pillar",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-16",
   "plain_english_explainer": "Beijing's cross-ministerial policy campaign aimed at halting destructive, zero-sum price wars ('involution' or neijuan) driven by chronic overcapacity across Chinese manufacturing and internet platforms. Its success or failure determines whether Chinese firms restore domestic profitability and reduce the export dumping fueling U.S. and European tariff retaliation.",
-  "summary": "Beijing's anti-involution drive faces acute industrial resistance: Caixin reported Dec 3 that Chinese battery makers announced ~100 expansion projects totaling 2,608.5 GWh in Jan–Jul 2026 (~1.5x 2025 output), while NIO's Q3 operating loss more than doubled to RMB 750.2M on chip/material inflation and price wars.",
+  "summary": "2026-12-16: Caixin and CPIA reported China's solar sector hit an 'L-shaped bottom' (~40% polysilicon, ~50% module utilization; TAN -12.80% 1M), shifting toward state-guided M&A consolidation, while aluminum (ALI=F) plunged -5.43% to $2,750/t on record SHFE shorting.",
   "current": {
     "status": "Active across solar, EVs, steel, and digital delivery platforms in November 2026 via SAMR/MIIT cost-accounting standards and subsidy curbs, yet major solar manufacturers still booked heavy Q3 2026 losses and auto margins remain compressed.",
     "trade_surplus_11m_2026": "$1.16T record (Nov exports +30.2% YoY, imports +41.8% YoY on AI/chip price inflation)",
@@ -26,7 +26,7 @@
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "us_tariff_escalation",
-      "weight": 9.11,
+      "weight": 8.81,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -35,7 +35,7 @@
     {
       "to": "byd",
       "type": "margin_pressure",
-      "weight": 7.29,
+      "weight": 7.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -44,7 +44,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "dumping_countermeasure",
-      "weight": 7.29,
+      "weight": 7.05,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -53,7 +53,7 @@
     {
       "to": "catl",
       "type": "overcapacity_adjustment",
-      "weight": 5.46,
+      "weight": 5.29,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -61,6 +61,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-16",
+      "headline": "China's solar sector hit an 'L-shaped bottom' (~40% polysilicon, ~50% module utilization; CPIA/Caixin) shifting to state-guided M&A, while aluminum (ALI=F) tumbled -5.43% to $2,750/t on record SHFE shorting.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Caixin Global (2026-12-15)",
+        "TaiyangNews / CPIA (2026-12-15)",
+        "market-data-summary.md (2026-12-16)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-13",
       "headline": "Xi targets 3 platform abuses at CEWC; automakers bypass price-war rules with 18%-20%+ perks — Xi singled out excessive commissions, forced price reductions, and algorithmic inducement (CONFIRMED_ACTION, backing NDRC/SAMR/CAC). Meanwhile, Tesla, Leapmotor, and Li Auto rolled out 0% loans and perks worth 18%-20%+ of sticker price (REPORTED).",
