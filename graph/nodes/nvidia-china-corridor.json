@@ -4,9 +4,9 @@
   "type": "corridor_zone",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "plain_english_explainer": "This corridor encompasses US Commerce Department (BIS) export controls governing Nvidia's AI chips—from banned flagship Blackwell processors to contested H20/H200 licenses and overseas cloud rentals—and their spillover onto global partners like TSMC and ASML. It matters because every tightening or loophole in this policy corridor directly dictates both Chinese frontier AI compute access and the pace of Beijing's irreversible pivot to domestic silicon.",
-  "summary": "2026-12-17: Leaked June 2026 AIT State Dept cable exposed a $1.2B+ Taiwan-routed Nvidia Blackwell Ultra smuggling network (12 Entity List referrals ignored by BIS); Commerce Sec. Lutnick faced Senate grilling and White House confirmed 'no change' in chip policy; NVDA +3.41% 1D ($123.28) (CONFIRMED_ACTION).",
+  "summary": "2026-12-17/18: Treasury Sec. Bessent set Nvidia H200 (and AMD MI325X) as the current rising China export ceiling, while NVDA surged +11.75% 1D to $137.77 on Anthropic's ~$17B chip-financing talks and Senate hearing relief (CONFIRMED_ACTION).",
   "current": {
     "congressional_curbs": "Dec 7 House transcripts exposed 2020 SAMR Mellanox terms; Vance cleared Huang of DOJ probe; 3-bill NDAA push (AI Overwatch, MATCH Act, Chip Security Act); Dutch FME/ASML oppose MATCH Act.",
     "legal_exposure": "Megaspeed grand jury subpoena + Taiwan shipment fine warning",
@@ -16,10 +16,11 @@
     "nvda_usd": 127.53,
     "nvda_1m": "-26.59%",
     "compliant_chip_status": "L20, RTX Pro 5000, RTX Pro 6000D halted; Dec RTX Pro 5500 deliveries canceled (REPORTED)",
-    "nvda_price": "$123.28 (+3.41% 1D, -21.05% 1M, -43.80% 3M, 2026-12-16)",
+    "nvda_price": "$137.77 (+11.75% 1D, -11.38% 1M on 2026-12-17)",
     "senate_diversion_probe": "10 Asia-Pacific markets probed (ROK, SG, MY, ID, TH, PH, TW, IN, VN, AU) for H200 & HBM diversion",
     "pla_tenders": "Strider/Jamestown: 304 PLA-linked Nvidia procurement projects (64 restricted GPUs + Jetson AGX Orin edge AI)",
-    "policy_status": "White House confirmed 'no change' in US chip policy (2026-12-17)"
+    "policy_status": "White House confirmed 'no change' in US chip policy (2026-12-17)",
+    "us_export_ceiling": "Nvidia H200 / AMD MI325X sliding ceiling (Bessent, 2026-12-17/18)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -35,29 +36,29 @@
     {
       "to": "smic",
       "type": "compute_wall_spillover",
-      "weight": 9.67,
+      "weight": 9.51,
       "directness": 1,
       "last_activated": "2026-12-15",
       "activation_count": 4,
       "context": "REPORTED (+0.5): Reported Nvidia China-compliant chip halt (L20/RTX Pro) drove rotation into SMIC (+0.49% 1D, +10.35% 1M)."
     },
     {
+      "to": "deepseek",
+      "type": "export_control_sliding_ceiling",
+      "weight": 7.5,
+      "directness": 1,
+      "last_activated": "2026-12-18",
+      "activation_count": 3,
+      "context": "CONFIRMED_ACTION (+1.5): Lutnick revealed US trade team blocked DeepSeek Entity List addition; Bessent set rising H200 ceiling."
+    },
+    {
       "to": "megaspeed-international",
       "type": "export_control_leakage",
-      "weight": 6.67,
+      "weight": 6.56,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 3,
       "context": "CONFIRMED_ACTION (+2.0): Nvidia Form 10-Q disclosed Dec 2025 N.D. Cal. grand jury subpoena on Megaspeed and cut Jensen Huang's salary to $1 through FY2028."
-    },
-    {
-      "to": "deepseek",
-      "type": "export_control_escalation",
-      "weight": 4.3,
-      "directness": 1,
-      "last_activated": "2026-12-08",
-      "activation_count": 2,
-      "context": "CONFIRMED_ACTION (+2.0): Dec 7 House transcripts exposed 2020 SAMR Mellanox pact, accelerating 3-bill NDAA curb push & NVDA -5.72%."
     }
   ],
   "recent_signals": [
@@ -68,17 +69,6 @@
       "sources": [
         "MarketWatch (2026-12-15)",
         "Washington Post (2026-12-15)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "Nvidia reportedly halts China shipments of L20, RTX Pro 5000, and RTX Pro 6000D and cancels Dec RTX Pro 5500 deliveries ($35B+ backlog) as CEO Jensen Huang skips Trump's Mar-a-Lago G20 dinner; NVDA -3.07% to $123.62.",
-      "epistemic": "REPORTED",
-      "sources": [
-        "Reuters via CNBC / FMT (2026-12-15)",
-        "SCMP (2026-12-15)",
-        "market-data.json (2026-12-14)"
       ],
       "significance": "high"
     }
@@ -97,15 +87,15 @@
   ],
   "signals": [
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "epistemic": "CONFIRMED_ACTION",
       "significance": "HIGH",
-      "headline": "Leaked AIT cable exposes $1.2B+ Taiwan-routed Blackwell smuggling as White House confirms 'no change' in chip policy",
-      "detail": "CBS News revealed a June 2026 AIT cable warning of $1.2B+ in banned Nvidia Blackwell Ultra chips diverted to China over 18 months while BIS ignored 12 Entity List referrals; Lutnick faced Senate grilling and a US official told ABC News chip policy is unchanged.",
+      "headline": "Bessent sets rising H200 China ceiling; NVDA surges +11.75% to $137.77",
+      "detail": "Bessent framed H200 as a sliding ceiling keeping China 1–2 generations behind; Lutnick's Senate hearing yielded no immediate new penalties and AG Blanche disavowed imminent Megaspeed indictment claim.",
       "sources": [
-        "CBS News (2026-12-16)",
-        "ABC News (2026-12-17)",
-        "PBS NewsHour (2026-12-16)"
+        "Reuters (2026-12-18)",
+        "PBS NewsHour (2026-12-17)",
+        "market-data.json (2026-12-17)"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,24 +13,24 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-17",
-      "brief_appearances_14d": 20,
+      "last_seen": "2026-12-18",
+      "brief_appearances_14d": 21,
       "urgency": "high",
       "summary": "MAC barred Shanghai TAO leaders ahead of Dec 16 Twin-City Forum; Taiwan Democracy Foundation tightened >NT$1M grant vetting over KMT Chair Cheng Li-wun's China-trip bid amid KMT 'red, not blue' revolt (CONFIRMED_ACTION).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race.",
-      "latest_development": "Taiwan and Japan signed 5-pillar Economic Framework Agreement (Dec 16) drawing Beijing MFA protest Dec 17; KMT's Lu Shiow-yen met Chair Cheng Li-wun."
+      "latest_development": "US State Dept rejected Xinhua's Miami Xi–Trump Taiwan quote as 'inaccurate' (Dec 17–18); Taiwan received 3 new F-16V Block 70 jets amid low 3-sortie PLA tempo; Honduras Congress voted >80% for Taiwan friendship group."
     },
     {
       "id": "iran-us-conflict-china-oil-sanctions",
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-17",
-      "brief_appearances_14d": 19,
+      "last_seen": "2026-12-18",
+      "brief_appearances_14d": 20,
       "urgency": "high",
       "summary": "US Treasury Sec. Bessent declared Dec 12 the naval blockade halted Iranian crude exports to China (corroborated by Iran International: loadings stopped post-Oct, non-oil trade -70% YoY); Brent plunged -7.92% 1D to $83.04/bbl as Iran's president signaled readiness to end the war (CONFIRMED_ACTION).",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions.",
-      "latest_development": "US Treasury Sec. Bessent claimed China's Iranian oil imports hit 'zero' (unverified); Dec 16 Hormuz tanker strikes lifted LNG/freight stress (BZ=F $85.95, NG=F +21.51% 1M, BDRY +3.07% 1D)."
+      "latest_development": "IRGC Hormuz mine strikes pushed Brent near $90 before US Energy Sec. Wright confirmed early commercial talks to send US crude to Chinese refineries, pulling Brent -2.92% to $87.04/bbl; projectile sank Chinese-linked MT Lilac off Djibouti."
     },
     {
       "id": "china-antitrust-foreign-mncs",
@@ -48,12 +48,12 @@
       "title": "Kim Jong-un First Formal State Visit to China (Nov 30–Dec 3)",
       "status": "event_section",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-17",
-      "brief_appearances_14d": 14,
+      "last_seen": "2026-12-18",
+      "brief_appearances_14d": 15,
       "urgency": "high",
       "summary": "Daily NK (Dec 12) reported a Dandong rush for border-resident IDs (RMB 8,000/day duty-free trade) post-Kim visit while NK News (Dec 11) spotted two KPA attachés inspecting aero-engine hardware at Zhuhai Airshow (REPORTED).",
       "china_angle": "Tests Beijing's effort to reassert diplomatic leverage over Pyongyang amid deepening DPRK-Russia alignment ahead of 2027 US-China talks.",
-      "latest_development": "DPRK fired ballistic missile toward Yellow Sea Dec 16 (CONFIRMED_ACTION) as North Korean traders court Chinese buyers on WeChat/Pinduoduo (REPORTED)."
+      "latest_development": "Nov DPRK–China trade rose to $291.5M (+3.7% YoY; $225.3M Chinese exports) via the New Yalu River Bridge as Kim ordered expanded 2027 munitions output (Dec 18)."
     },
     {
       "id": "mv-star-line-bay-of-bengal-proliferation",
@@ -270,12 +270,12 @@
       "title": "US House Bipartisan Ban on Chinese Connected Vehicles Through 2042 (H.R. 8730)",
       "status": "event_section",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-17",
-      "brief_appearances_14d": 3,
+      "last_seen": "2026-12-18",
+      "brief_appearances_14d": 4,
       "urgency": "high",
       "summary": "MOFCOM summoned GM and other US automakers on Dec 12 to protest their lobbying for H.R. 8730, warning of 'necessary measures' (CONFIRMED_ACTION).",
       "china_angle": "Locks Chinese automakers (BYD, Geely) out of the US market for a generation and threatens Western OEMs with Chinese software JVs.",
-      "latest_development": "US Senate unanimously passed amended H.R. 8730 banning Chinese-linked connected vehicles through 2042 (sparing Mercedes-Benz); returns to House (CONFIRMED_ACTION)."
+      "latest_development": "US House passed Senate-amended H.R. 8730 405–7 (Dec 17), sending 15-year (through 2042) Chinese-linked connected-car ban to Trump."
     },
     {
       "id": "state-council-crypto-gambling-rules",
@@ -536,24 +536,24 @@
       "title": "US CECC Flags Pop Mart Labubu Dolls for Xinjiang Forced-Labor (UFLPA) Scrutiny",
       "status": "watching",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-18",
+      "brief_appearances_14d": 2,
       "urgency": "medium",
       "summary": "US CECC's 25th annual report (Dec 17) flagged viral Pop Mart Labubu dolls over isotopic testing linking cotton to Xinjiang under UFLPA (CONFIRMED_ACTION).",
       "china_angle": "Extends US forced-labor enforcement scrutiny from bulk industrial inputs to China's fastest-growing consumer-culture soft-power exports.",
-      "latest_development": "CECC 25th annual report released Dec 17 recommending broader UFLPA import bans."
+      "latest_development": "Hong Kong and Macau governments issued coordinated Dec 18 rebukes of the US CECC 25th Annual Report."
     },
     {
       "id": "china-nuclear-tech-2035-policy",
       "title": "13-Ministry 2035 Nuclear-Tech Application Blueprint & Xeonova $149M Fusion Round",
       "status": "watching",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-18",
+      "brief_appearances_14d": 2,
       "urgency": "medium",
       "summary": "CAEA and 12 ministries issued 2030/2035 nuclear-technology application policy (medical isotopes, radiation detectors, ray sources; CONFIRMED_ACTION) alongside Xeonova's $149M FRC fusion Series A (REPORTED).",
       "china_angle": "Extends Beijing's localization push beyond power reactors into medical radioisotopes and alternative commercial fusion pathways.",
-      "latest_development": "Directive published Dec 17; CGN Nuclear Technology (000881.SZ) hit limit-up."
+      "latest_development": "NDRC & NEA also launched tradeable nuclear 'zero-carbon electricity certificates' for 2027 (separate from renewable GECs) to buffer Chinese exporters against EU CBAM (Dec 18)."
     },
     {
       "id": "brazil-us-rare-earth-export-curbs",
@@ -578,6 +578,54 @@
       "summary": "Australia extradited ex-US Marine pilot Daniel Duggan to the US (Dec 17) over alleged PLA pilot training, while Canada's CSIS chief disclosed disrupted PLA recruitment of Western veterans (Dec 16, CONFIRMED_ACTION).",
       "china_angle": "Reinforces Five Eyes enforcement against PLA recruitment of Western military talent and dual-use tech espionage.",
       "latest_development": "Duggan extradited Dec 17; CSIS Director Dan Rogers delivered annual threat speech Dec 16."
+    },
+    {
+      "id": "japan-2026-defense-overhaul",
+      "title": "Japan ¥66.3T ($411B) FY2027–2031 Defense Overhaul",
+      "status": "event_section",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "brief_appearances_14d": 1,
+      "urgency": "high",
+      "summary": "PM Takaichi's Cabinet formally approved Japan's ¥66.3T ($411B, +54%) 5-year defense buildup (VLS missile subs, coastal standoff missiles, mass drones, wartime factory conversion, 2027 nuclear-sub decision track; CONFIRMED_ACTION).",
+      "china_angle": "Largest Japanese military buildup since WWII directly complicates PLAN First Island Chain breakout around Taiwan.",
+      "latest_development": "Cabinet approved revised security documents Dec 18; Beijing condemned as 'new militarism'."
+    },
+    {
+      "id": "philippines-sara-duterte-ouster",
+      "title": "Philippine Senate Ousts VP Sara Duterte (15–4)",
+      "status": "event_section",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "brief_appearances_14d": 1,
+      "urgency": "high",
+      "summary": "Philippine Senate voted 15–4 (Dec 17) to convict and permanently ban VP Sara Duterte from public office, ending her 2028 presidential bid (CONFIRMED_ACTION).",
+      "china_angle": "Neutralizes Beijing's primary pro-China political counterweight in Manila and consolidates Marcos Jr.'s pro-US defense alignment.",
+      "latest_development": "First VP impeachment conviction in Philippine history (Dec 17)."
+    },
+    {
+      "id": "wechat-candiru-badfriend-spyware",
+      "title": "Citizen Lab Exposes Candiru 'BADFRIEND' AI-Assisted Zero-Click WeChat Spyware",
+      "status": "watching",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Citizen Lab disclosed Dec 17 an AI-assisted zero-click Android WeChat exploit chain by Israeli spyware firm Candiru (patched by Tencent in Oct 2026; CONFIRMED_ACTION).",
+      "china_angle": "Exposes counterintelligence vulnerability in China's ubiquitous messaging/payments super-app.",
+      "latest_development": "Citizen Lab published full technical report Dec 17."
+    },
+    {
+      "id": "mistral-5-western-open-weight-rival",
+      "title": "Mistral 5 (Co-Trained with Nvidia) Challenges China's Open-Weight AI Moat",
+      "status": "watching",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "France's Mistral AI released open-weight Mistral 5 Nano/Flash co-trained with Nvidia (Dec 17), with Flash (40.4) matching DeepSeek V4.1 Flash (40.6) on Artificial Analysis (CONFIRMED_ACTION).",
+      "china_angle": "Provides regulated Western enterprises a non-Chinese open-weight alternative as Chinese labs delay day-one open weights.",
+      "latest_development": "Mistral 5 preview models released Dec 17."
     }
   ]
 }

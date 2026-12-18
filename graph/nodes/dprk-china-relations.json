@@ -4,9 +4,9 @@
   "type": "arena",
   "cluster": "wider_world",
   "created": "2026-11-30",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "plain_english_explainer": "China is North Korea's economic lifeline and sole treaty ally, but Pyongyang's deepening military partnership with Russia has strained Beijing's leverage. High-level summits between Xi Jinping and Kim Jong-un matter because they signal whether Beijing is reasserting diplomatic influence over the Korean Peninsula ahead of major US–China talks.",
-  "summary": "2026-12-17: North Korea fired at least one ballistic missile toward the Yellow Sea on Dec 16 (CONFIRMED_ACTION) while DPRK traders court Chinese buyers on WeChat/Pinduoduo (REPORTED); Beijing issued standard dialogue calls.",
+  "summary": "2026-12-18: November DPRK–China trade rose to $291.5M (+3.7% YoY; $225.3M Chinese exports) via the newly opened New Yalu River Bridge as Kim Jong Un ordered expanded 2027 munitions production (CONFIRMED_ACTION).",
   "current": {
     "status": "Day 2 of Kim Jong-un Beijing state visit (Dec 2): Zhongnanhai tea chat with Xi, 'important' agreements announced ahead of Miami G20 Trump–Xi talks.",
     "missile_tempo": "Day-2 ballistic missile launches (~900 km, Dec 10) after ~800 km Dec 9 launches",
@@ -18,7 +18,7 @@
     {
       "to": "xi-jinping",
       "type": "bilateral_summit_leverage",
-      "weight": 1.88,
+      "weight": 1.85,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -47,26 +47,6 @@
         "SCMP (2026-12-15)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "Russia, North Korea (KCNA), and China's MFA issued coordinated diplomatic/targeting warnings against Japan's Dec 11 Hokkaido Type-25 HVGP missile deployment.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SCMP / Lianhe Zaobao (2026-12-13)",
-        "Stars and Stripes / Korea JoongAng Daily (2026-12-14)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-12",
-      "headline": "Dandong saw a border-resident ID rush for duty-free trade post-Kim visit (Daily NK, REPORTED) as two KPA attachés were spotted at Zhuhai Airshow (NK News, REPORTED).",
-      "epistemic": "REPORTED",
-      "sources": [
-        "Daily NK (2026-12-12)",
-        "NK News (2026-12-11)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
@@ -102,6 +82,17 @@
         "France 24 (2026-12-16)",
         "Lianhe Zaobao (2026-12-16)",
         "Daily NK (2026-12-17)"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "MEDIUM",
+      "headline": "Nov DPRK–China trade rises to $291.5M via New Yalu River Bridge",
+      "detail": "Chinese exports hit $225.3M via Dandong's new bridge as Kim ordered expanded 2027 munitions output.",
+      "sources": [
+        "NK News (2026-12-18)",
+        "The Hindu (2026-12-18)"
       ]
     }
   ]

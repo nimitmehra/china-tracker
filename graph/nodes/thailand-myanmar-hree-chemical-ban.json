@@ -4,9 +4,9 @@
   "type": "chokepoint",
   "cluster": "markets_commodities",
   "created": "2026-11-30",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-18",
   "plain_english_explainer": "While China dominates global rare-earth refining, its heavy rare-earth (HREE) supply—vital for EV magnets and defense alloys—relies heavily on unregulated mines in Myanmar's Shan State. Thailand's ban on exporting mining chemicals across the border into Shan State matters because it creates a reverse upstream chokepoint on China's own refining monopoly.",
-  "summary": "Effective Nov 30, 2026, Thailand banned exports of rare-earth mining chemicals (ammonium sulfate, smelting reagents) into Myanmar's Shan State over river arsenic pollution from Chinese-run mines, squeezing China's upstream HREE feedstock as ex-China rare-earth prices rose.",
+  "summary": "2026-12-18: China's ambassador in Bangkok agreed to review 3 Thai LMC proposals on 50 polluting Shan State mines (28x arsenic), while Thailand's cabinet approved a 1-yr 50% export duty on metal scrap squeezing Chinese smelter feedstock as Aluminum (ALI=F) fell -5.06% to $2,774.75/t (CONFIRMED_ACTION).",
   "current": {
     "status": "Active as of 2026-11-30; Bangkok halted Shan State chemical exports while ex-China rare-earth prices rallied."
   },
@@ -14,15 +14,27 @@
   "top_edges": [
     {
       "to": "mofcom-critical-mineral-controls",
-      "type": "upstream_feedstock_squeeze",
-      "weight": 1.88,
+      "type": "asean_feedstock_squeeze",
+      "weight": 5.0,
       "directness": 1,
-      "last_activated": "2026-11-30",
-      "activation_count": 1,
-      "context": "Thailand's Nov 30 ban on Shan State rare-earth chemicals squeezes China's upstream HREE refining pipeline."
+      "last_activated": "2026-12-18",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+1.5): China agreed to review Thai LMC proposals on 50 Shan State mines while Thailand imposed 50% metal scrap export duty."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-18",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "China reviews Thai LMC proposals on 50 Shan State mines; Thailand approves 50% metal scrap export duty",
+      "detail": "Bangkok pressed Beijing on arsenic-polluting Myanmar mines and imposed a 50% scrap duty (Cu/Al/Fe/steel), tightening Chinese secondary feedstock even as primary aluminum plunged -5.06%.",
+      "sources": [
+        "Nation Thailand (2026-12-18)",
+        "Khaosod English (2026-12-18)",
+        "S&P Global (2026-12-18)"
+      ]
+    },
     {
       "date": "2026-12-15",
       "headline": "Mongabay investigation traces 50+ Thai-registered middlemen trucking unregulated conflict tin from southern Myanmar's Tanintharyi region to China amid toxic river runoff.",

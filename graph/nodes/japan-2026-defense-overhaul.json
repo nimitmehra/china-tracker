@@ -1,0 +1,66 @@
+{
+  "id": "japan-2026-defense-overhaul",
+  "name": "Japan ¥66.3T ($411B) FY2027–2031 Defense Overhaul",
+  "type": "geopolitical_flashpoint",
+  "cluster": "wider_world",
+  "created": "2026-12-18",
+  "last_updated": "2026-12-18",
+  "plain_english_explainer": "On December 18, 2026, Japanese Prime Minister Sanae Takaichi's Cabinet formally approved revised national security documents committing ¥66.3 trillion (~$411 billion, a 54% jump) over five years starting FY2027. Drawing on Ukraine war lessons, Tokyo is funding civilian-factory munitions conversion, mass autonomous drones, coastal standoff missiles, vertical-launch missile submarines, and a 2027 decision track on nuclear-powered submarines. It is Japan's largest military buildup since WWII and directly complicates PLA Navy breakout through the First Island Chain around Taiwan.",
+  "summary": "2026-12-18: Japan's Cabinet formally approved its ¥66.3T ($411B, +54%) FY2027–2031 Defense Buildup Program and revised security documents, adding VLS missile subs, coastal standoff missiles, mass drones, wartime factory conversion, and a 2027 nuclear-submarine decision track; Beijing condemned it as 'new militarism' (CONFIRMED_ACTION).",
+  "current": {
+    "budget_5yr": "¥66.3 trillion (~$411B, +54% over prior block, toward ~3% GDP)",
+    "effective_window": "FY2027–FY2031",
+    "key_capabilities": "VLS missile subs, coastal standoff missiles, mass drones, civilian-factory munitions conversion, 2027 nuclear-sub decision track",
+    "beijing_reaction": "Xinhua/MFA/Global Times condemned as 'remilitarization' abandoning pacifist constitution"
+  },
+  "active_triggers": [
+    {
+      "condition": "Japan formally approves nuclear-powered submarine acquisition in FY2027 or deploys long-range counterstrike missiles to southwestern islands facing Taiwan",
+      "status": "watching",
+      "note_2026-12-18": "WATCHING: Cabinet formally approved ¥66.3T FY2027–2031 overhaul on Dec 18 setting 2027 nuclear-sub decision track (CONFIRMED_ACTION)."
+    }
+  ],
+  "top_edges": [
+    {
+      "to": "sanae-takaichi",
+      "type": "flagship_defense_policy",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-18",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): PM Takaichi's Cabinet approved ¥66.3T ($411B) FY2027–2031 defense overhaul on Dec 18."
+    },
+    {
+      "to": "taiwan-cross-strait-politics",
+      "type": "first_island_chain_deterrence",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-18",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Japan's +54% defense buildup (VLS subs, coastal missiles, 2027 nuclear-sub track) targets Taiwan Strait contingencies."
+    },
+    {
+      "to": "type-003-fujian",
+      "type": "counter_carrier_deterrence",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-18",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Japan's counterstrike missiles and VLS subs directly complicate PLAN Fujian breakout."
+    }
+  ],
+  "signals": [
+    {
+      "date": "2026-12-18",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "Japan Cabinet approves ¥66.3T ($411B) five-year defense overhaul targeting PLA & Taiwan contingencies",
+      "detail": "PM Takaichi's Cabinet approved revised NSS/NDS/DBP (+54% starting FY2027), funding wartime factory conversion, mass drones, coastal standoff missiles, VLS missile subs, and a 2027 nuclear-sub decision track; Beijing denounced it as revived militarism.",
+      "sources": [
+        "CNA (2026-12-18)",
+        "Xinhua (2026-12-18)",
+        "The Defense Post (2026-12-18)"
+      ]
+    }
+  ]
+}

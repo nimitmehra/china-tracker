@@ -4,9 +4,9 @@
   "type": "company_champion",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "plain_english_explainer": "One of China's largest and historically most financially conservative property developers, backed by state-owned Shenzhen Metro Group. Because markets long viewed Vanke as a bellwether for surviving state-affiliated developers, its recurring debt extensions signal how deeply the property slump continues to drain sector liquidity.",
-  "summary": "2026-12-17: Fitch reportedly downgraded China Vanke to Restricted Default ('RD') around Dec 17 as Vanke proposed a 5%-upfront / 3-yr extension on a Dec 28 onshore bond (REPORTED); 2202.HK +0.54% to HK$1.86; China's 3 exchanges eased developer bond rules Dec 16 for residential construction (CONFIRMED_ACTION).",
+  "summary": "2026-12-18: China Vanke (2202.HK) bounced +3.76% 1D to HK$1.93 on speculative relief after exchange bond-rule tweaks, while its Dec 28 onshore bond vote and Jan 27, 2027 grace-period cliff remain intact (CONFIRMED_ACTION).",
   "current": {
     "bond_vote": "22 Vanke MTN004 (RMB 1.1988B due Dec 15) bondholder meeting opened Dec 8; voting through Dec 10 on tougher 5% upfront / 95% 3-year extension to Dec 2029 (>90% bar).",
     "stock_hk": "HK$1.95 (+3.45% 1D, -10.76% 1M, 2026-12-10)",
@@ -18,7 +18,8 @@
     "change_1m": "-4.26%",
     "share_price_hk": "HK$1.85 (-3.14% 1D, -16.29% 3M, 2026-12-16)",
     "new_property_model": "Framework completed Dec 15 (shift from presales to completed-home sales); Nov Tier-1 new home prices +0.4% YoY (Shanghai +3.1%, Beijing -2.3%)",
-    "rating_report": "Fitch reportedly downgraded to 'RD' (REPORTED, 2026-12-17)"
+    "rating_report": "Fitch reportedly downgraded to 'RD' (REPORTED, 2026-12-17)",
+    "hk_share_price": "HK$1.93 (+3.76% 1D, +2.12% 1M, -17.87% 3M on 2026-12-18)"
   },
   "active_triggers": [
     {
@@ -32,8 +33,8 @@
       ],
       "added": "2026-11-26",
       "last_checked": "2026-12-17",
-      "note_2026-12-16": "ACTIVE (MARKET DELTA): 2202.HK fell -3.14% to HK$1.85 on Dec 16 amid Guangdong SOE bond delays; Jan 27, 2027 30-business-day grace-period cliff unchanged (CONFIRMED_ACTION).",
-      "note_2026-12-17": "ACTIVE (MATERIAL DELTA): Fitch reportedly downgraded Vanke to 'RD' (Restricted Default) around Dec 17 as Vanke proposed a 5%-upfront / 3-yr extension on its Dec 28 onshore bond (REPORTED); 2202.HK +0.54% to HK$1.86; Jan 27, 2027 grace-period cliff intact."
+      "note_2026-12-17": "ACTIVE (MATERIAL DELTA): Fitch reportedly downgraded Vanke to 'RD' (Restricted Default) around Dec 17 as Vanke proposed a 5%-upfront / 3-yr extension on its Dec 28 onshore bond (REPORTED); 2202.HK +0.54% to HK$1.86; Jan 27, 2027 grace-period cliff intact.",
+      "note_2026-12-18": "ACTIVE (PRICE BOUNCE): 2202.HK +3.76% 1D to HK$1.93 on Dec 18; no new creditor vote result or official Shenzhen Metro bailout in 36h; Dec 28 bond vote and Jan 27, 2027 grace-period cliff intact."
     }
   ],
   "top_edges": [
@@ -58,25 +59,6 @@
         "Xinhua (2026-12-15)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "China Vanke avoids Dec 15 technical default on RMB 1.1988B 22 Vanke MTN004 as bondholders reject 3-year deferral but approve 30-business-day grace period to Jan 27, 2027; 2202.HK -0.78% to HK$1.91.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Lianhe Zaobao / Moomoo / TipRanks (2026-12-15)",
-        "market-data.json (2026-12-15)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "China Vanke (2202.HK) drops -2.82% 1D to HK$1.895 ahead of Dec 15 grace period — No new creditor filings or Shenzhen Metro cash injection in 36h; 30-working-day grace period starts Dec 15 with second bond vote set Dec 21-23.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "market-data.json (2026-12-11 settlement)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
@@ -93,15 +75,14 @@
   ],
   "signals": [
     {
-      "date": "2026-12-17",
-      "epistemic": "REPORTED",
-      "significance": "HIGH",
-      "headline": "Fitch reportedly downgrades Vanke to 'RD' as Vanke seeks Dec 28 bond extension; 3 exchanges ease developer bond rules",
-      "detail": "After Vanke's RMB 1.2B bond entered a 30-business-day grace period Dec 15 (cliff Jan 27, 2027), Fitch reportedly cut Vanke to 'RD' while Vanke sought a 3-yr extension on its Dec 28 bond; separately, China's 3 stock exchanges eased developer bond rules Dec 16 to allow residential construction funding (CONFIRMED_ACTION).",
+      "date": "2026-12-18",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "MEDIUM",
+      "headline": "China Vanke (2202.HK) bounces +3.76% to HK$1.93 ahead of Dec 28 bond vote",
+      "detail": "Speculative bounce on exchange bond-rule tweaks, with no formal Shenzhen Metro bailout or creditor vote resolution yet.",
       "sources": [
-        "TradingView / Reuters (2026-12-16/17)",
-        "Yicai Global (2026-12-16)",
-        "Caixin Global (2026-12-16)"
+        "market-data.json (2026-12-18)",
+        "Moomoo (2026-12-18)"
       ]
     }
   ]

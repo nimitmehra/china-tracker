@@ -4,18 +4,20 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-18",
   "plain_english_explainer": "CXMT is China's national champion in DRAM memory manufacturing, now holding roughly 8% of global DRAM market share and spearheading China's domestic High-Bandwidth Memory (HBM) program. It matters because HBM is the single most critical memory bottleneck preventing domestic AI accelerators like Huawei's Ascend from matching Nvidia's cluster performance at scale.",
-  "summary": "CXMT committed RMB 900M ($135M) on Dec 3 for a 20% stake in ASR Microelectronics' custom edge-AI chip unit (ASR Chuangxin, valued at ~RMB 3.5B), vertically integrating domestic DRAM memory with low-power on-device AI ASICs outside EUV bottlenecks.",
+  "summary": "2026-12-17/18: Commerce Sec. Lutnick testified Trump's trade team blocked adding CXMT to the Entity List (CONFIRMED_ACTION), while Reuters reported CXMT's low HBM3E yields (~20%–40%) threaten Huawei's 2M+ 2027 Ascend chip target (REPORTED).",
   "current": {
-    "status": "Fresh off a blockbuster Shanghai STAR Market IPO, CXMT is sampling HBM3/HBM3E memory to Huawei at an estimated 20–30% yield—well below SK Hynix's ~70%—prioritizing strategic supply over unit economics."
+    "status": "Fresh off a blockbuster Shanghai STAR Market IPO, CXMT is sampling HBM3/HBM3E memory to Huawei at an estimated 20–30% yield—well below SK Hynix's ~70%—prioritizing strategic supply over unit economics.",
+    "us_entity_list_status": "Spared by US trade team (Lutnick Senate testimony, 2026-12-17)",
+    "hbm3e_yield": "~20%–40% (Reuters / TrendForce, 2026-12-18)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "huawei-ascend-ecosystem",
       "type": "hbm_bottleneck",
-      "weight": 7.05,
+      "weight": 6.93,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -23,6 +25,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-18",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "US trade team blocked CXMT Entity List addition; HBM3E yields (~20%–40%) cap Huawei 2027 ramp",
+      "detail": "Lutnick revealed Dec 17 CXMT was spared from blacklisting to protect Beijing talks; Reuters (Dec 18, REPORTED) noted low CXMT HBM3E yields force Huawei buyers toward older HBM2E/LPDDR5.",
+      "sources": [
+        "PBS NewsHour (2026-12-17)",
+        "Reuters (2026-12-18)"
+      ]
+    },
     {
       "date": "2026-12-07",
       "headline": "Reportedly moving from HBM3E samples to initial production on DUV/TSV stacking, though yields remain estimated at 25%–40% vs. SK hynix >70%.",

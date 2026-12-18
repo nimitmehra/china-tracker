@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-18",
+  "edition": "daily",
+  "status": "FLAG",
+  "claims_checked": 96,
+  "critical_issues": [],
+  "minor_issues": [
+    "Takeaway 2 attribution: Revised 'Washington's trade team blocked blacklisting DeepSeek and floated U.S. oil sales to China' to 'while U.S. officials floated oil sales to China' because President Trump raised the crude-export idea at the G20 and Energy Secretary Chris Wright confirmed the talks, rather than the trade team (Bessent/Greer).",
+    "Card 6 (DeepSeek/CXMT blacklist) causal nuance: Added 'on December 17, also lifted by separate Anthropic chip-financing talks' to the Nvidia +11.75% sentence so the card does not imply the H200 export ceiling was the sole driver (matching Stage 1 and Section III).",
+    "Card 7 (Huawei memory) revenue scope: Clarified 'Alibaba's cloud revenue' to 'Alibaba's artificial-intelligence cloud revenue' because Stage 1 specifies RMB 30B is AI cloud annual recurring revenue (ARR), not Alibaba's total cloud revenue.",
+    "Card 9 (PBOC/yuan) rate clarity: Added 'one-year and five-year' before 'benchmark lending rates' so cold readers immediately know why two rates (3.00% and 3.50%) are listed, matching Section V and Stage 1.",
+    "Editorial scope note (no edit required): Of 14 Stage-1 selected story points, two (France's Mistral 5 release and China's nuclear 'zero-carbon electricity certificates') did not get standalone cards in the 12-card brief (Mistral 5 is covered in Section IV). Section V also omits the Jan 27 critical-mineral/Vanke grace-period cliff and ongoing 2027 standing triggers to stay concise."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9,
+  "word_count": 3193,
+  "render_stats": {
+    "total_words": 3179,
+    "total_points": 12,
+    "max_point_words": 171,
+    "market_rows": 9,
+    "critical_lint_count": 0,
+    "warning_lint_count": 0
+  },
+  "elapsed_s": 308.9
+}

@@ -4,18 +4,19 @@
   "type": "institution",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-12-18",
   "plain_english_explainer": "China's unified antitrust, food safety, pricing, and market-conduct regulator overseeing both industrial supply chains and consumer tech platforms. In 2026 it has become the main enforcement arm for Beijing's 'anti-involution' crackdown on below-cost dumping and predatory platform subsidy wars.",
-  "summary": "Nov 2026 baseline (02-domestic-economy-sectors): Concluding public consultation in November 2026 on a sweeping Draft PRC Food Safety Law overhaul (154 to 191 articles) targeting online delivery and livestreaming platforms, following over RMB 3.6 billion in April platform fines and June anti-subsidy rules.",
+  "summary": "2026-12-17: SAMR fined Kuaishou RMB 417M ($62M), froze new food-delivery merchant onboarding for 3 months, and levied RMB 3.27M personal fines on two executives over 3,740 unverified 'ghost' outlets (CONFIRMED_ACTION).",
   "current": {
-    "status": "Concluding public consultation in November 2026 on a sweeping Draft PRC Food Safety Law overhaul (154 to 191 articles) targeting online delivery and livestreaming platforms, following over RMB 3.6 billion in April platform fines and June anti-subsidy rules."
+    "status": "Concluding public consultation in November 2026 on a sweeping Draft PRC Food Safety Law overhaul (154 to 191 articles) targeting online delivery and livestreaming platforms, following over RMB 3.6 billion in April platform fines and June anti-subsidy rules.",
+    "latest_enforcement": "RMB 417M fine + 3-month food-delivery onboarding freeze on Kuaishou (2026-12-17)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "anti-involution-campaign",
       "type": "regulatory_enforcement",
-      "weight": 7.05,
+      "weight": 6.93,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -23,6 +24,18 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-18",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "SAMR fines Kuaishou RMB 417M ($62M) and freezes food-delivery onboarding for 3 months",
+      "detail": "Penalized Kuaishou over 3,740 unverified 'ghost' food-delivery vendors plus RMB 3.27M in executive fines; Kuaishou apologized and removed the outlets.",
+      "sources": [
+        "China Daily (2026-12-17)",
+        "Global Times (2026-12-17)",
+        "Caixin Global (2026-12-17)"
+      ]
+    },
     {
       "date": "2026-11-26",
       "headline": "Concluding public consultation in November 2026 on a sweeping Draft PRC Food Safety Law overhaul (154 to 191 articles) targeting online delivery and livestreaming platforms, following over RMB 3.6 billion in April platform fines and June anti-subsidy rules.",

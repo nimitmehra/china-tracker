@@ -4,19 +4,20 @@
   "type": "policy",
   "cluster": "economy",
   "created": "2026-11-29",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "plain_english_explainer": "China's unified green electricity trading system merges inter- and intra-provincial power grids so wind and solar from western provinces can be sold directly to eastern industrial hubs under market-clearing prices. It matters because it cuts renewable curtailment and lowers power costs for AI data centers and export factories, while exposing overbuilt solar/wind developers to spot-price competition.",
-  "summary": "2026-12-17: Cold wave pushed national electricity load to an all-time winter high of 1.453B kW (1.45 TW) on Dec 15 across 11 record-breaking grids; ~30 days of thermal coal stockpiles and cross-regional transfers prevented blackouts (CONFIRMED_ACTION).",
+  "summary": "2026-12-18: NDRC and NEA launched monthly tradeable 'zero-carbon electricity certificates' for nuclear power starting 2027 (1,000 kWh each, 2-yr validity, separate from renewable GECs) to give Chinese exporters verifiable low-carbon baseload proof ahead of EU CBAM (CONFIRMED_ACTION).",
   "current": {
     "status": "Inaugural 6.2B kWh unified green-power trade cleared Nov 26; NPC draft Renewable Energy Law and Jan 2027 NDRC spot-power rules shifting renewables from subsidies to market dispatch.",
-    "renewable_capacity": ">2,500 GW installed; bottleneck shifted to grid flexibility, storage & provincial coal-plant politics"
+    "renewable_capacity": ">2,500 GW installed; bottleneck shifted to grid flexibility, storage & provincial coal-plant politics",
+    "nuclear_certs": "Launching 2027 (1 cert = 1,000 kWh, 2-yr validity, separate from renewable GECs)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "anti-involution-campaign",
       "type": "subsidy_discipline",
-      "weight": 2.22,
+      "weight": 2.19,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -25,7 +26,7 @@
     {
       "to": "china-eu-cbam-probe",
       "type": "climate_trade_leverage",
-      "weight": 1.29,
+      "weight": 1.27,
       "directness": 2,
       "last_activated": "2026-12-08",
       "activation_count": 1,
@@ -78,6 +79,17 @@
         "NEA / China Daily (2026-12-16)",
         "Yicai Global (2026-12-16)",
         "Lianhe Zaobao (2026-12-16)"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "NDRC & NEA launch nuclear 'zero-carbon electricity certificates' for 2027",
+      "detail": "Issued monthly separately from renewable GECs to help steel, aluminum, battery, and EV exporters meet EU CBAM carbon-accounting rules.",
+      "sources": [
+        "Caixin Global (2026-12-18)",
+        "Mysteel (2026-12-18)"
       ]
     }
   ]

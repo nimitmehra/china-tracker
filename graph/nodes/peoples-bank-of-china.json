@@ -4,14 +4,16 @@
   "type": "institution",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-18",
   "plain_english_explainer": "China's central bank, which sets monetary policy, manages banking-system liquidity, oversees interest-rate benchmarks like the Loan Prime Rate (LPR), and guides the renminbi exchange rate. Its policy calibration determines whether credit flows revive domestic demand or stay constrained to protect commercial banks' thin net interest margins.",
-  "summary": "At a Dec 3 PBOC–IMF conference, Governor Pan Gongsheng warned that overseas AI infrastructure debt and shadow banking pose cross-border spillover risks, contrasting them with China's equity-funded AI firms while reaffirming a 'moderately loose' monetary stance and expanded tech-innovation financing.",
+  "summary": "2026-12-18: PBOC and HKEX rolled out new global yuan measures (cross-border financing, CGB collateral, e-CNY; yuan hit 30% of Jan–Nov goods trade) while a Reuters poll unanimously expects 1Y/5Y LPR held at 3.00%/3.50% for a 19th straight month amid thin bank margins and a ~346 bps US–China 10Y yield gap (CONFIRMED_ACTION / REPORTED).",
   "current": {
     "status": "Net RMB 300B 3-month outright reverse repo injection on Dec 4 (LPRs frozen at 3.00%/3.50%); favors targeted liquidity plumbing over broad rate cuts.",
     "interbank_deposit_rate": "1.25% (eff Dec 1)",
     "lpr_1y_5y": "3.00% / 3.50%",
-    "overnight_repo_anchor": "1.25%"
+    "overnight_repo_anchor": "1.25%",
+    "lpr_outlook": "1Y 3.00% / 5Y 3.50% unanimously seen held for 19th month (Dec 21)",
+    "yuan_trade_share": "30% of China's Jan–Nov 2026 goods trade settlements (PBOC data)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -27,7 +29,7 @@
     {
       "to": "pboc-iso-13133-cbdc-standard",
       "type": "global_standard_setting",
-      "weight": 2.38,
+      "weight": 2.34,
       "directness": 1,
       "last_activated": "2026-12-14",
       "activation_count": 1,
@@ -36,7 +38,7 @@
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "funding_cost_compression",
-      "weight": 1.88,
+      "weight": 1.85,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -44,6 +46,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-18",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "PBOC & HKEX expand global yuan plumbing as LPR stays frozen for 19th month",
+      "detail": "New cross-border yuan financing, HKEX CGB collateral, and e-CNY settlement steps lift yuan to 30% of goods trade, while wide US–China yield gap (~346 bps) boxes in domestic rate cuts.",
+      "sources": [
+        "Reuters (2026-12-18)",
+        "PBOC/HKEX releases (2026-12-18)"
+      ]
+    },
     {
       "date": "2026-12-09",
       "headline": "Caixin In Depth reported Hong Kong's Central Grade-A office vacancy fell to 7.2% amid hedge-fund leasing (Point72, Jane Street), expanded tax exemptions, and surging HKIA physical gold-bar custody inflows as global capital splits functions between HK (China equity/RMB/gold) and Singapore (FX/commodities).",
@@ -62,38 +75,6 @@
         "Caixin Global (2026-12-09)",
         "China Daily (2026-12-09)",
         "Chinese Embassy official notice (2026-12-09)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-05",
-      "headline": "PBOC Deputy Governor Xuan Changneng pledged domestic-demand and structural-tool support for the 15th FYP at the Dec 5 IMF Shanghai keynote; ICBC Singapore completed a local bond repo using PBOC offshore RMB bills.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Lianhe Zaobao (2026-12-05)",
-        "The Asian Banker (2026-12-05)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "PBOC Governor Pan Gongsheng warned at a PBOC–IMF forum of overseas AI debt/shadow-banking spillovers while pledging moderately loose policy and tech financing.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Reuters (2026-12-03)",
-        "Caixin Global (2026-12-03)",
-        "Lianhe Zaobao (2026-12-03)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-11-30",
-      "headline": "Big banks cut interbank demand deposit rate 1.4%->1.25% (eff Dec 1) to match PBOC's 1.25% overnight anchor; PBOC injected CNY 1.08T repos and vowed to prevent financial 'blow-ups' while lowering CD thresholds.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SCMP (2026-11-30)",
-        "Newsquawk (2026-11-30)",
-        "Investing.com (2026-11-30)"
       ],
       "significance": "high"
     }

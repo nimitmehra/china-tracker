@@ -4,9 +4,9 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "plain_english_explainer": "China's third and most advanced aircraft carrier, the Fujian is the first Chinese flattop equipped with an Electromagnetic Aircraft Launch System (EMALS) rather than a ski-jump ramp. Electromagnetic catapults allow the carrier to launch heavier stealth fighters and fixed-wing radar planes, closing a decades-long gap with U.S. Navy supercarriers.",
-  "summary": "2026-12-17: PLAN carrier Liaoning (CV-16) crossed 60+ consecutive days at sea (PLAN record), while CCTV and Janes confirmed KJ-700 AEW&C, J-15T fighters with YJ-15 supersonic anti-ship missiles, and Z-20F/Yu-12 ASW torpedoes closing carrier kill-chain gaps (CONFIRMED_ACTION).",
+  "summary": "2026-12-17: Post-Zhuhai analyses by USNI News and Janes detailed Fujian's full next-gen EMALS carrier air wing—J-35 stealth fighter, J-15T with YJ-15 anti-ship missile, KJ-600 flying radar, navalized JL-15 trainer, and Z-20F ASW helo (CONFIRMED_ACTION).",
   "current": {
     "status": "Commissioned Nov 5, 2025; Dec 12, 2026 footage showed first No. 3 waist EMALS launch with adjacent-track queuing ahead of FOC."
   },
@@ -15,7 +15,7 @@
     {
       "to": "type-076-sichuan",
       "type": "carrier_doctrine",
-      "weight": 7.05,
+      "weight": 6.93,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -24,7 +24,7 @@
     {
       "to": "central-military-commission",
       "type": "carrier_foc_milestone",
-      "weight": 1.38,
+      "weight": 1.36,
       "directness": 2,
       "last_activated": "2026-12-12",
       "activation_count": 1,
@@ -90,6 +90,18 @@
         "SCMP (2026-12-17)",
         "Global Times (2026-12-16)",
         "Janes (2026-12-16)"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "USNI News & Janes detail Fujian's full next-gen carrier air wing ecosystem",
+      "detail": "Pairing J-35 stealth fighters with organic KJ-600 AEW&C closes the PLAN's biggest carrier-aviation gap for blue-water strike.",
+      "sources": [
+        "USNI News (2026-12-17)",
+        "Janes (2026-12-17)",
+        "The War Zone (2026-12-17)"
       ]
     }
   ]

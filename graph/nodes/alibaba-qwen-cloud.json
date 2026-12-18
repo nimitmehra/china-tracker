@@ -4,9 +4,9 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-18",
   "plain_english_explainer": "Alibaba Cloud is China's largest cloud infrastructure provider, and its Qwen research team produces one of the world's most widely adopted families of open-weight large language models. It matters because Alibaba sits at the intersection of China's global open-source AI influence and the severe capital-allocation strain of funding massive power-intensive data centers amid a brutal domestic token price war.",
-  "summary": "2026-12-16: Alibaba Token Hub released real-time interactive 3D world model HappyOyster 1.5 (Dec 15) as offshore tech slid (9988.HK -1.97% to HK$82.10; 3033.HK -2.02%).",
+  "summary": "2026-12-18: Alibaba AI cloud ARR topped RMB 30B ($4.47B) three months early on HappyWan video demand, even as Alibaba, Tencent, and ByteDance push to trim Samsung/SK Hynix memory deals due to US GPU server bottlenecks (REPORTED).",
   "current": {
     "status": "On 2026-11-26, Alibaba sold $482M in ZTO Express shares—its second major divestment in two months—to sharpen capital focus on its Qwen3.8 model family, proprietary Zhenwu V900 silicon, and 20 GW global data-center buildout.",
     "equity_9988_hk": "HK$83.75 (-2.84% 1D, -23.24% 1M, 2026-12-04)",
@@ -19,6 +19,18 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-18",
+      "epistemic": "REPORTED",
+      "significance": "HIGH",
+      "headline": "Alibaba AI cloud ARR tops RMB 30B ($4.47B) while hyperscalers trim Korean memory deals",
+      "detail": "HappyWan daily revenue jumped 250% in a week (SCMP), while Alibaba/Tencent/ByteDance renegotiate Samsung/SK Hynix memory contracts (36Kr/The Information).",
+      "sources": [
+        "SCMP (2026-12-18)",
+        "36Kr (2026-12-18)",
+        "KED Global (2026-12-17)"
+      ]
+    },
     {
       "date": "2026-12-15",
       "headline": "Alibaba Token Hub launched real-time interactive 3D world model HappyOyster 1.5 (continuous 720p video + audio) as 9988.HK slipped -1.97%.",
@@ -38,27 +50,6 @@
         "Yicai Global / Caixin Global (2026-12-14)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "Upper-tier Qwen shifts to custom commercial licenses; SCMP audit finds 20x video AI 'retry tax' — Alibaba joined peers in gating flagship weights under custom commercial terms (CORROBORATED_PATTERN), while an SCMP audit of HappyWan/Seedance found sub-20% usable yields creating up to 20x effective cost (REPORTED). BABA 9988.HK -10.02% 1M.",
-      "epistemic": "CORROBORATED_PATTERN",
-      "sources": [
-        "Artificial Analysis (2026-12-12)",
-        "SCMP (2026-12-13)",
-        "market-data.json (2026-12-11)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "Alibaba CEO Eddie Wu unified DingTalk, QwenWork, Qoder, and Lingyang into an Enterprise AI division under Alibaba Token Hub (led by Chen Yusen) Dec 9; 9988.HK -0.58% (HK$85.30, -15.21% 1M).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SCMP (2026-12-09)",
-        "Yicai Global (2026-12-09)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [

@@ -1,0 +1,59 @@
+{
+  "id": "china-pakistan-maritime-dialogue",
+  "name": "China–Pakistan Maritime Cooperation Dialogue (IOR)",
+  "type": "bilateral_mechanism",
+  "cluster": "sasia_influence",
+  "created": "2026-12-18",
+  "last_updated": "2026-12-18",
+  "plain_english_explainer": "The China–Pakistan Dialogue on Maritime Cooperation is a recurring bilateral diplomatic and security mechanism co-chaired by China's Foreign Ministry Department of Boundary and Ocean Affairs and Pakistan's Foreign Ministry. Held in Islamabad on December 17, 2026—just 48 hours after Beijing's inaugural maritime dialogue with Sri Lanka—the 6th round expanded coordination on Indian Ocean security, Gwadar/CPEC port development, offshore energy, and maritime tech. Together, these institutionalized talks signal a coordinated Chinese push to anchor its Indian Ocean footprint on both flanks of India.",
+  "summary": "2026-12-17: China and Pakistan held their 6th Maritime Cooperation Dialogue in Islamabad (48h after Beijing's inaugural Sri Lanka maritime dialogue), expanding Indian Ocean security, Gwadar/CPEC port, and energy coordination with a 7th round set for China in 2027 (CONFIRMED_ACTION).",
+  "current": {
+    "latest_round": "6th Dialogue in Islamabad (2026-12-17), co-chaired by MFA DG Hou Yanqi & Pak AFS Dr. Mohammad Faisal",
+    "next_round": "7th round scheduled in China (2027)",
+    "regional_context": "Held 48h after inaugural China–Sri Lanka maritime dialogue (Dec 15)"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "cpec-2-0",
+      "type": "ior_port_security_alignment",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-18",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): 6th Islamabad maritime dialogue (Dec 17) expanded Gwadar/CPEC port and IOR security coordination."
+    },
+    {
+      "to": "chinese-ior-dual-use-survey-fleet",
+      "type": "ior_dual_flank_footprint",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-18",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Held 48h after inaugural Sri Lanka maritime dialogue, expanding Beijing's IOR diplomatic-maritime footprint."
+    },
+    {
+      "to": "hangor-class-submarines",
+      "type": "naval_cooperation_anchor",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-18",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Institutionalizes annual China–Pakistan maritime security talks alongside Hangor submarine program."
+    }
+  ],
+  "signals": [
+    {
+      "date": "2026-12-18",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "6th China–Pakistan Maritime Cooperation Dialogue deepens IOR security & Gwadar port ties",
+      "detail": "Convened Dec 17 in Islamabad 48h after inaugural Sri Lanka talks; agreed to expand maritime security, Gwadar-linked CPEC ports, offshore energy, and maritime tech.",
+      "sources": [
+        "PRC MFA (2026-12-18)",
+        "Dawn (2026-12-18)",
+        "The Hindu (2026-12-18)"
+      ]
+    }
+  ]
+}

@@ -4,9 +4,9 @@
   "type": "arena",
   "cluster": "wider_world",
   "created": "2026-11-29",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "plain_english_explainer": "Taiwan's domestic electoral balance between the independence-leaning Democratic Progressive Party (DPP) and the Beijing-friendly Kuomintang (KMT) directly shapes Beijing's cross-strait coercion versus United Front outreach. It matters because local mayoral races serve as a mid-term referendum ahead of the 2028 presidential election, while energy votes determine Taiwan's resilience against a potential PLA blockade.",
-  "summary": "2026-12-17: Taiwan and Japan signed the 5-pillar Economic Framework Agreement (Dec 16), drawing formal Beijing MFA protest Dec 17 (CONFIRMED_ACTION); KMT's Lu Shiow-yen met Chair Cheng Li-wun post-election while Taipei officials dismissed Xi–Trump Miami dinner (REPORTED); ECFA/Joint Sword red-lines unchanged.",
+  "summary": "2026-12-17/18: US State Dept rejected Xinhua's Miami Xi–Trump Taiwan quote as 'inaccurate'; Taiwan received 3 new F-16V Block 70 jets as daily PLA sorties stayed low (3 aircraft, 7 ships); Honduras Congress voted >80% for a Taiwan friendship group (CONFIRMED_ACTION).",
   "current": {
     "counter_infiltration": "MAC stripped 132 citizens of Taiwan status since Jan 2025 for holding PRC IDs (Xiamen loan-scam pipeline)",
     "nuclear_policy": "Taiwan Cabinet approved draft bills dropping 'nuclear-free homeland' clause (executing Nov 28 referendum)",
@@ -20,15 +20,15 @@
       "status": "watching",
       "last_checked": "2026-12-17",
       "note": "No new ECFA tariff cuts or Joint Sword drill; CCG Zhujiajian patrolled east of Taiwan (Nov 30) while PLA air sorties dropped near zero (0 Nov 29; 3 Nov 30).",
-      "note_2026-12-16": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills; 17th Twin-City Forum proceeded Dec 16 (2 MOUs; Chiang urged fewer PLA sorties) despite MAC ban on Shanghai TAO chiefs (CONFIRMED_ACTION).",
-      "note_2026-12-17": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills in 36h; Taiwan–Japan EFA signed Dec 16 drawing formal Beijing MFA protest Dec 17 (CONFIRMED_ACTION)."
+      "note_2026-12-17": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills in 36h; Taiwan–Japan EFA signed Dec 16 drawing formal Beijing MFA protest Dec 17 (CONFIRMED_ACTION).",
+      "note_2026-12-18": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills in 36h; US State Dept rejected Xinhua Miami Taiwan readout as 'inaccurate' and Taiwan received 3 F-16V jets amid low 3-sortie PLA tempo (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "nvidia-china-corridor",
       "type": "enforces",
-      "weight": 4.23,
+      "weight": 4.16,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -37,7 +37,7 @@
     {
       "to": "luzon-strait-bashi-channel",
       "type": "blockade_resilience",
-      "weight": 2.22,
+      "weight": 2.19,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -46,7 +46,7 @@
     {
       "to": "china-maritime-militia",
       "type": "gray_zone_quarantine",
-      "weight": 1.88,
+      "weight": 1.85,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -64,17 +64,6 @@
         "Taiwan MND (2026-12-15)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "Taiwan Defense Minister Wellington Koo and NCC open probe into 47 unauthorized rooftop GEODNET RTK stations (BeiDou/Qianxun-linked, recruited via $500/yr Facebook ads) over potential PLA missile/drone targeting.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SCMP (2026-12-15)",
-        "Taipei Times (2026-12-15)",
-        "CNA / Taiwan News (2026-12-15)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
@@ -86,15 +75,15 @@
   ],
   "signals": [
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "epistemic": "CONFIRMED_ACTION",
       "significance": "HIGH",
-      "headline": "Taiwan–Japan EFA draws Beijing MFA protest; KMT's Lu Shiow-yen meets Chair Cheng Li-wun",
-      "detail": "Beijing protested the Dec 16 Taiwan–Japan EFA on Dec 17; domestically, KMT 2028 contender Lu Shiow-yen met Chair Cheng Li-wun while a Taiwan security official told Taipei Times Beijing won 'no gains' at Miami.",
+      "headline": "US rejects Beijing's Miami Taiwan readout; Taiwan receives 3 F-16V jets; Honduras votes >80% for Taiwan group",
+      "detail": "State Dept called Xinhua's Trump quote 'inaccurate'; ROCAF received 3 Block 70 F-16Vs at Taitung amid low 3-aircraft PLA daily sorties; TPP floated open 2028 nomination.",
       "sources": [
-        "Taipei Times (2026-12-16/17)",
-        "Focus Taiwan (2026-12-17)",
-        "Reuters / CNA (2026-12-17)"
+        "The Guardian (2026-12-18)",
+        "Focus Taiwan (2026-12-18)",
+        "Taiwan MND (2026-12-17)"
       ]
     }
   ]

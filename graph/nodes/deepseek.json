@@ -4,9 +4,9 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "plain_english_explainer": "DeepSeek is a Hangzhou frontier AI laboratory spun out of a quantitative hedge fund that specializes in ultra-low-cost, open-weight Mixture-of-Experts and reasoning models. It matters because its aggressive open releases and low API pricing repeatedly compress global AI monetization margins while demonstrating China's ability to train near-frontier models despite US GPU export controls.",
-  "summary": "2026-12-17: DeepSeek was named a defendant alongside Alibaba, Moonshot AI, and Z.ai in a Dec 16 four-state US federal lawsuit seeking safety-audit injunctions on frontier AI models (CONFIRMED_ACTION); full flagship V4 Ascend-only open-weight release remains pending.",
+  "summary": "2026-12-17/18: US Commerce Sec. Lutnick testified Trump's trade team blocked adding DeepSeek to the Entity List to protect Beijing talks, while France's Mistral 5 Flash (co-trained with Nvidia, score 40.4) matched DeepSeek V4.1 Flash (40.6) on Artificial Analysis (CONFIRMED_ACTION).",
   "current": {
     "status": "3-tier safety policy (Dec 3) raises closed-source bar for L3 frontier models; DeepInfer live on Ascend 950DT; full V4 open weights still pending.",
     "ipo_report": "Reportedly preparing Shanghai STAR Market IPO at $250B valuation (early Feb 2027 filing, REPORTED)",
@@ -25,15 +25,15 @@
       ],
       "added": "2026-11-26",
       "last_checked": "2026-12-17",
-      "note_2026-12-16": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No full flagship V4 open-weight release or independent Ascend-only inference-cost audit in 36h.",
-      "note_2026-12-17": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No full flagship V4 open-weight release or independent Ascend-only inference-cost audit in 36h; DeepSeek was named defendant in Dec 16 four-state US AI safety lawsuit (CONFIRMED_ACTION)."
+      "note_2026-12-17": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No full flagship V4 open-weight release or independent Ascend-only inference-cost audit in 36h; DeepSeek was named defendant in Dec 16 four-state US AI safety lawsuit (CONFIRMED_ACTION).",
+      "note_2026-12-18": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No full flagship V4 open-weight release or Ascend-only inference-cost audit in 36h; Lutnick testified Dec 17 US trade team blocked Entity List addition (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "nvidia-china-corridor",
       "type": "efficiency_shock",
-      "weight": 9.26,
+      "weight": 9.11,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 5,
@@ -42,7 +42,7 @@
     {
       "to": "huawei-ascend-ecosystem",
       "type": "native_inference_stack",
-      "weight": 7.25,
+      "weight": 7.13,
       "directness": 1,
       "last_activated": "2026-12-15",
       "activation_count": 3,
@@ -51,7 +51,7 @@
     {
       "to": "alibaba-qwen-cloud",
       "type": "open_weight_competition",
-      "weight": 7.05,
+      "weight": 6.93,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -69,26 +69,6 @@
         "VentureBeat / WSJ / Bloomberg (2026-12-14/15)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "DeepSeek is reportedly preparing a Shanghai STAR Market IPO at a $250B valuation (early Feb 2027 filing, ~3x its Oct 2026 valuation) to fund domestic compute clusters.",
-      "epistemic": "REPORTED",
-      "sources": [
-        "SCMP (2026-12-10)",
-        "Lianhe Zaobao / CNA (2026-12-11)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "DeepSeek added embodied-intelligence (robotics) alignment tracks to its career portal (Dec 9), pairing its reasoning models with founder Liang Wenfeng's stakes in Unitree Robotics and Shanghai Wenyu Wali Technology.",
-      "epistemic": "REPORTED",
-      "sources": [
-        "Yicai Global (2026-12-09)",
-        "36Kr (2026-12-09)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
@@ -105,15 +85,15 @@
   ],
   "signals": [
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "epistemic": "CONFIRMED_ACTION",
       "significance": "HIGH",
-      "headline": "DeepSeek named defendant in four-state US federal AI safety lawsuit",
-      "detail": "Attorneys general of KY, NH, NM, and RI sued DeepSeek, Alibaba, Moonshot AI, Z.ai, and 5 US labs on Dec 16 seeking injunctions halting frontier model releases without third-party safety audits.",
+      "headline": "Lutnick testifies US trade team blocked DeepSeek Entity List addition; Mistral 5 Flash matches V4.1 Flash",
+      "detail": "Senate Banking testimony (Dec 17) revealed Bessent/Greer blocked DeepSeek blacklisting during China talks; Mistral 5 Flash (40.4) narrowed Western open-weight gap to DeepSeek V4.1 Flash (40.6).",
       "sources": [
-        "CBS News (2026-12-16)",
-        "NPR / Reuters (2026-12-16)",
-        "SCMP (2026-12-16)"
+        "PBS NewsHour (2026-12-17)",
+        "SCMP (2026-12-18)",
+        "Mistral AI / TechCrunch (2026-12-17)"
       ]
     }
   ]

@@ -1,0 +1,50 @@
+{
+  "id": "philippines-sara-duterte-ouster",
+  "name": "Philippine Senate Ouster of VP Sara Duterte (15–4)",
+  "type": "geopolitical_flashpoint",
+  "cluster": "wider_world",
+  "created": "2026-12-18",
+  "last_updated": "2026-12-18",
+  "plain_english_explainer": "On December 17, 2026, the Philippine Senate—sitting as an impeachment court—voted 15–4 to convict Vice President Sara Duterte of unexplained wealth and constitutional violations, removing her from office and banning her from public office for life. The first vice-presidential impeachment conviction in Philippine history ends her 2028 presidential front-runner bid. Strategically, it neutralizes Beijing's primary pro-China political counterweight in Manila and consolidates President Marcos Jr.'s pro-U.S. defense alignment and base access facing Taiwan and the South China Sea.",
+  "summary": "2026-12-17: Philippine Senate voted 15–4 (1 abstention) to convict and permanently ban VP Sara Duterte from public office, ending her 2028 presidential bid and consolidating President Marcos Jr.'s pro-U.S. South China Sea and Taiwan-facing defense posture (CONFIRMED_ACTION).",
+  "current": {
+    "verdict": "Convicted 15–4 (1 abstention) on 2026-12-17; removed and barred from public office for life",
+    "strategic_impact": "Neutralizes Beijing's primary pro-China political counterweight in Manila ahead of 2028 elections",
+    "beijing_reaction": "No official MFA statement within 36h window"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "china-maritime-militia",
+      "type": "manila_deterrence_consolidation",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-18",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Philippine Senate 15–4 conviction of VP Duterte removes Beijing's key Manila counterweight, cementing Marcos Jr.'s pro-US SCS posture."
+    },
+    {
+      "to": "luzon-strait-bashi-channel",
+      "type": "edca_base_alignment",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-18",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Consolidates pro-US base access facing Taiwan and Luzon Strait."
+    }
+  ],
+  "signals": [
+    {
+      "date": "2026-12-18",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "Philippine Senate convicts and permanently bans VP Sara Duterte (15–4)",
+      "detail": "First VP impeachment conviction in Philippine history removes Duterte immediately and bars her from 2028 presidential run, cementing Marcos Jr.'s pro-US defense alignment.",
+      "sources": [
+        "France 24 (2026-12-17)",
+        "PBS NewsHour (2026-12-17)",
+        "The Guardian (2026-12-17)"
+      ]
+    }
+  ]
+}

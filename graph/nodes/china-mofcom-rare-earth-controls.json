@@ -4,7 +4,7 @@
   "type": "commodity_chokepoint",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-18",
   "plain_english_explainer": "MOFCOM is China's central trade ministry that administers export licenses and dual-use technology controls across global supply chains. Because China controls roughly 90% of global rare-earth refining and supplies ~85% of India's permanent magnets, MOFCOM licensing decisions directly dictate production risk for Indian EV, wind, and defense manufacturers.",
   "summary": "Nov 2026 baseline (07-india-china-direct): As of November 2026, MOFCOM extended its temporary suspension of secondary rare-earth export curbs by only two months to January 10, 2027, while maintaining strict export licensing on heavy rare earths vital for permanent magnets.",
   "current": {
@@ -27,7 +27,8 @@
       "note_2026-12-14": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular in 36h; Jan 10, 2027 cliff intact as Hyderabad magnet plant hits scheduled Dec 14 launch.",
       "note_2026-12-15": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular in 36h; Jan 10, 2027 cliff intact as India inaugurated its 500-TPA Hyderabad REPM plant Dec 14 (25–30% cost premium vs. China).",
       "note_2026-12-16": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular in 36h; Jan 10, 2027 suspension cliff intact as India hosted inaugural ACITI summit Dec 15.",
-      "note_2026-12-17": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular in 36h; Jan 10, 2027 suspension cliff intact (Brazil weighing US-bound rare-earth curbs REPORTED; India–EU FTA signed Dec 16 CONFIRMED_ACTION)."
+      "note_2026-12-17": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular in 36h; Jan 10, 2027 suspension cliff intact (Brazil weighing US-bound rare-earth curbs REPORTED; India–EU FTA signed Dec 16 CONFIRMED_ACTION).",
+      "note_2026-12-18": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular in 36h; Jan 10, 2027 suspension cliff intact (India detailed ₹500-cr IIT Kanpur military drone hub Dec 18, CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -43,7 +44,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "export_control_escalation",
-      "weight": 3.64,
+      "weight": 3.58,
       "directness": 1,
       "last_activated": "2026-11-28",
       "activation_count": 2,
