@@ -4,7 +4,7 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "plain_english_explainer": "Alibaba Cloud is China's largest cloud infrastructure provider, and its Qwen research team produces one of the world's most widely adopted families of open-weight large language models. It matters because Alibaba sits at the intersection of China's global open-source AI influence and the severe capital-allocation strain of funding massive power-intensive data centers amid a brutal domestic token price war.",
   "summary": "2026-12-18: Alibaba AI cloud ARR topped RMB 30B ($4.47B) three months early on HappyWan video demand, even as Alibaba, Tencent, and ByteDance push to trim Samsung/SK Hynix memory deals due to US GPU server bottlenecks (REPORTED).",
   "current": {
@@ -19,6 +19,17 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-19",
+      "headline": "Named in 4-state US AI safety lawsuit (CONFIRMED_ACTION); Tencent's WorkBuddy integrated Alibaba's 2.4T-parameter Qwen4-Max while Alibaba/Tencent/ByteDance moved to cut foreign DRAM/NAND contracts (REPORTED).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "CBS News (2026-12-19)",
+        "Pandaily (2026-12-19)",
+        "36Kr (2026-12-18)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-18",
       "epistemic": "REPORTED",

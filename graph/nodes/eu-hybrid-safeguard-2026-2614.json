@@ -4,7 +4,7 @@
   "type": "macro_pillar",
   "cluster": "wider_world",
   "created": "2026-11-26",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "plain_english_explainer": "This European Commission trade regulation imposes strict quantitative border caps on imported hybrid vehicles (HEVs, PHEVs, and MHEVs) entering the EU under WTO safeguard rules. It matters because it closes the major tariff loophole Chinese automakers used after Brussels levied up to 45% anti-subsidy duties on pure electric cars, blocking excess units outright rather than merely taxing them.",
   "summary": "2026-12-11: French FM Jean-Noël Barrot warned Wang Yi in Beijing (Dec 10) that the EU's ~€1B/day China trade deficit is 'unsustainable' and pressed on Ukraine and Strait of Hormuz reopening; MOFCOM has still issued no retaliatory duties.",
   "current": {
@@ -23,14 +23,9 @@
         "byd"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-17",
-      "note_2026-12-12": "UNCHANGED ON RETALIATION (ACTIVE): No new MOFCOM retaliatory duties in 36h; Beijing limited its response to rhetorical pushback on DiversifyEU.",
-      "note_2026-12-13": "UNCHANGED ON RETALIATION (ACTIVE): No new MOFCOM retaliatory duties in 36h.",
-      "note_2026-12-14": "UNCHANGED ON RETALIATION (ACTIVE): No new MOFCOM retaliatory duties in 36h; Xi-EU Miami G20 talks yielded no tariff rollback.",
-      "note_2026-12-15": "UNCHANGED ON RETALIATION (ACTIVE): Xi–Macron Miami G20 talks yielded no EU tariff rollback and no new MOFCOM retaliatory duties in 36h.",
-      "note_2026-12-16": "UNCHANGED ON RETALIATION (ACTIVE): No new MOFCOM retaliatory duties in 36h.",
-      "note_2026-12-17": "UNCHANGED ON RETALIATION (ACTIVE): No new MOFCOM retaliatory duties in 36h; Beijing told Euronews EU–China cooperation 'outweighs competition.'",
-      "note_2026-12-18": "UNCHANGED ON RETALIATION (ACTIVE): No new MOFCOM retaliatory duties in 36h; Chinese state media pitched EU–China green cooperation while US House passed H.R. 8730 (405–7) sending 2042 connected-car ban to Trump."
+      "last_checked": "2026-12-19",
+      "note_2026-12-18": "UNCHANGED ON RETALIATION (ACTIVE): No new MOFCOM retaliatory duties in 36h; Chinese state media pitched EU–China green cooperation while US House passed H.R. 8730 (405–7) sending 2042 connected-car ban to Trump.",
+      "note_2026-12-19": "UNCHANGED ON RETALIATION (ACTIVE): No new MOFCOM retaliatory duties in 36h; Nov green-tech exports surged +63.4% YoY on rebate-cut front-loading while BYD/CATL slid 12%–13% 1M."
     }
   ],
   "top_edges": [
@@ -45,6 +40,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-19",
+      "headline": "Nov 'New Three' (EV/battery/solar) exports surged 63.4% YoY to $27.2B on rebate-cut front-loading even as BYD (-13.05% 1M) and CATL (-12.48% 1M) slid on US/EU barriers; no MOFCOM retaliation.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Caixin Global (2026-12-18)",
+        "ISI Markets (2026-12-18)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-11",
       "headline": "French FM Jean-Noël Barrot warned Wang Yi in Beijing (Dec 10) that the EU's ~€1B/day China deficit is 'unsustainable' and urged Ukraine restraint and Hormuz reopening; no MOFCOM retaliatory duties.",
@@ -67,16 +72,6 @@
     }
   ],
   "historical_summaries": [
-    {
-      "period": "2026-12",
-      "summary": "EU Commission Regulation 2026/2614 took effect Dec 1, 2026 (191,780-unit 200-day hard quota on China-built hybrids); MOFCOM reserved WTO dispute/compensation rights without immediate retaliatory duties.",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
-      "summary": "Vice Premier He Lifeng held Dec 5 videolink talks with French FM Roland Lescure (at Paris's request) and Ding Xuexiang addressed the Zhengzhou-Luxembourg Air Silk Road Forum, signaling bilateral stabi",
-      "signal_count": 1
-    },
     {
       "period": "2026-12",
       "summary": "Polish PM Donald Tusk and German FM Johann Wadephul arrived in Beijing (Dec 7–9) linking EU–China trade/tariffs to Ukraine peace leverage; no MOFCOM retaliation to Dec 1 hybrid cap or Dec 4 tyre dutie",

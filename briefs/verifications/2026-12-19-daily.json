@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-19",
+  "edition": "daily",
+  "status": "PASS",
+  "claims_checked": 68,
+  "critical_issues": [],
+  "minor_issues": [
+    "Takeaway 3: Refined 'November tax revenue and government spending' to 'November government revenue and spending' so it accurately reflects China's Ministry of Finance general public budget revenue (which includes tax and non-tax income).",
+    "Takeaway 4: Refined 'shipping firms moving Iranian oil' to 'shipping firms and brokers moving Iranian oil' to accurately cover sanctioned Indian customs brokers and Pakistani petroleum importers alongside vessel managers.",
+    "Section III Markets table header: Updated 'Move (1D / 1M)' to 'Move (1D / 1W or 1M)' so the explicitly labeled 1W moves for Nvidia (+10.73%) and Brent Crude (+6.19%) match the column header cleanly.",
+    "Section III Markets table (China 10Y Bond Yield): Added brief plain-English clarification ('pushing yields down as bond prices rise') so general readers immediately see the inverse price-yield relationship.",
+    "Python linter warning noted: Total brief length is 3,352 words (slightly above the 3,200-word target cap, non-critical)."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9.5,
+  "word_count": 3359,
+  "render_stats": {
+    "total_words": 3352,
+    "total_points": 14,
+    "max_point_words": 168,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 1
+  },
+  "elapsed_s": 262.6
+}

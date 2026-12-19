@@ -16,7 +16,7 @@
     {
       "to": "nvidia-china-corridor",
       "type": "domestic_ai_substitution",
-      "weight": 2.38,
+      "weight": 2.34,
       "directness": 1,
       "last_activated": "2026-12-15",
       "activation_count": 1,
@@ -25,7 +25,7 @@
     {
       "to": "smic",
       "type": "domestic_fab_constraint",
-      "weight": 2.38,
+      "weight": 2.34,
       "directness": 1,
       "last_activated": "2026-12-15",
       "activation_count": 1,

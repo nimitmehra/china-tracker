@@ -5,7 +5,7 @@
   "camp_b": "Commercial interdependence keeps trade flowing ($105.93B 9M-2026 deficit) while tactical border/flight normalization stabilizes bilateral business",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "summary": "Weekly audit (Dec 12) maintains leaning_a: MOFCOM's Jan 10 and Jan 27, 2027 critical-mineral cliffs remain intact with no new waivers ahead of India's Dec 14 Hyderabad magnet plant launch, even as allied rare-earth projects advance.",
   "evidence_for_a": [
     {
@@ -137,7 +137,12 @@
     "2026-12-15: India–US Interim Trade Agreement (17% tariff vs. 20%+ China; 1,850+ categories exempt) and Hyderabad 500-TPA REPM plant launch (Dec 14) build hedges, though a 25–30% magnet cost premium preserves near-term Chinese leverage (CONFIRMED_ACTION).",
     "2026-12-16 (CONFIRMED_ACTION): India hosted the inaugural Australia–Canada–India (ACITI) Leaders' Summit at Miami G20 to map non-China semiconductor and critical-mineral supply chains.",
     "2026-12-17 [CONFIRMED_ACTION]: India and EU signed landmark FTA in Brussels (Dec 16) slashing tariffs on >99% of Indian exports and upgrading the TTC to build non-China solar, battery, and pharma supply chains.",
-    "2026-12-18 [CONFIRMED_ACTION]: India detailed its ₹500-cr IIT Kanpur National Military Drone Technology Hub to cut Chinese component reliance; China agreed to review 3 Thai LMC proposals on 50 polluting Shan State mines risking Yunnan mineral-inflow friction."
+    "2026-12-18 [CONFIRMED_ACTION]: India detailed its ₹500-cr IIT Kanpur National Military Drone Technology Hub to cut Chinese component reliance; China agreed to review 3 Thai LMC proposals on 50 polluting Shan State mines risking Yunnan mineral-inflow friction.",
+    {
+      "date": "2026-12-19",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "Beijing's MFA reacted guardedly to India's US, EU, and Canada trade pacts while state media flagged New Delhi's supply-chain diversification push."
+    }
   ],
   "falsifiers": {
     "favors_a_if": [

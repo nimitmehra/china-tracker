@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "plain_english_explainer": "CMEC is China's strategic corridor linking landlocked Yunnan province to the Bay of Bengal via oil-gas pipelines, planned railways, and the Kyaukphyu deep-sea port and Special Economic Zone in Myanmar's Rakhine State. It gives Beijing vital Indian Ocean access bypassing the Malacca Strait, making Myanmar's civil war a direct threat to Chinese energy security.",
   "summary": "2026-12-12: Mandalay anti-junta fighters (Myingyan PDF) destroyed a regime guard post protecting a China–Myanmar oil/gas pipeline offtake station near Taung Tha (Irrawaddy, REPORTED), triggering junta airstrikes; no Arakan Army breach at Kyaukphyu.",
   "current": {
@@ -22,17 +22,18 @@
         "chinese-ior-dual-use-survey-fleet"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-17",
+      "last_checked": "2026-12-19",
       "note_2026-12-16": "UNCHANGED ON ARAKAN ARMY / RAKHINE BREACH (WATCHING): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines in 36h despite intensified junta airstrikes; US DOJ/OFAC targeted Chinese telecom enablers of Myanmar's Tai Chang scam hubs (CONFIRMED_ACTION).",
       "note_2026-12-17": "UNCHANGED ON ARAKAN ARMY / RAKHINE BREACH (WATCHING): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines in 36h; AA tightened Sittwe siege and rejected junta disarmament call Dec 16.",
-      "note_2026-12-18": "UNCHANGED ON ARAKAN ARMY / RAKHINE BREACH (WATCHING): No AA breach of Kyaukphyu port or Rakhine pipelines in 36h; China agreed Dec 18 to review Thai LMC proposals on 50 polluting Shan State mines."
+      "note_2026-12-18": "UNCHANGED ON ARAKAN ARMY / RAKHINE BREACH (WATCHING): No AA breach of Kyaukphyu port or Rakhine pipelines in 36h; China agreed Dec 18 to review Thai LMC proposals on 50 polluting Shan State mines.",
+      "note_2026-12-19": "UNCHANGED ON ARAKAN ARMY / RAKHINE BREACH (WATCHING): No AA breach of Kyaukphyu port or Rakhine pipelines in 36h."
     }
   ],
   "top_edges": [
     {
       "to": "cpec-2-0",
       "type": "malacca_bypass_pair",
-      "weight": 6.93,
+      "weight": 6.82,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -40,6 +41,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-19",
+      "headline": "Naypyitaw Chinese consumer expo underwhelmed local shoppers while US targeted Myanmar scam-syndicate telecoms and border 'conflict tin' friction persisted.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "The Irrawaddy (2026-12-18/19)"
+      ],
+      "significance": "low"
+    },
     {
       "date": "2026-12-16",
       "headline": "US DOJ indicted & OFAC sanctioned Chinese national Wu Huagang and Laos Mobile Communications for bridging telecom/VPNs into Myanmar's Tai Chang scam hubs; Myanmar topped 2026 Global Conflict Index.",

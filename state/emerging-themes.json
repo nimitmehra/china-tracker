@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,24 +13,24 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-18",
-      "brief_appearances_14d": 21,
+      "last_seen": "2026-12-19",
+      "brief_appearances_14d": 22,
       "urgency": "high",
       "summary": "MAC barred Shanghai TAO leaders ahead of Dec 16 Twin-City Forum; Taiwan Democracy Foundation tightened >NT$1M grant vetting over KMT Chair Cheng Li-wun's China-trip bid amid KMT 'red, not blue' revolt (CONFIRMED_ACTION).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race.",
-      "latest_development": "US State Dept rejected Xinhua's Miami Xi–Trump Taiwan quote as 'inaccurate' (Dec 17–18); Taiwan received 3 new F-16V Block 70 jets amid low 3-sortie PLA tempo; Honduras Congress voted >80% for Taiwan friendship group."
+      "latest_development": "Trump called Taiwan-made chips 'made in China' (MOFA rebutted); US Congress passed PORCUPINE Act; KMT decoupled NT$235.7B cash handout; NSB flagged 630+ PRC debt-trap espionage venues."
     },
     {
       "id": "iran-us-conflict-china-oil-sanctions",
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-18",
-      "brief_appearances_14d": 20,
+      "last_seen": "2026-12-19",
+      "brief_appearances_14d": 21,
       "urgency": "high",
       "summary": "US Treasury Sec. Bessent declared Dec 12 the naval blockade halted Iranian crude exports to China (corroborated by Iran International: loadings stopped post-Oct, non-oil trade -70% YoY); Brent plunged -7.92% 1D to $83.04/bbl as Iran's president signaled readiness to end the war (CONFIRMED_ACTION).",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions.",
-      "latest_development": "IRGC Hormuz mine strikes pushed Brent near $90 before US Energy Sec. Wright confirmed early commercial talks to send US crude to Chinese refineries, pulling Brent -2.92% to $87.04/bbl; projectile sank Chinese-linked MT Lilac off Djibouti."
+      "latest_development": "US Operation Economic Outcast sanctioned China's Shanghai Breeze Shipping plus Indian, Pakistani, and UAE firms over Iranian petrochemicals, lifting Brent to $90.02/bbl."
     },
     {
       "id": "china-antitrust-foreign-mncs",
@@ -524,36 +524,36 @@
       "title": "Four US States Sue Alibaba, DeepSeek, Moonshot AI & Z.ai Over Frontier AI Safety",
       "status": "event_section",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-19",
+      "brief_appearances_14d": 2,
       "urgency": "high",
       "summary": "Attorneys general from KY, NH, NM, and RI sued 9 AI labs including Alibaba, DeepSeek, Moonshot AI, and Z.ai in federal court (Dec 16) seeking injunctions halting frontier releases without third-party safety audits (CONFIRMED_ACTION).",
       "china_angle": "First coordinated US state-level legal bid to impose binding safety injunctions on Chinese open-weight AI labs and their US cloud/API distributors.",
-      "latest_development": "Suit filed Dec 16 in Rhode Island federal court; analysts report Beijing is 'not ready' for bilateral AI guardrail talks."
+      "latest_development": "Four US state AGs' federal suit against Alibaba, DeepSeek, Moonshot AI, and Zhipu alongside US labs drew wide coverage Dec 18–19 (CONFIRMED_ACTION)."
     },
     {
       "id": "us-cecc-labubu-uflpa-consumer-brands",
       "title": "US CECC Flags Pop Mart Labubu Dolls for Xinjiang Forced-Labor (UFLPA) Scrutiny",
-      "status": "watching",
+      "status": "event_section",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18",
-      "brief_appearances_14d": 2,
+      "last_seen": "2026-12-19",
+      "brief_appearances_14d": 3,
       "urgency": "medium",
       "summary": "US CECC's 25th annual report (Dec 17) flagged viral Pop Mart Labubu dolls over isotopic testing linking cotton to Xinjiang under UFLPA (CONFIRMED_ACTION).",
       "china_angle": "Extends US forced-labor enforcement scrutiny from bulk industrial inputs to China's fastest-growing consumer-culture soft-power exports.",
-      "latest_development": "Hong Kong and Macau governments issued coordinated Dec 18 rebukes of the US CECC 25th Annual Report."
+      "latest_development": "Hong Kong issued a 4,444-word Dec 18 rebuttal of the US CECC 25th annual report ahead of CE John Lee's Dec 20–22 Beijing duty visit (promoted to event_section at 3 appearances)."
     },
     {
       "id": "china-nuclear-tech-2035-policy",
       "title": "13-Ministry 2035 Nuclear-Tech Application Blueprint & Xeonova $149M Fusion Round",
-      "status": "watching",
+      "status": "event_section",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18",
-      "brief_appearances_14d": 2,
+      "last_seen": "2026-12-19",
+      "brief_appearances_14d": 3,
       "urgency": "medium",
       "summary": "CAEA and 12 ministries issued 2030/2035 nuclear-technology application policy (medical isotopes, radiation detectors, ray sources; CONFIRMED_ACTION) alongside Xeonova's $149M FRC fusion Series A (REPORTED).",
       "china_angle": "Extends Beijing's localization push beyond power reactors into medical radioisotopes and alternative commercial fusion pathways.",
-      "latest_development": "NDRC & NEA also launched tradeable nuclear 'zero-carbon electricity certificates' for 2027 (separate from renewable GECs) to buffer Chinese exporters against EU CBAM (Dec 18)."
+      "latest_development": "13 ministries led by CAEA/NDRC issued 2035 non-power nuclear roadmap while NDRC/NEA launched nationwide Nuclear Zero-Carbon Power Certificates effective Jan 1, 2027 (promoted to event_section at 3 appearances)."
     },
     {
       "id": "brazil-us-rare-earth-export-curbs",
@@ -626,6 +626,54 @@
       "summary": "France's Mistral AI released open-weight Mistral 5 Nano/Flash co-trained with Nvidia (Dec 17), with Flash (40.4) matching DeepSeek V4.1 Flash (40.6) on Artificial Analysis (CONFIRMED_ACTION).",
       "china_angle": "Provides regulated Western enterprises a non-Chinese open-weight alternative as Chinese labs delay day-one open weights.",
       "latest_development": "Mistral 5 preview models released Dec 17."
+    },
+    {
+      "id": "china-mers-urumqi-2026",
+      "title": "China Confirms First MERS Cases Since 2015 in Urumqi (1 Death)",
+      "status": "watching",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "China CDC confirmed 3 MERS cases in Urumqi, Xinjiang (1 death, 2 recovering) after a 17-day lag from Nov 30 hospitalization, with infection source still undisclosed (CONFIRMED_ACTION).",
+      "china_angle": "Tests domestic and international trust in China's post-COVID infectious-disease transparency.",
+      "latest_development": "China CDC verified 3 Urumqi MERS cases Dec 17 (reported Dec 18–19); contact tracing found no secondary spread yet."
+    },
+    {
+      "id": "dune-3-censorship-dalai-lama",
+      "title": "China Film Bureau Cancels Dune: Part Three Previews Over Dalai Lama Remark",
+      "status": "watching",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "China's Film Bureau ordered theaters to cancel Dune: Part Three advance screenings and Beijing premiere events after the costume designer cited the Dalai Lama as inspiration (CONFIRMED_ACTION).",
+      "china_angle": "Demonstrates Tibet ideological red lines instantly overriding commercial box-office incentives for Hollywood studios.",
+      "latest_development": "Dec 21–22 Beijing premiere canceled; Dec 31 wide release in doubt."
+    },
+    {
+      "id": "us-rok-dprk-2027-realignment",
+      "title": "Trump Threatens South Korea Troop Pullout & Teases 2027 Kim Summit",
+      "status": "event_section",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "brief_appearances_14d": 1,
+      "urgency": "high",
+      "summary": "Meeting ROK President Lee Jae Myung at Mar-a-Lago, Trump tied 28,500 US troops in South Korea to a ~$90B trade deficit while teasing a 2027 summit with Kim Jong-un (CONFIRMED_ACTION).",
+      "china_angle": "Rattles US Northeast Asia alliances, creating a diplomatic opening for Beijing in Seoul while testing Pyongyang's reliance on China and Russia.",
+      "latest_development": "Trump warned 'we'll have to leave' over trade deficit; Seoul cited its 3.5% GDP defense-spending drive."
+    },
+    {
+      "id": "fy2027-ndaa-stall-china-chip-curbs",
+      "title": "US House Stalls $1.15T FY2027 NDAA Over Iran War, Jeopardizing China Chip Curbs",
+      "status": "event_section",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "brief_appearances_14d": 1,
+      "urgency": "high",
+      "summary": "US House voted 205–216 against the $1.15T FY2027 NDAA over Iran war funding, stalling embedded bipartisan China chip bills (AI Overwatch, Chip Security, MATCH Acts) (CONFIRMED_ACTION).",
+      "china_angle": "Leaves US chip-tracking and allied-equipment curbs as reversible executive rules rather than permanent statutes.",
+      "latest_development": "Third House defeat this month threatens a 65-year NDAA passage streak."
     }
   ]
 }

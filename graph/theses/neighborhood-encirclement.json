@@ -5,7 +5,7 @@
   "camp_b": "Local sovereignty politics, IMF debt guardrails, active civil war in Myanmar, and Indian counter-diplomacy sharply cap Beijing's durable control",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "summary": "Weekly audit (Dec 12) maintains balanced: Beijing secured UK–China diplomatic and defense deconfliction talks (Dec 11) ahead of Miami G20 and gained climate leverage from CREA/ISETS fossil-peaking consensus, counterbalanced by London's refusal of binding defense commitments, UK university-espionage scrutiny, and US–Japan–PH Sama Sama SCS drills.",
   "evidence_for_a": [
     {
@@ -97,7 +97,12 @@
     "2026-12-15: Brazil's Lula joined China & AU at Miami G20 to block US Doral Declaration overcapacity/MFN language; Malaysia's CCCC-built ECRL Phase 1 opened commercially (CONFIRMED_ACTION).",
     "2026-12-16 (CONFIRMED_ACTION): China signed the G20 Doral Declaration after stripping US anti-overcapacity/WTO clauses without alienating Brazil, and held the 17th Taipei–Shanghai Twin-City Forum despite MAC's TAO ban.",
     "2026-12-17 [CONFIRMED_ACTION]: China and Sri Lanka institutionalized a bilateral Maritime Cooperation Dialogue in Colombo; ZPMC entered Maldives' Thilafushi Port; US–PH Sama Sama 2026 wrapped with a reduced US destroyer footprint.",
-    "2026-12-18 [CONFIRMED_ACTION]: China held its 6th Maritime Cooperation Dialogue with Pakistan in Islamabad (Dec 17) just 48h after its inaugural Sri Lanka maritime dialogue, institutionalizing dual-flank IOR coordination."
+    "2026-12-18 [CONFIRMED_ACTION]: China held its 6th Maritime Cooperation Dialogue with Pakistan in Islamabad (Dec 17) just 48h after its inaugural Sri Lanka maritime dialogue, institutionalizing dual-flank IOR coordination.",
+    {
+      "date": "2026-12-19",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "US Congress passed the PORCUPINE Act fast-tracking Taiwan arms transfers."
+    }
   ],
   "evidence_for_b": [
     {
@@ -210,7 +215,12 @@
     "2026-12-15: Amnesty International published Dec 15 Xinjiang report; Manila and Hanoi signed Mutual Logistics Support MOU; Japan's Takaichi critiqued Chinese overcapacity/mineral curbs at G20 (CONFIRMED_ACTION).",
     "2026-12-16 (CONFIRMED_ACTION): DPRK's nuclear 'reset' tightened US–Japan–ROK alignment at G20, AFP warned of heavier 2027 Chinese pressure around the Philippine Rise, and India hosted the inaugural ACITI Leaders' Summit.",
     "2026-12-17 [CONFIRMED_ACTION]: Taiwan and Japan signed the 5-pillar Economic Framework Agreement (EFA); US Senate unanimously passed 2042 Chinese connected-vehicle ban (H.R. 8730); IAF airlifted Zorawar light tank to Leh; Australia extradited Daniel Duggan and Canada's CSIS disrupted PLA veteran recruitment.",
-    "2026-12-18 [CONFIRMED_ACTION]: Japan Cabinet approved ¥66.3T ($411B) FY2027–2031 defense overhaul; Philippine Senate ousted VP Sara Duterte 15–4; India–US signed Submarine Rescue MoA; US MARAD barred China-built/repaired tankers from wartime sealift."
+    "2026-12-18 [CONFIRMED_ACTION]: Japan Cabinet approved ¥66.3T ($411B) FY2027–2031 defense overhaul; Philippine Senate ousted VP Sara Duterte 15–4; India–US signed Submarine Rescue MoA; US MARAD barred China-built/repaired tankers from wartime sealift.",
+    {
+      "date": "2026-12-19",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "Trump called Taiwan-made chips 'made in China' and threatened to pull 28,500 US troops from South Korea while teasing a 2027 Kim summit; India and China held two LAC flag-meeting sessions."
+    }
   ],
   "falsifiers": {
     "favors_a_if": [

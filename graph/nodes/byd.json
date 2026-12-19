@@ -23,7 +23,7 @@
     {
       "to": "byd-global-factories",
       "type": "tariff_bypass_expansion",
-      "weight": 6.93,
+      "weight": 6.82,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -32,7 +32,7 @@
     {
       "to": "eu-hybrid-safeguard-2026-2614",
       "type": "export_surge_friction",
-      "weight": 6.67,
+      "weight": 6.56,
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 3,

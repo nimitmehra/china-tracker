@@ -4,7 +4,7 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "plain_english_explainer": "DeepSeek is a Hangzhou frontier AI laboratory spun out of a quantitative hedge fund that specializes in ultra-low-cost, open-weight Mixture-of-Experts and reasoning models. It matters because its aggressive open releases and low API pricing repeatedly compress global AI monetization margins while demonstrating China's ability to train near-frontier models despite US GPU export controls.",
   "summary": "2026-12-17/18: US Commerce Sec. Lutnick testified Trump's trade team blocked adding DeepSeek to the Entity List to protect Beijing talks, while France's Mistral 5 Flash (co-trained with Nvidia, score 40.4) matched DeepSeek V4.1 Flash (40.6) on Artificial Analysis (CONFIRMED_ACTION).",
   "current": {
@@ -24,16 +24,17 @@
         "alibaba-qwen-cloud"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-17",
+      "last_checked": "2026-12-19",
       "note_2026-12-17": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No full flagship V4 open-weight release or independent Ascend-only inference-cost audit in 36h; DeepSeek was named defendant in Dec 16 four-state US AI safety lawsuit (CONFIRMED_ACTION).",
-      "note_2026-12-18": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No full flagship V4 open-weight release or Ascend-only inference-cost audit in 36h; Lutnick testified Dec 17 US trade team blocked Entity List addition (CONFIRMED_ACTION)."
+      "note_2026-12-18": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No full flagship V4 open-weight release or Ascend-only inference-cost audit in 36h; Lutnick testified Dec 17 US trade team blocked Entity List addition (CONFIRMED_ACTION).",
+      "note_2026-12-19": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No full flagship V4 open-weight release or Ascend-only inference-cost audit in 36h; named in 4-state US AI safety lawsuit (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "nvidia-china-corridor",
       "type": "efficiency_shock",
-      "weight": 9.11,
+      "weight": 8.96,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 5,
@@ -42,7 +43,7 @@
     {
       "to": "huawei-ascend-ecosystem",
       "type": "native_inference_stack",
-      "weight": 7.13,
+      "weight": 7.02,
       "directness": 1,
       "last_activated": "2026-12-15",
       "activation_count": 3,
@@ -51,7 +52,7 @@
     {
       "to": "alibaba-qwen-cloud",
       "type": "open_weight_competition",
-      "weight": 6.93,
+      "weight": 6.82,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -59,6 +60,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-19",
+      "headline": "Four US state AGs (RI, KY, NM, NH) sued DeepSeek, Alibaba, Moonshot AI, and Zhipu alongside US AI labs in federal court seeking injunctions on 'high-risk' training/deployment.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "CBS News (2026-12-19)",
+        "The Guardian (2026-12-18)",
+        "Caixin Global (2026-12-18)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-15",
       "headline": "DeepSeek publishes MIT-licensed DeepSeek-V4.1-Flash-1214 on Hugging Face, disclosing first hybrid Nvidia GPU + Huawei Ascend 950DT training run and early RSI kernel optimization.",

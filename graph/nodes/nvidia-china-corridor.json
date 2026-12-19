@@ -4,9 +4,9 @@
   "type": "corridor_zone",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "plain_english_explainer": "This corridor encompasses US Commerce Department (BIS) export controls governing Nvidia's AI chips—from banned flagship Blackwell processors to contested H20/H200 licenses and overseas cloud rentals—and their spillover onto global partners like TSMC and ASML. It matters because every tightening or loophole in this policy corridor directly dictates both Chinese frontier AI compute access and the pace of Beijing's irreversible pivot to domestic silicon.",
-  "summary": "2026-12-17/18: Treasury Sec. Bessent set Nvidia H200 (and AMD MI325X) as the current rising China export ceiling, while NVDA surged +11.75% 1D to $137.77 on Anthropic's ~$17B chip-financing talks and Senate hearing relief (CONFIRMED_ACTION).",
+  "summary": "2026-12-19: NVDA rose +2.50% to $141.22 after Trump said Bessent and Lutnick 'straightened out' their China chip dispute, even as BIS blacklisted 47 entities, drafted a Jan 2027 GPS-tracking rule, and the US House stalled the $1.15T NDAA/chip bills (CONFIRMED_ACTION).",
   "current": {
     "congressional_curbs": "Dec 7 House transcripts exposed 2020 SAMR Mellanox terms; Vance cleared Huang of DOJ probe; 3-bill NDAA push (AI Overwatch, MATCH Act, Chip Security Act); Dutch FME/ASML oppose MATCH Act.",
     "legal_exposure": "Megaspeed grand jury subpoena + Taiwan shipment fine warning",
@@ -16,11 +16,12 @@
     "nvda_usd": 127.53,
     "nvda_1m": "-26.59%",
     "compliant_chip_status": "L20, RTX Pro 5000, RTX Pro 6000D halted; Dec RTX Pro 5500 deliveries canceled (REPORTED)",
-    "nvda_price": "$137.77 (+11.75% 1D, -11.38% 1M on 2026-12-17)",
+    "nvda_price": "$141.22 (+2.50% 1D, +10.73% 1W, 2026-12-18)",
     "senate_diversion_probe": "10 Asia-Pacific markets probed (ROK, SG, MY, ID, TH, PH, TW, IN, VN, AU) for H200 & HBM diversion",
     "pla_tenders": "Strider/Jamestown: 304 PLA-linked Nvidia procurement projects (64 restricted GPUs + Jetson AGX Orin edge AI)",
     "policy_status": "White House confirmed 'no change' in US chip policy (2026-12-17)",
-    "us_export_ceiling": "Nvidia H200 / AMD MI325X sliding ceiling (Bessent, 2026-12-17/18)"
+    "us_export_ceiling": "Nvidia H200 / AMD MI325X sliding ceiling (Bessent, 2026-12-17/18)",
+    "ndaa_status": "US House rejected $1.15T FY2027 NDAA (205–216) over Iran war funding, stalling AI Overwatch/Chip Security/MATCH Acts"
   },
   "active_triggers": [],
   "top_edges": [
@@ -36,7 +37,7 @@
     {
       "to": "smic",
       "type": "compute_wall_spillover",
-      "weight": 9.51,
+      "weight": 9.36,
       "directness": 1,
       "last_activated": "2026-12-15",
       "activation_count": 4,
@@ -45,7 +46,7 @@
     {
       "to": "deepseek",
       "type": "export_control_sliding_ceiling",
-      "weight": 7.5,
+      "weight": 7.38,
       "directness": 1,
       "last_activated": "2026-12-18",
       "activation_count": 3,
@@ -54,7 +55,7 @@
     {
       "to": "megaspeed-international",
       "type": "export_control_leakage",
-      "weight": 6.56,
+      "weight": 6.46,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 3,
@@ -62,6 +63,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-19",
+      "headline": "Trump said Bessent and Lutnick resolved their China chip dispute (NVDA +2.50% to $141.22), while BIS drafted a Jan 2027 GPS-tracking rule and the US House stalled the $1.15T NDAA/statutory chip curbs.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Reuters (2026-12-19)",
+        "SCMP (2026-12-19)",
+        "CNBC (2026-12-18)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-15",
       "headline": "Bipartisan Senate Banking Committee members urge Commerce Secretary Lutnick to revoke Nvidia AI chip licenses for China and Southeast Asian hubs.",
@@ -74,11 +86,6 @@
     }
   ],
   "historical_summaries": [
-    {
-      "period": "2026-12",
-      "summary": "US House transcripts exposed Nvidia's confidential 2020 SAMR Mellanox pact (no US R&D onshoring, non-discriminatory China supply), sending NVDA -5.72% ($130.87) and accelerating NDAA curb push as Dutc",
-      "signal_count": 1
-    },
     {
       "period": "2026-12",
       "summary": "DOJ indicted Megaspeed-linked executive Shuwei Shao in $2.5B Nvidia smuggling case (Dec 8) hours before Congress released finalized FY2027 NDAA text codifying 18-month top-AI-chip denials and location",

@@ -4,7 +4,7 @@
   "type": "geopolitical_flashpoint",
   "cluster": "wider_world",
   "created": "2026-12-18",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "plain_english_explainer": "On December 18, 2026, Japanese Prime Minister Sanae Takaichi's Cabinet formally approved revised national security documents committing ¥66.3 trillion (~$411 billion, a 54% jump) over five years starting FY2027. Drawing on Ukraine war lessons, Tokyo is funding civilian-factory munitions conversion, mass autonomous drones, coastal standoff missiles, vertical-launch missile submarines, and a 2027 decision track on nuclear-powered submarines. It is Japan's largest military buildup since WWII and directly complicates PLA Navy breakout through the First Island Chain around Taiwan.",
   "summary": "2026-12-18: Japan's Cabinet formally approved its ¥66.3T ($411B, +54%) FY2027–2031 Defense Buildup Program and revised security documents, adding VLS missile subs, coastal standoff missiles, mass drones, wartime factory conversion, and a 2027 nuclear-submarine decision track; Beijing condemned it as 'new militarism' (CONFIRMED_ACTION).",
   "current": {
@@ -17,14 +17,16 @@
     {
       "condition": "Japan formally approves nuclear-powered submarine acquisition in FY2027 or deploys long-range counterstrike missiles to southwestern islands facing Taiwan",
       "status": "watching",
-      "note_2026-12-18": "WATCHING: Cabinet formally approved ¥66.3T FY2027–2031 overhaul on Dec 18 setting 2027 nuclear-sub decision track (CONFIRMED_ACTION)."
+      "note_2026-12-18": "WATCHING: Cabinet formally approved ¥66.3T FY2027–2031 overhaul on Dec 18 setting 2027 nuclear-sub decision track (CONFIRMED_ACTION).",
+      "last_checked": "2026-12-19",
+      "note_2026-12-19": "UNCHANGED (WATCHING): Beijing lodged formal diplomatic protests Dec 18–19 against Japan's ¥66.3T overhaul; no new nuclear-sub or southwestern missile deployment action in 36h."
     }
   ],
   "top_edges": [
     {
       "to": "sanae-takaichi",
       "type": "flagship_defense_policy",
-      "weight": 2.5,
+      "weight": 2.46,
       "directness": 1,
       "last_activated": "2026-12-18",
       "activation_count": 1,
@@ -33,7 +35,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "first_island_chain_deterrence",
-      "weight": 2.5,
+      "weight": 2.46,
       "directness": 1,
       "last_activated": "2026-12-18",
       "activation_count": 1,
@@ -42,7 +44,7 @@
     {
       "to": "type-003-fujian",
       "type": "counter_carrier_deterrence",
-      "weight": 1.5,
+      "weight": 1.48,
       "directness": 2,
       "last_activated": "2026-12-18",
       "activation_count": 1,

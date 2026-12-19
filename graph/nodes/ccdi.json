@@ -15,7 +15,7 @@
     {
       "to": "chen-jining",
       "type": "purge_investigation",
-      "weight": 8.66,
+      "weight": 8.52,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,

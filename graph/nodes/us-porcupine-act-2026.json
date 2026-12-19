@@ -1,0 +1,40 @@
+{
+  "id": "us-porcupine-act-2026",
+  "name": "US PORCUPINE Act (S. 1744) Taiwan Arms Fast-Track",
+  "type": "legislation",
+  "cluster": "wider_world",
+  "created": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "plain_english_explainer": "The PORCUPINE Act (S. 1744) is bipartisan US legislation amending the Arms Export Control Act to grant Taiwan 'NATO-Plus' status. It cuts congressional arms-sale review windows from 30 to 15 days and eases third-party transfers of US weapons from allies like Japan and Australia, directly targeting Taiwan's multi-billion-dollar US weapons backlog.",
+  "summary": "2026-12-19: US Congress passed the bipartisan PORCUPINE Act (S. 1744) granting Taiwan 'NATO-Plus' 15-day arms-sale reviews and easier allied transfers, sending it to President Trump (CONFIRMED_ACTION).",
+  "current": {
+    "status": "Passed US Congress (Dec 16–17); awaiting presidential signature",
+    "key_provisions": "15-day congressional arms-sale review (down from 30); eased third-party allied transfers"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "taiwan-cross-strait-politics",
+      "type": "arms_fast_track",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-19",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): US Congress passed PORCUPINE Act granting Taiwan 'NATO-Plus' 15-day arms-sale reviews."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-19",
+      "headline": "US Congress cleared bipartisan PORCUPINE Act (S. 1744) granting Taiwan 'NATO-Plus' fast-track arms-sale status, even as SCMP noted US 'unmanned hellscape' drone deterrence lags.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-19)",
+        "Taipei Times (2026-12-18)",
+        "Focus Taiwan (2026-12-19)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

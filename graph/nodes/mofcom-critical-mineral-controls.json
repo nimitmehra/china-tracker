@@ -4,7 +4,7 @@
   "type": "commodity_chokepoint",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "plain_english_explainer": "China's Ministry of Commerce (MOFCOM) administers dual-use export licensing and bans over critical minerals—including rare earths, gallium, germanium, antimony, and graphite—where China dominates global refining and processing. By alternating between tight restrictions and short tactical pauses, MOFCOM uses supply-chain chokepoints as bilateral bargaining leverage while destabilizing the financing economics of rival Western mining projects.",
   "summary": "2026-12-17: Brazil is reportedly weighing US-bound rare-earth export curbs on Serra Verde's Pela Ema mine over US 37.5% tariffs (REPORTED), bolstering Beijing's leverage ahead of MOFCOM's Jan 10 & Jan 27, 2027 cliffs (REMX +1.73% 1D to $44.80); formal US-pause trigger unchanged.",
   "current": {
@@ -28,9 +28,9 @@
         "china-mofcom-rare-earth-controls"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-17",
-      "note_2026-12-17": "UNCHANGED ON US-PAUSE CLIFF (WATCHING): No new US-targeted Ga/Ge/Sb/W/graphite circular in 36h; Jan 27, 2027 cliff intact (REMX +1.73% 1D to $44.80; Brazil Serra Verde export-curb deliberations REPORTED).",
-      "note_2026-12-18": "UNCHANGED ON US-PAUSE CLIFF (WATCHING): No new US-targeted Ga/Ge/Sb/W/graphite circular in 36h; Jan 27, 2027 cliff intact (REMX +3.71% to $46.46, TAN +3.97% to $38.53, LIT +2.10% to $55.97 on Dec 17)."
+      "last_checked": "2026-12-19",
+      "note_2026-12-18": "UNCHANGED ON US-PAUSE CLIFF (WATCHING): No new US-targeted Ga/Ge/Sb/W/graphite circular in 36h; Jan 27, 2027 cliff intact (REMX +3.71% to $46.46, TAN +3.97% to $38.53, LIT +2.10% to $55.97 on Dec 17).",
+      "note_2026-12-19": "UNCHANGED ON US-PAUSE CLIFF (WATCHING): No new US-targeted Ga/Ge/Sb/W/graphite circular in 36h; Jan 27, 2027 cliff intact (REMX -0.93% to $46.03, LIT -0.57% to $55.65, TAN +0.44% to $38.70)."
     }
   ],
   "top_edges": [
@@ -46,7 +46,7 @@
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "asymmetric_retaliation",
-      "weight": 8.66,
+      "weight": 8.52,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -55,7 +55,7 @@
     {
       "to": "thailand-myanmar-hree-chemical-ban",
       "type": "upstream_vulnerability",
-      "weight": 3.83,
+      "weight": 3.77,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,
@@ -64,7 +64,7 @@
     {
       "to": "china-robotics-export-controls-no63",
       "type": "dual_use_perimeter_expansion",
-      "weight": 3.77,
+      "weight": 3.7,
       "directness": 1,
       "last_activated": "2026-12-01",
       "activation_count": 2,

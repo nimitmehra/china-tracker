@@ -4,9 +4,9 @@
   "type": "institution",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "plain_english_explainer": "The Central Military Commission is the Chinese Communist Party's supreme command organ that directly controls the People's Liberation Army, meaning the armed forces answer to the Party rather than the state. Watching CMC vacancies and PLA Daily loyalty editorials is the primary barometer of Xi Jinping's trust in his senior generals and Beijing's appetite for high-risk military operations.",
-  "summary": "2026-12-12: Pentagon's Dec 12 readout of the 20th US–China DPCT talks (Dec 10–11) revealed a sharper Pacific deterrence tone than Beijing's summary; Peng Liyuan won a 4th CFLAC term after a rare PLA major-general uniform appearance as 5 of 7 CMC seats remain vacant.",
+  "summary": "2026-12-19: Xi Jinping signed two major CMC regulations on Dec 18—on Chinese-foreign joint military training (eff Jan 1, 2027) and military healthcare (eff Feb 1, 2027)—confirming top-down PLA modernization despite 5 of 7 CMC seats remaining vacant (CONFIRMED_ACTION).",
   "current": {
     "status": "As of November 2026, the seven-seat body installed in 2022 remains hollowed out to just two active members—Xi Jinping and Zhang Shengmin—following the January 2026 purges of Zhang Youxia and Liu Zhenli and no operational replacements at October's Fifth Plenum.",
     "dpct_talks": "20th US–China Defense Policy Coordination Talks held in Beijing Dec 10–11",
@@ -26,17 +26,16 @@
         "type-003-fujian"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-17",
-      "note_2026-12-16": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant with no new appointments or purges in 36h.",
-      "note_2026-12-17": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant with no new appointments or purges in 36h.",
-      "note_2026-12-18": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant with no new appointments, purges, or unusual PLA Daily personnel tells in 36h."
+      "last_checked": "2026-12-19",
+      "note_2026-12-18": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant with no new appointments, purges, or unusual PLA Daily personnel tells in 36h.",
+      "note_2026-12-19": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; Xi signed two major CMC regulations on joint foreign training and military healthcare on Dec 18 (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "pla-rocket-force",
       "type": "purge_vs_expansion",
-      "weight": 6.93,
+      "weight": 6.82,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -45,7 +44,7 @@
     {
       "to": "pla-tibetan-xinjiang-lac-infrastructure",
       "type": "frontier_modernization",
-      "weight": 6.93,
+      "weight": 6.82,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -54,7 +53,7 @@
     {
       "to": "type-003-fujian",
       "type": "modernization_continuity",
-      "weight": 6.93,
+      "weight": 6.82,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -63,7 +62,7 @@
     {
       "to": "china-maritime-militia",
       "type": "low_risk_coercion",
-      "weight": 4.16,
+      "weight": 4.09,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -71,6 +70,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-19",
+      "headline": "Xi signed CMC Regulations on Chinese-Foreign Joint Military Training (eff Jan 1, 2027) and Military Healthcare (eff Feb 1, 2027) despite 5 of 7 CMC seats staying vacant.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Xinhua (2026-12-18)",
+        "People's Daily (2026-12-18)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-14",
       "headline": "Xi issued CMC Chairman orders from Miami mobilizing PLA Gansu Provincial Military Command for Dec 14's 5.8-mag quake (61+ dead), showing intact C2 despite 5/7 vacancies; PLA Daily (Dec 13) targeted Japan over AI revisionism.",
@@ -80,23 +89,9 @@
         "SCMP / Lianhe Zaobao (2026-12-13)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "PLA rolls out 101,000-troop liudu loyalty drive under Zhang Shengmin; 5 of 7 CMC seats still vacant — Following the expulsion of 16 senior generals, Eastern/Central Theater Commands, Tibet MD, and PAP intensified campaigns against 'pernicious influence' (liudu) rather than filling vacant CMC seats.",
-      "epistemic": "REPORTED",
-      "sources": [
-        "The Star / SCMP (2026-12-13)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
-    {
-      "period": "2026-12",
-      "summary": "PLAN named its 11th Type 055 guided-missile destroyer Zhuhai (Hull 183) at Gaolan Port ahead of Airshow China (Dec 7-13) alongside Type 075 Hubei, while 5 of 7 CMC seats remain vacant.",
-      "signal_count": 1
-    },
     {
       "period": "2026-12",
       "summary": "Eastern and Central Theatre Commands and Tibet Military District pledged to eradicate 'lingering pernicious influence' (liudu) of ousted commanders; 5 of 7 CMC seats remain vacant.",

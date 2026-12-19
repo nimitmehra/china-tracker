@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
   "summary": "2026-12-17: Windward AIS OSINT showed 4 CCG cutters off Kinmen operating as one synchronized 'dark-to-light' task group (CORROBORATED_PATTERN) while Taiwan NSB probed 630+ sites near bases for PLA targeting links (CONFIRMED_ACTION); formal kinetic red-line unchanged.",
   "current": {
@@ -24,10 +24,11 @@
         "type-076-sichuan"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-17",
+      "last_checked": "2026-12-19",
       "note_2026-12-16": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption in 36h; AFP confirmed integrated PLAN/CCG/militia expansion to Philippine Rise & northern islands (CONFIRMED_ACTION).",
       "note_2026-12-17": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption in 36h; Windward OSINT flagged synchronized 4-cutter 'dark-to-light' CCG group off Kinmen (CORROBORATED_PATTERN).",
-      "note_2026-12-18": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption linked to CMM/CCG in 36h."
+      "note_2026-12-18": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption linked to CMM/CCG in 36h.",
+      "note_2026-12-19": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption linked to CMM/CCG in 36h."
     }
   ],
   "top_edges": [

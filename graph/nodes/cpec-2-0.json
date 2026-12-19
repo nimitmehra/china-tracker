@@ -4,9 +4,9 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "plain_english_explainer": "CPEC is China's flagship Belt and Road overland corridor connecting Xinjiang to Pakistan's Arabian Sea port of Gwadar via highways, energy grids, and planned railways. Its \"CPEC 2.0\" rebrand shifts focus from debt-heavy infrastructure toward agriculture, IT, and Balochistan minerals, but it remains critical as a strategic bypass of the Malacca Strait and a barometer of Beijing's debt exposure in Islamabad.",
-  "summary": "2026-12-12: The IMF Executive Board approved $1.2B for Pakistan ($1B EFF + $205M RSF, ~$6B total), easing near-term external pressure and giving Islamabad leverage in Chinese debt-rollover talks; ML-1 remains unsigned.",
+  "summary": "2026-12-19: Pakistan accepted five IMF structural benchmarks aligning Pakistan Railways, NBP, and WAPDA with the SOE Act and tightening project screening, raising the bar for sovereign-guaranteed CPEC ML-1 rail financing (CONFIRMED_ACTION).",
   "current": {
     "status": "In Nov 2026, Beijing rolled over $4 billion in Pakistani loans to maintain liquidity while Gwadar underutilization, ML-1 financing delays, and Balochistan insurgent threats keep physical expansion stalled.",
     "us_pakistan_hedge": "FM Aurangzeb signaled imminent US tariff/trade & critical-minerals pact (2026-12-10)",
@@ -23,17 +23,18 @@
         "shenzhou-24-suparco"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-17",
+      "last_checked": "2026-12-19",
       "note_2026-12-16": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No ML-1 rail financing close and no confirmed Chinese workforce halt (Gwadar-to-Karachi COPHC shift remains REPORTED); Balochistan militancy killed 10 civilians Dec 16 (REPORTED).",
       "note_2026-12-17": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No ML-1 rail financing close or confirmed Chinese workforce halt in 36h.",
-      "note_2026-12-18": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No ML-1 rail financing close or confirmed Chinese workforce halt in 36h; 6th China–Pakistan Maritime Dialogue held in Islamabad Dec 17 expanding Gwadar/IOR port coordination (CONFIRMED_ACTION)."
+      "note_2026-12-18": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No ML-1 rail financing close or confirmed Chinese workforce halt in 36h; 6th China–Pakistan Maritime Dialogue held in Islamabad Dec 17 expanding Gwadar/IOR port coordination (CONFIRMED_ACTION).",
+      "note_2026-12-19": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No ML-1 rail financing close or Chinese workforce halt in 36h; Dec 19 IMF SOE/project-screening benchmarks further constrain ML-1 sovereign guarantees (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "hangor-class-submarines",
       "type": "iron_brother_security",
-      "weight": 6.93,
+      "weight": 6.82,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -42,7 +43,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "space_diplomacy",
-      "weight": 6.93,
+      "weight": 6.82,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -51,7 +52,7 @@
     {
       "to": "reko-diq-balochistan-security",
       "type": "corridor_security_spillover",
-      "weight": 4.23,
+      "weight": 4.16,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 2,
@@ -59,6 +60,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-19",
+      "headline": "Pakistan accepted 5 IMF structural benchmarks (Dec 19) aligning Pakistan Railways and WAPDA with the SOE Act and tightening project screening, constraining CPEC ML-1 sovereign guarantees.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Dawn (2026-12-19)",
+        "The Current (2026-12-19)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-18",
       "epistemic": "CONFIRMED_ACTION",

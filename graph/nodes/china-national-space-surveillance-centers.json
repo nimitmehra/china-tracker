@@ -1,0 +1,40 @@
+{
+  "id": "china-national-space-surveillance-centers",
+  "name": "China National Space Security & Object Surveillance Centers",
+  "type": "institution",
+  "cluster": "hardtech_space",
+  "created": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "plain_english_explainer": "Beijing inaugurated two national orbital-governance bodies in December 2026—the National Space Security Emergency Response and Control Center and the National Space Object Surveillance Center—to manage spacecraft crises, debris tracking, and orbital spectrum coordination. Because Beijing omitted their overseeing ministry or PLA parent, analysts view them as dual-use rivals to US Space Command tracking.",
+  "summary": "2026-12-19: Beijing inaugurated two national space-object tracking and emergency-response centers without naming their parent agency, paired with the Yaogan-50 05 retrograde launch and MinoSpace's >30m² commercial SAR umbrella antenna (CONFIRMED_ACTION).",
+  "current": {
+    "centers": "National Space Security Emergency Response and Control Center; National Space Object Surveillance Center",
+    "paired_launches": "Yaogan-50 05 (~142° retrograde orbit, Dec 19); MinoSpace Taijing-6 >30m² multifold SAR antenna (confirmed Dec 18–19)"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "central-military-commission",
+      "type": "dual_use_space_governance",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-19",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Beijing stood up two orbital-tracking centers without naming parent agency alongside Yaogan-50 05 retrograde launch."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-19",
+      "headline": "Beijing stood up two national orbital-tracking centers (parent agency unnamed), orbited retrograde-inclination Yaogan-50 05, and confirmed MinoSpace's >30m² foldable SAR dish on Taijing-6.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "China Daily / Xinhua (2026-12-18)",
+        "Aviation Week (2026-12-18)",
+        "SCMP (2026-12-19)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

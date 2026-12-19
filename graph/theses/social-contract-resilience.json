@@ -5,7 +5,7 @@
   "camp_b": "17.2% youth unemployment across 12.7M graduates, sub-8M births, wage compression, and cascading elite purges erode quiet legitimacy and cadre initiative",
   "current_lean": "leaning_b",
   "confidence": "medium",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "summary": "Weekly audit (Dec 12) maintains leaning_b: Qiushi's publication of Xi's cyberspace speech triggered sarcastic netizen backlash (CDT/Zaobao) alongside microdrama censorship, BBC's graduate recruitment-scam investigation, and Weibo diaspora-grief mobilization over Jacky Liang.",
   "evidence_for_a": [
     {
@@ -64,7 +64,12 @@
     },
     "2026-12-12: MIIT drafted world-first consumer humanoid ethics rules ('one-click' emotional kill switch, anti-dependency ban) for aging-society care (CONFIRMED_ACTION).",
     "2026-12-13 (CONFIRMED_ACTION): Xi singled out three platform-economy abuses (excessive commissions, forced price cuts, algorithmic inducement) at CEWC to protect merchants and gig workers.",
-    "2026-12-18 [CONFIRMED_ACTION]: SAMR fined Kuaishou RMB 417M ($62M), froze food-delivery onboarding for 3 months, and fined two executives RMB 3.27M over 3,740 'ghost' outlets."
+    "2026-12-18 [CONFIRMED_ACTION]: SAMR fined Kuaishou RMB 417M ($62M), froze food-delivery onboarding for 3 months, and fined two executives RMB 3.27M over 3,740 'ghost' outlets.",
+    {
+      "date": "2026-12-19",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "Xi's Central Rural Work Conference (Dec 17–18) locked in 30-year rural land-contract extensions and migrant-worker job protections."
+    }
   ],
   "evidence_for_b": [
     {
@@ -162,7 +167,12 @@
       ]
     },
     "2026-12-15: CAS quietly scrubbed two academicians from its roster; Hu Xijin deleted Weibo post on elderly medical insurance after backlash over elite cadre wards; Gansu quake (62 dead) exposed rural housing fragility (CONFIRMED_ACTION).",
-    "2026-12-18 [CONFIRMED_ACTION]: Hong Kong and Macau issued coordinated rebukes of the US CECC 25th Annual Report; Citizen Lab exposed Israeli firm Candiru's AI-assisted zero-click 'BADFRIEND' spyware targeting Android WeChat."
+    "2026-12-18 [CONFIRMED_ACTION]: Hong Kong and Macau issued coordinated rebukes of the US CECC 25th Annual Report; Citizen Lab exposed Israeli firm Candiru's AI-assisted zero-click 'BADFRIEND' spyware targeting Android WeChat.",
+    {
+      "date": "2026-12-19",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "Film Bureau canceled Dune 3 previews/premiere over Dalai Lama remark; Urumqi confirmed first MERS cases since 2015 (1 death) after a 17-day lag with undisclosed origin."
+    }
   ],
   "falsifiers": {
     "favors_a_if": [

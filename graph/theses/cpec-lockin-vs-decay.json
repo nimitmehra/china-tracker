@@ -5,7 +5,7 @@
   "camp_b": "Balochistan insurgent attacks, circular power debt, and stalled Gwadar/ML-1 projects turn CPEC into an unviable financial sinkhole",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "summary": "Weekly audit (Dec 12) maintains balanced: IMF's $1.2B disbursement (Dec 12) eases near-term macro pressure on Pakistan, while CPEC ML-1 rail financing remains unsigned and no insurgent halt of Chinese workforces occurred.",
   "evidence_for_a": [
     {
@@ -154,7 +154,12 @@
         "Desk 08 (2026-12-14)"
       ]
     },
-    "2026-12-15: Chinese Amb. Jiang Zaidong pressed Pakistan DPM Ishaq Dar in Islamabad on Dec 15 for tighter security after Dec 5 Reko Diq attack (CONFIRMED_ACTION); Gwadar-to-Karachi shift remains REPORTED."
+    "2026-12-15: Chinese Amb. Jiang Zaidong pressed Pakistan DPM Ishaq Dar in Islamabad on Dec 15 for tighter security after Dec 5 Reko Diq attack (CONFIRMED_ACTION); Gwadar-to-Karachi shift remains REPORTED.",
+    {
+      "date": "2026-12-19",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "Pakistan accepted 5 IMF structural benchmarks (Dec 19) aligning Pakistan Railways and WAPDA with the SOE Act and tightening project screening, constraining CPEC ML-1 sovereign guarantees."
+    }
   ],
   "falsifiers": {
     "favors_a_if": [
