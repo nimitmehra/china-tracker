@@ -6,7 +6,7 @@
   "current_lean": "leaning_b",
   "confidence": "high",
   "last_updated": "2026-12-19",
-  "summary": "Weekly audit (Dec 12) maintains leaning_b: 10Y CGB yield at 1.516%–1.518% (2 bps above the 1.50% Japanification trigger), Vanke bondholders rejecting a 3-yr deferral (~80% opposed), and State Council crypto/stablecoin capital-flight curbs (effective Jan 1, 2027) outweigh Hong Kong office/gold-custody inflows and CREA/ISETS clean-energy peaking.",
+  "summary": "Weekly audit (Dec 19) maintains leaning_b: 10Y CGB yields briefly piercing <1.50% intraday and holding ~1.52% (~346 bps below US 10Y), Zhuhai Huafa contagion freezing LGFV bond sales and pushing platforms into 10% retail borrowing, Nov MoF revenue falling 0.75% YoY (11M land sales -22.5%), and Vanke approaching its Dec 28 vote / Jan 27 cliff outweigh Nuclear Zero-Carbon Certificates, IEA flat-coal plateau confirmation, +63.4% YoY green-tech export front-loading, and CSRC RMB 390M enforcement.",
   "evidence_for_a": [
     {
       "date": "2026-11-26",
@@ -110,6 +110,11 @@
       "date": "2026-12-19",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "NDRC/NEA launched nationwide Nuclear Zero-Carbon Power Certificates (eff Jan 1, 2027) and Nov 'New Three' green exports surged +63.4% YoY to $27.2B on rebate-cut front-loading."
+    },
+    {
+      "date": "2026-12-18",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "IEA Coal 2026 confirmed China coal demand stayed flat for a second consecutive year amid a global 8.9B-tonne record, reinforcing structural power-sector peaking."
     }
   ],
   "evidence_for_b": [
@@ -230,6 +235,11 @@
       "date": "2026-12-19",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "Nov MoF general public budget revenue fell 0.75% YoY (spending -2% YoY, 11M land sales -22.5%) and Mysteel hot metal output hit a 9-month low (2.24M t/d) as 10Y CGB held ~1.52%."
+    },
+    {
+      "date": "2026-12-17",
+      "epistemic": "CORROBORATED_PATTERN",
+      "detail": "Caixin deep reporting confirmed Zhuhai Huafa contagion froze primary LGFV bond sales and pushed cash-strapped LGFVs to raise opaque retail funding from local residents at up to 10% yields."
     }
   ],
   "falsifiers": {

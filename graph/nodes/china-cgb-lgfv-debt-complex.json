@@ -67,36 +67,13 @@
   ],
   "recent_signals": [
     {
-      "date": "2026-12-19",
-      "headline": "Nov MoF budget revenue fell 0.75% YoY (land sales -22.5% Jan–Nov) and Mysteel hot metal output hit a 9-month low (2.24M t/d) as 10Y CGB held ~1.52% (30Y ~1.98%) vs US 10Y 4.979%.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "MoF / Caixin (2026-12-18)",
-        "Mining.com / Mysteel (2026-12-19)",
-        "Trading Economics (2026-12-18)"
-      ],
-      "significance": "high"
+      "date": "2026-12-18",
+      "epistemic": "REPORTED",
+      "significance": "MEDIUM",
+      "headline": "CSRC levied RMB 390M fines and tiered mouse-trading penalties (1x-10x) to shore up onshore retail confidence",
+      "detail": "CSRC fined Tianpu Co. and Zhonghao Xinying ~RMB 390M for financial falsification and rolled out tiered insider/mouse-trading penalties as ASHR fell -2.82% 1D to $29.31 on Dec 18.",
+      "source": "CSRC / Chinese financial press / market-data.json (2026-12-15/18)"
     },
-    {
-      "date": "2026-12-15",
-      "headline": "NBS Nov macro misses (retail +0.5%, IP +4.6%, Jan–Nov FAI -8.9%) and PBOC Nov TSF drop (-36% YoY to RMB 1.6T) pin 10Y CGB at ~1.50%–1.52% despite RMB 900B single-day PBOC liquidity injection.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "NBS / CGTN (2026-12-15)",
-        "PBOC / Xinhua (2026-12-14)",
-        "Trading Economics / Investing.com (2026-12-15)"
-      ],
-      "significance": "high"
-    }
-  ],
-  "historical_summaries": [
-    {
-      "period": "2026-12",
-      "summary": "Nov NBS CPI eased to +0.6% YoY (-0.2% MoM; food -3.7%, AI hardware surging) and PPI to +5.3% YoY (-0.3% MoM); 10Y CGB held 1.55%–1.56% (~345 bps below US 10Y 5.004%) as Zhuhai Huafa contagion cancelle",
-      "signal_count": 1
-    }
-  ],
-  "signals": [
     {
       "date": "2026-12-18",
       "epistemic": "CONFIRMED_ACTION",
@@ -107,6 +84,13 @@
         "Trading Economics (2026-12-18)",
         "market-data.json (2026-12-18)"
       ]
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-12",
+      "summary": "Nov NBS CPI eased to +0.6% YoY (-0.2% MoM; food -3.7%, AI hardware surging) and PPI to +5.3% YoY (-0.3% MoM); 10Y CGB held 1.55%–1.56% (~345 bps below US 10Y 5.004%) as Zhuhai Huafa contagion cancelle",
+      "signal_count": 1
     }
   ]
 }

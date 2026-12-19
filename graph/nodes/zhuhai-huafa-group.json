@@ -4,7 +4,7 @@
   "type": "company_champion",
   "cluster": "economy",
   "created": "2026-12-02",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-19",
   "plain_english_explainer": "Zhuhai Huafa Group is a flagship city-owned conglomerate and Local Government Financing Vehicle (LGFV) backed by the Zhuhai municipal government in Guangdong province. It matters because its missed trust-product payments and bank-loan extension requests in late 2026 shattered market confidence that Beijing's RMB 10T LGFV debt swap had eliminated municipal credit shocks, freezing China's onshore LGFV bond market to a 9-year low.",
   "summary": "2026-12-16: Caixin (Dec 15) reported Zhuhai Huafa trust-payment contagion spilled past year-end, forcing Guangzhou Huangpu district SOEs (Science City, Knowledge City investment groups) to defer bond quotas into early 2027 (REPORTED).",
   "current": {
@@ -32,6 +32,14 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-15",
+      "epistemic": "CORROBORATED_PATTERN",
+      "significance": "HIGH",
+      "headline": "Zhuhai city scrambled tens of billions in emergency backstops as Huafa trust delays froze regional LGFV issuance",
+      "detail": "Following delayed trust payments and loan-extension requests at flagship Guangdong SOE Zhuhai Huafa, municipal authorities mobilized emergency liquidity while peer LGFVs shelved bond sales.",
+      "source": "Caixin Global / Lianhe Zaobao (2026-12-15/17)"
+    },
     {
       "date": "2026-12-15",
       "headline": "Zhuhai Huafa debt contagion reportedly forced Guangzhou Huangpu district SOEs (Science City, Knowledge City investment groups) to defer MTN/perpetual bond sales into early 2027.",

@@ -60,6 +60,14 @@
   ],
   "recent_signals": [
     {
+      "date": "2026-12-16",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "Qiushi No. 24 published Xi industrial-modernization directive warning against blind scale; HK/Macau CEs depart for Dec 20-22 duty visits",
+      "detail": "Qiushi Issue No. 24 (Dec 16) compiled Xi directives warning cadres against blind scale and trendy-sector overinvestment ahead of the 15th FYP (2026-2030); HK CE John Lee and Macau CE Sam Hou Fai departed for Dec 20-22 Beijing duty visits.",
+      "source": "Qiushi / Xinhua / SCMP / Lianhe Zaobao (2026-12-16/19)"
+    },
+    {
       "date": "2026-12-19",
       "headline": "Xi issued Central Rural Work Conference instructions (Dec 17–18) locking in 30-year rural land-contract extensions and migrant-job floor; HK CE John Lee visits Beijing Dec 20–22 for final pre-2027 duty visit.",
       "epistemic": "CONFIRMED_ACTION",
@@ -78,28 +86,6 @@
         "Lianhe Zaobao (2026-12-14)",
         "HK01 (2026-12-14)",
         "Sing Tao Headline (2026-12-14)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "Xi departs for Miami G20 with core troika (Cai Qi, Wang Yi, He Lifeng); targets 3 platform abuses at CEWC — Xi left Beijing Dec 13 for Dec 14-15 Miami G20 and Dec 15 Trump dinner with Cai Qi, Wang Yi, and He Lifeng (CONFIRMED_ACTION). Separately, CEWC readouts showed Xi singling out excessive platform commissions, forced price cuts, and algorithmic inducement (CONFIRMED_ACTION), while warning against disorderly AI development (REPORTED).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Xinhua (2026-12-13)",
-        "SCMP (2026-12-13)",
-        "Pekingnology (2026-12-12)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Qiushi published Xi's Nov 2025 cyberspace speech ordering tighter oversight of bloggers and MCNs, aligning with the microdrama crackdown and sparking sarcastic netizen backlash documented by China Digital Times and Lianhe Zaobao.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Qiushi / Xinhua (2026-12-01)",
-        "China Digital Times (2026-12-08, 2026-12-12)",
-        "Lianhe Zaobao (2026-12-08)"
       ],
       "significance": "medium"
     }

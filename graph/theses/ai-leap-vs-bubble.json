@@ -6,7 +6,7 @@
   "current_lean": "leaning_a",
   "confidence": "medium",
   "last_updated": "2026-12-19",
-  "summary": "Weekly audit (Dec 12) maintains leaning_a: domestic stack momentum (DeepSeek/Huawei Ascend runs, SMIC resilience) and Hong Kong AI-finance infrastructure investment continue to offset Western compute curbs and sector valuation drawdowns (NVDA -26.59% 1M, Baidu -19.01% 1M).",
+  "summary": "Weekly audit (Dec 19) maintains leaning_a: the US House stalling the $1.15T FY2027 NDAA (and embedded China chip bills), ByteDance hitting RMB 6.5B enterprise AI ARR (Feishu/Doubao Work), and ongoing domestic stack resilience continue to offset BIS blacklisting 47 entities (incl. Megaspeed Indonesia), a 4-state US AI safety suit, ByteDance internal GPU rationing, and Mistral 5 open-weight competition.",
   "evidence_for_a": [
     {
       "date": "2026-11-24",
@@ -129,6 +129,11 @@
       "date": "2026-12-19",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "US House rejected $1.15T FY2027 NDAA (205–216) over Iran war funding, stalling statutory China chip bills (AI Overwatch, Chip Security, MATCH Acts)."
+    },
+    {
+      "date": "2026-12-16",
+      "epistemic": "REPORTED",
+      "detail": "ByteDance CEO Liang Rubo disclosed enterprise AI suite (Feishu/Doubao Work) reached RMB 6.5B ARR, targeting manufacturing."
     }
   ],
   "evidence_for_b": [
@@ -251,6 +256,11 @@
       "date": "2026-12-19",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "US BIS blacklisted 47 entities incl. Megaspeed Indonesia (Dec 18), 4 US states sued Alibaba/DeepSeek/Moonshot/Zhipu over AI safety, and Unitree parked RMB 3.5B idle IPO cash."
+    },
+    {
+      "date": "2026-12-16",
+      "epistemic": "REPORTED",
+      "detail": "Caixin reported ByteDance is rationing internal GPU allocation heavily toward core AI model training as compute tightens under US chip curbs."
     }
   ],
   "falsifiers": {

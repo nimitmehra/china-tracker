@@ -4,7 +4,7 @@
   "type": "macro_pillar",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-19",
   "plain_english_explainer": "Off-balance-sheet investment companies created by Chinese municipal governments to borrow money for infrastructure and land development outside official fiscal quotas. Resolving their massive hidden debt without triggering regional bank defaults is central to restoring local fiscal capacity across China.",
   "summary": "Onshore LGFV bond issuance plunged to a 9-year low of RMB 70.6B in November 2026 (17% of last year; lowest since May 2017) after Zhuhai Huafa Group's overdue trust payments sparked credit-spread widening and WMP redemption pressure.",
   "current": {
@@ -23,6 +23,14 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-17",
+      "epistemic": "CORROBORATED_PATTERN",
+      "significance": "HIGH",
+      "headline": "Zhuhai Huafa contagion froze LGFV bond sales and pushed cash-strapped platforms into 10% retail funding",
+      "detail": "Caixin deep reporting (Dec 15 & 17) confirmed dozens of local SOEs (incl. Guangzhou Huangpu) shelved bond sales after Huafa delayed trust payments, driving LGFVs to raise opaque funding directly from local residents at up to 10% yields.",
+      "source": "Caixin Global / The Standard / Lianhe Zaobao (2026-12-15/17)"
+    },
     {
       "date": "2026-12-13",
       "headline": "MoF deploys 2027 local special bonds to clear overdue government arrears to businesses — Authorizing special-purpose bonds to pay stiffed private contractors injects targeted corporate liquidity while highlighting acute local balance-sheet strain from the land-sales slump.",

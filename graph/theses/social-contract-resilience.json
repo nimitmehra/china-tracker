@@ -6,7 +6,7 @@
   "current_lean": "leaning_b",
   "confidence": "medium",
   "last_updated": "2026-12-19",
-  "summary": "Weekly audit (Dec 12) maintains leaning_b: Qiushi's publication of Xi's cyberspace speech triggered sarcastic netizen backlash (CDT/Zaobao) alongside microdrama censorship, BBC's graduate recruitment-scam investigation, and Weibo diaspora-grief mobilization over Jacky Liang.",
+  "summary": "Weekly audit (Dec 19) maintains leaning_b: viral Chinese netizen resonance with BBC 12 Million of Us (before Dec 17 scrubbing), Urumqi MERS 17-day reporting lag, Dune 3 cancellation over a Dalai Lama remark, 70+ US diaspora rallies for Jacky Liang, and LGFV 10% retail borrowing risks outweigh Xi 30-year rural land-contract extensions and HK/Macau pre-election Beijing duty visits.",
   "evidence_for_a": [
     {
       "date": "2026-11-25",
@@ -172,6 +172,11 @@
       "date": "2026-12-19",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "Film Bureau canceled Dune 3 previews/premiere over Dalai Lama remark; Urumqi confirmed first MERS cases since 2015 (1 death) after a 17-day lag with undisclosed origin."
+    },
+    {
+      "date": "2026-12-17",
+      "epistemic": "REPORTED",
+      "detail": "BBC Eye documentary 12 Million of Us on fake SOE job brokers went viral on Bilibili/Douyin with widespread netizen resonance before censors scrubbed clips by Dec 17; 70+ US diaspora rallies preceded Jacky Liang Dec 18 funeral (CONFIRMED_ACTION)."
     }
   ],
   "falsifiers": {

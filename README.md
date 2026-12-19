@@ -31,7 +31,7 @@ This is a personal strategic research tool, not investment advice.
 | Competing theses | 7 |
 | Haystack shadow clusters | 5 |
 | Open watches / triggers | 15 |
-| Briefs published | 27 |
+| Briefs published | 28 |
 | Deep dives completed | 0 |
 <!-- AUTO-STATS-END -->
 

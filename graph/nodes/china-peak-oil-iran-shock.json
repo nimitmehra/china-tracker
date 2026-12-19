@@ -45,6 +45,26 @@
   ],
   "recent_signals": [
     {
+      "date": "2026-12-18",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "MEDIUM",
+      "headline": "IEA Coal 2026 confirmed China coal demand stayed flat for a second consecutive year amid global 8.9B-tonne record",
+      "detail": "Despite an early winter cold snap lifting coal power +3.9% temporarily, IEA Coal 2026 confirmed China overall coal demand plateaued for a second year and trimmed late-2026 seaborne thermal coal import forecasts.",
+      "source": "IEA Coal 2026 / Down To Earth (2026-12-15/18)"
+    },
+    {
+      "date": "2026-12-18",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "US confirms early crude-to-China refining talks; Brent drops -2.92% to $87.04 amid Hormuz mine strikes",
+      "detail": "Energy Sec. Wright confirmed early private commercial talks to send US crude to Chinese refineries, easing Hormuz mine-strike war premiums.",
+      "sources": [
+        "Mining.com (2026-12-18)",
+        "The Business Times (2026-12-18)",
+        "market-data.json (2026-12-18)"
+      ]
+    },
+    {
       "date": "2026-12-19",
       "headline": "US State/OFAC sanctioned China's Shanghai Breeze Shipping alongside Indian, Pakistani, and UAE intermediaries under Operation Economic Outcast, lifting Brent to $90.02/bbl.",
       "epistemic": "CONFIRMED_ACTION",
@@ -81,20 +101,6 @@
       "period": "2026-12",
       "summary": "Brent (BZ=F) plunged -6.79% to $84.06/bbl (-20.46% 3M) on Iran de-escalation signals and Sinopec's -8% 2026 China demand forecast, forcing Shandong teapots to swap Iraqi cargoes before Dec 31 quota cu",
       "signal_count": 1
-    }
-  ],
-  "signals": [
-    {
-      "date": "2026-12-18",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "headline": "US confirms early crude-to-China refining talks; Brent drops -2.92% to $87.04 amid Hormuz mine strikes",
-      "detail": "Energy Sec. Wright confirmed early private commercial talks to send US crude to Chinese refineries, easing Hormuz mine-strike war premiums.",
-      "sources": [
-        "Mining.com (2026-12-18)",
-        "The Business Times (2026-12-18)",
-        "market-data.json (2026-12-18)"
-      ]
     }
   ]
 }

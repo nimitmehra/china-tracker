@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-19",
+  "edition": "weekly",
+  "status": "PASS",
+  "claims_checked": 94,
+  "critical_issues": [],
+  "minor_issues": [
+    "Card 6 (Connected cars): 'sending BYD shares down 13.05% over the past month and battery giant CATL down 12.48%' slightly overstated causality by attributing a 1-month cumulative drop to the Dec 16\u201317 congressional votes; polished inline to 'leaving BYD shares down 13.05% over the past month and battery giant CATL down 12.48%.'",
+    "Python linter noted 5 non-critical length warnings (3 cards slightly above the 280-word target and total brief at 7,054 words vs. 6,500 target); readability remains crisp and well-paced."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9.5,
+  "word_count": 7053,
+  "render_stats": {
+    "total_words": 7054,
+    "total_points": 17,
+    "max_point_words": 306,
+    "market_rows": 10,
+    "critical_lint_count": 0,
+    "warning_lint_count": 5
+  },
+  "elapsed_s": 395.4
+}
