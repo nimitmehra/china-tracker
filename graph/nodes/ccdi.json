@@ -4,9 +4,9 @@
   "type": "institution",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-20",
   "plain_english_explainer": "The Chinese Communist Party's powerful internal anti-corruption and political-loyalty watchdog, operating outside the regular court system to detain and investigate Party officials. Its standard phrase—\"suspected serious violations of discipline and law\"—serves as the definitive public signal that a senior official's political career is over.",
-  "summary": "2026-12-17: CCDI placed Jilin United Front chief Qiu Jiang (former Yunnan vice-governor) under disciplinary probe on Dec 16—the 65th centrally managed official probed in 2026 (CONFIRMED_ACTION), confirming pre-21st Party Congress anti-graft pressure across ideological and provincial organs.",
+  "summary": "2026-12-20: CCDI widened its science-sector purge from defense to civilian grant gatekeepers, probing three MOST/NSFC officials (Liu Min, Liu Zhichun, Ma Jin) in under three weeks alongside the quiet removal of ~14 CAS/CAE academicians (CONFIRMED_ACTION).",
   "current": {
     "status": "Post-Fifth Plenum anti-graft and counter-espionage deterrence actively targeting Politburo technocrats (Chen Jining), central-ministry officials, and Tier-1 central SOE executives (CR Land)."
   },
@@ -15,7 +15,7 @@
     {
       "to": "chen-jining",
       "type": "purge_investigation",
-      "weight": 8.52,
+      "weight": 8.38,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -23,6 +23,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-20",
+      "headline": "CCDI probes three MOST/NSFC civilian science funding gatekeepers (Liu Min, Liu Zhichun, Ma Jin) within 3 weeks",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-20)",
+        "CCDI/MOST inspection notices (2026-12)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-15",
       "headline": "Chinese Academy of Sciences (CAS) quietly scrubs two prominent academicians—optical physicist Xu Hongxing and polymer chemist Chen Xuesi—from its active roster, signaling Party discipline probes into civilian science networks.",
@@ -44,37 +54,6 @@
         "China Daily (2026-12-14)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "Provincial congresses bend age-63 ceilings for loyalists while CCDI enforces zero immunity — Across ~13 late-2026 provincial congresses ahead of the 2027 21st Party Congress, loyalists stayed past age 63 while Shen Xiaoming's Dec 2 detention and Shanghai AI executive questioning underscored strict discipline.",
-      "epistemic": "REPORTED",
-      "sources": [
-        "SCMP (2026-12-13)",
-        "Lianhe Zaobao (2026-12-13)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "China executed ex-Nanjing official Yang Youlin Dec 9 (RMB 2.21B graft); CCDI expelled ex-SASTIND deputy Bian Zhigang and ex-Chongqing official Luo Lin Dec 10 (citing 'politically problematic books').",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "China Daily (2026-12-09/10)",
-        "AP (2026-12-09)",
-        "Lianhe Zaobao / Caixin (2026-12-10)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "CCP launched renewed nationwide 'liudu' ('pernicious influence') political rectification drive across Eastern/Central Theatre Commands and Tibet Military District to dismantle ousted officials' patronage networks.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Xinhua (2026-12-09)",
-        "SCMP (2026-12-09)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
@@ -86,21 +65,6 @@
     {
       "period": "2026-12",
       "summary": "CCDI/NSC placed retired Public Security Vice Minister Meng Qingfeng (69, former Operation Fox Hunt chief) under formal corruption probe six years after retirement.",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
-      "summary": "CCDI detained former Hunan/Hainan chief Shen Xiaoming (26 days post-NPC transfer) as former Inner Mongolia chair Wang Lixia received life with leniency for implicating other officials.",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
-      "summary": "Former Guangxi chairman Lan Tianli was sentenced to death with a 2-year reprieve (commuting to life without parole) for taking RMB 587M (~$88M) in bribes; HKSAR gazetted immediate civil-service disciplinary & 50% pay-for",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-11",
-      "summary": "Anti-graft and counter-espionage deterrence widened: Gold Wall Press publicized a rare espionage death sentence for former central-ministry official 'Ma' (Nov 23), while CR Land President Xu Rong resigned (Nov 25) amid C",
       "signal_count": 1
     }
   ],

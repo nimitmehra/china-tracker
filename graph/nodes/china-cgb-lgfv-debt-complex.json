@@ -4,21 +4,23 @@
   "type": "macro_pillar",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "plain_english_explainer": "Chinese Government Bonds are Beijing's sovereign debt benchmarks and serve as the cleanest real-time gauge of domestic deflation expectations, while Local Government Financing Vehicles (LGFVs) are off-balance-sheet municipal borrowing arms used to fund infrastructure. Beijing's multi-year program swapping opaque LGFV debt into official municipal bonds lowers systemic default risk but channels cautious banks and insurers heavily into long-dated sovereign bonds.",
-  "summary": "2026-12-19: 10Y CGB closed ~1.52% (30Y ~1.98%) vs US 10Y 4.979% (~346 bps spread) as Nov MoF fiscal revenue fell 0.75% YoY, land sales plunged 22.5%, and Mysteel hot metal output hit a 9-month low (2.24M t/d) (CONFIRMED_ACTION).",
+  "summary": "2026-12-20: 10Y CGB held ~1.50%-1.52% (~346 bps below US 10Y 4.979%) as Han Wenxiu pledged 'more proactive' 2027 central bonds alongside a hard June 2027 LGFV exit; Nov power rose +4.3% YoY (EV charging +67.2%, data +36.3%) while ALI=F fell -3.72% ($2,814/t) (CONFIRMED_ACTION).",
   "current": {
     "onshore_fund_stress": "Bridgewater China All Weather Plus logged 3rd straight monthly loss (>3% YTD)",
     "fitch_2027_gdp_forecast": "4.4% (down from 4.6% in 2026)",
     "pboc_injection": "PBOC restarted 14-day reverse repos (RMB 400B) while holding 7d rate at 1.40%",
     "nov_tsf": "RMB 1.6T (vs. RMB 2.49T YoY; -36% YoY)",
     "bofa_fms_2027_gdp": "~4.2% ('China recession' back on top tail-risk radar after >10 years)",
-    "cgb_10y": "~1.52% (2026-12-18)",
+    "cgb_10y": "~1.50%-1.52% (2026-12-18/20; LPR hold expected Dec 21 at 3.00%/3.50%)",
     "cgb_30y": "~1.98% (2026-12-18)",
     "us_china_10y_spread": "~346 bps (US 10Y 4.979%)",
     "nov_mof_fiscal": "Rev -0.75% YoY (RMB 1.39T), spending -2% YoY; 11M land sales -22.5% (~RMB 2.26T)",
     "hot_metal_output": "2.24M t/d (9-month low); port iron ore 176.66M tons (Mysteel)",
-    "ashr_note": "ASHR -2.82% 1D ($29.31) was mechanical $0.7546 ex-div; CSI 300 closed -0.05%"
+    "ashr_note": "ASHR -2.82% 1D ($29.31) was mechanical $0.7546 ex-div; CSI 300 closed -0.05%",
+    "nov_power_demand": "872B kWh (+4.3% YoY, H2 high; EV charging +67.2%, data services +36.3%)",
+    "aluminum_futures": "$2,814/t (-3.72% 1D, -17.85% 3M on year-end destocking)"
   },
   "active_triggers": [
     {
@@ -31,16 +33,16 @@
         "anti-involution-campaign"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-19",
-      "note_2026-12-18": "ACTIVE (HOLDING FLOOR): 10Y CGB held ~1.51% (30Y ~1.95%–1.96%) on Dec 18 vs. US 10Y 4.971% (~346 bps spread); no decisive close <1.50% yet (CONFIRMED_ACTION).",
-      "note_2026-12-19": "ACTIVE (HOLDING FLOOR): 10Y CGB closed ~1.52% (30Y ~1.98%) on Dec 18 vs. US 10Y 4.979% (~346 bps spread); no decisive close <1.50% yet (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-20",
+      "note_2026-12-19": "ACTIVE (HOLDING FLOOR): 10Y CGB closed ~1.52% (30Y ~1.98%) on Dec 18 vs. US 10Y 4.979% (~346 bps spread); no decisive close <1.50% yet (CONFIRMED_ACTION).",
+      "note_2026-12-20": "ACTIVE (HOLDING FLOOR): 10Y CGB held ~1.50%-1.52% over weekend; watch Dec 21 LPR fixing and reaction to Han Wenxiu's 2027 fiscal/LGFV remarks (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "zhuhai-huafa-group",
       "type": "credit_contagion",
-      "weight": 4.76,
+      "weight": 4.68,
       "directness": 1,
       "last_activated": "2026-12-16",
       "activation_count": 2,
@@ -49,7 +51,7 @@
     {
       "to": "cmrg-iron-ore-leverage",
       "type": "deflation_liquidity_divergence",
-      "weight": 3.94,
+      "weight": 3.87,
       "directness": 2,
       "last_activated": "2026-12-11",
       "activation_count": 3,
@@ -58,7 +60,7 @@
     {
       "to": "peoples-bank-of-china",
       "type": "yield_gap_easing_constraint",
-      "weight": 2.46,
+      "weight": 2.42,
       "directness": 1,
       "last_activated": "2026-12-18",
       "activation_count": 1,
@@ -67,23 +69,23 @@
   ],
   "recent_signals": [
     {
+      "date": "2026-12-20",
+      "headline": "Han Wenxiu pledges 'more proactive' 2027 fiscal bonds + June 2027 LGFV cliff; Nov power +4.3% YoY vs ALI=F -3.72%",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "CCTV / Yicai Global (2026-12-20)",
+        "NEA / China Daily (2026-12-20)",
+        "market-data.json (2026-12-20)"
+      ],
+      "significance": "high"
+    },
+    {
       "date": "2026-12-18",
       "epistemic": "REPORTED",
       "significance": "MEDIUM",
       "headline": "CSRC levied RMB 390M fines and tiered mouse-trading penalties (1x-10x) to shore up onshore retail confidence",
       "detail": "CSRC fined Tianpu Co. and Zhonghao Xinying ~RMB 390M for financial falsification and rolled out tiered insider/mouse-trading penalties as ASHR fell -2.82% 1D to $29.31 on Dec 18.",
       "source": "CSRC / Chinese financial press / market-data.json (2026-12-15/18)"
-    },
-    {
-      "date": "2026-12-18",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "headline": "10Y CGB holds ~1.51% floor as US–China 10Y spread widens to ~346 bps",
-      "detail": "PBOC used overnight/14-day reverse repos for year-end liquidity; 10Y CGB remained just above the 1.50% trigger while LPRs stay locked.",
-      "sources": [
-        "Trading Economics (2026-12-18)",
-        "market-data.json (2026-12-18)"
-      ]
     }
   ],
   "historical_summaries": [

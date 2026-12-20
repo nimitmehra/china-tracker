@@ -4,9 +4,9 @@
   "type": "person",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "plain_english_explainer": "General Secretary of the Chinese Communist Party, President of China, and Chairman of the Central Military Commission, serving as China's paramount leader since 2012. His governance relies on centralized ideological discipline and relentless anti-corruption purges that increasingly target even senior technocrats and military officers he personally promoted.",
-  "summary": "Xi's pre-2027 governance combines tightened legal/ideological control—moving US scholar Min Zin to criminal detention in Yunnan, cracking down on AI microdramas, and purging former Hunan/Hainan chief Shen Xiaoming—with a Dec 4 CPC/State Council 2030 education-expansion blueprint to cushion middle-class pressure.",
+  "summary": "2026-12-20: Hong Kong CE John Lee (final shuzhi before 2027 election) and Macau CE Sam Hou Fai began Dec 20-22 Beijing duty visits to report to Xi, while CCDI expanded science purges into MOST/NSFC civilian grant agencies (CONFIRMED_ACTION).",
   "current": {
     "status": "Using the Fifth Plenum discipline mandate and sweeping CCDI investigations—including Chen Jining's November 2026 ouster—to enforce loyalty and tighten delegate vetting ahead of an expected fourth term at the late-2027 21st Party Congress."
   },
@@ -15,7 +15,7 @@
     {
       "to": "ccdi",
       "type": "institutional_control",
-      "weight": 8.52,
+      "weight": 8.38,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -24,7 +24,7 @@
     {
       "to": "central-military-commission",
       "type": "command_purge",
-      "weight": 8.52,
+      "weight": 8.38,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -33,7 +33,7 @@
     {
       "to": "fifteenth-five-year-plan",
       "type": "strategic_direction",
-      "weight": 6.82,
+      "weight": 6.7,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -42,7 +42,7 @@
     {
       "to": "miami-g20-trump-xi-summit",
       "type": "leads",
-      "weight": 4.52,
+      "weight": 4.45,
       "directness": 1,
       "last_activated": "2026-12-13",
       "activation_count": 2,
@@ -51,7 +51,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "cross_strait_coercion",
-      "weight": 3.58,
+      "weight": 3.52,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -59,6 +59,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-20",
+      "headline": "HK CE John Lee and Macau CE Sam Hou Fai begin Dec 20-22 Beijing duty visits ahead of 2027 HK election",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "The Standard (2026-12-20)",
+        "SCMP (2026-12-19)",
+        "Lianhe Zaobao (2026-12-19)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-16",
       "epistemic": "CONFIRMED_ACTION",
@@ -75,17 +86,6 @@
         "China Daily (2026-12-18)",
         "Lianhe Zaobao (2026-12-18)",
         "SCMP (2026-12-19)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "Ex-Global Times editor Hu Xijin deletes Weibo post telling seniors not to 'drain social medical insurance' after nationwide backlash contrasting rural caps with elite cadre wards; Gansu quake toll hits 62 dead.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Lianhe Zaobao (2026-12-14)",
-        "HK01 (2026-12-14)",
-        "Sing Tao Headline (2026-12-14)"
       ],
       "significance": "medium"
     }

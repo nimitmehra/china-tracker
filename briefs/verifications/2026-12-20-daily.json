@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-20",
+  "edition": "daily",
+  "status": "PASS",
+  "claims_checked": 42,
+  "critical_issues": [],
+  "minor_issues": [
+    "Markets table column header originally read 'Move (1D / 1M)' while 5 of 8 rows displayed 3M or 1W horizons (accurately labeled inline); updated header to 'Recent Move' for precision.",
+    "ASHR row originally stated mainland large-cap stocks dropped 'as investors digested Beijing's refusal to offer fresh local-debt bailouts'; softened to 'amid Beijing's refusal...' to avoid conflating Friday's Dec 18 close with Sunday's Dec 20 conference confirmation.",
+    "Python linter noted total length of 3,317 words (slightly above the 3,200-word soft target warning; non-critical)."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9.5,
+  "word_count": 3312,
+  "render_stats": {
+    "total_words": 3317,
+    "total_points": 14,
+    "max_point_words": 171,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 1
+  },
+  "elapsed_s": 442.1
+}

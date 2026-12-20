@@ -4,7 +4,7 @@
   "type": "policy_regime",
   "cluster": "hardtech_space",
   "created": "2026-12-01",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "plain_english_explainer": "A joint Ministry of Commerce (MOFCOM) and Customs export-control circular placing high-performance legged/wheel-legged robots, high-torque integrated joints, dexterous hands, and embodied-AI training/OS software under dual-use export licensing effective December 29, 2026. It matters because Beijing is extending its export-control weaponization from critical minerals into physical AI hardware where Chinese firms dominate global supply.",
   "summary": "Issued Nov 30, 2026 (effective Dec 29, 2026), Announcement No. 63 requires individual MOFCOM licenses for heavy legged/wheel-legged robots (>=80 kg, >=20-25 km/h, extreme-temp/comms specs), core actuator joints, dexterous hands, and embodied-AI software—knocking export-exposed Unitree Robotics down 8%-9% intraday.",
   "current": {
@@ -22,22 +22,16 @@
         "mofcom-critical-mineral-controls"
       ],
       "added": "2026-12-01",
-      "last_checked": "2026-12-19",
-      "note_2026-12-12": "UNCHANGED (WATCHING): No new MOFCOM circulars or OEM export blocks in 36h; Dec 29, 2026 dual-use licensing effective date pending.",
-      "note_2026-12-13": "UNCHANGED (WATCHING): No new MOFCOM circulars or OEM export blocks in 36h; Dec 29, 2026 effective date pending.",
-      "note_2026-12-14": "UNCHANGED (WATCHING): No new MOFCOM circulars or OEM export blocks in 36h; Dec 29, 2026 effective date pending.",
-      "note_2026-12-15": "UNCHANGED (WATCHING): No new MOFCOM circulars or OEM export blocks in 36h ahead of Dec 29, 2026 effective date.",
-      "note_2026-12-16": "UNCHANGED (WATCHING): No new MOFCOM circulars or OEM export blocks in 36h ahead of Dec 29, 2026 effective date.",
-      "note_2026-12-17": "UNCHANGED (WATCHING): No new MOFCOM circulars or OEM export blocks in 36h ahead of Dec 29, 2026 effective date.",
-      "note_2026-12-18": "UNCHANGED (WATCHING): No new MOFCOM circulars, exemptions, or OEM export blocks in 36h ahead of the 2026-12-29 effective date.",
-      "note_2026-12-19": "UNCHANGED (WATCHING): No new MOFCOM circulars, exemptions, or OEM export blocks in 36h ahead of the 2026-12-29 effective date."
+      "last_checked": "2026-12-20",
+      "note_2026-12-19": "UNCHANGED (WATCHING): No new MOFCOM circulars, exemptions, or OEM export blocks in 36h ahead of the 2026-12-29 effective date.",
+      "note_2026-12-20": "UNCHANGED (WATCHING): No new MOFCOM circulars, exemptions, or OEM export blocks in 36h ahead of the 2026-12-29 effective date."
     }
   ],
   "top_edges": [
     {
       "to": "unitree-robotics",
       "type": "export_licensing_drag",
-      "weight": 3.7,
+      "weight": 3.64,
       "directness": 1,
       "last_activated": "2026-12-01",
       "activation_count": 2,
@@ -64,28 +58,6 @@
         "CnEVPost (2026-12-02)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-12-01",
-      "headline": "MOFCOM and Customs issued Announcement No. 63 (Nov 30, eff. Dec 29), placing heavy legged/wheel-legged robots, high-torque joints, dexterous hands, and embodied-AI software under dual-use export licensing.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "MOFCOM/GAC No. 63 (2026-11-30)",
-        "TechNode (2026-11-30)",
-        "SCMP (2026-12-01)",
-        "Caixin / CNBC (2026-12-01)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-05",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "detail": "NORINCO unveiled China's first life-size military humanoid robot prototype coordinating with quadrupedal 'robot wolves' ahead of Airshow China 2026 (Zhuhai), showing defense-robotics bifurcation.",
-      "sources": [
-        "NBC News (2026-12-05)",
-        "Economic Times (2026-12-04)"
-      ]
     }
   ],
   "historical_summaries": []

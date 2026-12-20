@@ -32,7 +32,7 @@
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "deflation_demand_proxy",
-      "weight": 1.98,
+      "weight": 1.95,
       "directness": 1,
       "last_activated": "2026-12-05",
       "activation_count": 1,
@@ -61,47 +61,6 @@
         "MEsteel/GACC (2026-12-12)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-12",
-      "headline": "Chinese aluminum hit an 18-month low (ALI=F -10.13% 1M), copper fell -1.57% 1D / -14.11% 1M ($5.389), and iron ore slipped as winter restocking fizzled.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SMM (2026-12-11/12)",
-        "market-data.json (2026-12-11)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "Singapore 62% Fe iron ore slipped to $88.5–$89.2/t and BDRY fell -2.88% on failed winter restocking and muted CEWC fiscal details; GACC reported Nov steel exports rose 8.8% MoM to 10.72Mt.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SMM / Mining.com (2026-12-11)",
-        "GACC / SteelOrbis (2026-12-11)",
-        "market-data.json (2026-12-11)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "Iron ore fell to $88.60–$88.95/t (Dalian 640.50 CNY/t) as Politburo omitted concrete property-stimulus totals; Fortescue launched RMB 3B Panda bond despite CMRG's 5-month shipment freeze.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Shanghai Metals Market (2026-12-08)",
-        "Market Index / Grafa (2026-12-08)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-04",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "detail": "CMRG's 5-month freeze pushed Fortescue port stocks to 16.94M tonnes (+460% YoY), holding CFR iron ore at $90–$92/t and rebar at CNY 3,010–3,050/t as BDRY fell -2.31%.",
-      "sources": [
-        "Mining.com (2026-12-04)",
-        "SMM (2026-12-05)"
-      ]
     }
   ],
   "historical_summaries": [],

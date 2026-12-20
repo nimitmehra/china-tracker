@@ -4,9 +4,9 @@
   "type": "institution",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-20",
   "plain_english_explainer": "China's cabinet-level fiscal ministry that manages central government budgets, sovereign and special treasury bond issuance, tax policy, and local government debt quotas. It is the primary institution capable of deploying direct fiscal stimulus or restructuring off-balance-sheet municipal debt when monetary easing loses traction.",
-  "summary": "Nov 2026 baseline (02-domestic-economy-sectors): Entering the 15th Five-Year Plan (2026–2030), the MoF is prioritizing execution of previously allocated special treasury bonds and the RMB 10 trillion LGFV hidden-debt swap rather than unveiling a sudden late-2026 headline stimulus package.",
+  "summary": "2026-12-20: Senior Party official Han Wenxiu and CCTV/MoF outlined a 'more proactive' 2027 fiscal stance—keeping ultra-long special treasury bonds flowing while confirming 2026 GDP hits 4.5%-5% and enforcing June 2027 LGFV exit and end-2028 hidden-debt deadlines (CONFIRMED_ACTION).",
   "current": {
     "status": "Entering the 15th Five-Year Plan (2026–2030), the MoF is prioritizing execution of previously allocated special treasury bonds and the RMB 10 trillion LGFV hidden-debt swap rather than unveiling a sudden late-2026 headline stimulus package."
   },
@@ -24,7 +24,7 @@
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "drives",
-      "weight": 7.5,
+      "weight": 7.38,
       "directness": 1,
       "last_activated": "2026-12-19",
       "activation_count": 3,
@@ -32,6 +32,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-20",
+      "headline": "Han Wenxiu and MoF signal 'more proactive' 2027 fiscal policy with ultra-long bonds and hard June 2027 LGFV exit",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "China Daily (2026-12-20)",
+        "The Business Times (2026-12-20)",
+        "Yicai Global (2026-12-20)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-13",
       "headline": "MoF authorizes local special-purpose bonds to clear overdue corporate bills in 2027 — Following the Dec 9-10 CEWC, Finance Minister Lan Fo'an's MoF directed local special bonds (normally for infrastructure) to pay off overdue government arrears owed to enterprises while extending ultra-long treasury bonds and maintaining a ban on hidden debt.",
@@ -49,15 +60,6 @@
       "sources": [
         "HKMA / info.gov.hk (2026-12-02)",
         "Gov.cn / Newsquawk (2026-12-02)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Entering the 15th Five-Year Plan (2026–2030), the MoF is prioritizing execution of previously allocated special treasury bonds and the RMB 10 trillion LGFV hidden-debt swap rather than unveiling a sudden late-2026 headline stimulus package.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 02-domestic-economy-sectors (2026-11-26)"
       ],
       "significance": "medium"
     }

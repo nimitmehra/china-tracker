@@ -1,0 +1,49 @@
+{
+  "id": "galactic-energy-pallas-1",
+  "name": "Galactic Energy Reusable Rocket Program (Firebird-6 / Pallas-1)",
+  "type": "program",
+  "cluster": "hardtech_space",
+  "created": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "plain_english_explainer": "Galactic Energy is one of China's leading private commercial rocket startups, developing the medium-lift, reusable Pallas-1 orbital launcher. Vertical booster recovery—landing a rocket stage intact on a pad like SpaceX's Falcon 9—is the core engineering hurdle China must clear to slash launch costs for its massive low-Earth-orbit satellite constellations.",
+  "summary": "2026-12-20: Galactic Energy completed a 5 km vertical takeoff and vertical landing (VTVL) test of its 46-tonne Firebird-6 demonstrator on Dec 18 (162.8s flight, 1.72m touchdown accuracy), validating first-stage recovery tech ahead of 2027 Pallas-1 orbital attempts (CONFIRMED_ACTION).",
+  "current": {
+    "latest_milestone": "Firebird-6 5 km VTVL test (1.72m accuracy, CQ-50T 50t LOX-kerosene engine, Dec 18, 2026)",
+    "next_target": "Pallas-1 orbital launch & booster recovery attempt in 2027"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "landspace-zhuque-3",
+      "type": "sector_peer",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-20",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Firebird-6 5 km VTVL test (1.72m accuracy) advances private Chinese reusable launch alongside Zhuque-3."
+    },
+    {
+      "to": "qianfan-guowang-constellations",
+      "type": "launch_enabler",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-20",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Pallas-1 booster recovery de-risks low-cost LEO constellation deployment in 2027."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-19",
+      "headline": "Galactic Energy Firebird-6 VTVL demonstrator completes 5 km flight with 1.72m landing accuracy",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "China Daily (2026-12-19)",
+        "Global Times (2026-12-19)",
+        "Interesting Engineering (2026-12-19)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

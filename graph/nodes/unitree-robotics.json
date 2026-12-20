@@ -4,9 +4,9 @@
   "type": "company_champion",
   "cluster": "hardtech_space",
   "created": "2026-11-26",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "plain_english_explainer": "Unitree Robotics is a Hangzhou-based robotics firm that popularized low-cost quadruped and bipedal humanoid robots for research, education, and commercial markets. Its 2026 IPO on Shanghai's STAR Market made it a bellwether public benchmark for China's domestic robotics hardware dominance.",
-  "summary": "2026-12-19: STAR-listed Unitree Robotics (688836) approved parking up to RMB 3.5B (~$525M, >80% of IPO haul) of idle IPO proceeds in principal-guaranteed products as factory/R&D buildout spans 2–3 years (CONFIRMED_ACTION).",
+  "summary": "2026-12-20: Chinese robotics experts warned on Dec 19 that OpenAI's GPT-6.3 Astra (96/100 on Artificial Analysis robotics benchmark) threatens China's >95% humanoid hardware shipment lead via a frontier software-brain gap (REPORTED).",
   "current": {
     "status": "Publicly traded on Shanghai's STAR Market since its 2026-08-19 IPO debut under ticker 688836, shipping tens of thousands of lower-cost bipedal and quadruped units globally.",
     "miit_ethics_rules": "Co-developed MIIT draft humanoid ethics standards (one-click emotional kill switch, anti-dependency ban, Dec 11–12)",
@@ -15,6 +15,15 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-19",
+      "headline": "Chinese robotics experts warn OpenAI GPT-6.3 Astra (96/100) threatens China's humanoid hardware lead",
+      "epistemic": "REPORTED",
+      "sources": [
+        "SCMP (2026-12-19)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-19",
       "headline": "Unitree Robotics (688836) approved parking up to RMB 3.5B (~$525M) of idle IPO cash in low-risk products, signaling physical robotics capex lags equity valuations.",
@@ -35,26 +44,6 @@
         "Global Times (2026-12-11)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-07",
-      "headline": "Caixin (Dec 7) reported humanoid-robotics VC pullback deepening (>40% monthly drop from summer peaks, state funds pausing reviews over subsidized-order valuation padding) after Unitree's ~55% post-IPO slide.",
-      "epistemic": "REPORTED",
-      "sources": [
-        "Caixin Global (2026-12-07)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "China's humanoid-robot sector faced an informal CSRC IPO slowdown over local-government-subsidized revenue after Unitree slid ~55% from its post-IPO peak, while MIIT unveiled draft mandatory ethics rules requiring an 'emotional shutdown' kill switch.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Caixin Global (2026-12-04)",
-        "BBC (2026-12-04)",
-        "China Daily (2026-12-03)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
@@ -71,11 +60,6 @@
     {
       "period": "2026-11",
       "summary": "Goldman Sachs initiated STAR Market-listed Unitree Robotics (688836.SS) at Sell (RMB 347.10 target, -48% downside), warning valuations price in >15% 2035 global share vs ~6% projec",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-11",
-      "summary": "Goldman Sachs initiated STAR Market-listed Unitree (688836.SS) at Sell (RMB 347.10 target, -48% downside vs RMB 666 close), projecting ~6% 2035 global share vs >15% priced in.",
       "signal_count": 1
     }
   ]

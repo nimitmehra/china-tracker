@@ -21,7 +21,7 @@
     {
       "to": "xi-jinping",
       "type": "leader_diplomacy",
-      "weight": 4.45,
+      "weight": 4.38,
       "directness": 1,
       "last_activated": "2026-12-12",
       "activation_count": 2,
@@ -30,7 +30,7 @@
     {
       "to": "nvidia-china-corridor",
       "type": "tech_control_divergence",
-      "weight": 2.38,
+      "weight": 2.34,
       "directness": 1,
       "last_activated": "2026-12-16",
       "activation_count": 1,
@@ -39,7 +39,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "diplomatic_framing",
-      "weight": 2.38,
+      "weight": 2.34,
       "directness": 1,
       "last_activated": "2026-12-16",
       "activation_count": 1,
@@ -48,7 +48,7 @@
     {
       "to": "central-military-commission",
       "type": "crisis_guardrails",
-      "weight": 2.19,
+      "weight": 2.15,
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 1,
@@ -57,7 +57,7 @@
     {
       "to": "brazil-cimce-mineral-list",
       "type": "g20_global_south_alignment",
-      "weight": 1.4,
+      "weight": 1.38,
       "directness": 2,
       "last_activated": "2026-12-15",
       "activation_count": 1,
@@ -66,7 +66,7 @@
     {
       "to": "eu-hybrid-safeguard-2026-2614",
       "type": "trade_wall_divergence",
-      "weight": 1.31,
+      "weight": 1.29,
       "directness": 2,
       "last_activated": "2026-12-11",
       "activation_count": 1,

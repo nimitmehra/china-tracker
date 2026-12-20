@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,24 +13,24 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-19",
-      "brief_appearances_14d": 22,
+      "last_seen": "2026-12-20",
+      "brief_appearances_14d": 23,
       "urgency": "high",
       "summary": "MAC barred Shanghai TAO leaders ahead of Dec 16 Twin-City Forum; Taiwan Democracy Foundation tightened >NT$1M grant vetting over KMT Chair Cheng Li-wun's China-trip bid amid KMT 'red, not blue' revolt (CONFIRMED_ACTION).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race.",
-      "latest_development": "Trump called Taiwan-made chips 'made in China' (MOFA rebutted); US Congress passed PORCUPINE Act; KMT decoupled NT$235.7B cash handout; NSB flagged 630+ PRC debt-trap espionage venues."
+      "latest_development": "KMT and TPP opened 2028 joint-ticket talks (late-March 2027 deadline) as KMT New Taipei Mayor-elect named TPP SG Chou Yu-hsiu deputy mayor; PLA air sorties dropped to 0 on Dec 20."
     },
     {
       "id": "iran-us-conflict-china-oil-sanctions",
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-19",
-      "brief_appearances_14d": 21,
+      "last_seen": "2026-12-20",
+      "brief_appearances_14d": 22,
       "urgency": "high",
       "summary": "US Treasury Sec. Bessent declared Dec 12 the naval blockade halted Iranian crude exports to China (corroborated by Iran International: loadings stopped post-Oct, non-oil trade -70% YoY); Brent plunged -7.92% 1D to $83.04/bbl as Iran's president signaled readiness to end the war (CONFIRMED_ACTION).",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions.",
-      "latest_development": "US Operation Economic Outcast sanctioned China's Shanghai Breeze Shipping plus Indian, Pakistani, and UAE firms over Iranian petrochemicals, lifting Brent to $90.02/bbl."
+      "latest_development": "Iran moved to quadruple overland rail capacity with China to 4 trains/day per crossing post-sanctions (REPORTED); Brent eased -2.07% to $87.80/bbl."
     },
     {
       "id": "china-antitrust-foreign-mncs",
@@ -113,7 +113,7 @@
     {
       "id": "china-orbital-kinetic-asat-test",
       "title": "Pentagon-Confirmed China Orbiting Kinetic ASAT Weapon Test",
-      "status": "event_section",
+      "status": "retired",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-06",
       "brief_appearances_14d": 3,
@@ -124,7 +124,7 @@
     {
       "id": "hong-kong-interpol-94th-assembly",
       "title": "Hong Kong 94th INTERPOL General Assembly & Meng Hongwei Scrutiny",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-06",
       "brief_appearances_14d": 2,
@@ -202,7 +202,7 @@
     {
       "id": "russia-china-far-eastern-gas-route",
       "title": "Russia–China Far Eastern Gas Pipeline Launch (Jan 2027)",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
       "brief_appearances_14d": 1,
@@ -584,12 +584,12 @@
       "title": "Japan ¥66.3T ($411B) FY2027–2031 Defense Overhaul",
       "status": "event_section",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-20",
+      "brief_appearances_14d": 2,
       "urgency": "high",
       "summary": "PM Takaichi's Cabinet formally approved Japan's ¥66.3T ($411B, +54%) 5-year defense buildup (VLS missile subs, coastal standoff missiles, mass drones, wartime factory conversion, 2027 nuclear-sub decision track; CONFIRMED_ACTION).",
       "china_angle": "Largest Japanese military buildup since WWII directly complicates PLAN First Island Chain breakout around Taiwan.",
-      "latest_development": "Cabinet approved revised security documents Dec 18; Beijing condemned as 'new militarism'."
+      "latest_development": "Beijing downgraded its TEMM27 climate delegation for the first time since 1999 after US/Philippine endorsements, yet signed the Dec 20 communiqué and hosted Kansai CEOs (CONFIRMED_ACTION)."
     },
     {
       "id": "philippines-sara-duterte-ouster",
@@ -644,12 +644,12 @@
       "title": "China Film Bureau Cancels Dune: Part Three Previews Over Dalai Lama Remark",
       "status": "watching",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-20",
+      "brief_appearances_14d": 2,
       "urgency": "medium",
       "summary": "China's Film Bureau ordered theaters to cancel Dune: Part Three advance screenings and Beijing premiere events after the costume designer cited the Dalai Lama as inspiration (CONFIRMED_ACTION).",
       "china_angle": "Demonstrates Tibet ideological red lines instantly overriding commercial box-office incentives for Hollywood studios.",
-      "latest_development": "Dec 21–22 Beijing premiere canceled; Dec 31 wide release in doubt."
+      "latest_development": "Distributor Legendary East's Dec 20 apology backfired on Weibo and drew a Global Times rebuke, deepening doubt over the Dec 31 release (CONFIRMED_ACTION)."
     },
     {
       "id": "us-rok-dprk-2027-realignment",
@@ -674,6 +674,42 @@
       "summary": "US House voted 205–216 against the $1.15T FY2027 NDAA over Iran war funding, stalling embedded bipartisan China chip bills (AI Overwatch, Chip Security, MATCH Acts) (CONFIRMED_ACTION).",
       "china_angle": "Leaves US chip-tracking and allied-equipment curbs as reversible executive rules rather than permanent statutes.",
       "latest_development": "Third House defeat this month threatens a 65-year NDAA passage streak."
+    },
+    {
+      "id": "waico-shanghai-ai-org",
+      "title": "China-Led WAICO Launches 38-Nation AI Governance Bloc in Shanghai",
+      "status": "watching",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "FM Wang Yi opened WAICO's inaugural 38-nation council plenary in Shanghai (Dec 19), urging Global South states to reject a US-led 'silicon curtain' (CONFIRMED_ACTION).",
+      "china_angle": "Institutionalizes a China-anchored Global South AI governance and infrastructure counterweight to Washington's Pax Silica.",
+      "latest_development": "Inaugural council plenary adopted governance rules and appointed first secretary-general (Dec 19)."
+    },
+    {
+      "id": "chancay-laos-commodity-corridors",
+      "title": "China Direct Commodity Corridors: Peru's Chancay Copper Port & Laos Potash Hub",
+      "status": "watching",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "COSCO's Chancay port cut Peru-Shanghai mineral transit to 23 days while Chinese-backed miners inaugurated Laos's first integrated potash-processing park linked to the China-Laos Railway (REPORTED).",
+      "china_angle": "Builds sanctions-resilient physical bypasses for copper and fertilizer imports outside Western hubs.",
+      "latest_development": "SCMP and Barron's detailed Chancay mineral flows and Laos potash hub ramp (Dec 20)."
+    },
+    {
+      "id": "russia-china-copper-concentrate-surge",
+      "title": "China's Russian Copper Concentrate Imports Surge 75.6% YoY to 11-Year High",
+      "status": "watching",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Chinese customs data showed Jan-Nov 2026 Russian copper concentrate imports jumped 75.6% YoY to 1.4M tonnes on steep discounts even as total imports fell 4.4% (REPORTED).",
+      "china_angle": "Cushions Chinese smelters against global mine tightness and deepens Sino-Russian resource interdependence.",
+      "latest_development": "Jan-Nov 2026 customs figures reported Dec 20."
     }
   ]
 }

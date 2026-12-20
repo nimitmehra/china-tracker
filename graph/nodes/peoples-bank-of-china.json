@@ -29,7 +29,7 @@
     {
       "to": "pboc-iso-13133-cbdc-standard",
       "type": "global_standard_setting",
-      "weight": 2.3,
+      "weight": 2.26,
       "directness": 1,
       "last_activated": "2026-12-14",
       "activation_count": 1,
@@ -38,7 +38,7 @@
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "funding_cost_compression",
-      "weight": 1.82,
+      "weight": 1.79,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,

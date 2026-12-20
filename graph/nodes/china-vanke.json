@@ -4,7 +4,7 @@
   "type": "company_champion",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "plain_english_explainer": "One of China's largest and historically most financially conservative property developers, backed by state-owned Shenzhen Metro Group. Because markets long viewed Vanke as a bellwether for surviving state-affiliated developers, its recurring debt extensions signal how deeply the property slump continues to drain sector liquidity.",
   "summary": "2026-12-18: China Vanke (2202.HK) bounced +3.76% 1D to HK$1.93 on speculative relief after exchange bond-rule tweaks, while its Dec 28 onshore bond vote and Jan 27, 2027 grace-period cliff remain intact (CONFIRMED_ACTION).",
   "current": {
@@ -33,10 +33,9 @@
         "peoples-bank-of-china"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-19",
-      "note_2026-12-17": "ACTIVE (MATERIAL DELTA): Fitch reportedly downgraded Vanke to 'RD' (Restricted Default) around Dec 17 as Vanke proposed a 5%-upfront / 3-yr extension on its Dec 28 onshore bond (REPORTED); 2202.HK +0.54% to HK$1.86; Jan 27, 2027 grace-period cliff intact.",
-      "note_2026-12-18": "ACTIVE (PRICE BOUNCE): 2202.HK +3.76% 1D to HK$1.93 on Dec 18; no new creditor vote result or official Shenzhen Metro bailout in 36h; Dec 28 bond vote and Jan 27, 2027 grace-period cliff intact.",
-      "note_2026-12-19": "ACTIVE (UNCHANGED ON CREDITOR VOTE): 2202.HK +3.76% 1D to HK$1.93 on Dec 18; no creditor vote result or Shenzhen Metro bailout ahead of Dec 28 vote and Jan 27, 2027 grace-period cliff."
+      "last_checked": "2026-12-20",
+      "note_2026-12-19": "ACTIVE (UNCHANGED ON CREDITOR VOTE): 2202.HK +3.76% 1D to HK$1.93 on Dec 18; no creditor vote result or Shenzhen Metro bailout ahead of Dec 28 vote and Jan 27, 2027 grace-period cliff.",
+      "note_2026-12-20": "ACTIVE (UNCHANGED ON CREDITOR VOTE): 2202.HK +3.76% to HK$1.93 (Dec 18); no creditor vote result or Shenzhen Metro bailout ahead of Dec 28 vote and Jan 27, 2027 cliff."
     }
   ],
   "top_edges": [
@@ -78,11 +77,6 @@
     {
       "period": "2026-12",
       "summary": "Vanke (2202.HK) slipped -0.79% to HK$1.885 (-14.12% 1M) as bondholder voting on its 5% upfront / 95% 3-year extension for RMB 1.2B '22 Vanke MTN004' continued toward the Dec 10 deadline (>90% approval",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
-      "summary": "China Vanke (2202.HK) fell -2.82% to HK$1.895 (-12.27% 1M) with certified bondholder tally on RMB 1.2B MTN004 deferral (due Dec 15) still pending.",
       "signal_count": 1
     }
   ],

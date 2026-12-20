@@ -21,7 +21,7 @@
     {
       "to": "huawei-ascend-ecosystem",
       "type": "foundry_ceiling",
-      "weight": 8.52,
+      "weight": 8.38,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,

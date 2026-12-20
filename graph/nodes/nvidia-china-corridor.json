@@ -4,9 +4,9 @@
   "type": "corridor_zone",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "plain_english_explainer": "This corridor encompasses US Commerce Department (BIS) export controls governing Nvidia's AI chips—from banned flagship Blackwell processors to contested H20/H200 licenses and overseas cloud rentals—and their spillover onto global partners like TSMC and ASML. It matters because every tightening or loophole in this policy corridor directly dictates both Chinese frontier AI compute access and the pace of Beijing's irreversible pivot to domestic silicon.",
-  "summary": "2026-12-19: NVDA rose +2.50% to $141.22 after Trump said Bessent and Lutnick 'straightened out' their China chip dispute, even as BIS blacklisted 47 entities, drafted a Jan 2027 GPS-tracking rule, and the US House stalled the $1.15T NDAA/chip bills (CONFIRMED_ACTION).",
+  "summary": "2026-12-20: Trump declared the Bessent-Lutnick Nvidia/Megaspeed feud 'straightened out' at Mar-a-Lago (Dec 19, NVDA +2.50% to $141.22) as Taiwan MOEA probed 10 blacklisted Taiwanese entities and Foxconn cooperated over ~100 stolen Ingrasys Nvidia AI chips (CONFIRMED_ACTION).",
   "current": {
     "congressional_curbs": "Dec 7 House transcripts exposed 2020 SAMR Mellanox terms; Vance cleared Huang of DOJ probe; 3-bill NDAA push (AI Overwatch, MATCH Act, Chip Security Act); Dutch FME/ASML oppose MATCH Act.",
     "legal_exposure": "Megaspeed grand jury subpoena + Taiwan shipment fine warning",
@@ -37,7 +37,7 @@
     {
       "to": "smic",
       "type": "compute_wall_spillover",
-      "weight": 9.36,
+      "weight": 9.2,
       "directness": 1,
       "last_activated": "2026-12-15",
       "activation_count": 4,
@@ -46,7 +46,7 @@
     {
       "to": "deepseek",
       "type": "export_control_sliding_ceiling",
-      "weight": 7.38,
+      "weight": 7.25,
       "directness": 1,
       "last_activated": "2026-12-18",
       "activation_count": 3,
@@ -55,7 +55,7 @@
     {
       "to": "megaspeed-international",
       "type": "export_control_leakage",
-      "weight": 6.46,
+      "weight": 6.35,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 3,
@@ -65,22 +65,22 @@
   "recent_signals": [
     {
       "date": "2026-12-19",
+      "headline": "Trump declares Bessent-Lutnick Nvidia feud 'straightened out'; Taiwan MOEA & Foxconn probe AI chip smuggling",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Reuters (2026-12-19)",
+        "Taipei Times (2026-12-19)"
+      ],
+      "significance": "high"
+    },
+    {
+      "date": "2026-12-19",
       "headline": "Trump said Bessent and Lutnick resolved their China chip dispute (NVDA +2.50% to $141.22), while BIS drafted a Jan 2027 GPS-tracking rule and the US House stalled the $1.15T NDAA/statutory chip curbs.",
       "epistemic": "CONFIRMED_ACTION",
       "sources": [
         "Reuters (2026-12-19)",
         "SCMP (2026-12-19)",
         "CNBC (2026-12-18)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "Bipartisan Senate Banking Committee members urge Commerce Secretary Lutnick to revoke Nvidia AI chip licenses for China and Southeast Asian hubs.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "MarketWatch (2026-12-15)",
-        "Washington Post (2026-12-15)"
       ],
       "significance": "high"
     }

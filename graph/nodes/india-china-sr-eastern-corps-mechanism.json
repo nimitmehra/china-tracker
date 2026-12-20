@@ -4,15 +4,25 @@
   "type": "institution",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "plain_english_explainer": "The Special Representatives channel—led by Indian NSA Ajit Doval and Chinese Foreign Minister Wang Yi—is the highest political dialogue for managing the India–China boundary dispute, supported operationally by local military Corps Commander talks. In 2026, expanding Corps Commander negotiations into the Eastern Sector created a formal crisis-management valve to prevent accidental clashes ahead of winter.",
-  "summary": "2026-12-19: India's MEA confirmed Dec 18 that Indian Army and PLA held two sessions of commander-level flag meetings along the LAC under the SR framework to prevent winter miscalculations, while Beijing's MOD stayed silent (CONFIRMED_ACTION).",
+  "summary": "2026-12-20: India formally handed the 2027 BRICS Chairship gavel to China at the Jaipur Sherpas meeting (Dec 19-20, CONFIRMED_ACTION), while China's Kolkata Consul General opened a language testing center and called ties 'progressing very well' (REPORTED).",
   "current": {
     "status": "Following the 25th SR Talks eight-point consensus in Beijing (Aug 25, 2026), Indian and Chinese military teams completed a second, nearly 10-day round of Eastern Sector Corps Commander talks in early-to-mid November 2026 to establish winter patrol protocols in Arunachal Pradesh."
   },
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-20",
+      "headline": "India formally hands 2027 BRICS Chairship gavel to China at Jaipur Sherpas meeting",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "MEA India (2026-12-20)",
+        "SarkariTel (2026-12-20)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-19",
       "headline": "India's MEA confirmed two sessions of India–China commander-level flag meetings along the LAC under the Special Representatives framework; China's MOD issued no parallel readout.",
@@ -32,28 +42,6 @@
         "ANI News / DD News (2026-12-14)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "India and China concluded a nearly 10-day 2nd Eastern Sector Corps Commander round (Nov 8-24, Lt. Gen. Girish Kalia) setting winter protocols for Upper Subansiri/Taksing (MEA Nov 25), while China's MND (Nov 26) reiterated its 'Zangnan' claim.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "The Hindu (2026-11-26)",
-        "Indian Express (2026-11-25)",
-        "Global Times (2026-11-26)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "Nathu La border trade closes for winter Nov 30 after uneventful 4-month resumption; China's MND (Nov 26) called LAC 'generally stable' while reiterating 'Zangnan' (Arunachal) claim; MFA offered business-visa facilitation after consular centralization delays.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "CNBC TV18 (2026-11-27)",
-        "Global Times (2026-11-26)",
-        "The Hindu (2026-11-26)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
@@ -70,11 +58,6 @@
     {
       "period": "2026-11",
       "summary": "Following the 25th SR Talks eight-point consensus in Beijing (Aug 25, 2026), Indian and Chinese military teams completed a second, nearly 10-day round of Eastern Sector Corps Comma",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
-      "summary": "",
       "signal_count": 1
     }
   ]

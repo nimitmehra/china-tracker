@@ -4,9 +4,9 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "plain_english_explainer": "CPEC is China's flagship Belt and Road overland corridor connecting Xinjiang to Pakistan's Arabian Sea port of Gwadar via highways, energy grids, and planned railways. Its \"CPEC 2.0\" rebrand shifts focus from debt-heavy infrastructure toward agriculture, IT, and Balochistan minerals, but it remains critical as a strategic bypass of the Malacca Strait and a barometer of Beijing's debt exposure in Islamabad.",
-  "summary": "2026-12-19: Pakistan accepted five IMF structural benchmarks aligning Pakistan Railways, NBP, and WAPDA with the SOE Act and tightening project screening, raising the bar for sovereign-guaranteed CPEC ML-1 rail financing (CONFIRMED_ACTION).",
+  "summary": "2026-12-20: US BIS blacklisted Pakistan's Quality Solutions (housed inside Rawalpindi's Nur Khan Airbase) alongside Chinese firms in its 51-entity update (CONFIRMED_ACTION); ML-1 financing and Chinese workforce triggers remain unchanged.",
   "current": {
     "status": "In Nov 2026, Beijing rolled over $4 billion in Pakistani loans to maintain liquidity while Gwadar underutilization, ML-1 financing delays, and Balochistan insurgent threats keep physical expansion stalled.",
     "us_pakistan_hedge": "FM Aurangzeb signaled imminent US tariff/trade & critical-minerals pact (2026-12-10)",
@@ -23,18 +23,16 @@
         "shenzhou-24-suparco"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-19",
-      "note_2026-12-16": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No ML-1 rail financing close and no confirmed Chinese workforce halt (Gwadar-to-Karachi COPHC shift remains REPORTED); Balochistan militancy killed 10 civilians Dec 16 (REPORTED).",
-      "note_2026-12-17": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No ML-1 rail financing close or confirmed Chinese workforce halt in 36h.",
-      "note_2026-12-18": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No ML-1 rail financing close or confirmed Chinese workforce halt in 36h; 6th China–Pakistan Maritime Dialogue held in Islamabad Dec 17 expanding Gwadar/IOR port coordination (CONFIRMED_ACTION).",
-      "note_2026-12-19": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No ML-1 rail financing close or Chinese workforce halt in 36h; Dec 19 IMF SOE/project-screening benchmarks further constrain ML-1 sovereign guarantees (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-20",
+      "note_2026-12-19": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No ML-1 rail financing close or Chinese workforce halt in 36h; Dec 19 IMF SOE/project-screening benchmarks further constrain ML-1 sovereign guarantees (CONFIRMED_ACTION).",
+      "note_2026-12-20": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No ML-1 rail financing close or Chinese workforce halt in 36h; US BIS blacklisted Nur Khan Airbase-linked Quality Solutions alongside Chinese firms (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "hangor-class-submarines",
       "type": "iron_brother_security",
-      "weight": 6.82,
+      "weight": 6.7,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -43,7 +41,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "space_diplomacy",
-      "weight": 6.82,
+      "weight": 6.7,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -52,7 +50,7 @@
     {
       "to": "reko-diq-balochistan-security",
       "type": "corridor_security_spillover",
-      "weight": 4.16,
+      "weight": 4.09,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 2,
@@ -60,6 +58,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-20",
+      "headline": "US BIS blacklists Pakistan's Quality Solutions (Nur Khan Airbase) alongside Chinese firms in 51-entity update",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Business Today (2026-12-20)",
+        "ETV Bharat (2026-12-20)",
+        "News18 (2026-12-20)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-19",
       "headline": "Pakistan accepted 5 IMF structural benchmarks (Dec 19) aligning Pakistan Railways and WAPDA with the SOE Act and tightening project screening, constraining CPEC ML-1 sovereign guarantees.",
@@ -69,38 +78,12 @@
         "The Current (2026-12-19)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-18",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "MEDIUM",
-      "headline": "6th China–Pakistan Maritime Cooperation Dialogue expands Gwadar/CPEC port coordination",
-      "detail": "Held Dec 17 in Islamabad 48h after Beijing's inaugural Sri Lanka maritime dialogue; ML-1 financing remains unsigned.",
-      "sources": [
-        "PRC MFA (2026-12-18)",
-        "Dawn (2026-12-18)"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "Balochistan militancy killed 10 civilians (REPORTED), underscoring persistent CPEC security risk; Gwadar COPHC management shift to Karachi remains unconfirmed by Islamabad/Beijing.",
-      "epistemic": "REPORTED",
-      "sources": [
-        "Anadolu Agency (2026-12-16)",
-        "Maritime Executive (2026-12-16)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
       "summary": "Pakistan priced its inaugural $471M (Rs 130B) rupee-linked London bond (12.50% coupon) ahead of Dec 10 US–Pakistan talks, widening non-China liquidity as UNSC and Beijing condemned the Reko Diq raid.",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
-      "summary": "China Daily (Dec 9) promoted Khunjerab Pass's agricultural Green Channel and Tiangong cyanobacteria handover, while Dawn/ThePrint highlighted Pakistan's export gap, ADB 3.7% growth, and Reko Diq/TTP p",
       "signal_count": 1
     }
   ]

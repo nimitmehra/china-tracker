@@ -4,9 +4,9 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "plain_english_explainer": "Alibaba Cloud is China's largest cloud infrastructure provider, and its Qwen research team produces one of the world's most widely adopted families of open-weight large language models. It matters because Alibaba sits at the intersection of China's global open-source AI influence and the severe capital-allocation strain of funding massive power-intensive data centers amid a brutal domestic token price war.",
-  "summary": "2026-12-18: Alibaba AI cloud ARR topped RMB 30B ($4.47B) three months early on HappyWan video demand, even as Alibaba, Tencent, and ByteDance push to trim Samsung/SK Hynix memory deals due to US GPU server bottlenecks (REPORTED).",
+  "summary": "2026-12-20: Meta's Apache 2.0 Muse Glimmer 1.5 (30B, 1M context, single GPU) dethroned Qwen 4 on Artificial Analysis v5.1 under 40B (Dec 18-19, CONFIRMED_ACTION), while Alibaba's HappyWan undercut ByteDance Seedance 2.6 in video AI (REPORTED).",
   "current": {
     "status": "On 2026-11-26, Alibaba sold $482M in ZTO Express shares—its second major divestment in two months—to sharpen capital focus on its Qwen3.8 model family, proprietary Zhenwu V900 silicon, and 20 GW global data-center buildout.",
     "equity_9988_hk": "HK$83.75 (-2.84% 1D, -23.24% 1M, 2026-12-04)",
@@ -19,6 +19,17 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-19",
+      "headline": "Meta's Apache 2.0 Muse Glimmer 1.5 (30B) dethrones Alibaba Qwen 4 on Artificial Analysis v5.1 under 40B",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Meta AI / Hugging Face (2026-12-18)",
+        "Artificial Analysis (2026-12-19)",
+        "Wccftech (2026-12-19)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-19",
       "headline": "Named in 4-state US AI safety lawsuit (CONFIRMED_ACTION); Tencent's WorkBuddy integrated Alibaba's 2.4T-parameter Qwen4-Max while Alibaba/Tencent/ByteDance moved to cut foreign DRAM/NAND contracts (REPORTED).",
@@ -41,26 +52,6 @@
         "36Kr (2026-12-18)",
         "KED Global (2026-12-17)"
       ]
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "Alibaba Token Hub launched real-time interactive 3D world model HappyOyster 1.5 (continuous 720p video + audio) as 9988.HK slipped -1.97%.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "TechNode (2026-12-15)",
-        "market-data-summary.md (2026-12-16)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "Apple Intelligence launches in mainland China on iOS 27.3 using Alibaba's Qwen (without Siri AI agents), while ByteDance kills its Doubao Phone AI agent after 150+ Chinese apps block screen automation.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Tech Times / MacRumors (2026-12-15)",
-        "Yicai Global / Caixin Global (2026-12-14)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
@@ -77,11 +68,6 @@
     {
       "period": "2026-12",
       "summary": "Alibaba CEO Eddie Wu unified DingTalk, enterprise agent QwenWork, AI coder Qoder, and Lingyang under Alibaba Token Hub (ATH) led by Chen Yusen (Dec 9), mirroring ByteDance CEO Liang Rubo taking direct",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
-      "summary": "Alibaba launched HappyWan (45-second single-pass 1080p AI video with audio) across Alibaba Cloud and Western creator platforms (fal, ComfyUI, Runway, Pika).",
       "signal_count": 1
     }
   ]

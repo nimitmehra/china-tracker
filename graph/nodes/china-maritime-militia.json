@@ -4,9 +4,9 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
-  "summary": "2026-12-17: Windward AIS OSINT showed 4 CCG cutters off Kinmen operating as one synchronized 'dark-to-light' task group (CORROBORATED_PATTERN) while Taiwan NSB probed 630+ sites near bases for PLA targeting links (CONFIRMED_ACTION); formal kinetic red-line unchanged.",
+  "summary": "2026-12-20: Taiwan's Coast Guard handed over confiscated 6,084-ton Chinese sand dredger Hua Yi No. 9 to its auction buyer in Kaohsiung (NT$7.28M, Dec 19), cutting illegal Chinese sand-dredging gray-zone incursions from thousands to single digits (CONFIRMED_ACTION).",
   "current": {
     "status": "In November 2026, the CMM sustained 240+ daily average hulls in the South China Sea—contributing to a post-ASEAN rebound to 48 Chinese maritime/naval vessels in the West Philippine Sea—while expanding gray-zone patrols near Taiwan's eastern and southwestern coasts.",
     "regional_deterrence": "PH–Vietnam non-lethal MLSA signed Dec 9–10; US–Japan–PH SCS sail; Japan Type 25 HVGP on Hokkaido; US 9th Fleet stood up",
@@ -24,11 +24,9 @@
         "type-076-sichuan"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-19",
-      "note_2026-12-16": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption in 36h; AFP confirmed integrated PLAN/CCG/militia expansion to Philippine Rise & northern islands (CONFIRMED_ACTION).",
-      "note_2026-12-17": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption in 36h; Windward OSINT flagged synchronized 4-cutter 'dark-to-light' CCG group off Kinmen (CORROBORATED_PATTERN).",
-      "note_2026-12-18": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption linked to CMM/CCG in 36h.",
-      "note_2026-12-19": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption linked to CMM/CCG in 36h."
+      "last_checked": "2026-12-20",
+      "note_2026-12-19": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption linked to CMM/CCG in 36h.",
+      "note_2026-12-20": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption in 36h; Taiwan handed over auctioned Chinese dredger Hua Yi No. 9 (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -44,6 +42,16 @@
   ],
   "recent_signals": [
     {
+      "date": "2026-12-19",
+      "headline": "Taiwan Coast Guard hands over auctioned Chinese sand dredger Hua Yi No. 9 in Kaohsiung, underscoring counter-gray-zone deterrence",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Focus Taiwan (2026-12-19)",
+        "Taipei Times (2026-12-19)"
+      ],
+      "significance": "medium"
+    },
+    {
       "date": "2026-12-16",
       "headline": "AFP confirmed China expanded integrated PLAN/CCG/militia/bomber ops to the Philippine Rise (east of Luzon) and northern islands near Luzon Strait; US–PH wrapped Sama Sama with thinner US hull footprint.",
       "epistemic": "CONFIRMED_ACTION",
@@ -53,28 +61,12 @@
         "PNA / USNI News (2026-12-15)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "Satellite OSINT (CSIS/Lowy) highlights China's new ~3 km military runway and ~680 m deep-water wharf on Antelope Reef in the Paracels; Manila and Hanoi sign Mutual Logistics Support MOU.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "UPI (2026-12-14)",
-        "Lianhe Zaobao (2026-12-14)",
-        "The Straits Times (2026-12-15)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
       "summary": "CCG entered Senkaku territorial waters for 4th straight day (Dec 8, CONFIRMED_ACTION), AMTI logged 39 Yellow Sea PMZ China–ROK encounters (CORROBORATED_PATTERN), and NZ joined US/PH condemning Dec 5 w",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
-      "summary": "CCG warned off Japanese fishing boat Zuihoumaru off Senkaku/Diaoyu Dec 9 (consecutive armed entries) as Manila's NMC and Defense Sec. Teodoro condemned Dec 5 CCG-4304 water-cannon ",
       "signal_count": 1
     }
   ],

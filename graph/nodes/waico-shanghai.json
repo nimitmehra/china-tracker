@@ -1,0 +1,50 @@
+{
+  "id": "waico-shanghai",
+  "name": "World Artificial Intelligence Cooperation Organisation (WAICO)",
+  "type": "institution",
+  "cluster": "ai_semis",
+  "created": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "plain_english_explainer": "A Beijing-initiated multilateral AI governance body headquartered in Shanghai, founded by China and 29 partner states in July 2026 and expanded to 38 members by December. It matters because Beijing is using WAICO to build a Global South AI standards and infrastructure bloc directly countering Washington's 'Pax Silica' chip-control coalition.",
+  "summary": "2026-12-20: Foreign Minister Wang Yi opened WAICO's inaugural 38-nation council plenary in Shanghai on Dec 19, adopting governance rules, appointing its first secretary-general, and urging Global South states to reject a US-led 'silicon curtain' (CONFIRMED_ACTION).",
+  "current": {
+    "members": 38,
+    "headquarters": "Shanghai",
+    "status": "Operational — inaugural council plenary held Dec 19, 2026"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "alibaba-qwen-cloud",
+      "type": "ecosystem_promotion",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-20",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): WAICO 38-nation Shanghai plenary promotes Chinese sovereign AI models and Global South infrastructure."
+    },
+    {
+      "to": "nvidia-china-corridor",
+      "type": "strategic_counterweight",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-20",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Wang Yi framed WAICO against a US-led 'silicon curtain' (Pax Silica)."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-19",
+      "headline": "FM Wang Yi opens inaugural 38-nation WAICO council plenary in Shanghai to counter US Pax Silica",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "FMPRC (2026-12-19)",
+        "SCMP (2026-12-19)",
+        "Chosun Ilbo (2026-12-19)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

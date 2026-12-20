@@ -4,9 +4,9 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "plain_english_explainer": "CXMT is China's national champion in DRAM memory manufacturing, now holding roughly 8% of global DRAM market share and spearheading China's domestic High-Bandwidth Memory (HBM) program. It matters because HBM is the single most critical memory bottleneck preventing domestic AI accelerators like Huawei's Ascend from matching Nvidia's cluster performance at scale.",
-  "summary": "2026-12-17/18: Commerce Sec. Lutnick testified Trump's trade team blocked adding CXMT to the Entity List (CONFIRMED_ACTION), while Reuters reported CXMT's low HBM3E yields (~20%–40%) threaten Huawei's 2M+ 2027 Ascend chip target (REPORTED).",
+  "summary": "2026-12-20: Morgan Stanley estimates CXMT's ~40% HBM3E yields cap China's 2027 domestic AI accelerator output near ~800k units despite Huawei's >2M chip target (REPORTED).",
   "current": {
     "status": "Fresh off a blockbuster Shanghai STAR Market IPO, CXMT is sampling HBM3/HBM3E memory to Huawei at an estimated 20–30% yield—well below SK Hynix's ~70%—prioritizing strategic supply over unit economics.",
     "us_entity_list_status": "Spared by US trade team (Lutnick Senate testimony, 2026-12-17)",
@@ -17,7 +17,7 @@
     {
       "to": "huawei-ascend-ecosystem",
       "type": "hbm_bottleneck",
-      "weight": 6.82,
+      "weight": 6.7,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -26,7 +26,7 @@
     {
       "to": "alibaba-qwen-cloud",
       "type": "domestic_memory_supply",
-      "weight": 1.5,
+      "weight": 1.48,
       "directness": 2,
       "last_activated": "2026-12-19",
       "activation_count": 1,
@@ -34,6 +34,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-20",
+      "headline": "CXMT ~40% HBM3E yield cited by Morgan Stanley as primary bottleneck capping Huawei 2027 Ascend output near ~800k",
+      "epistemic": "REPORTED",
+      "sources": [
+        "24/7 Wall St. (2026-12-19)",
+        "DigiTimes (2026-12-20)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-19",
       "headline": "CXMT and YMTC supply expansion pushed Chinese server DRAM spot prices down ~1/3, prompting Alibaba, Tencent, and ByteDance to renegotiate multi-year Samsung/SK Hynix contracts while HBM stays tight.",
@@ -54,26 +64,6 @@
         "PBS NewsHour (2026-12-17)",
         "Reuters (2026-12-18)"
       ]
-    },
-    {
-      "date": "2026-12-07",
-      "headline": "Reportedly moving from HBM3E samples to initial production on DUV/TSV stacking, though yields remain estimated at 25%–40% vs. SK hynix >70%.",
-      "epistemic": "REPORTED",
-      "sources": [
-        "DigiTimes / CryptoBriefing (2026-12-07)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-06",
-      "headline": "Global AI HBM memory crunch (Micron pivot) opened a mobile DRAM window for CXMT scaling 24Gb LPDDR5X and 32Gb DDR5 on DUV multi-patterning, even as HBM3/3E bottlenecks drove 20%-50% Huawei Ascend 910C/950DT price hikes.",
-      "epistemic": "CORROBORATED_PATTERN",
-      "sources": [
-        "BigGo Finance / TrendForce (2026-12-06)",
-        "Tom's Hardware (2026-12-05)",
-        "DigiTimes (2026-12-06)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [

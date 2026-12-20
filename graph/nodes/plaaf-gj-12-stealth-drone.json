@@ -1,0 +1,48 @@
+{
+  "id": "plaaf-gj-12-stealth-drone",
+  "name": "PLAAF GJ-12 Dual-Variant Stealth Drone System",
+  "type": "weapon_system",
+  "cluster": "pla_maritime",
+  "created": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "plain_english_explainer": "The GJ-12 is a pair of uncrewed stealth combat drones developed for the People's Liberation Army Air Force (PLAAF) to fly alongside crewed stealth fighters like the two-seat J-20S as 'loyal wingmen.' By splitting reconnaissance ('eyes') and internal-bay strike ('fist') roles across two specialized stealth airframes, China aims to penetrate dense US, Japanese, and Taiwanese air defenses without risking pilots.",
+  "summary": "2026-12-20: CCTV revealed on Dec 19 that the two distinct GJ-12 stealth airframes unveiled at Zhuhai form a paired 'eyes and fist' loyal-wingman team—combining electronic reconnaissance and deep-strike/SEAD variants for J-20S/J-35A teaming (CONFIRMED_ACTION).",
+  "current": {
+    "concept": "Dual-variant 'eyes' (ISR/EW) and 'fist' (internal-bay strike/SEAD) CCA loyal wingman",
+    "status": "Publicly detailed on CCTV military broadcast (Dec 19, 2026)"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "central-military-commission",
+      "type": "modernization_output",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-20",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): CCTV detailed dual-variant GJ-12 stealth loyal-wingman system despite 5 vacant CMC seats."
+    },
+    {
+      "to": "taiwan-cross-strait-politics",
+      "type": "air_defense_penetration",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-20",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Paired ISR/SEAD stealth drones complicate Taiwan and US/Japanese air-defense planning."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-19",
+      "headline": "CCTV details dual-variant GJ-12 stealth drone 'eyes and fist' loyal-wingman concept for J-20S",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "SCMP (2026-12-19)",
+        "Global Times (2026-12-19)"
+      ],
+      "significance": "high"
+    }
+  ],
+  "historical_summaries": []
+}

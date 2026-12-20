@@ -5,7 +5,7 @@
   "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "summary": "Weekly audit (Dec 19) maintains leaning_a: the US House stalling the $1.15T FY2027 NDAA (and embedded China chip bills), ByteDance hitting RMB 6.5B enterprise AI ARR (Feishu/Doubao Work), and ongoing domestic stack resilience continue to offset BIS blacklisting 47 entities (incl. Megaspeed Indonesia), a 4-state US AI safety suit, ByteDance internal GPU rationing, and Mistral 5 open-weight competition.",
   "evidence_for_a": [
     {
@@ -134,6 +134,11 @@
       "date": "2026-12-16",
       "epistemic": "REPORTED",
       "detail": "ByteDance CEO Liang Rubo disclosed enterprise AI suite (Feishu/Doubao Work) reached RMB 6.5B ARR, targeting manufacturing."
+    },
+    {
+      "date": "2026-12-20",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "FM Wang Yi opened 38-nation WAICO inaugural council plenary in Shanghai (Dec 19), institutionalizing a Global South AI governance counterweight to US Pax Silica."
     }
   ],
   "evidence_for_b": [
@@ -261,6 +266,11 @@
       "date": "2026-12-16",
       "epistemic": "REPORTED",
       "detail": "Caixin reported ByteDance is rationing internal GPU allocation heavily toward core AI model training as compute tightens under US chip curbs."
+    },
+    {
+      "date": "2026-12-20",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "Meta's Apache 2.0 Muse Glimmer 1.5 (30B) dethroned Alibaba Qwen 4 on Artificial Analysis v5.1 under 40B (Dec 18-19), while Taiwan MOEA and Foxconn probed ~100 stolen Nvidia AI chips."
     }
   ],
   "falsifiers": {

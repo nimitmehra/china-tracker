@@ -4,9 +4,9 @@
   "type": "capability",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-20",
   "plain_english_explainer": "Huawei's Ascend processor line and CloudMatrix super-clusters form China's primary domestic alternative to Nvidia's restricted AI graphics chips, backed by Huawei semiconductor chief He Tingbo's Tau Scaling Law (optimizing signal delay and 3D packaging rather than shrinking transistors). It matters because Huawei anchors Beijing's effort to build an end-to-end, sanctions-proof AI hardware and software stack spanning EDA tools, accelerators, and optical interconnects.",
-  "summary": "2026-12-18: Reuters reported Huawei targets 2M+ Ascend AI chip shipments in 2027 (up from 1M+ in 2026), but severe HBM shortages and ~20%–40% domestic HBM3E yields threaten the goal (REPORTED).",
+  "summary": "2026-12-20: Huawei guided suppliers for >2M AI chips in 2027, but Morgan Stanley estimates domestic HBM3E supply (CXMT ~40% yield) caps 2027 output near ~800k accelerators, forcing clients to self-source HBM or use HBM2E/LPDDR5 (REPORTED).",
   "current": {
     "hisilicon_q3_share": "6% global smartphone AP-SoC share (doubled from 3% YoY, Counterpoint Q3 2026)",
     "riscv_projection": "China RISC-V market projected to triple from $24B (2025) to $86.4B by 2031 (CAS)",
@@ -19,7 +19,7 @@
     {
       "to": "deepseek",
       "type": "native_compute_stack",
-      "weight": 8.52,
+      "weight": 8.38,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -28,7 +28,7 @@
     {
       "to": "nvidia-china-corridor",
       "type": "domestic_substitution",
-      "weight": 2.38,
+      "weight": 2.34,
       "directness": 1,
       "last_activated": "2026-12-16",
       "activation_count": 1,
@@ -37,7 +37,7 @@
     {
       "to": "smic",
       "type": "fab_capacity_ceiling",
-      "weight": 2.22,
+      "weight": 2.19,
       "directness": 1,
       "last_activated": "2026-12-12",
       "activation_count": 1,
@@ -45,6 +45,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-20",
+      "headline": "Huawei targets >2M AI chips in 2027, but Morgan Stanley estimates domestic HBM3E caps output near ~800k",
+      "epistemic": "REPORTED",
+      "sources": [
+        "24/7 Wall St. / Yahoo Finance (2026-12-19)",
+        "DigiTimes (2026-12-20)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-12-18",
       "epistemic": "REPORTED",
@@ -62,16 +72,6 @@
       "sources": [
         "Caixin Global (2026-12-16)",
         "SCMP / Nomura (2026-12-15)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "DeepSeek discloses first hybrid Nvidia GPU + Huawei Ascend 950DT training run for DeepSeek-V4.1-Flash-1214, using early RSI to write faster compute kernels for Huawei silicon.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "DeepSeek / Hugging Face (2026-12-14)",
-        "SCMP (2026-12-14)"
       ],
       "significance": "high"
     }
