@@ -5,7 +5,7 @@
   "camp_b": "17.2% youth unemployment across 12.7M graduates, sub-8M births, wage compression, and cascading elite purges erode quiet legitimacy and cadre initiative",
   "current_lean": "leaning_b",
   "confidence": "medium",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "summary": "Weekly audit (Dec 19) maintains leaning_b: viral Chinese netizen resonance with BBC 12 Million of Us (before Dec 17 scrubbing), Urumqi MERS 17-day reporting lag, Dune 3 cancellation over a Dalai Lama remark, 70+ US diaspora rallies for Jacky Liang, and LGFV 10% retail borrowing risks outweigh Xi 30-year rural land-contract extensions and HK/Macau pre-election Beijing duty visits.",
   "evidence_for_a": [
     {
@@ -74,7 +74,8 @@
       "date": "2026-12-20",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "HK CE John Lee and Macau CE Sam Hou Fai began annual Dec 20-22 Beijing duty visits, reinforcing central-SAR institutional consolidation."
-    }
+    },
+    "2026-12-21 [CONFIRMED_ACTION]: CFEAC's Han Wenxiu pledged 2027 pension hikes tilted toward low-payout retirees; WHO/China CDC confirmed all 367 Urumqi MERS close contacts cleared with zero secondary spread."
   ],
   "evidence_for_b": [
     {
@@ -187,7 +188,8 @@
       "date": "2026-12-20",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "CCDI widened its science purge to three MOST/NSFC civilian grant gatekeepers in under three weeks; Legendary East's Dec 20 Dune 3 apology sparked fresh Weibo backlash and Global Times rebuke."
-    }
+    },
+    "2026-12-21 [CONFIRMED_ACTION]: Four central ministries summoned Harbin officials as police detained 60 suspects (15 arrested) and discipline officials placed cadres under liuzhi in the Harbin diseased-pork food-safety scandal."
   ],
   "falsifiers": {
     "favors_a_if": [

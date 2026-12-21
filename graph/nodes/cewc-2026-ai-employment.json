@@ -4,7 +4,7 @@
   "type": "policy_initiative",
   "cluster": "economy",
   "created": "2026-12-11",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-21",
   "plain_english_explainer": "The Central Economic Work Conference (CEWC) is the CCP's annual closed-door December conclave chaired by Xi Jinping that sets China's economic priorities for the coming year. In December 2026, Beijing paired its 'AI Plus' industrial push with its first-ever mandate to monitor and cushion AI-driven job displacement, signaling that automation is colliding with fragile youth employment and weak household spending.",
   "summary": "2026-12-11: Concluding Dec 9–10, the CEWC pledged 'appropriately accommodative' monetary policy (RRR/rate cuts), an income-first domestic demand pivot, and—for the first time—state systems to evaluate and mitigate AI/automation job losses alongside 'AI Plus', while withholding concrete fiscal-deficit totals.",
   "current": {
@@ -43,6 +43,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-21",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "detail": "CFEAC's Han Wenxiu pledged 2027 pension hikes tilted to low-payout retirees (Dec 20) as World Bank lifted 2026 GDP to 4.5% but forecast slowdown to 4.3% (2027) and 4.2% (2028); separately, Nomura (REPORTED, SCMP Dec 21) found retail sales contracted across China's top 8 tech hubs amid AI 'quiet layoffs'.",
+      "sources": [
+        "SCMP (2026-12-21)",
+        "Global Times (2026-12-21)",
+        "Anadolu Agency (2026-12-21)"
+      ]
+    },
     {
       "date": "2026-12-13",
       "headline": "AI-bust anxiety reaches Xi's agenda as Beijing warns against idle compute hubs and elevates employment-first — State media warned against 'blind pursuit' of idle data centers amid STAR 50 drawdowns, while BBC profiled a top graduate with 500 rejected applications highlighting acute white-collar job scarcity.",

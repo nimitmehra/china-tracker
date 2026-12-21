@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "edges": [
     {
       "from": "anti-involution-campaign",
@@ -270,11 +270,11 @@
       "from": "deepseek",
       "to": "huawei-ascend-ecosystem",
       "type": "native_inference_stack",
-      "weight": 6.9,
+      "weight": 8.4,
       "directness": 1,
-      "last_activated": "2026-12-15",
-      "activation_count": 3,
-      "context": "CONFIRMED_ACTION (+2.0): DeepSeek-V4.1-Flash-1214 disclosed first hybrid Nvidia GPU + Huawei Ascend 950DT training run."
+      "last_activated": "2026-12-21",
+      "activation_count": 4,
+      "context": "DeepSeek V4.1-Flash-1214 trained jointly on Nvidia + Huawei Ascend 950DT with 3.57x AI-written kernels (CONFIRMED_ACTION)."
     },
     {
       "from": "us-fy2027-ndaa-chip-curbs",
@@ -1851,10 +1851,10 @@
       "to": "china-cgb-lgfv-debt-complex",
       "type": "funding_cost_compression",
       "directness": 1,
-      "activation_count": 1,
-      "last_activated": "2026-11-30",
-      "weight": 1.79,
-      "context": "Big banks cut interbank demand deposit rate 1.4%->1.25% (eff Dec 1) to protect NIMs and align with PBOC's 1.25% anchor."
+      "activation_count": 2,
+      "last_activated": "2026-12-21",
+      "weight": 3.29,
+      "context": "PBOC 19th straight LPR hold (3.00%/3.50%) kept 10Y CGB at 1.51%-1.53% on Dec 21 (CONFIRMED_ACTION)."
     },
     {
       "from": "taiwan-cross-strait-politics",
@@ -2185,6 +2185,46 @@
       "last_activated": "2026-12-02",
       "activation_count": 1,
       "context": "Orbital kinetic strike capability complements China's expanding LEO mega-constellations."
+    },
+    {
+      "from": "pakistan-china-boundary-joint-commission",
+      "to": "cpec-2-0",
+      "type": "institutionalizes_corridor",
+      "directness": 1,
+      "activation_count": 1,
+      "last_activated": "2026-12-21",
+      "weight": 2.0,
+      "context": "Operationalization of Pakistan-China Boundary Joint Commission institutionalizes border governance over northern CPEC corridors (CONFIRMED_ACTION)."
+    },
+    {
+      "from": "pakistan-china-boundary-joint-commission",
+      "to": "india-china-sr-eastern-corps-mechanism",
+      "type": "sovereignty_friction",
+      "directness": 1,
+      "activation_count": 1,
+      "last_activated": "2026-12-21",
+      "weight": 1.5,
+      "context": "India MEA formally rejected the Pakistan-China Boundary Joint Commission and 1963 pact over Shaksgam Valley/PoK on Dec 20-21 (CONFIRMED_ACTION)."
+    },
+    {
+      "from": "geely-volvo-ghent-eu-hub",
+      "to": "eu-hybrid-safeguard-2026-2614",
+      "type": "tariff_bypass",
+      "directness": 1,
+      "activation_count": 1,
+      "last_activated": "2026-12-21",
+      "weight": 2.0,
+      "context": "Geely's €343M purchase of 75% of Volvo's Ghent plant creates a multi-brand EU EV hub (July 2027) to bypass EU tariffs and Reg 2026/2614 (CONFIRMED_ACTION)."
+    },
+    {
+      "from": "china-ciads-nuclear-transmutation",
+      "to": "china-unified-green-power-market",
+      "type": "nuclear_fuel_cycle_enabler",
+      "directness": 2,
+      "activation_count": 1,
+      "last_activated": "2026-12-21",
+      "weight": 1.5,
+      "context": "CAS completed 350m CiADS cryogenic vacuum integration ahead of 2027 commissioning, addressing spent-fuel bottlenecks for China's expanding nuclear fleet (CONFIRMED_ACTION)."
     }
   ]
 }

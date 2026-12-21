@@ -1,0 +1,41 @@
+{
+  "id": "pakistan-china-boundary-joint-commission",
+  "name": "Pakistan-China Boundary Joint Commission",
+  "type": "institution",
+  "cluster": "sasia_influence",
+  "created": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "plain_english_explainer": "A bilateral China-Pakistan border-management body operationalized in December 2026 to oversee surveys, trade, and connectivity between Xinjiang and Pakistan-administered Kashmir/Shaksgam Valley. India formally rejects the commission and the underlying 1963 boundary pact as illegal infringements on its sovereignty in Jammu & Kashmir and Ladakh.",
+  "summary": "Beijing and Islamabad operationalized the Pakistan-China Boundary Joint Commission in Dec 2026 to institutionalize border governance over northern CPEC corridors; India's MEA formally rejected the body and the 1963 pact on Dec 20-21 (CONFIRMED_ACTION).",
+  "current": {
+    "status": "Operationalized; formally rejected by India MEA",
+    "disputed_area": "Shaksgam Valley (~5,180 sq km) & PoK/northern CPEC corridor"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "cpec-2-0",
+      "type": "institutionalizes_corridor",
+      "weight": 2.0
+    },
+    {
+      "to": "india-china-sr-eastern-corps-mechanism",
+      "type": "sovereignty_friction",
+      "weight": 1.5
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-21",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "detail": "India's MEA formally rejected the inaugural operationalization of the Pakistan-China Boundary Joint Commission, declaring the 1963 pact and any joint border body over occupied J&K/Ladakh legally invalid.",
+      "sources": [
+        "News On AIR (2026-12-21)",
+        "MEA India (2026-12-21)",
+        "DD News (2026-12-21)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

@@ -4,13 +4,14 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-21",
   "plain_english_explainer": "Megaspeed International is a Singapore-based data-center operator and Nvidia hardware partner investigated by US authorities as a potential conduit for diverting restricted AI GPUs into China. It matters because its blacklisting—and CEO Jensen Huang's ties to former Megaspeed executive Alice Huang—became the flashpoint triggering bipartisan US congressional legislation to mandate chip location-verification and seal Southeast Asian smuggling routes.",
   "summary": "2026-12-19: US BIS added 47 entities across 12 countries—including PT Megaspeed International Indonesia and 3 Chinese firms—to the Entity List on Dec 18 as Nvidia ordered neoclouds to audit downstream users (CONFIRMED_ACTION).",
   "current": {
     "status": "On 2026-11-23, US BIS placed Megaspeed International and six Southeast Asian affiliates on the Entity List over suspected illicit Nvidia GPU diversion to China, coinciding with Jensen Huang's reinstatement as Nvidia CEO.",
     "bis_entity_list": "PT Megaspeed International Indonesia added Dec 18 (part of 47-entity sweep across 12 countries)",
-    "taiwan_smuggling_bust": "Taiwan police detained ~12 over ~100 stolen Nvidia chips from Foxconn's Ingrasys"
+    "taiwan_smuggling_bust": "Taiwan police detained ~12 over ~100 stolen Nvidia chips from Foxconn's Ingrasys",
+    "singapore_audit": "Statutory special inspector appointed (2026-12-20)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -25,6 +26,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-21",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "detail": "On CBS 60 Minutes (Dec 20), Singapore Home Affairs Minister K. Shanmugam announced a statutory special inspector to audit Megaspeed International and pledged legal changes to close Nvidia smuggling hubs, though US-hosted cloud compute rental loopholes remain open.",
+      "sources": [
+        "CBS News 60 Minutes (2026-12-21)",
+        "Mothership.sg (2026-12-20)"
+      ]
+    },
     {
       "date": "2026-12-19",
       "headline": "US BIS blacklisted 47 entities including PT Megaspeed International Indonesia and 3 Chinese firms (Dec 18); Nvidia ordered neoclouds to police downstream users as Taiwan busted an Ingrasys chip-theft ring.",

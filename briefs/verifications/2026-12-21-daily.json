@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-21",
+  "edition": "daily",
+  "status": "FLAG",
+  "claims_checked": 68,
+  "critical_issues": [],
+  "minor_issues": [
+    "Card 10 headline stated 'triggers 60 arrests' while the body and Stage-1 ground truth specify 60 suspects detained and 15 formally arrested; corrected headline to 'triggers 60 detentions'.",
+    "Markets table rows 2-9 contained an unescaped pipe ('|') inside the Move (1D / 1M) cell (e.g., '+0.01% 1D | +0.59% 1M'), breaking 4-column Markdown table alignment; replaced inner pipes with '/'.",
+    "Takeaway 4 stated 'Beijing cut rare-earth magnet exports to Japan' whereas Stage-1 notes the 34.5% monthly plunge coincided with diplomatic/licensing friction; softened to 'Chinese rare-earth magnet exports to Japan plunged'.",
+    "Card 8 'What happens next' referred to France's block on European auto-parts rules without noting it was reported (Stage-1 tags the EU 'Made in Europe' / French opposition item as REPORTED); polished to 'reported opposition'.",
+    "Minor plain-English polish: replaced 'software moat' with 'software lead' in Card 3 and glossed '20,000 crore rupees' as '(200 billion rupees)' in Card 12 for cold non-Indian readers.",
+    "Python lint warnings (non-critical): 2 cards slightly exceeded the 185-word target (190 and 192 words) and total word count was 3,348 vs. 3,200 target cap."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9,
+  "word_count": 3358,
+  "render_stats": {
+    "total_words": 3348,
+    "total_points": 12,
+    "max_point_words": 192,
+    "market_rows": 9,
+    "critical_lint_count": 0,
+    "warning_lint_count": 3
+  },
+  "elapsed_s": 423.7
+}

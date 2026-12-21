@@ -4,11 +4,11 @@
   "type": "policy_instrument",
   "cluster": "ai_semis",
   "created": "2026-12-09",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-21",
   "plain_english_explainer": "The finalized Fiscal Year 2027 US National Defense Authorization Act (NDAA) embeds three bipartisan export-control laws—the AI Overwatch Act, MATCH Act, and Chip Security Act—into federal statute. It matters because it locks in an 18-month license denial for top AI chips, mandates chip location-tracking, and pressures Dutch and Japanese allies to halt advanced tool servicing at Chinese foundries like SMIC, limiting executive waivers.",
-  "summary": "2026-12-14: Dutch PM Rob Jetten shifted to damage control at Miami G20 on the FY2027 NDAA MATCH Act (150-day DUV-servicing ultimatum), while US lawmakers pushed a 1-millisecond chip geolocation test (CONFIRMED_ACTION).",
+  "summary": "Reversing the House's Dec 18 NDAA stall, the US Senate unanimously passed the Export Controls Modernization Act of 2026 on Dec 20—bundling the AI Overwatch, Chip Security (ping-based location tracking), MATCH (allied DUV servicing), and Blade (anti-distillation) Acts for a fast-track House two-thirds vote (CONFIRMED_ACTION).",
   "current": {
-    "status": "Finalized bicameral text released 2026-12-08; heading to House Rules Committee 2026-12-09.",
+    "status": "Passed Senate unanimously (2026-12-20); awaiting fast-track House 2/3 vote",
     "key_provisions": "AI Overwatch Act (18-mo denial), MATCH Act (allied tool servicing), Chip Security Act (KYC/geolocation)"
   },
   "active_triggers": [],
@@ -33,6 +33,18 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-21",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "detail": "US Senate unanimously passed the Export Controls Modernization Act of 2026 (Dec 20), bundling AI Overwatch, Chip Security, MATCH, and Blade Acts to codify Blackwell bans, chip tracking, allied DUV-servicing curbs, and anti-distillation rules ahead of a fast-track House vote.",
+      "sources": [
+        "The Guardian (2026-12-21)",
+        "CNBC (2026-12-20)",
+        "The Hill (2026-12-20)",
+        "SCMP (2026-12-20)"
+      ]
+    },
     {
       "date": "2026-12-14",
       "headline": "Dutch PM Rob Jetten pivoted to damage control at Miami G20 on Washington's MATCH Act (150-day ally ultimatum on DUV servicing in China) as US lawmakers pushed a 1-millisecond chip geolocation test.",

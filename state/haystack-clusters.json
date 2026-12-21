@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -509,6 +509,14 @@
           "weight": 0.0,
           "detail": "Tsinghua researcher posted unreviewed preprint claiming OpenAI model cracked web/bitcoin encryption math in 10h before ban (SCMP, Dec 19); Seoul Economic Daily (Dec 19) alleged Chinese intermediaries laundering DPRK labor origin for Russia; Intelligence Online (Dec 18, [HEADLINE ONLY]) alleged UFWD leverage over Nouvelles d'Europe; Decode39 (Dec 18) flagged foreign info-security risks ahead of Italy's 2027 polls.",
           "source": "SCMP / Seoul Economic Daily / Intelligence Online / Decode39 / Desk 03, 06 & 08 (2026-12-18/19)"
+        },
+        {
+          "date": "2026-12-21",
+          "channel": "Paywalled Intel Trade / Taiwan Press / Weibo",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "Intelligence Online (Dec 21, [HEADLINE ONLY]) linked Paris-based Les Nouvelles d'Europe to UFWD; Taipei Times (Dec 20) cited researcher alleging escalating Chinese election interference; viral Weibo report (Dec 21) alleged middlemen keep 85% of Chinese online medical fundraisers (all 0.0 weight).",
+          "source": "Intelligence Online / Taipei Times / Weibo / Desk 01, 06 & 08 (2026-12-20/21)"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

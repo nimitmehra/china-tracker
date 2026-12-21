@@ -4,7 +4,7 @@
   "type": "bilateral_pact",
   "cluster": "wider_world",
   "created": "2026-12-17",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-21",
   "plain_english_explainer": "The Taiwan–Japan Economic Framework Agreement (EFA) signed in Tokyo on December 16, 2026 via quasi-official bodies establishes a five-pillar bilateral dialogue on semiconductors, AI supply chains, economic resilience, digital trade, and disaster risk. It matters because it institutionalizes Tokyo–Taipei tech and supply-chain integration hours after Xi Jinping's G20 icebreaker with Japanese PM Sanae Takaichi, drawing an immediate formal protest from Beijing's Foreign Ministry.",
   "summary": "2026-12-17: Taiwan and Japan signed the five-pillar Economic Framework Agreement (EFA) on chips, AI, and supply chains on Dec 16; China's MFA lodged 'solemn representations' on Dec 17 citing its one-China principle (CONFIRMED_ACTION).",
   "current": {
@@ -43,6 +43,18 @@
         "Taipei Times (2026-12-16)",
         "Nikkei Asia (2026-12-16)",
         "Reuters / CNA (2026-12-17)"
+      ]
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-21",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "MEDIUM",
+      "detail": "China MFA spokesperson Guo Jiakun warned Japan to 'stop crossing the line' and lodged protests over the Tokyo-Taipei high-tech economic framework (semiconductors, AI, digital trade).",
+      "sources": [
+        "Inquirer.net (2026-12-21)",
+        "China Daily (2026-12-21)"
       ]
     }
   ]

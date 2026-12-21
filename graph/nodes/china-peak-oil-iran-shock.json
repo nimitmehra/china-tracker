@@ -4,14 +4,14 @@
   "type": "macro_pillar",
   "cluster": "wider_world",
   "created": "2026-12-10",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-21",
   "plain_english_explainer": "China is the world's largest crude oil importer, making its fuel demand a primary driver of global oil prices and Middle East geopolitical risk. Sinopec's Economics & Development Research Institute (SEDRI)—the research arm of China's top state refiner—projected in December 2026 that China's oil demand fell a record ~8% in 2026 to 716M metric tons as Iran-war Hormuz disruptions collided with rapid EV adoption, implying Chinese oil demand peaked in 2025 five years ahead of Beijing's 2030 goal.",
   "summary": "2026-12-19: US 'Operation Economic Outcast' sanctioned China's Shanghai Breeze Shipping plus Indian, Pakistani, and UAE firms over Iranian petrochemicals, lifting Brent crude to $90.02/bbl (+0.40% 1D, +6.19% 1W) (CONFIRMED_ACTION).",
   "current": {
     "demand_2026_proj": "716M metric tons (-8% YoY, steepest drop on record)",
     "demand_2027_proj": "~720M metric tons (slight rebound)",
     "peak_assessment": "2025 (5 years ahead of Beijing's 2030 goal)",
-    "brent_crude": "$90.02/bbl (+0.40% 1D, +6.19% 1W, 2026-12-18)",
+    "brent_crude": "$87.41 (-2.90% 1D, 2026-12-21)",
     "teapot_quotas": "Shandong independent refiners swapping Iraqi Basrah cargoes before Dec 31 quota cutoffs",
     "africa_supply_risk": "Niger junta sanctioned CNPC over $5B oil proceeds, revoking undeveloped Agadem rights",
     "expert_consensus": ">50% in CREA/ISETS Dec 8 survey say China coal & oil peaked; 83% expect exceeding 2035 NDC",
@@ -20,7 +20,9 @@
     "brent_3m": "-21.42%",
     "nov_coal_output": "396.26Mt (-7.7% YoY; Jan–Nov 4.22Bt, -4.2% YoY)",
     "bdry_etf": "$14.08 (+3.07% 1D, +11.75% 1M)",
-    "bdry_shipping": "$14.43 (+2.49% 1D, +12.21% 1M on 2026-12-17)"
+    "bdry_shipping": "$14.43 (+2.49% 1D, +12.21% 1M on 2026-12-17)",
+    "nov_top_crude_supplier": "Saudi Arabia (12.04Mt) > Russia (9.76Mt)",
+    "us_ethane_share": "~100% (9.2Mt Jan-Nov, +80% YoY)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -45,6 +47,17 @@
   ],
   "recent_signals": [
     {
+      "date": "2026-12-21",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "detail": "China GAC data (Dec 21) showed Iran-war Hormuz naphtha/LPG disruptions drove China's US ethane dependence to ~100% of imports (9.2M tons Jan-Nov, +80% YoY), while Nov Saudi crude jumped +60% YoY to 12.04M tonnes, overtaking Russia (9.76M tonnes); Brent fell -2.90% to $87.41/bbl.",
+      "sources": [
+        "OilPrice.com (2026-12-21)",
+        "Forbes Middle East / China GAC (2026-12-21)",
+        "Market Data Snapshot (2026-12-21)"
+      ]
+    },
+    {
       "date": "2026-12-18",
       "epistemic": "CONFIRMED_ACTION",
       "significance": "MEDIUM",
@@ -63,27 +76,6 @@
         "The Business Times (2026-12-18)",
         "market-data.json (2026-12-18)"
       ]
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "US State/OFAC sanctioned China's Shanghai Breeze Shipping alongside Indian, Pakistani, and UAE intermediaries under Operation Economic Outcast, lifting Brent to $90.02/bbl.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "US Dept of State (2026-12-18)",
-        "Business Standard (2026-12-19)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "Brent drops -1.96% to $83.12 despite 5 tankers striking mines in Hormuz, as weak Chinese demand and 2027 glut forecasts override US blockade/Operation Economic Outcast sanctions; Trump pitches US crude to Xi.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "market-data.json (2026-12-15)",
-        "gCaptain (2026-12-15)",
-        "The Star / Trading Economics (2026-12-15)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [

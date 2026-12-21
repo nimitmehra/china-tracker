@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,24 +13,24 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-20",
-      "brief_appearances_14d": 23,
+      "last_seen": "2026-12-21",
+      "brief_appearances_14d": 24,
       "urgency": "high",
       "summary": "MAC barred Shanghai TAO leaders ahead of Dec 16 Twin-City Forum; Taiwan Democracy Foundation tightened >NT$1M grant vetting over KMT Chair Cheng Li-wun's China-trip bid amid KMT 'red, not blue' revolt (CONFIRMED_ACTION).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race.",
-      "latest_development": "KMT and TPP opened 2028 joint-ticket talks (late-March 2027 deadline) as KMT New Taipei Mayor-elect named TPP SG Chou Yu-hsiu deputy mayor; PLA air sorties dropped to 0 on Dec 20."
+      "latest_development": "Taiwan MOEA tightened China travel approvals across 10 chip/AI categories (Dec 21); DPP Tainan branch rebelled ahead of Dec 25 speakership vote; 48h PLA air-sortie pause (0 aircraft Dec 20-21) while Trump's 'made in China' chip remark drew Taipei rebuke (CONFIRMED_ACTION)."
     },
     {
       "id": "iran-us-conflict-china-oil-sanctions",
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-20",
-      "brief_appearances_14d": 22,
+      "last_seen": "2026-12-21",
+      "brief_appearances_14d": 23,
       "urgency": "high",
       "summary": "US Treasury Sec. Bessent declared Dec 12 the naval blockade halted Iranian crude exports to China (corroborated by Iran International: loadings stopped post-Oct, non-oil trade -70% YoY); Brent plunged -7.92% 1D to $83.04/bbl as Iran's president signaled readiness to end the war (CONFIRMED_ACTION).",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions.",
-      "latest_development": "Iran moved to quadruple overland rail capacity with China to 4 trains/day per crossing post-sanctions (REPORTED); Brent eased -2.07% to $87.80/bbl."
+      "latest_development": "China GAC data (Dec 21) showed Hormuz naphtha/LPG disruptions pushed China's US ethane dependence to ~100% (9.2M tons Jan-Nov, +80% YoY) while Nov Saudi crude (+60% YoY to 12.04Mt) overtook Russia (9.76Mt); Brent fell -2.90% to $87.41/bbl (CONFIRMED_ACTION)."
     },
     {
       "id": "china-antitrust-foreign-mncs",
@@ -48,12 +48,12 @@
       "title": "Kim Jong-un First Formal State Visit to China (Nov 30–Dec 3)",
       "status": "event_section",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-18",
-      "brief_appearances_14d": 15,
+      "last_seen": "2026-12-21",
+      "brief_appearances_14d": 16,
       "urgency": "high",
       "summary": "Daily NK (Dec 12) reported a Dandong rush for border-resident IDs (RMB 8,000/day duty-free trade) post-Kim visit while NK News (Dec 11) spotted two KPA attachés inspecting aero-engine hardware at Zhuhai Airshow (REPORTED).",
       "china_angle": "Tests Beijing's effort to reassert diplomatic leverage over Pyongyang amid deepening DPRK-Russia alignment ahead of 2027 US-China talks.",
-      "latest_development": "Nov DPRK–China trade rose to $291.5M (+3.7% YoY; $225.3M Chinese exports) via the New Yalu River Bridge as Kim ordered expanded 2027 munitions output (Dec 18)."
+      "latest_development": "China GAC data analyzed by NK News (Dec 21) showed Nov China-DPRK trade hit $291.5M ($225.3M DPRK imports) led by labor-outsourcing inputs (human hair $14M, fabrics $12.8M, watch parts $3.3M) (CONFIRMED_ACTION)."
     },
     {
       "id": "mv-star-line-bay-of-bengal-proliferation",
@@ -584,12 +584,12 @@
       "title": "Japan ¥66.3T ($411B) FY2027–2031 Defense Overhaul",
       "status": "event_section",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
-      "brief_appearances_14d": 2,
+      "last_seen": "2026-12-21",
+      "brief_appearances_14d": 3,
       "urgency": "high",
       "summary": "PM Takaichi's Cabinet formally approved Japan's ¥66.3T ($411B, +54%) 5-year defense buildup (VLS missile subs, coastal standoff missiles, mass drones, wartime factory conversion, 2027 nuclear-sub decision track; CONFIRMED_ACTION).",
       "china_angle": "Largest Japanese military buildup since WWII directly complicates PLAN First Island Chain breakout around Taiwan.",
-      "latest_development": "Beijing downgraded its TEMM27 climate delegation for the first time since 1999 after US/Philippine endorsements, yet signed the Dec 20 communiqué and hosted Kansai CEOs (CONFIRMED_ACTION)."
+      "latest_development": "Beijing warned Tokyo to 'stop crossing the line' over the Japan-Taiwan high-tech pact as Nov China rare-earth magnet exports to Japan plunged -34.5% MoM (140.61t) (CONFIRMED_ACTION)."
     },
     {
       "id": "philippines-sara-duterte-ouster",
@@ -632,24 +632,24 @@
       "title": "China Confirms First MERS Cases Since 2015 in Urumqi (1 Death)",
       "status": "watching",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-21",
+      "brief_appearances_14d": 2,
       "urgency": "medium",
       "summary": "China CDC confirmed 3 MERS cases in Urumqi, Xinjiang (1 death, 2 recovering) after a 17-day lag from Nov 30 hospitalization, with infection source still undisclosed (CONFIRMED_ACTION).",
       "china_angle": "Tests domestic and international trust in China's post-COVID infectious-disease transparency.",
-      "latest_development": "China CDC verified 3 Urumqi MERS cases Dec 17 (reported Dec 18–19); contact tracing found no secondary spread yet."
+      "latest_development": "WHO and Al Jazeera (Dec 21) confirmed Urumqi MERS strain matches Kazakhstan camel lineage (clade B, lineage 5) and all 367 close contacts cleared with zero secondary spread (CONFIRMED_ACTION)."
     },
     {
       "id": "dune-3-censorship-dalai-lama",
       "title": "China Film Bureau Cancels Dune: Part Three Previews Over Dalai Lama Remark",
       "status": "watching",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
-      "brief_appearances_14d": 2,
+      "last_seen": "2026-12-21",
+      "brief_appearances_14d": 3,
       "urgency": "medium",
       "summary": "China's Film Bureau ordered theaters to cancel Dune: Part Three advance screenings and Beijing premiere events after the costume designer cited the Dalai Lama as inspiration (CONFIRMED_ACTION).",
       "china_angle": "Demonstrates Tibet ideological red lines instantly overriding commercial box-office incentives for Hollywood studios.",
-      "latest_development": "Distributor Legendary East's Dec 20 apology backfired on Weibo and drew a Global Times rebuke, deepening doubt over the Dec 31 release (CONFIRMED_ACTION)."
+      "latest_development": "BBC retracted its Dec 20 report claiming Dune: Part Three's Chinese distributor apologized over the Dalai Lama robe row (SCMP, Dec 20), leaving its Dec 31 release uncertain."
     },
     {
       "id": "us-rok-dprk-2027-realignment",
@@ -668,12 +668,12 @@
       "title": "US House Stalls $1.15T FY2027 NDAA Over Iran War, Jeopardizing China Chip Curbs",
       "status": "event_section",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-21",
+      "brief_appearances_14d": 2,
       "urgency": "high",
       "summary": "US House voted 205–216 against the $1.15T FY2027 NDAA over Iran war funding, stalling embedded bipartisan China chip bills (AI Overwatch, Chip Security, MATCH Acts) (CONFIRMED_ACTION).",
       "china_angle": "Leaves US chip-tracking and allied-equipment curbs as reversible executive rules rather than permanent statutes.",
-      "latest_development": "Third House defeat this month threatens a 65-year NDAA passage streak."
+      "latest_development": "Reversing the House NDAA stall, the US Senate unanimously passed the Export Controls Modernization Act of 2026 on Dec 20 (bundling AI Overwatch, Chip Security, MATCH, and Blade Acts) for a fast-track House vote (CONFIRMED_ACTION)."
     },
     {
       "id": "waico-shanghai-ai-org",
@@ -710,6 +710,18 @@
       "summary": "Chinese customs data showed Jan-Nov 2026 Russian copper concentrate imports jumped 75.6% YoY to 1.4M tonnes on steep discounts even as total imports fell 4.4% (REPORTED).",
       "china_angle": "Cushions Chinese smelters against global mine tightness and deepens Sino-Russian resource interdependence.",
       "latest_development": "Jan-Nov 2026 customs figures reported Dec 20."
+    },
+    {
+      "id": "harbin-diseased-pork-scandal-2026",
+      "title": "Harbin Diseased Pork Food-Safety Crackdown & Four-Ministry Summons",
+      "status": "watching",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Four central ministries (incl. SAMR, MPS, Agriculture) summoned Harbin officials as police detained 60 suspects (15 arrested) and Heilongjiang discipline inspectors placed officials under liuzhi over hundreds of tons of tainted pork processed at Harbin Furun Food (CONFIRMED_ACTION).",
+      "china_angle": "Food safety is a core CCP social-contract pressure point; rapid central intervention aims to contain public anger ahead of Harbin's peak winter tourism season.",
+      "latest_development": "60 suspects detained (15 arrested) and 4 central ministries summoned Harbin leaders (Dec 20-21)."
     }
   ]
 }

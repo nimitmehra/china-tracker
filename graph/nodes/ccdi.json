@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "plain_english_explainer": "The Chinese Communist Party's powerful internal anti-corruption and political-loyalty watchdog, operating outside the regular court system to detain and investigate Party officials. Its standard phrase—\"suspected serious violations of discipline and law\"—serves as the definitive public signal that a senior official's political career is over.",
   "summary": "2026-12-20: CCDI widened its science-sector purge from defense to civilian grant gatekeepers, probing three MOST/NSFC officials (Liu Min, Liu Zhichun, Ma Jin) in under three weeks alongside the quiet removal of ~14 CAS/CAE academicians (CONFIRMED_ACTION).",
   "current": {
@@ -23,6 +23,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-21",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "MEDIUM",
+      "detail": "CCDI placed retired National Cultural Heritage Administration (NCHA) deputy head Hu Bing (64, retired May 2022) under investigation (Dec 20), while Heilongjiang discipline commission placed Harbin officials under liuzhi detention in the diseased-pork crackdown.",
+      "sources": [
+        "Caixin Global (2026-12-21)",
+        "China Daily (2026-12-20)",
+        "BBC (2026-12-21)"
+      ]
+    },
     {
       "date": "2026-12-20",
       "headline": "CCDI probes three MOST/NSFC civilian science funding gatekeepers (Liu Min, Liu Zhichun, Ma Jin) within 3 weeks",

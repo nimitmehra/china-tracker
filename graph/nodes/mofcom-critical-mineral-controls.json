@@ -4,7 +4,7 @@
   "type": "commodity_chokepoint",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "plain_english_explainer": "China's Ministry of Commerce (MOFCOM) administers dual-use export licensing and bans over critical minerals—including rare earths, gallium, germanium, antimony, and graphite—where China dominates global refining and processing. By alternating between tight restrictions and short tactical pauses, MOFCOM uses supply-chain chokepoints as bilateral bargaining leverage while destabilizing the financing economics of rival Western mining projects.",
   "summary": "2026-12-17: Brazil is reportedly weighing US-bound rare-earth export curbs on Serra Verde's Pela Ema mine over US 37.5% tariffs (REPORTED), bolstering Beijing's leverage ahead of MOFCOM's Jan 10 & Jan 27, 2027 cliffs (REMX +1.73% 1D to $44.80); formal US-pause trigger unchanged.",
   "current": {
@@ -29,8 +29,7 @@
       ],
       "added": "2026-11-26",
       "last_checked": "2026-12-20",
-      "note_2026-12-19": "UNCHANGED ON US-PAUSE CLIFF (WATCHING): No new US-targeted Ga/Ge/Sb/W/graphite circular in 36h; Jan 27, 2027 cliff intact (REMX -0.93% to $46.03, LIT -0.57% to $55.65, TAN +0.44% to $38.70).",
-      "note_2026-12-20": "UNCHANGED ON US-PAUSE CLIFF (WATCHING): No new US-targeted Ga/Ge/Sb/W/graphite circular in 36h; Jan 27, 2027 cliff intact (REMX $46.03, LIT $55.65, TAN $38.70)."
+      "note_2026-12-21": "UNCHANGED ON US-PAUSE CLIFF (WATCHING): Jan 27, 2027 cliff intact (REMX $46.03); Nov customs showed +6.8% MoM magnet exports overall with +20.3% US / -34.5% Japan split (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -72,6 +71,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-21",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "detail": "Nov China customs data showed rare-earth magnet exports rose +6.8% MoM (6,081.37t), splitting geopolitically: US (+20.3%) and EU (+20.1%) rebounded while Japan plunged -34.5% MoM; South Korea's LS Cable finalized an 86-acre Virginia site for non-China magnets ahead of Jan 1, 2027 US DFARS rules.",
+      "sources": [
+        "SCMP / SMM / China Customs (2026-12-21)",
+        "Korea JoongAng Daily (2026-12-21)"
+      ]
+    },
     {
       "date": "2026-12-14",
       "headline": "MOFCOM delisted German ASML yttrium-coating supplier Sindlhauser Materials GmbH hours after Xi-Merz Miami G20 talks (13 other July-2026 blacklisted EU firms remain); REMX -0.11% 1D / -16.58% 1M ($44.32).",

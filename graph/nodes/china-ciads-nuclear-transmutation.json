@@ -1,0 +1,35 @@
+{
+  "id": "china-ciads-nuclear-transmutation",
+  "name": "China CiADS Nuclear-Waste Accelerator (Huizhou)",
+  "type": "facility",
+  "cluster": "hardtech_space",
+  "created": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "plain_english_explainer": "The China Initiative Accelerator Driven System (CiADS) in Huizhou, Guangdong—a 350-meter superconducting proton linear accelerator built by the Chinese Academy of Sciences. By firing a 2.5MW proton beam into a liquid lead-bismuth subcritical reactor, it transmutes long-lived nuclear waste into shorter-lived isotopes, tackling spent-fuel bottlenecks for China's expanding nuclear fleet.",
+  "summary": "CAS completed installation and full-line cryogenic vacuum integration (-269C across 32 cryomodules) on its 350m CiADS superconducting proton accelerator in Huizhou, keeping China on track for 2027 megawatt-scale commissioning (CONFIRMED_ACTION).",
+  "current": {
+    "milestone": "350m accelerator cryogenic vacuum integration complete (Dec 2026)",
+    "commissioning_target": "2027"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "china-unified-green-power-market",
+      "type": "nuclear_fuel_cycle_enabler",
+      "weight": 1.5
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-21",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "MEDIUM",
+      "detail": "CAS Institute of Modern Physics completed installation and full-line vacuum connection of the 350m, 2.5MW CiADS superconducting proton linear accelerator in Huizhou ahead of 2027 prototype commissioning.",
+      "sources": [
+        "CAS (2026-12-19)",
+        "Interesting Engineering (2026-12-20)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

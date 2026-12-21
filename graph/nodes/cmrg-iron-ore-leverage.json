@@ -4,7 +4,7 @@
   "type": "state_entity",
   "cluster": "markets_commodities",
   "created": "2026-12-05",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-21",
   "plain_english_explainer": "China Mineral Resources Group (CMRG) is Beijing's centralized state-owned iron-ore buyer, created to pool Chinese steelmakers' purchasing power against global mining giants like BHP, Rio Tinto, and Fortescue. When CMRG freezes purchases from a miner, it uses China's ~70% share of seaborne iron-ore demand to force price concessions and shift contracts toward yuan settlement.",
   "summary": "2026-12-17: Industrial metals split—Copper (HG=F) surged +4.47% 1D ($5.456/lb) on an SHFE delivery squeeze despite weak North China spot, while Aluminum (ALI=F) plunged -4.64% ($2,765/t, -19.78% 3M) on Chinese smelter overcapacity and iron ore stayed near 4-yr lows ($86.50–$87/t SGX, 628.50 CNY/t DCE) (CONFIRMED_ACTION).",
   "current": {
@@ -25,7 +25,11 @@
     "sgx_62fe_iron_ore": "$90-$91/t (156Mt+ port stocks, 2026-12-14)",
     "iron_ore_sgx": "$86.50–$87/t (4-yr lows, 2026-12-17)",
     "copper_hg": "$5.456/lb (+4.47% 1D, SHFE squeeze)",
-    "aluminum_ali": "$2,765/t (-4.64% 1D, -19.78% 3M)"
+    "aluminum_ali": "$2,765/t (-4.64% 1D, -19.78% 3M)",
+    "sgx_iron_ore": "$86-$88/t (4-yr lows)",
+    "port_stocks": "176.66Mt",
+    "aluminum_1d": "-4.65% ($2,792.75/t)",
+    "copper_1d": "+2.07% ($5.4945/lb)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -40,6 +44,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-21",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "detail": "Dec 21 buyer commodities split sharply: aluminum fell -4.65% ($2,792.75/t), SGX iron ore sat at 4-year lows ($86-$88/t, port stocks 176.66Mt, <10% mills profitable), Nov coal imports fell ~8% YoY (40.27Mt), while copper rallied +2.07% ($5.4945/lb) on tight concentrate and AI/grid demand.",
+      "sources": [
+        "Kitco (2026-12-21)",
+        "Mining.com / China Customs (2026-12-20)",
+        "Market Data Snapshot (2026-12-21)"
+      ]
+    },
     {
       "date": "2026-12-14",
       "headline": "China's top copper smelters proposed >=10% output cut to fight negative TC/RCs; Aluminum (ALI=F) plunged -4.52% 1D to $2,770/t (-12.35% 1M) as SHFE broke below RMB 20,000/t; SGX 62% Fe iron ore held at $90-$91/t.",

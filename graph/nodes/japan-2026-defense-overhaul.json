@@ -4,7 +4,7 @@
   "type": "geopolitical_flashpoint",
   "cluster": "wider_world",
   "created": "2026-12-18",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "plain_english_explainer": "On December 18, 2026, Japanese Prime Minister Sanae Takaichi's Cabinet formally approved revised national security documents committing ¥66.3 trillion (~$411 billion, a 54% jump) over five years starting FY2027. Drawing on Ukraine war lessons, Tokyo is funding civilian-factory munitions conversion, mass autonomous drones, coastal standoff missiles, vertical-launch missile submarines, and a 2027 decision track on nuclear-powered submarines. It is Japan's largest military buildup since WWII and directly complicates PLA Navy breakout through the First Island Chain around Taiwan.",
   "summary": "2026-12-20: Beijing downgraded its TEMM27 Japan-China-ROK climate delegation to MEE director-general Li Yonghong (first non-minister since 1999) after US/Philippine backing for Japan's ¥66.3T overhaul, yet signed the Dec 20 communiqué and hosted Kansai CEOs (CONFIRMED_ACTION).",
   "current": {
@@ -19,7 +19,8 @@
       "status": "watching",
       "last_checked": "2026-12-20",
       "note_2026-12-19": "UNCHANGED (WATCHING): Beijing lodged formal diplomatic protests Dec 18–19 against Japan's ¥66.3T overhaul; no new nuclear-sub or southwestern missile deployment action in 36h.",
-      "note_2026-12-20": "UNCHANGED (WATCHING): No nuclear-sub approval or southwestern-island missile deployment in 36h; Beijing downgraded TEMM27 climate delegation while signing communiqué and hosting Kansai CEOs (CONFIRMED_ACTION)."
+      "note_2026-12-20": "UNCHANGED (WATCHING): No nuclear-sub approval or southwestern-island missile deployment in 36h; Beijing downgraded TEMM27 climate delegation while signing communiqué and hosting Kansai CEOs (CONFIRMED_ACTION).",
+      "note_2026-12-21": "UNCHANGED ON NUCLEAR SUBS/MISSILES (WATCHING): No nuclear-sub approval or southwestern-island missile deployment in 36h; Beijing protested Japan-Taiwan tech pact and Nov China magnet exports to Japan plunged -34.5% MoM (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -66,6 +67,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-21",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "detail": "Beijing protested Japan-Taiwan high-tech pact as China Daily urged curbing Japan's remilitarization; Nov China customs data showed rare-earth magnet exports to Japan plunged -34.5% MoM (140.61t) amid bilateral defense friction.",
+      "sources": [
+        "China Daily (2026-12-21)",
+        "SCMP / China Customs (2026-12-21)"
+      ]
+    },
     {
       "date": "2026-12-20",
       "headline": "Beijing downgrades TEMM27 trilateral climate delegation for first time since 1999, yet signs communiqué and hosts Kansai CEOs",

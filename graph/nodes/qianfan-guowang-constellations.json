@@ -4,11 +4,12 @@
   "type": "capability",
   "cluster": "hardtech_space",
   "created": "2026-11-26",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-21",
   "plain_english_explainer": "Qianfan (backed by the Shanghai municipal government) and Guowang (directed by China's central state) are China's two planned low-Earth orbit broadband satellite mega-constellations intended to rival SpaceX's Starlink. Together they represent tens of thousands of planned satellites aimed at securing global communications sovereignty and dual-use orbital infrastructure.",
   "summary": "2026-12-17: China inaugurated two national space-safety and orbital-debris tracking centers (SSA hubs) to manage LEO traffic and collision avoidance as Guowang and Qianfan constellations scale (CONFIRMED_ACTION).",
   "current": {
-    "status": "Qianfan reached roughly 275 active satellites in low-Earth orbit by late November 2026, while Guowang continues procurement and early deployment pending higher-cadence reusable rocket capacity."
+    "status": "Qianfan reached roughly 275 active satellites in low-Earth orbit by late November 2026, while Guowang continues procurement and early deployment pending higher-cadence reusable rocket capacity.",
+    "latest_guowang_batch": "Batch 32 (2026-12-21, 7-day cadence)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -23,6 +24,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-21",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "MEDIUM",
+      "detail": "Long March-8A launched the 32nd Guowang (SatNet) LEO broadband batch from Wenchang on Dec 21—just 7 days after batch 31 (688th Long March flight)—triggering Philippine Space Agency maritime debris alerts.",
+      "sources": [
+        "China Daily HK (2026-12-21)",
+        "PhilSA (2026-12-21)"
+      ]
+    },
     {
       "date": "2026-12-16",
       "headline": "Long March-12 deployed 31st Guowang satellite group from Hainan (Dec 14) and CAS Space completed 2nd Kinetica-1 sea launch in 15 days (Dec 16, 3-day turnaround).",

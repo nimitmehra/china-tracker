@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "hardtech_space",
   "created": "2026-12-19",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-21",
   "plain_english_explainer": "Beijing inaugurated two national orbital-governance bodies in December 2026—the National Space Security Emergency Response and Control Center and the National Space Object Surveillance Center—to manage spacecraft crises, debris tracking, and orbital spectrum coordination. Because Beijing omitted their overseeing ministry or PLA parent, analysts view them as dual-use rivals to US Space Command tracking.",
   "summary": "2026-12-19: Beijing inaugurated two national space-object tracking and emergency-response centers without naming their parent agency, paired with the Yaogan-50 05 retrograde launch and MinoSpace's >30m² commercial SAR umbrella antenna (CONFIRMED_ACTION).",
   "current": {
@@ -24,6 +24,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-21",
+      "epistemic": "REPORTED",
+      "significance": "MEDIUM",
+      "detail": "Dec 20 Xi'an Jiaotong University arXiv study reported retrograde-orbit spy satellite Yaogan-50 02 survived an Aug 2026 space-rock impact (shedding 62 outer-skin/insulation fragments) and remained operational.",
+      "sources": [
+        "SCMP (2026-12-20)"
+      ]
+    },
     {
       "date": "2026-12-19",
       "headline": "Beijing stood up two national orbital-tracking centers (parent agency unnamed), orbited retrograde-inclination Yaogan-50 05, and confirmed MinoSpace's >30m² foldable SAR dish on Taijing-6.",

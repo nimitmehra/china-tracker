@@ -5,7 +5,7 @@
   "camp_b": "Commercial interdependence keeps trade flowing ($105.93B 9M-2026 deficit) while tactical border/flight normalization stabilizes bilateral business",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-21",
   "summary": "Weekly audit (Dec 19) maintains leaning_a: MOFCOM Jan 10 and Jan 27, 2027 critical-mineral cliffs remain intact, MOFCOM surgical delisting of German ASML supplier Sindlhauser showcased calibrated export-control leverage, and Indian solar makers petitioned to extend Chinese cell imports past Dec 31—even as India concluded an interim 17% US trade deal, signed CEPA with Canada, and levied $86/km copper-cable anti-dumping duties.",
   "evidence_for_a": [
     {
@@ -70,7 +70,8 @@
         "Desk 07 & 09 (2026-12-14)"
       ]
     },
-    "2026-12-16 (CONFIRMED_ACTION): India's Ministry of Finance imposed a 5-year, $86/km anti-dumping duty on Chinese structured copper data cables (including third-country routed goods)."
+    "2026-12-16 (CONFIRMED_ACTION): India's Ministry of Finance imposed a 5-year, $86/km anti-dumping duty on Chinese structured copper data cables (including third-country routed goods).",
+    "2026-12-21 [CONFIRMED_ACTION]: Nov China customs data showed rare-earth magnet exports plunged -34.5% MoM to Japan while rebounding +20% to US/EU, underscoring bilateral licensing leverage; China kept India excluded from its 49-nation 2028 visa-free extension."
   ],
   "evidence_for_b": [
     {
@@ -142,7 +143,8 @@
       "date": "2026-12-19",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "Beijing's MFA reacted guardedly to India's US, EU, and Canada trade pacts while state media flagged New Delhi's supply-chain diversification push."
-    }
+    },
+    "2026-12-21 [CONFIRMED_ACTION]: India's electronics body ELCINA lobbied New Delhi for pre-Budget BCD cuts on PCB raw materials/machinery and ADD on Chinese passive components; South Korea's LS Cable finalized an 86-acre Virginia site for non-China magnets."
   ],
   "falsifiers": {
     "favors_a_if": [

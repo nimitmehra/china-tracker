@@ -1,0 +1,42 @@
+{
+  "id": "geely-volvo-ghent-eu-hub",
+  "name": "Geely-Volvo Ghent EU Manufacturing Hub",
+  "type": "facility",
+  "cluster": "hardtech_space",
+  "created": "2026-12-21",
+  "last_updated": "2026-12-21",
+  "plain_english_explainer": "Volvo Cars' Ghent, Belgium assembly plant, where Zhejiang Geely Holding and Geely Auto agreed in December 2026 to buy a 75% stake for €343M. Launching as a multi-brand hub in July 2027, it allows Geely brands (Zeekr, Lynk & Co) to assemble EVs inside the European Union to sidestep EU anti-subsidy tariffs and hybrid safeguard caps, subject to EU battery rules of origin.",
+  "summary": "Geely Holding (40%) and Geely Auto (35%) agreed to acquire 75% of Volvo's Ghent, Belgium plant for €343M (closing June 2027, operating July 2027) to build Volvo, Zeekr, and Lynk & Co EVs inside the EU tariff wall (CONFIRMED_ACTION).",
+  "current": {
+    "deal_value": "EUR 343M (~$402M) for 75% stake",
+    "launch_target": "July 2027",
+    "key_hurdle": "EU rules-of-origin checks on battery cells/packs"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "eu-hybrid-safeguard-2026-2614",
+      "type": "tariff_bypass",
+      "weight": 2.0
+    },
+    {
+      "to": "byd-global-factories",
+      "type": "parallel_localization",
+      "weight": 1.5
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-21",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "detail": "Volvo Cars agreed to sell 75% of its Ghent, Belgium factory to Geely Holding (40%) and Geely Auto (35%) for €343M, creating a multi-brand EU EV hub launching July 2027 to bypass 18.8%+ EU duties and Reg 2026/2614.",
+      "sources": [
+        "Volvo Cars (2026-12-18)",
+        "Caixin Global (2026-12-21)",
+        "Autocar Pro (2026-12-19)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

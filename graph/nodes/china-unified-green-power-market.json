@@ -4,13 +4,15 @@
   "type": "policy",
   "cluster": "economy",
   "created": "2026-11-29",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-21",
   "plain_english_explainer": "China's unified green electricity trading system merges inter- and intra-provincial power grids so wind and solar from western provinces can be sold directly to eastern industrial hubs under market-clearing prices. It matters because it cuts renewable curtailment and lowers power costs for AI data centers and export factories, while exposing overbuilt solar/wind developers to spot-price competition.",
   "summary": "2026-12-18: NDRC and NEA launched monthly tradeable 'zero-carbon electricity certificates' for nuclear power starting 2027 (1,000 kWh each, 2-yr validity, separate from renewable GECs) to give Chinese exporters verifiable low-carbon baseload proof ahead of EU CBAM (CONFIRMED_ACTION).",
   "current": {
     "status": "Inaugural 6.2B kWh unified green-power trade cleared Nov 26; NPC draft Renewable Energy Law and Jan 2027 NDRC spot-power rules shifting renewables from subsidies to market dispatch.",
     "renewable_capacity": ">2,500 GW installed; bottleneck shifted to grid flexibility, storage & provincial coal-plant politics",
-    "nuclear_certs": "Launching 2027 (1 cert = 1,000 kWh, 2-yr validity, separate from renewable GECs)"
+    "nuclear_certs": "Launching 2027 (1 cert = 1,000 kWh, 2-yr validity, separate from renewable GECs)",
+    "power_2026_proj": "10.8T kWh (record)",
+    "coal_share_2026": "<50% (first time ever)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -34,6 +36,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-21",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "detail": "National Energy Work Conference (Dec 21) projected 2026 electricity use at a record 10.8T kWh (+~4% YoY), renewables at 4.2T kWh (~40%), wind/solar >2.1B kW, and coal-fired generation dropping below 50% of total output for the first time in history.",
+      "sources": [
+        "Yicai Global (2026-12-21)",
+        "bne IntelliNews (2026-12-21)"
+      ]
+    },
     {
       "date": "2026-12-08",
       "headline": "CREA/ISETS survey (>50% see coal/oil peak; 83% see 2035 NDC beat) contrasted with Agora Energiewende and Climate Home News warnings that a coal glut and grid-flexibility/storage bottlenecks still constrain clean power during peak loads.",

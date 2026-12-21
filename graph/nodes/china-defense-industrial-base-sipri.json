@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "pla_maritime",
   "created": "2026-12-07",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-21",
   "plain_english_explainer": "China's eight major state-owned defense conglomerates—including AVIC (aircraft), CETC (electronics), Norinco (land systems), CSSC (shipbuilding), and CASC/CASIC (missiles and space)—that manufacture the PLA's hardware. Tracking their annual revenues shows whether Beijing's military anti-corruption purges are actually slowing factory-floor weapons output.",
   "summary": "2026-12-14: Airshow China 2026 closed with 298B yuan ($44.4B) in signed deals/MoUs as AVIC debuted the twin-seat J-10CSE export fighter and marketed J-10CE as 'Rafale Slayer' (CONFIRMED_ACTION).",
   "current": {
@@ -34,6 +34,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-21",
+      "epistemic": "REPORTED",
+      "significance": "MEDIUM",
+      "detail": "Global Times (Dec 20) reported PLAAF staged a >10-jet J-20 stealth-on-stealth 'red-blue' confrontational drill testing BVR engagement and AEW&C/EW network integration.",
+      "sources": [
+        "Global Times (2026-12-20)"
+      ]
+    },
     {
       "date": "2026-12-14",
       "headline": "16th Airshow China (Zhuhai) closed Dec 13 with 298B yuan ($44.4B) in deals/MoUs; AVIC debuted twin-seat J-10CSE export fighter and marketed J-10CE as 'Rafale Slayer.'",

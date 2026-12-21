@@ -4,7 +4,7 @@
   "type": "arena",
   "cluster": "wider_world",
   "created": "2026-11-29",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "plain_english_explainer": "Taiwan's domestic electoral balance between the independence-leaning Democratic Progressive Party (DPP) and the Beijing-friendly Kuomintang (KMT) directly shapes Beijing's cross-strait coercion versus United Front outreach. It matters because local mayoral races serve as a mid-term referendum ahead of the 2028 presidential election, while energy votes determine Taiwan's resilience against a potential PLA blockade.",
   "summary": "2026-12-20: KMT and TPP opened talks on a 2028 joint presidential ticket (floating late-March 2027 deadline) as KMT New Taipei Mayor-elect Lee Shu-chuan named TPP SG Chou Yu-hsiu deputy mayor; PLA air sorties fell to 0 on Dec 20 while 5 PLAN warships held steady (CONFIRMED_ACTION).",
   "current": {
@@ -23,8 +23,7 @@
       "status": "watching",
       "last_checked": "2026-12-20",
       "note": "No new ECFA tariff cuts or Joint Sword drill; CCG Zhujiajian patrolled east of Taiwan (Nov 30) while PLA air sorties dropped near zero (0 Nov 29; 3 Nov 30).",
-      "note_2026-12-19": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills; PLA sorties fell to 2/day post-Miami despite PORCUPINE Act passage and Trump's chip remark (CONFIRMED_ACTION).",
-      "note_2026-12-20": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills; PLA air sorties dropped to 0 on Dec 20 (5 PLAN ships steady) as KMT-TPP opened 2028 coalition talks (CONFIRMED_ACTION)."
+      "note_2026-12-21": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills; 48h PLA air-sortie pause (0 aircraft Dec 20-21) while Taipei tightened tech-staff China travel curbs amid DPP Tainan infighting (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -57,6 +56,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-21",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "detail": "Taiwan MND confirmed a 48-hour PLA air-sortie pause (0 aircraft Dec 20-21; 5 PLAN ships + 1 balloon steady); Taiwan MOEA tightened China travel approvals across 10 chip/AI tech categories (Dec 21); DPP Tainan branch rebelled ahead of Dec 25 speakership vote; Trump's 'made in China' chip remark drew Taipei MOFA rebuke.",
+      "sources": [
+        "Taiwan MND (2026-12-21)",
+        "Taipei Times (2026-12-21)",
+        "AP News (2026-12-21)"
+      ]
+    },
     {
       "date": "2026-12-20",
       "headline": "KMT-TPP open 2028 joint-ticket talks (New Taipei deputy mayor pact); PLA air sorties drop to 0 on Dec 20",

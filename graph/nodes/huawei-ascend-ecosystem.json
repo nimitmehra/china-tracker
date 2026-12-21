@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "plain_english_explainer": "Huawei's Ascend processor line and CloudMatrix super-clusters form China's primary domestic alternative to Nvidia's restricted AI graphics chips, backed by Huawei semiconductor chief He Tingbo's Tau Scaling Law (optimizing signal delay and 3D packaging rather than shrinking transistors). It matters because Huawei anchors Beijing's effort to build an end-to-end, sanctions-proof AI hardware and software stack spanning EDA tools, accelerators, and optical interconnects.",
   "summary": "2026-12-20: Huawei guided suppliers for >2M AI chips in 2027, but Morgan Stanley estimates domestic HBM3E supply (CXMT ~40% yield) caps 2027 output near ~800k accelerators, forcing clients to self-source HBM or use HBM2E/LPDDR5 (REPORTED).",
   "current": {
@@ -45,6 +45,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-21",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "detail": "DeepSeek disclosed V4.1-Flash-1214 trained jointly on Nvidia GPUs + Huawei Ascend 950DT with AI-written kernels (3.57x speedup), eroding Nvidia's CUDA moat while confirming Ascend still cannot handle frontier pre-training alone amid CXMT ~40% HBM yields.",
+      "sources": [
+        "The Star (2026-12-21)",
+        "SCMP (2026-12-21)"
+      ]
+    },
     {
       "date": "2026-12-20",
       "headline": "Huawei targets >2M AI chips in 2027, but Morgan Stanley estimates domestic HBM3E caps output near ~800k",

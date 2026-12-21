@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-21",
   "plain_english_explainer": "China's unified antitrust, food safety, pricing, and market-conduct regulator overseeing both industrial supply chains and consumer tech platforms. In 2026 it has become the main enforcement arm for Beijing's 'anti-involution' crackdown on below-cost dumping and predatory platform subsidy wars.",
   "summary": "2026-12-17: SAMR fined Kuaishou RMB 417M ($62M), froze new food-delivery merchant onboarding for 3 months, and levied RMB 3.27M personal fines on two executives over 3,740 unverified 'ghost' outlets (CONFIRMED_ACTION).",
   "current": {
@@ -24,6 +24,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-21",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "detail": "Four central ministries (incl. SAMR) summoned Harbin officials as police detained 60 suspects (15 arrested) in diseased-pork scandal; separately, joint SAMR/MIIT/CAC probe forced JAC Motors to recall 25,321 Huawei-backed Maextro luxury EVs over snapping plastic brake-pedal brackets (JAC shares -7%+).",
+      "sources": [
+        "BBC (2026-12-21)",
+        "China Daily (2026-12-21)",
+        "Caixin Global (2026-12-21)"
+      ]
+    },
     {
       "date": "2026-12-18",
       "epistemic": "CONFIRMED_ACTION",

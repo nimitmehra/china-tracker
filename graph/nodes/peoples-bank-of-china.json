@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-21",
   "plain_english_explainer": "China's central bank, which sets monetary policy, manages banking-system liquidity, oversees interest-rate benchmarks like the Loan Prime Rate (LPR), and guides the renminbi exchange rate. Its policy calibration determines whether credit flows revive domestic demand or stay constrained to protect commercial banks' thin net interest margins.",
   "summary": "2026-12-18: PBOC and HKEX rolled out new global yuan measures (cross-border financing, CGB collateral, e-CNY; yuan hit 30% of Jan–Nov goods trade) while a Reuters poll unanimously expects 1Y/5Y LPR held at 3.00%/3.50% for a 19th straight month amid thin bank margins and a ~346 bps US–China 10Y yield gap (CONFIRMED_ACTION / REPORTED).",
   "current": {
@@ -13,7 +13,10 @@
     "lpr_1y_5y": "3.00% / 3.50%",
     "overnight_repo_anchor": "1.25%",
     "lpr_outlook": "1Y 3.00% / 5Y 3.50% unanimously seen held for 19th month (Dec 21)",
-    "yuan_trade_share": "30% of China's Jan–Nov 2026 goods trade settlements (PBOC data)"
+    "yuan_trade_share": "30% of China's Jan–Nov 2026 goods trade settlements (PBOC data)",
+    "lpr_1y": "3.00%",
+    "lpr_5y": "3.50%",
+    "overnight_reverse_repo": "1.25%"
   },
   "active_triggers": [],
   "top_edges": [
@@ -46,6 +49,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-21",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "detail": "Held 1Y/5Y LPR unchanged at 3.00%/3.50% for 19th consecutive month on Dec 21, relying on 1.25% overnight reverse repos and resumed 14-day reverse repos to manage year-end liquidity while protecting bank NIMs.",
+      "sources": [
+        "Anadolu Agency (2026-12-21)",
+        "FXStreet (2026-12-21)",
+        "Yicai Global (2026-12-21)"
+      ]
+    },
     {
       "date": "2026-12-18",
       "epistemic": "CONFIRMED_ACTION",

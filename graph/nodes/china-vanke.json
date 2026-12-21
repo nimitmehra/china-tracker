@@ -4,7 +4,7 @@
   "type": "company_champion",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "plain_english_explainer": "One of China's largest and historically most financially conservative property developers, backed by state-owned Shenzhen Metro Group. Because markets long viewed Vanke as a bellwether for surviving state-affiliated developers, its recurring debt extensions signal how deeply the property slump continues to drain sector liquidity.",
   "summary": "2026-12-18: China Vanke (2202.HK) bounced +3.76% 1D to HK$1.93 on speculative relief after exchange bond-rule tweaks, while its Dec 28 onshore bond vote and Jan 27, 2027 grace-period cliff remain intact (CONFIRMED_ACTION).",
   "current": {
@@ -13,7 +13,7 @@
     "mtn004_vote": "Concluding Dec 10 (>90% bar); tally pending",
     "share_price_hkd": "1.895 (2026-12-11, -2.82% 1D, -12.27% 1M)",
     "mtn004_status": "3-yr deferral rejected; 30-business-day grace period approved to Jan 27, 2027 (standard coupon accrual, no penalty interest)",
-    "hk_price": "HK$1.93 (+3.76% 1D, -17.87% 3M, 2026-12-18)",
+    "hk_price": "HK$1.905 (-1.30% 1D, 2026-12-21)",
     "change_1d": "-0.78%",
     "change_1m": "-4.26%",
     "share_price_hk": "HK$1.85 (-3.14% 1D, -16.29% 3M, 2026-12-16)",
@@ -35,7 +35,8 @@
       "added": "2026-11-26",
       "last_checked": "2026-12-20",
       "note_2026-12-19": "ACTIVE (UNCHANGED ON CREDITOR VOTE): 2202.HK +3.76% 1D to HK$1.93 on Dec 18; no creditor vote result or Shenzhen Metro bailout ahead of Dec 28 vote and Jan 27, 2027 grace-period cliff.",
-      "note_2026-12-20": "ACTIVE (UNCHANGED ON CREDITOR VOTE): 2202.HK +3.76% to HK$1.93 (Dec 18); no creditor vote result or Shenzhen Metro bailout ahead of Dec 28 vote and Jan 27, 2027 cliff."
+      "note_2026-12-20": "ACTIVE (UNCHANGED ON CREDITOR VOTE): 2202.HK +3.76% to HK$1.93 (Dec 18); no creditor vote result or Shenzhen Metro bailout ahead of Dec 28 vote and Jan 27, 2027 cliff.",
+      "note_2026-12-21": "ACTIVE (UNCHANGED ON CREDITOR VOTE): 2202.HK -1.30% to HK$1.905 (Dec 21); no creditor vote result or Shenzhen Metro bailout ahead of Dec 28 vote and Jan 27, 2027 cliff."
     }
   ],
   "top_edges": [
@@ -50,6 +51,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-21",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "LOW",
+      "detail": "Vanke (2202.HK) fell -1.30% to HK$1.905 on Dec 21 (-22.87% 3M) with no creditor vote result or new Shenzhen Metro bailout ahead of Dec 28 vote and Jan 27, 2027 cliff.",
+      "sources": [
+        "Market Data Snapshot (2026-12-21)"
+      ]
+    },
     {
       "date": "2026-12-19",
       "headline": "Vanke (2202.HK) rose +3.76% to HK$1.93 on technical bounce ahead of Dec 28 bond vote with no bailout; PE firm PAG's HK$2.88B bid for Agile's A-Living underscores distressed property carve-outs.",

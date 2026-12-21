@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
   "summary": "2026-12-20: Taiwan's Coast Guard handed over confiscated 6,084-ton Chinese sand dredger Hua Yi No. 9 to its auction buyer in Kaohsiung (NT$7.28M, Dec 19), cutting illegal Chinese sand-dredging gray-zone incursions from thousands to single digits (CONFIRMED_ACTION).",
   "current": {
@@ -26,7 +26,8 @@
       "added": "2026-11-26",
       "last_checked": "2026-12-20",
       "note_2026-12-19": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption linked to CMM/CCG in 36h.",
-      "note_2026-12-20": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption in 36h; Taiwan handed over auctioned Chinese dredger Hua Yi No. 9 (CONFIRMED_ACTION)."
+      "note_2026-12-20": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption in 36h; Taiwan handed over auctioned Chinese dredger Hua Yi No. 9 (CONFIRMED_ACTION).",
+      "note_2026-12-21": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption in 36h; PhilSA/PCG issued Long March-8A rocket debris alerts in Philippine waters (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -41,6 +42,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-21",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "MEDIUM",
+      "detail": "PhilSA and PCG issued maritime hazard alerts (Dec 21) over Chinese Long March-8A rocket debris drop zones inside the Philippine EEZ (130 NM from Scarborough Shoal) and archipelagic waters (43 NM from Tubbataha Reefs).",
+      "sources": [
+        "PhilSA (2026-12-21)",
+        "Philippine Daily Inquirer (2026-12-21)"
+      ]
+    },
     {
       "date": "2026-12-19",
       "headline": "Taiwan Coast Guard hands over auctioned Chinese sand dredger Hua Yi No. 9 in Kaohsiung, underscoring counter-gray-zone deterrence",

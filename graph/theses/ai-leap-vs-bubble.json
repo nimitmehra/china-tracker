@@ -5,7 +5,7 @@
   "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "summary": "Weekly audit (Dec 19) maintains leaning_a: the US House stalling the $1.15T FY2027 NDAA (and embedded China chip bills), ByteDance hitting RMB 6.5B enterprise AI ARR (Feishu/Doubao Work), and ongoing domestic stack resilience continue to offset BIS blacklisting 47 entities (incl. Megaspeed Indonesia), a 4-state US AI safety suit, ByteDance internal GPU rationing, and Mistral 5 open-weight competition.",
   "evidence_for_a": [
     {
@@ -139,7 +139,8 @@
       "date": "2026-12-20",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "FM Wang Yi opened 38-nation WAICO inaugural council plenary in Shanghai (Dec 19), institutionalizing a Global South AI governance counterweight to US Pax Silica."
-    }
+    },
+    "2026-12-21 [CONFIRMED_ACTION]: DeepSeek disclosed V4.1-Flash-1214 trained jointly on Nvidia GPUs and Huawei Ascend 950DT with AI-written Ascend kernels (3.57x speedup); HK AI/tech bellwethers surged (Baidu +4.24%, Alibaba +3.68%, Kuaishou >12% on Kling 4.5)."
   ],
   "evidence_for_b": [
     {
@@ -271,7 +272,8 @@
       "date": "2026-12-20",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "Meta's Apache 2.0 Muse Glimmer 1.5 (30B) dethroned Alibaba Qwen 4 on Artificial Analysis v5.1 under 40B (Dec 18-19), while Taiwan MOEA and Foxconn probed ~100 stolen Nvidia AI chips."
-    }
+    },
+    "2026-12-21 [CONFIRMED_ACTION]: US Senate unanimously passed Export Controls Modernization Act of 2026 (AI Overwatch, Chip Security, MATCH, Blade Acts); Singapore appointed a statutory special inspector to audit Megaspeed International; Anthropic blocked future Claude models from LLM pre-training research."
   ],
   "falsifiers": {
     "favors_a_if": [
