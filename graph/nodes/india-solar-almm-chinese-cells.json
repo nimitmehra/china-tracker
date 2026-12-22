@@ -17,7 +17,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "upstream_dependency_pinch",
-      "weight": 2.26,
+      "weight": 2.19,
       "directness": 1,
       "last_activated": "2026-12-14",
       "activation_count": 1,

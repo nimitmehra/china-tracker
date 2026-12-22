@@ -4,7 +4,7 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-22",
   "plain_english_explainer": "SMIC is China's largest state-backed contract semiconductor foundry, responsible for fabricating advanced logic chips for domestic designers cut off from Taiwan's TSMC. It matters because SMIC's ability to squeeze 5nm-class output out of older Deep Ultraviolet (DUV) lithography machines sets the physical volume ceiling for China's domestic AI accelerators.",
   "summary": "2026-12-14: SMIC co-founder Xie Zhifeng admitted China's leading-edge foundry tech has slipped 5-6 years behind TSMC under Western EUV/EDA/inspection curbs, needing 5+ years for self-sufficiency (CONFIRMED_ACTION).",
   "current": {
@@ -14,14 +14,15 @@
     "share_price_hkd": "50.05 (2026-12-11, -2.63% 1D, -20.74% 3M)",
     "capacity_signal": "Huawei Eric Xu (Dec 12) flagged wafer-fab capacity and equipment as primary Ascend scaling bottleneck",
     "change_1d": "-2.63%",
-    "change_3m": "-20.74%"
+    "change_3m": "-20.74%",
+    "hk_stock_0981": "HK$45.94 (-6.59% 1D, -9.66% 1W, -28.55% 3M as of 2026-12-22)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "huawei-ascend-ecosystem",
       "type": "foundry_ceiling",
-      "weight": 8.38,
+      "weight": 8.1,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -29,16 +30,6 @@
     }
   ],
   "recent_signals": [
-    {
-      "date": "2026-12-15",
-      "headline": "SMIC (0981.HK) rises +0.49% 1D (+10.35% 1M) to HK$50.85 on domestic chip rotation amid reported Nvidia China-compliant chip halt, even as TechInsights/BusinessKorea flag DUV multi-patterning yield walls.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "market-data.json (2026-12-15)",
-        "BusinessKorea / TechInsights (2026-12)"
-      ],
-      "significance": "medium"
-    },
     {
       "date": "2026-12-14",
       "headline": "SMIC co-founder Xie Zhifeng admitted China's leading-edge chipmaking slipped 5-6 years behind TSMC due to EUV, inspection, EDA, and chemical curbs, needing 5+ years for self-sufficiency (0981.HK +1.10% 1D to HK$50.6).",
@@ -78,6 +69,14 @@
         "market-data.json (2026-12-11)"
       ],
       "significance": "medium"
+    },
+    {
+      "date": "2026-12-22",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "SMIC (0981.HK) plunges -6.59% to HK$45.94 (-9.66% 1W) after US House passes S.6088 chip-curb bill",
+      "detail": "Following the US House's 331-0 passage of S.6088 targeting DUV tool servicing and spare parts, SMIC tumbled -6.59% on Dec 22 to HK$45.94 (-28.55% 3M) as mainland STAR50 fell ~1.8%.",
+      "source": "market-data.json / SCMP / TradingKey (2026-12-22)"
     }
   ],
   "historical_summaries": [

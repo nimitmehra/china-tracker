@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-22",
   "plain_english_explainer": "China's third and most advanced aircraft carrier, the Fujian is the first Chinese flattop equipped with an Electromagnetic Aircraft Launch System (EMALS) rather than a ski-jump ramp. Electromagnetic catapults allow the carrier to launch heavier stealth fighters and fixed-wing radar planes, closing a decades-long gap with U.S. Navy supercarriers.",
   "summary": "2026-12-17: Post-Zhuhai analyses by USNI News and Janes detailed Fujian's full next-gen EMALS carrier air wing—J-35 stealth fighter, J-15T with YJ-15 anti-ship missile, KJ-600 flying radar, navalized JL-15 trainer, and Z-20F ASW helo (CONFIRMED_ACTION).",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "type-076-sichuan",
       "type": "carrier_doctrine",
-      "weight": 6.7,
+      "weight": 6.48,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -24,7 +24,7 @@
     {
       "to": "central-military-commission",
       "type": "carrier_foc_milestone",
-      "weight": 1.31,
+      "weight": 1.27,
       "directness": 2,
       "last_activated": "2026-12-12",
       "activation_count": 1,
@@ -70,6 +70,14 @@
         "Baseline Backfill Desk 05-pla-cmc-maritime (2026-11-26)"
       ],
       "significance": "medium"
+    },
+    {
+      "date": "2026-12-22",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "Liaoning ends record 2-month+ nonstop patrol as imagery shows giant next-gen replenishment ship sea trials",
+      "detail": "PLAN announced Dec 21 that Liaoning (CV-16) returned to Qingdao after >60 days nonstop across SCS/Western Pacific (30 combat modules, shadowed by JMSDF), coinciding with Dec 22 SCMP imagery of a giant multi-rig replenishment ship entering sea trials (REPORTED).",
+      "source": "USNI News / China Military Online / SCMP / Lianhe Zaobao (2026-12-21/22)"
     }
   ],
   "historical_summaries": [

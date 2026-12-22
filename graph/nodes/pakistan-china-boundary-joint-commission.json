@@ -16,12 +16,20 @@
     {
       "to": "cpec-2-0",
       "type": "institutionalizes_corridor",
-      "weight": 2.0
+      "weight": 2.46,
+      "directness": 1,
+      "last_activated": "2026-12-21",
+      "activation_count": 1,
+      "context": "Operationalization of Pakistan-China Boundary Joint Commission institutionalizes border governance over northern CPEC corridors (CONFIRMED_ACTION)."
     },
     {
       "to": "india-china-sr-eastern-corps-mechanism",
       "type": "sovereignty_friction",
-      "weight": 1.5
+      "weight": 2.46,
+      "directness": 1,
+      "last_activated": "2026-12-21",
+      "activation_count": 1,
+      "context": "India MEA formally rejected the Pakistan-China Boundary Joint Commission and 1963 pact over Shaksgam Valley/PoK on Dec 20-21 (CONFIRMED_ACTION)."
     }
   ],
   "recent_signals": [

@@ -19,7 +19,7 @@
     {
       "to": "deepseek",
       "type": "native_compute_stack",
-      "weight": 8.38,
+      "weight": 8.1,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -28,7 +28,7 @@
     {
       "to": "nvidia-china-corridor",
       "type": "domestic_substitution",
-      "weight": 2.34,
+      "weight": 2.26,
       "directness": 1,
       "last_activated": "2026-12-16",
       "activation_count": 1,
@@ -37,7 +37,7 @@
     {
       "to": "smic",
       "type": "fab_capacity_ceiling",
-      "weight": 2.19,
+      "weight": 2.12,
       "directness": 1,
       "last_activated": "2026-12-12",
       "activation_count": 1,

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -517,6 +517,14 @@
           "weight": 0.0,
           "detail": "Intelligence Online (Dec 21, [HEADLINE ONLY]) linked Paris-based Les Nouvelles d'Europe to UFWD; Taipei Times (Dec 20) cited researcher alleging escalating Chinese election interference; viral Weibo report (Dec 21) alleged middlemen keep 85% of Chinese online medical fundraisers (all 0.0 weight).",
           "source": "Intelligence Online / Taipei Times / Weibo / Desk 01, 06 & 08 (2026-12-20/21)"
+        },
+        {
+          "date": "2026-12-22",
+          "channel": "US Congressional Advisory / Intel Trade / Taiwan NSC / Social Footage",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "Politico (Dec 21) cited USCC warning Beijing conceals quantum-computing sites (no public coordinates/benchmarks); Intelligence Online (Dec 22) claimed ROK President Lee named a pro-Beijing loyalist to lead NIS (uncorroborated); Taiwan NSC Sec-Gen Joseph Wu/Taiwan AI Labs (Taipei Times, Dec 21) alleged PRC bot clusters use 'source laundering'; unverified Guizhou footage of mystery STOVL/light fighter concept (all 0.0 weight).",
+          "source": "Politico / Intelligence Online / Taipei Times / Desk 04, 05, 06, 08 (2026-12-21/22)"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

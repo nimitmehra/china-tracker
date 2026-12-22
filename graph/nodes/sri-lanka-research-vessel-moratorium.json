@@ -1,0 +1,46 @@
+{
+  "id": "sri-lanka-research-vessel-moratorium",
+  "name": "Sri Lanka Foreign Research Vessel Moratorium",
+  "type": "diplomatic_security",
+  "cluster": "sasia_influence",
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "plain_english_explainer": "Sri Lanka's de facto ban on foreign oceanographic and hydrographic research vessels docking at its ports, in effect since 2024. Although Colombo's formal one-year moratorium expired in late 2024, Foreign Minister Vijitha Herath's committee has not finalized new Standard Operating Procedures (SOPs), keeping dual-use Chinese seabed-mapping ships away from India's southern flank. Because seabed bathymetry directly aids submarine navigation, the freeze is a critical Indian Ocean security buffer for New Delhi.",
+  "summary": "India's MEA confirmed to a parliamentary panel on Dec 22, 2026 that Sri Lanka has barred all foreign research vessels since 2024 pending unfinished SOPs, despite renewed Chinese pressure at mid-December Colombo maritime talks.",
+  "current": {
+    "status": "De facto ban active since 2024 (SOPs pending under FM Vijitha Herath)",
+    "chinese_pressure": "Renewed push at mid-Dec 2026 inaugural China-Sri Lanka Maritime Cooperation Dialogue"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "chinese-ior-dual-use-survey-fleet",
+      "type": "port_access_denial",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-22",
+      "activation_count": 1,
+      "context": "India's MEA confirmed Dec 22 Sri Lanka maintained its de facto foreign research-vessel ban since 2024 despite Beijing's mid-December Colombo maritime-dialogue push (CONFIRMED_ACTION)."
+    },
+    {
+      "to": "colombo-security-conclave-2026",
+      "type": "ior_security_buffer",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-22",
+      "activation_count": 1,
+      "context": "Colombo's unfinished SOPs preserve an Indian Ocean security buffer against dual-use Chinese seabed-mapping vessels (CONFIRMED_ACTION)."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-22",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "India's MEA confirms Sri Lanka maintains de facto ban on foreign research vessels since 2024 despite Chinese push",
+      "detail": "In a Dec 22 report to India's Parliamentary Standing Committee on External Affairs, the MEA confirmed Colombo has not allowed any foreign research vessel to dock since 2024 while FM Vijitha Herath's committee delays new SOPs, resisting Beijing's mid-December maritime-dialogue pressure.",
+      "source": "The Economic Times / The Wire / Daily Mirror (2026-12-22)"
+    }
+  ],
+  "historical_summaries": []
+}

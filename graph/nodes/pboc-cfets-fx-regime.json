@@ -4,14 +4,14 @@
   "type": "institution",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "plain_english_explainer": "The PBOC is China's central bank, which manages the onshore yuan through the China Foreign Exchange Trade System (CFETS) by setting a daily midpoint fixing with a strict plus-or-minus 2% trading band. Monitoring the gap between the daily fix, onshore CNY, and freely traded offshore CNH reveals whether Beijing is absorbing capital-flight pressure or actively steering currency expectations.",
   "summary": "2026-12-20: USD/CNY held steady at 6.7034 (USD/CNH 6.6645, DXY 106.29) as Han Wenxiu/CCTV signaled tolerance for 'orderly yuan appreciation' and markets priced a Dec 21 LPR hold at 3.00% (1Y) / 3.50% (5Y) (CONFIRMED_ACTION).",
   "current": {
     "cny_spot": "6.7078 (+0.11% 1D)",
     "cnh_spot": "6.6730 (-0.02% 1D)",
     "fix_spot_gap_pips": "+325 pips weaker fix",
-    "pboc_midpoint_fix": "6.7087 (154 pips firmer than forecast, 2026-12-17)",
+    "pboc_midpoint_fix": "6.7060 (+23 pips, 2026-12-22)",
     "overnight_repo_anchor": "1.25% (replacing 7-day 1.40% benchmark)",
     "usd_cny_onshore": "6.7133 (+0.53% 1D, 2026-12-16)",
     "usd_cnh_offshore": "6.674 (+0.24% 1D, ~393-pip gap vs onshore)",
@@ -22,8 +22,8 @@
     "usd_cnh": "6.6645 (-0.02% 1D, 2026-12-18)",
     "pboc_midpoint": "~6.7087 (2026-12-18)",
     "pboc_fix": "6.7083 (2026-12-21)",
-    "usd_cny_spot": "6.7061",
-    "usd_cnh_futures": "6.6695",
+    "usd_cny_spot": "6.7049 (2026-12-22)",
+    "usd_cnh_futures": "6.6670 (2026-12-22)",
     "dxy": "106.29 (2026-12-18)"
   },
   "active_triggers": [],
@@ -31,7 +31,7 @@
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "anchors",
-      "weight": 7.13,
+      "weight": 6.9,
       "directness": 1,
       "last_activated": "2026-12-17",
       "activation_count": 3,
@@ -40,7 +40,7 @@
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "tariff_fx_tension",
-      "weight": 3.02,
+      "weight": 2.92,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -77,6 +77,14 @@
         "Yahoo Finance (2026-12-19)"
       ],
       "significance": "medium"
+    },
+    {
+      "date": "2026-12-22",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "MEDIUM",
+      "headline": "PBOC sets Dec 22 CNY midpoint 23 pips stronger at 6.7060, pinning USD/CNY at 6.7049",
+      "detail": "PBOC anchored onshore USD/CNY at 6.7049 and offshore USD/CNH at 6.6670 on Dec 22 despite DXY at 106.11.",
+      "source": "Xinhua / PBOC / market-data.json (2026-12-22)"
     }
   ],
   "historical_summaries": [

@@ -4,7 +4,7 @@
   "type": "person",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-22",
   "plain_english_explainer": "General Secretary of the Chinese Communist Party, President of China, and Chairman of the Central Military Commission, serving as China's paramount leader since 2012. His governance relies on centralized ideological discipline and relentless anti-corruption purges that increasingly target even senior technocrats and military officers he personally promoted.",
   "summary": "2026-12-20: Hong Kong CE John Lee (final shuzhi before 2027 election) and Macau CE Sam Hou Fai began Dec 20-22 Beijing duty visits to report to Xi, while CCDI expanded science purges into MOST/NSFC civilian grant agencies (CONFIRMED_ACTION).",
   "current": {
@@ -15,7 +15,7 @@
     {
       "to": "ccdi",
       "type": "institutional_control",
-      "weight": 8.38,
+      "weight": 8.1,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -24,7 +24,7 @@
     {
       "to": "central-military-commission",
       "type": "command_purge",
-      "weight": 8.38,
+      "weight": 8.1,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -33,7 +33,7 @@
     {
       "to": "fifteenth-five-year-plan",
       "type": "strategic_direction",
-      "weight": 6.7,
+      "weight": 6.48,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -42,7 +42,7 @@
     {
       "to": "miami-g20-trump-xi-summit",
       "type": "leads",
-      "weight": 4.45,
+      "weight": 4.3,
       "directness": 1,
       "last_activated": "2026-12-13",
       "activation_count": 2,
@@ -51,7 +51,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "cross_strait_coercion",
-      "weight": 3.52,
+      "weight": 3.41,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -88,6 +88,14 @@
         "SCMP (2026-12-19)"
       ],
       "significance": "medium"
+    },
+    {
+      "date": "2026-12-22",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "MEDIUM",
+      "headline": "Xi 'fully affirms' HK CE John Lee and Macau CE Sam Hou Fai in duty visits; chairs PBSC Gansu quake relief meeting",
+      "detail": "On Dec 21, Xi praised John Lee's first Five-Year Plan and Tai Po fire reforms in Lee's final pre-2027 duty visit (Lee dodged 2027 re-election questions). On Dec 22, Xi chaired a Politburo Standing Committee meeting ordering winter shelter and fire/CO safety after the Huining, Gansu quake (62-64 dead).",
+      "source": "People's Daily / gov.cn / SCMP / HKFP / Lianhe Zaobao (2026-12-21/22)"
     }
   ],
   "historical_summaries": [

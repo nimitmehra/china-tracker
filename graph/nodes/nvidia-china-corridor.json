@@ -4,24 +4,15 @@
   "type": "corridor_zone",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-22",
   "plain_english_explainer": "This corridor encompasses US Commerce Department (BIS) export controls governing Nvidia's AI chips—from banned flagship Blackwell processors to contested H20/H200 licenses and overseas cloud rentals—and their spillover onto global partners like TSMC and ASML. It matters because every tightening or loophole in this policy corridor directly dictates both Chinese frontier AI compute access and the pace of Beijing's irreversible pivot to domestic silicon.",
   "summary": "2026-12-20: Trump declared the Bessent-Lutnick Nvidia/Megaspeed feud 'straightened out' at Mar-a-Lago (Dec 19, NVDA +2.50% to $141.22) as Taiwan MOEA probed 10 blacklisted Taiwanese entities and Foxconn cooperated over ~100 stolen Ingrasys Nvidia AI chips (CONFIRMED_ACTION).",
   "current": {
-    "congressional_curbs": "Dec 7 House transcripts exposed 2020 SAMR Mellanox terms; Vance cleared Huang of DOJ probe; 3-bill NDAA push (AI Overwatch, MATCH Act, Chip Security Act); Dutch FME/ASML oppose MATCH Act.",
-    "legal_exposure": "Megaspeed grand jury subpoena + Taiwan shipment fine warning",
-    "overseas_policy": "Lease-only Vera Rubin racks for overseas regional clouds with Fleet Intelligence tracking (Dec 10)",
-    "black_market_b300": "Reportedly +30% to $2.7M–$3.0M/rack via WeChat/HK warehouses (REPORTED)",
-    "enforcement_friction": "Commerce insiders alleged Nvidia clout slowed China smuggling probes (CBS News, Dec 12, REPORTED)",
-    "nvda_usd": 127.53,
-    "nvda_1m": "-26.59%",
-    "compliant_chip_status": "L20, RTX Pro 5000, RTX Pro 6000D halted; Dec RTX Pro 5500 deliveries canceled (REPORTED)",
-    "nvda_price": "$141.22 (+2.50% 1D, +10.73% 1W, 2026-12-18)",
-    "senate_diversion_probe": "10 Asia-Pacific markets probed (ROK, SG, MY, ID, TH, PH, TW, IN, VN, AU) for H200 & HBM diversion",
     "pla_tenders": "Strider/Jamestown: 304 PLA-linked Nvidia procurement projects (64 restricted GPUs + Jetson AGX Orin edge AI)",
     "policy_status": "White House confirmed 'no change' in US chip policy (2026-12-17)",
     "us_export_ceiling": "Nvidia H200 / AMD MI325X sliding ceiling (Bessent, 2026-12-17/18)",
-    "ndaa_status": "US House rejected $1.15T FY2027 NDAA (205–216) over Iran war funding, stalling AI Overwatch/Chip Security/MATCH Acts"
+    "ndaa_status": "US House rejected $1.15T FY2027 NDAA (205–216) over Iran war funding, stalling AI Overwatch/Chip Security/MATCH Acts",
+    "intel_hedging": "Non-binding >2M Intel Crescent Island commitments ($16B-$22B) reported 2026-12-22"
   },
   "active_triggers": [],
   "top_edges": [
@@ -37,7 +28,7 @@
     {
       "to": "smic",
       "type": "compute_wall_spillover",
-      "weight": 9.2,
+      "weight": 8.9,
       "directness": 1,
       "last_activated": "2026-12-15",
       "activation_count": 4,
@@ -46,7 +37,7 @@
     {
       "to": "deepseek",
       "type": "export_control_sliding_ceiling",
-      "weight": 7.25,
+      "weight": 7.02,
       "directness": 1,
       "last_activated": "2026-12-18",
       "activation_count": 3,
@@ -55,7 +46,7 @@
     {
       "to": "megaspeed-international",
       "type": "export_control_leakage",
-      "weight": 6.35,
+      "weight": 6.14,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 3,
@@ -83,6 +74,14 @@
         "CNBC (2026-12-18)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-22",
+      "epistemic": "REPORTED",
+      "significance": "HIGH",
+      "headline": "ByteDance, Alibaba & Tencent reportedly commit to >2M Intel 'Crescent Island' AI chips ($16B-$22B) as Nvidia falters",
+      "detail": "Reuters reported (Dec 22) Chinese cloud giants made non-binding commitments for >2M Intel Crescent Island inference GPUs ($8k-$11k each, Q2 2027 ramp) after Nvidia halted RTX Pro 5500 shipments amid smuggling probes; Jensen Huang apologized to staff Dec 21 for 'personal failings' (SCMP).",
+      "source": "Reuters / SCMP (2026-12-22)"
     }
   ],
   "historical_summaries": [

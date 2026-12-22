@@ -1,0 +1,47 @@
+{
+  "id": "china-ai-law-2026",
+  "name": "China Draft Artificial Intelligence Law (2026)",
+  "type": "policy_legislation",
+  "cluster": "ai_semis",
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "plain_english_explainer": "China's first comprehensive national Artificial Intelligence Law, submitted by the State Council (cabinet) to the National People's Congress Standing Committee (top legislature) for first reading Dec 28-31, 2026. It replaces a patchwork of ministry-level rules (2023 generative-AI measures, 2025 labeling rules) with a unified statute governing compute, training data, algorithms, intellectual property, and AI supply-chain security. Its binding compliance baseline will shape both domestic Chinese AI champions and foreign firms operating in China ahead of expected 2027 passage.",
+  "summary": "China's NPC Standing Committee scheduled its 26th session (Dec 28-31, 2026) under Chairman Zhao Leji for the first reading of the State Council's Draft Artificial Intelligence Law, elevating AI governance from agency rules to national statute.",
+  "current": {
+    "legislative_stage": "First reading scheduled Dec 28-31, 2026 (NPC Standing Committee 26th session)",
+    "scope": "Data, compute, algorithms, IP, supply-chain security, high-risk AI uses",
+    "expected_passage": "2027"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "deepseek",
+      "type": "regulatory_framework",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-22",
+      "activation_count": 1,
+      "context": "NPC Standing Committee scheduled Dec 28-31 first reading of China's first comprehensive Draft AI Law setting binding 2027-2028 compute/data/algorithm compliance baselines (CONFIRMED_ACTION)."
+    },
+    {
+      "to": "xi-jinping",
+      "type": "top_level_governance",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-22",
+      "activation_count": 1,
+      "context": "State Council submitted Draft AI Law to NPC Standing Committee, elevating AI governance from agency rules to national statute (CONFIRMED_ACTION)."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-22",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "NPC Standing Committee schedules first reading of China's first comprehensive Draft AI Law (Dec 28-31)",
+      "detail": "The Council of Chairpersons chaired by Zhao Leji scheduled the 26th NPC Standing Committee session (Dec 28-31) to review a State Council motion on China's first comprehensive Draft Artificial Intelligence Law, consolidating fragmented 2023-2025 ministry rules.",
+      "source": "CCTV / Caixin Global / ANI News (2026-12-22)"
+    }
+  ],
+  "historical_summaries": []
+}

@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "plain_english_explainer": "China's unified antitrust, food safety, pricing, and market-conduct regulator overseeing both industrial supply chains and consumer tech platforms. In 2026 it has become the main enforcement arm for Beijing's 'anti-involution' crackdown on below-cost dumping and predatory platform subsidy wars.",
   "summary": "2026-12-17: SAMR fined Kuaishou RMB 417M ($62M), froze new food-delivery merchant onboarding for 3 months, and levied RMB 3.27M personal fines on two executives over 3,740 unverified 'ghost' outlets (CONFIRMED_ACTION).",
   "current": {
@@ -16,7 +16,7 @@
     {
       "to": "anti-involution-campaign",
       "type": "regulatory_enforcement",
-      "weight": 6.7,
+      "weight": 6.48,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -55,6 +55,14 @@
         "Baseline Backfill Desk 02-domestic-economy-sectors (2026-11-26)"
       ],
       "significance": "medium"
+    },
+    {
+      "date": "2026-12-22",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "MEDIUM",
+      "headline": "Freshfields flags two-stage post-SAMR private antitrust litigation trap after SPC's RMB 464M Tetra Pak ruling",
+      "detail": "Freshfields (Dec 21) highlighted rising private follow-on civil damages exposure after the SPC's final RMB 464M (~$70M) judgment in Greatview v. Tetra Pak combined with Dec 1 Fair Competition Review implementing measures.",
+      "source": "Freshfields (2026-12-21)"
     }
   ],
   "historical_summaries": [

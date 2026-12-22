@@ -4,30 +4,30 @@
   "type": "geopolitical_flashpoint",
   "cluster": "wider_world",
   "created": "2026-12-18",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "plain_english_explainer": "On December 18, 2026, Japanese Prime Minister Sanae Takaichi's Cabinet formally approved revised national security documents committing ¥66.3 trillion (~$411 billion, a 54% jump) over five years starting FY2027. Drawing on Ukraine war lessons, Tokyo is funding civilian-factory munitions conversion, mass autonomous drones, coastal standoff missiles, vertical-launch missile submarines, and a 2027 decision track on nuclear-powered submarines. It is Japan's largest military buildup since WWII and directly complicates PLA Navy breakout through the First Island Chain around Taiwan.",
   "summary": "2026-12-20: Beijing downgraded its TEMM27 Japan-China-ROK climate delegation to MEE director-general Li Yonghong (first non-minister since 1999) after US/Philippine backing for Japan's ¥66.3T overhaul, yet signed the Dec 20 communiqué and hosted Kansai CEOs (CONFIRMED_ACTION).",
   "current": {
     "budget_5yr": "¥66.3 trillion (~$411B, +54% over prior block, toward ~3% GDP)",
     "effective_window": "FY2027–FY2031",
     "key_capabilities": "VLS missile subs, coastal standoff missiles, mass drones, civilian-factory munitions conversion, 2027 nuclear-sub decision track",
-    "beijing_reaction": "Xinhua/MFA/Global Times condemned as 'remilitarization' abandoning pacifist constitution"
+    "beijing_reaction": "Xinhua/MFA/Global Times condemned as 'remilitarization' abandoning pacifist constitution",
+    "dibs_target": "Y1T ($6.2B) annual arms exports by FY2035 (18x 2024), 75% domestic production"
   },
   "active_triggers": [
     {
       "condition": "Japan formally approves nuclear-powered submarine acquisition in FY2027 or deploys long-range counterstrike missiles to southwestern islands facing Taiwan",
       "status": "watching",
-      "last_checked": "2026-12-20",
-      "note_2026-12-19": "UNCHANGED (WATCHING): Beijing lodged formal diplomatic protests Dec 18–19 against Japan's ¥66.3T overhaul; no new nuclear-sub or southwestern missile deployment action in 36h.",
-      "note_2026-12-20": "UNCHANGED (WATCHING): No nuclear-sub approval or southwestern-island missile deployment in 36h; Beijing downgraded TEMM27 climate delegation while signing communiqué and hosting Kansai CEOs (CONFIRMED_ACTION).",
-      "note_2026-12-21": "UNCHANGED ON NUCLEAR SUBS/MISSILES (WATCHING): No nuclear-sub approval or southwestern-island missile deployment in 36h; Beijing protested Japan-Taiwan tech pact and Nov China magnet exports to Japan plunged -34.5% MoM (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-22",
+      "note_2026-12-21": "UNCHANGED ON NUCLEAR SUBS/MISSILES (WATCHING): No nuclear-sub approval or southwestern-island missile deployment in 36h; Beijing protested Japan-Taiwan tech pact and Nov China magnet exports to Japan plunged -34.5% MoM (CONFIRMED_ACTION).",
+      "note_2026-12-22": "UNCHANGED ON NUCLEAR SUBS/MISSILES (WATCHING): No nuclear-sub approval or southwestern missile deployment in 36h; Tokyo adopted first Defense Industrial Base Strategy targeting 18x arms-export surge to Y1T by FY2035 (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "sanae-takaichi",
       "type": "flagship_defense_policy",
-      "weight": 2.42,
+      "weight": 2.34,
       "directness": 1,
       "last_activated": "2026-12-18",
       "activation_count": 1,
@@ -36,7 +36,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "first_island_chain_deterrence",
-      "weight": 2.42,
+      "weight": 2.34,
       "directness": 1,
       "last_activated": "2026-12-18",
       "activation_count": 1,
@@ -45,7 +45,7 @@
     {
       "to": "type-003-fujian",
       "type": "counter_carrier_deterrence",
-      "weight": 1.45,
+      "weight": 1.4,
       "directness": 2,
       "last_activated": "2026-12-18",
       "activation_count": 1,
@@ -87,6 +87,14 @@
         "The Defense Post (2026-12-20)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-22",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "Japan adopts first Defense Industrial Base Strategy targeting 18x arms-export surge to Y1T ($6.2B) by FY2035",
+      "detail": "Tokyo adopted its first-ever Defense Industrial Base Strategy targeting Y1T annual arms exports by FY2035 (18x 2024's Y55B) and 75% domestic production, even as Vice-Premier He Lifeng conditioned Kansai business trade relief on Tokyo's political stance.",
+      "source": "SCMP / Al Jazeera / Nikkei Asia / gov.cn (2026-12-21/22)"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "type": "sanctions_regime",
   "cluster": "markets_commodities",
   "created": "2026-12-19",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-22",
   "plain_english_explainer": "Operation Economic Outcast is a US State Department and Treasury (OFAC) secondary-sanctions campaign under Executive Order 13846 targeting the maritime plumbing—brokers, port agents, and vessel managers—facilitating Iranian oil and petrochemical exports. Its December 2026 sweep hit Chinese, Indian, Pakistani, and UAE intermediaries simultaneously, raising compliance and freight risks across Indian Ocean energy corridors.",
   "summary": "2026-12-19: US State/OFAC sanctioned 12 entities across 7 countries—including China's Shanghai Breeze Shipping, Pakistan's Salam and Co., and India's U M Khona & Aacen Shipping—over Iranian petrochemicals, lifting Brent to $90.02/bbl (CONFIRMED_ACTION).",
   "current": {
@@ -18,7 +18,7 @@
     {
       "to": "china-peak-oil-iran-shock",
       "type": "secondary_sanctions_squeeze",
-      "weight": 2.46,
+      "weight": 2.38,
       "directness": 1,
       "last_activated": "2026-12-19",
       "activation_count": 1,
@@ -27,7 +27,7 @@
     {
       "to": "cpec-2-0",
       "type": "regional_compliance_spillover",
-      "weight": 1.48,
+      "weight": 1.43,
       "directness": 2,
       "last_activated": "2026-12-19",
       "activation_count": 1,
@@ -45,6 +45,14 @@
         "The Hindu (2026-12-18)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-22",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "Beijing vows to shield firms after US sanctions Shanghai Breeze Shipping over Iranian petrochemicals",
+      "detail": "MOFA spokesperson Guo Jiakun condemned US Operation Economic Outcast sanctions on Shanghai Breeze Shipping as 'illicit unilateral sanctions' and vowed 'necessary measures' to protect Chinese firms.",
+      "source": "bne IntelliNews / Yahoo / Al Mayadeen (2026-12-22)"
     }
   ],
   "historical_summaries": []

@@ -4,16 +4,13 @@
   "type": "commodity_chokepoint",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "plain_english_explainer": "China's Ministry of Commerce (MOFCOM) administers dual-use export licensing and bans over critical minerals—including rare earths, gallium, germanium, antimony, and graphite—where China dominates global refining and processing. By alternating between tight restrictions and short tactical pauses, MOFCOM uses supply-chain chokepoints as bilateral bargaining leverage while destabilizing the financing economics of rival Western mining projects.",
   "summary": "2026-12-17: Brazil is reportedly weighing US-bound rare-earth export curbs on Serra Verde's Pela Ema mine over US 37.5% tariffs (REPORTED), bolstering Beijing's leverage ahead of MOFCOM's Jan 10 & Jan 27, 2027 cliffs (REMX +1.73% 1D to $44.80); formal US-pause trigger unchanged.",
   "current": {
-    "lit_price": "$53.98 (-2.28% 1D, -10.00% 1M, 2026-12-10)",
-    "tan_price": "$36.18 (-4.18% 1D, -16.85% 1M, 2026-12-10)",
-    "lithium_carbonate_spot": "CNY 87,050/t (~$12,360/t, 2026-12-11)",
     "allied_breakout": "LS Group Vietnam samarium (Pentagon/Lynas), EU CRMA Wicheeda (Canada), Kenya $63B Mrima Hill (US-led consortium)",
     "etf_proxies": "REMX $44.32 (-16.58% 1M / -35.70% 3M); TAN $36.58 (-16.77% 1M); LIT $54.34 (-11.02% 1M)",
-    "remx_etf": "$46.46 (+3.71% 1D on 2026-12-17)",
+    "remx_etf": "$45.93 (-0.22% 1D, +3.87% 1W, 2026-12-21)",
     "lit_etf": "$55.97 (+2.10% 1D on 2026-12-17)",
     "tan_etf": "$38.53 (+3.97% 1D on 2026-12-17)"
   },
@@ -28,8 +25,8 @@
         "china-mofcom-rare-earth-controls"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-20",
-      "note_2026-12-21": "UNCHANGED ON US-PAUSE CLIFF (WATCHING): Jan 27, 2027 cliff intact (REMX $46.03); Nov customs showed +6.8% MoM magnet exports overall with +20.3% US / -34.5% Japan split (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-22",
+      "note_2026-12-22": "UNCHANGED ON US-PAUSE CLIFF (WATCHING): Jan 27, 2027 cliff intact (REMX $45.93); He Lifeng tied Japan rare-earth permit relief to politics (CONFIRMED_ACTION) while Brazil Minas Gerais freeze stalled ex-China heavy rare earths (REPORTED)."
     }
   ],
   "top_edges": [
@@ -45,7 +42,7 @@
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "asymmetric_retaliation",
-      "weight": 8.38,
+      "weight": 8.1,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -54,7 +51,7 @@
     {
       "to": "thailand-myanmar-hree-chemical-ban",
       "type": "upstream_vulnerability",
-      "weight": 3.7,
+      "weight": 3.58,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,
@@ -63,24 +60,23 @@
     {
       "to": "china-robotics-export-controls-no63",
       "type": "dual_use_perimeter_expansion",
-      "weight": 3.64,
+      "weight": 3.52,
       "directness": 1,
       "last_activated": "2026-12-01",
       "activation_count": 2,
       "context": "Beijing extended dual-use export licensing from critical minerals into physical AI/robotics hardware ahead of mid-Dec US-China talks."
+    },
+    {
+      "to": "japan-2026-defense-overhaul",
+      "type": "economic_coercion_linkage",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-22",
+      "activation_count": 1,
+      "context": "Vice-Premier He Lifeng conditioned Kansai business rare-earth permit/customs relief on Tokyo's political stance as Japan adopted its ¥1T DIBS arms-export strategy (CONFIRMED_ACTION)."
     }
   ],
   "recent_signals": [
-    {
-      "date": "2026-12-21",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "detail": "Nov China customs data showed rare-earth magnet exports rose +6.8% MoM (6,081.37t), splitting geopolitically: US (+20.3%) and EU (+20.1%) rebounded while Japan plunged -34.5% MoM; South Korea's LS Cable finalized an 86-acre Virginia site for non-China magnets ahead of Jan 1, 2027 US DFARS rules.",
-      "sources": [
-        "SCMP / SMM / China Customs (2026-12-21)",
-        "Korea JoongAng Daily (2026-12-21)"
-      ]
-    },
     {
       "date": "2026-12-14",
       "headline": "MOFCOM delisted German ASML yttrium-coating supplier Sindlhauser Materials GmbH hours after Xi-Merz Miami G20 talks (13 other July-2026 blacklisted EU firms remain); REMX -0.11% 1D / -16.58% 1M ($44.32).",
@@ -91,6 +87,14 @@
         "market-data.json (2026-12-11)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-22",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "He Lifeng conditions Japan rare-earth permit relief on politics; Brazil Minas Gerais freeze stalls ex-China heavy rare earths",
+      "detail": "Meeting an 80-member Japanese Kansai delegation on Dec 21, Vice-Premier He Lifeng tied rare-earth permit/customs relief to Tokyo's political stance on Taiwan (CONFIRMED_ACTION). Separately, Benchmark reported (Dec 21, REPORTED) a Minas Gerais licensing freeze stalled Brazil's primary non-China heavy rare-earth pipeline ahead of Beijing's Jan 10/Jan 27 cliffs.",
+      "source": "SCMP / gov.cn / Lianhe Zaobao / Benchmark Source (2026-12-21/22)"
     }
   ],
   "historical_summaries": [

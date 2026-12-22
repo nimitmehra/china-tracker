@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "plain_english_explainer": "The Central Military Commission is the Chinese Communist Party's supreme command organ that directly controls the People's Liberation Army, meaning the armed forces answer to the Party rather than the state. Watching CMC vacancies and PLA Daily loyalty editorials is the primary barometer of Xi Jinping's trust in his senior generals and Beijing's appetite for high-risk military operations.",
   "summary": "2026-12-19: Xi Jinping signed two major CMC regulations on Dec 18—on Chinese-foreign joint military training (eff Jan 1, 2027) and military healthcare (eff Feb 1, 2027)—confirming top-down PLA modernization despite 5 of 7 CMC seats remaining vacant (CONFIRMED_ACTION).",
   "current": {
@@ -26,17 +26,18 @@
         "type-003-fujian"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-22",
       "note_2026-12-19": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; Xi signed two major CMC regulations on joint foreign training and military healthcare on Dec 18 (CONFIRMED_ACTION).",
       "note_2026-12-20": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; state media published full 9-chapter, 82-article text of Xi's Dec 18 foreign joint-training regulations on Dec 19.",
-      "note_2026-12-21": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; no new uniformed appointments in 36h."
+      "note_2026-12-21": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; no new uniformed appointments in 36h.",
+      "note_2026-12-22": "UNCHANGED ON APPOINTMENTS (WATCHING): 5 of 7 CMC seats remain vacant; no new uniformed appointments in 36h."
     }
   ],
   "top_edges": [
     {
       "to": "pla-rocket-force",
       "type": "purge_vs_expansion",
-      "weight": 6.7,
+      "weight": 6.48,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -45,7 +46,7 @@
     {
       "to": "pla-tibetan-xinjiang-lac-infrastructure",
       "type": "frontier_modernization",
-      "weight": 6.7,
+      "weight": 6.48,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -54,7 +55,7 @@
     {
       "to": "type-003-fujian",
       "type": "modernization_continuity",
-      "weight": 6.7,
+      "weight": 6.48,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -63,7 +64,7 @@
     {
       "to": "china-maritime-militia",
       "type": "low_risk_coercion",
-      "weight": 4.02,
+      "weight": 3.89,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 4,

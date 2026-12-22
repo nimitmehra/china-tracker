@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "plain_english_explainer": "CPEC is China's flagship Belt and Road overland corridor connecting Xinjiang to Pakistan's Arabian Sea port of Gwadar via highways, energy grids, and planned railways. Its \"CPEC 2.0\" rebrand shifts focus from debt-heavy infrastructure toward agriculture, IT, and Balochistan minerals, but it remains critical as a strategic bypass of the Malacca Strait and a barometer of Beijing's debt exposure in Islamabad.",
   "summary": "2026-12-20: US BIS blacklisted Pakistan's Quality Solutions (housed inside Rawalpindi's Nur Khan Airbase) alongside Chinese firms in its 51-entity update (CONFIRMED_ACTION); ML-1 financing and Chinese workforce triggers remain unchanged.",
   "current": {
@@ -23,17 +23,15 @@
         "shenzhou-24-suparco"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-20",
-      "note_2026-12-19": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No ML-1 rail financing close or Chinese workforce halt in 36h; Dec 19 IMF SOE/project-screening benchmarks further constrain ML-1 sovereign guarantees (CONFIRMED_ACTION).",
-      "note_2026-12-20": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No ML-1 rail financing close or Chinese workforce halt in 36h; US BIS blacklisted Nur Khan Airbase-linked Quality Solutions alongside Chinese firms (CONFIRMED_ACTION).",
-      "note_2026-12-21": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No insurgent workforce halt or bilateral ML-1 financing close in 36h; 15th CPEC JCC (Dec 21) rolled out $1.12B Thar Coal-to-Fertilizer corporate JV amid IMF tax pressure (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-22",
+      "note_2026-12-22": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No insurgent halt of Chinese CPEC workforces or bilateral ML-1 financing close; Railways Ministry tabled 5-phase $6.66B ML-1 split (CONFIRMED_ACTION) as Barrick invoked force majeure at Reko Diq."
     }
   ],
   "top_edges": [
     {
       "to": "hangor-class-submarines",
       "type": "iron_brother_security",
-      "weight": 6.7,
+      "weight": 6.48,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -42,7 +40,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "space_diplomacy",
-      "weight": 6.7,
+      "weight": 6.48,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -51,7 +49,7 @@
     {
       "to": "reko-diq-balochistan-security",
       "type": "corridor_security_spillover",
-      "weight": 4.09,
+      "weight": 3.96,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 2,
@@ -59,17 +57,6 @@
     }
   ],
   "recent_signals": [
-    {
-      "date": "2026-12-21",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "detail": "15th CPEC JCC (Dec 21, NDRC Vice Chair Zhou Haibing & Ahsan Iqbal) rolled out a $1.12B Thar Coal-to-Fertilizer JV (Fauji Fertiliser + Hualu) and Moqpondas SEZ to bypass IMF sovereign-debt limits, even as IMF pressed Islamabad to scrap solar-panel and fertilizer tax exemptions.",
-      "sources": [
-        "cpecinfo.com (2026-12-21)",
-        "Energy Update Pakistan (2026-12-21)",
-        "Dawn (2026-12-21)"
-      ]
-    },
     {
       "date": "2026-12-20",
       "headline": "US BIS blacklists Pakistan's Quality Solutions (Nur Khan Airbase) alongside Chinese firms in 51-entity update",
@@ -90,6 +77,14 @@
         "The Current (2026-12-19)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-22",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "MEDIUM",
+      "headline": "Pakistan Railways Ministry splits $6.66B ML-1 upgrade into 5 phases with no bilateral financing close",
+      "detail": "Pakistan's Railways Ministry told parliament (Dec 21-22) the $6.66B ML-1 Karachi-Peshawar rail upgrade will be split into five phases, confirming no bilateral Chinese financing close yet.",
+      "source": "Dawn / Dunya News (2026-12-21/22)"
     }
   ],
   "historical_summaries": [

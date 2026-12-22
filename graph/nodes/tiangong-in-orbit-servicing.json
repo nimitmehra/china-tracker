@@ -1,0 +1,37 @@
+{
+  "id": "tiangong-in-orbit-servicing",
+  "name": "Tiangong In-Orbit Servicing & Orbital Laser Program",
+  "type": "space_capability",
+  "cluster": "hardtech_space",
+  "created": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "plain_english_explainer": "China's orbital maintenance and robotic servicing capability aboard the Tiangong space station, highlighted by the world's first remotely operated precision laser-cutting experiment in space (Dec 2026). In-orbit servicing lets China repair micrometeoroid debris damage and extend Tiangong's operational lifespan as the International Space Station nears retirement. Strategically, precision orbital robotics and laser-cutting tools also carry dual-use utility for inspecting, grappling, or disabling foreign satellites.",
+  "summary": "Chinese researchers (HUST & Shanghai Institute of Space Power Supply) executed the world's first remote precision laser-cutting experiment aboard Tiangong on Dec 22, 2026, advancing dual-use in-orbit servicing.",
+  "current": {
+    "milestone": "World's first remote precision orbital laser-cutting test (mm positioning, um cutting) aboard Tiangong (2026-12-22)",
+    "leads": "Huazhong University of Science and Technology (HUST) & Shanghai Institute of Space Power Supply"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "pla-asat-orbital-weapons",
+      "type": "dual_use_orbital_capability",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-22",
+      "activation_count": 1,
+      "context": "World's first remote precision orbital laser-cutting test aboard Tiangong (Dec 22) advances dual-use in-orbit servicing and satellite-inspection capabilities (CONFIRMED_ACTION)."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-22",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "China executes world's first remote precision laser-cutting experiment aboard Tiangong",
+      "detail": "HUST and Shanghai Institute of Space Power Supply completed a ground-controlled multi-axis laser-cutting test on exterior Tiangong hardware coordinated with the robotic arm, achieving millimeter positioning and micrometer cutting precision while collecting debris.",
+      "source": "Global Times / Starlust.org / TodayPress (2026-12-22)"
+    }
+  ],
+  "historical_summaries": []
+}

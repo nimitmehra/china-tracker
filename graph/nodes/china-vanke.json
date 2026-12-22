@@ -4,23 +4,15 @@
   "type": "company_champion",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "plain_english_explainer": "One of China's largest and historically most financially conservative property developers, backed by state-owned Shenzhen Metro Group. Because markets long viewed Vanke as a bellwether for surviving state-affiliated developers, its recurring debt extensions signal how deeply the property slump continues to drain sector liquidity.",
   "summary": "2026-12-18: China Vanke (2202.HK) bounced +3.76% 1D to HK$1.93 on speculative relief after exchange bond-rule tweaks, while its Dec 28 onshore bond vote and Jan 27, 2027 grace-period cliff remain intact (CONFIRMED_ACTION).",
   "current": {
-    "bond_vote": "22 Vanke MTN004 (RMB 1.1988B due Dec 15) bondholder meeting opened Dec 8; voting through Dec 10 on tougher 5% upfront / 95% 3-year extension to Dec 2029 (>90% bar).",
-    "stock_hk": "HK$1.95 (+3.45% 1D, -10.76% 1M, 2026-12-10)",
-    "mtn004_vote": "Concluding Dec 10 (>90% bar); tally pending",
-    "share_price_hkd": "1.895 (2026-12-11, -2.82% 1D, -12.27% 1M)",
-    "mtn004_status": "3-yr deferral rejected; 30-business-day grace period approved to Jan 27, 2027 (standard coupon accrual, no penalty interest)",
-    "hk_price": "HK$1.905 (-1.30% 1D, 2026-12-21)",
-    "change_1d": "-0.78%",
-    "change_1m": "-4.26%",
-    "share_price_hk": "HK$1.85 (-3.14% 1D, -16.29% 3M, 2026-12-16)",
     "new_property_model": "Framework completed Dec 15 (shift from presales to completed-home sales); Nov Tier-1 new home prices +0.4% YoY (Shanghai +3.1%, Beijing -2.3%)",
     "rating_report": "Fitch reportedly downgraded to 'RD' (REPORTED, 2026-12-17)",
     "hk_share_price": "HK$1.93 (+3.76% 1D, +2.12% 1M, -17.87% 3M on 2026-12-18)",
-    "sector_readthrough": "HK PE firm PAG bid HK$2.88B for Agile's A-Living after Evergrande Property takeover"
+    "sector_readthrough": "HK PE firm PAG bid HK$2.88B for Agile's A-Living after Evergrande Property takeover",
+    "hk_stock_2202": "HK$1.86 (-2.36% 1D, -25.60% 3M as of 2026-12-22)"
   },
   "active_triggers": [
     {
@@ -33,10 +25,8 @@
         "peoples-bank-of-china"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-20",
-      "note_2026-12-19": "ACTIVE (UNCHANGED ON CREDITOR VOTE): 2202.HK +3.76% 1D to HK$1.93 on Dec 18; no creditor vote result or Shenzhen Metro bailout ahead of Dec 28 vote and Jan 27, 2027 grace-period cliff.",
-      "note_2026-12-20": "ACTIVE (UNCHANGED ON CREDITOR VOTE): 2202.HK +3.76% to HK$1.93 (Dec 18); no creditor vote result or Shenzhen Metro bailout ahead of Dec 28 vote and Jan 27, 2027 cliff.",
-      "note_2026-12-21": "ACTIVE (UNCHANGED ON CREDITOR VOTE): 2202.HK -1.30% to HK$1.905 (Dec 21); no creditor vote result or Shenzhen Metro bailout ahead of Dec 28 vote and Jan 27, 2027 cliff."
+      "last_checked": "2026-12-22",
+      "note_2026-12-22": "ACTIVE (UNCHANGED ON CREDITOR VOTE): 2202.HK fell -2.36% to HK$1.86 (-25.60% 3M) on Dec 22; no creditor vote result or Shenzhen Metro bailout ahead of Dec 28 vote / Jan 27 cliff (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -51,15 +41,6 @@
     }
   ],
   "recent_signals": [
-    {
-      "date": "2026-12-21",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "LOW",
-      "detail": "Vanke (2202.HK) fell -1.30% to HK$1.905 on Dec 21 (-22.87% 3M) with no creditor vote result or new Shenzhen Metro bailout ahead of Dec 28 vote and Jan 27, 2027 cliff.",
-      "sources": [
-        "Market Data Snapshot (2026-12-21)"
-      ]
-    },
     {
       "date": "2026-12-19",
       "headline": "Vanke (2202.HK) rose +3.76% to HK$1.93 on technical bounce ahead of Dec 28 bond vote with no bailout; PE firm PAG's HK$2.88B bid for Agile's A-Living underscores distressed property carve-outs.",
@@ -81,6 +62,14 @@
         "Xinhua (2026-12-15)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-22",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "MEDIUM",
+      "headline": "China Vanke (2202.HK) slides -2.36% to HK$1.86 ahead of Dec 28 bondholder vote",
+      "detail": "Vanke extended its 3-month drop to -25.60% on Dec 22 with no mortgage-rate relief or Shenzhen Metro bailout ahead of its Dec 28 creditor vote and Jan 27, 2027 cliff.",
+      "source": "market-data.json (2026-12-22)"
     }
   ],
   "historical_summaries": [

@@ -4,7 +4,7 @@
   "type": "macro_pillar",
   "cluster": "wider_world",
   "created": "2026-11-26",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "plain_english_explainer": "This European Commission trade regulation imposes strict quantitative border caps on imported hybrid vehicles (HEVs, PHEVs, and MHEVs) entering the EU under WTO safeguard rules. It matters because it closes the major tariff loophole Chinese automakers used after Brussels levied up to 45% anti-subsidy duties on pure electric cars, blocking excess units outright rather than merely taxing them.",
   "summary": "2026-12-11: French FM Jean-Noël Barrot warned Wang Yi in Beijing (Dec 10) that the EU's ~€1B/day China trade deficit is 'unsustainable' and pressed on Ukraine and Strait of Hormuz reopening; MOFCOM has still issued no retaliatory duties.",
   "current": {
@@ -23,10 +23,11 @@
         "byd"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-22",
       "note_2026-12-19": "UNCHANGED ON RETALIATION (ACTIVE): No new MOFCOM retaliatory duties in 36h; Nov green-tech exports surged +63.4% YoY on rebate-cut front-loading while BYD/CATL slid 12%–13% 1M.",
       "note_2026-12-20": "UNCHANGED ON RETALIATION (ACTIVE): No new MOFCOM retaliatory duties in 36h; BYD (-13.05% 1M) and CATL (-12.48% 1M) remain under pressure.",
-      "note_2026-12-21": "UNCHANGED ON RETALIATION (ACTIVE): No new MOFCOM retaliatory duties in 36h; Geely bought 75% of Volvo's Ghent plant to bypass EU walls while EU IAA talks stalled over France."
+      "note_2026-12-21": "UNCHANGED ON RETALIATION (ACTIVE): No new MOFCOM retaliatory duties in 36h; Geely bought 75% of Volvo's Ghent plant to bypass EU walls while EU IAA talks stalled over France.",
+      "note_2026-12-22": "UNCHANGED ON RETALIATION (ACTIVE): No MOFCOM retaliatory duties in 36h; EU/Dutch leaders rebuked US MATCH Act while Brussels floated Japan/ROK auto alignment against Chinese EVs (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -72,6 +73,14 @@
         "Arab News (2026-12-11)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-22",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "EU/Dutch leaders rebuke US MATCH Act while Brussels floats Japan/ROK auto alignment against Chinese EVs",
+      "detail": "Von der Leyen, Costa, and the Dutch government rebuked the US MATCH Act's 150-day DUV servicing ultimatum (Dec 22), while Brussels floated counting Japan/ROK auto parts as locally sourced if aligned against Chinese EV overcapacity (Japan Times, Dec 21).",
+      "source": "The Guardian / DW / FT / Japan Times (2026-12-21/22)"
     }
   ],
   "historical_summaries": [

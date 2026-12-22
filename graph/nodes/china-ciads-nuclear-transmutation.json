@@ -16,7 +16,11 @@
     {
       "to": "china-unified-green-power-market",
       "type": "nuclear_fuel_cycle_enabler",
-      "weight": 1.5
+      "weight": 1.48,
+      "directness": 2,
+      "last_activated": "2026-12-21",
+      "activation_count": 1,
+      "context": "CAS completed 350m CiADS cryogenic vacuum integration ahead of 2027 commissioning, addressing spent-fuel bottlenecks for China's expanding nuclear fleet (CONFIRMED_ACTION)."
     }
   ],
   "recent_signals": [

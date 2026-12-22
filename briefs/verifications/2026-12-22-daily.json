@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-22",
+  "edition": "daily",
+  "status": "FLAG",
+  "claims_checked": 68,
+  "critical_issues": [],
+  "minor_issues": [
+    "Subtitle and Takeaway #1 said US chip curbs 'lock into law', slightly ahead of presidential signature; tightened to 'vote to lock China chip curbs into law' / 'US House votes to lock chip curbs into law'.",
+    "Markets table rounded ICBC (1398.HK) price to HK$7.89 instead of verbatim market_data_compact value HK$7.885; updated to HK$7.885.",
+    "Markets table column header read 'Move (1D / 1M)' while SMIC, Alibaba, Vanke, and ICBC rows showed 3m or 1w moves; updated header to 'Move (1D / Recent)'.",
+    "Markets table used finance abbreviation '348 bps below US' for China 10Y bond yield spread; expanded to plain-English '3.48 percentage points below US'.",
+    "Pakistan/Reko Diq card used legal term 'force majeure' without a brief gloss; added '(a legal pause for extraordinary events)' inline."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9.2,
+  "word_count": 3368,
+  "render_stats": {
+    "total_words": 3359,
+    "total_points": 13,
+    "max_point_words": 207,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 4
+  },
+  "elapsed_s": 437.3
+}

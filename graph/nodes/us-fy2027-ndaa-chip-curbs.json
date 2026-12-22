@@ -4,28 +4,31 @@
   "type": "policy_instrument",
   "cluster": "ai_semis",
   "created": "2026-12-09",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "plain_english_explainer": "The finalized Fiscal Year 2027 US National Defense Authorization Act (NDAA) embeds three bipartisan export-control laws—the AI Overwatch Act, MATCH Act, and Chip Security Act—into federal statute. It matters because it locks in an 18-month license denial for top AI chips, mandates chip location-tracking, and pressures Dutch and Japanese allies to halt advanced tool servicing at Chinese foundries like SMIC, limiting executive waivers.",
-  "summary": "Reversing the House's Dec 18 NDAA stall, the US Senate unanimously passed the Export Controls Modernization Act of 2026 on Dec 20—bundling the AI Overwatch, Chip Security (ping-based location tracking), MATCH (allied DUV servicing), and Blade (anti-distillation) Acts for a fast-track House two-thirds vote (CONFIRMED_ACTION).",
+  "summary": "US House passed the Export Controls Modernization Act (S.6088) 331-0 on Dec 21, sending statutory AI chip bans, location tracking, and 150-day MATCH Act DUV-servicing curbs to President Trump even as the Senate stalled the $1.15T FY2027 NDAA (56-42).",
   "current": {
     "status": "Passed Senate unanimously (2026-12-20); awaiting fast-track House 2/3 vote",
-    "key_provisions": "AI Overwatch Act (18-mo denial), MATCH Act (allied tool servicing), Chip Security Act (KYC/geolocation)"
+    "key_provisions": "AI Overwatch Act (18-mo denial), MATCH Act (allied tool servicing), Chip Security Act (KYC/geolocation)",
+    "s6088_status": "Passed US House 331-0 (2026-12-21); sent to President Trump",
+    "fy2027_ndaa_status": "US Senate failed 56-42 to advance $1.15T bill (2026-12-20)",
+    "allied_reaction": "EU Commission & Netherlands rebuked MATCH Act 150-day DUV servicing ultimatum; ASML -3%"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "smic",
       "type": "tool_servicing_squeeze",
-      "weight": 6.79,
+      "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-12-14",
-      "activation_count": 3,
-      "context": "CONFIRMED_ACTION (+1.5): Dutch PM Jetten pivoted to MATCH Act damage control while SMIC co-founder Xie Zhifeng admitted a 5-6 yr TSMC gap."
+      "last_activated": "2026-12-22",
+      "activation_count": 4,
+      "context": "US House 331-0 passage of S.6088 (MATCH Act DUV servicing curbs) triggered a -6.59% plunge in SMIC (0981.HK) to HK$45.94 on Dec 22 (CONFIRMED_ACTION)."
     },
     {
       "to": "nvidia-china-corridor",
       "type": "statutory_export_ban",
-      "weight": 4.16,
+      "weight": 4.03,
       "directness": 1,
       "last_activated": "2026-12-09",
       "activation_count": 2,
@@ -65,6 +68,14 @@
         "US Senate / HT (2026-12-08/09)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-22",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "US House passes Export Controls Modernization Act (S.6088) 331-0 as Senate stalls FY2027 NDAA (56-42)",
+      "detail": "On Dec 21, the US House unanimously passed S.6088 (codifying AI chip bans, location tracking, cloud loopholes, and 150-day MATCH Act DUV-servicing curbs), sending it to Trump, knocking ASML -3%, and drawing EU/Dutch rebukes and Beijing countermeasures threats. Separately, the US Senate failed 56-42 (Dec 20) to advance the $1.15T FY2027 NDAA over Iran war funding.",
+      "source": "AP / CNBC / The Guardian / Global Times / SCMP (2026-12-22)"
     }
   ],
   "historical_summaries": []

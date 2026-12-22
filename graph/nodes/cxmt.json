@@ -4,7 +4,7 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-22",
   "plain_english_explainer": "CXMT is China's national champion in DRAM memory manufacturing, now holding roughly 8% of global DRAM market share and spearheading China's domestic High-Bandwidth Memory (HBM) program. It matters because HBM is the single most critical memory bottleneck preventing domestic AI accelerators like Huawei's Ascend from matching Nvidia's cluster performance at scale.",
   "summary": "2026-12-20: Morgan Stanley estimates CXMT's ~40% HBM3E yields cap China's 2027 domestic AI accelerator output near ~800k units despite Huawei's >2M chip target (REPORTED).",
   "current": {
@@ -17,7 +17,7 @@
     {
       "to": "huawei-ascend-ecosystem",
       "type": "hbm_bottleneck",
-      "weight": 6.7,
+      "weight": 6.48,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -26,7 +26,7 @@
     {
       "to": "alibaba-qwen-cloud",
       "type": "domestic_memory_supply",
-      "weight": 1.48,
+      "weight": 1.43,
       "directness": 2,
       "last_activated": "2026-12-19",
       "activation_count": 1,
@@ -64,6 +64,14 @@
         "PBS NewsHour (2026-12-17)",
         "Reuters (2026-12-18)"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "epistemic": "REPORTED",
+      "significance": "MEDIUM",
+      "headline": "NDRC and MOFCOM reportedly summon CXMT and YMTC to audit DUV machine and spare-parts inventories",
+      "detail": "Financial Times reported (Dec 22) that China's NDRC and MOFCOM summoned memory leaders CXMT and YMTC to audit DUV lithography and spare-parts exposure after the US House passed S.6088/MATCH Act.",
+      "source": "Financial Times (2026-12-22)"
     }
   ],
   "historical_summaries": [

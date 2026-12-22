@@ -4,23 +4,24 @@
   "type": "flashpoint",
   "cluster": "sasia_influence",
   "created": "2026-12-06",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-22",
   "plain_english_explainer": "Reko Diq is Pakistan's flagship Western-backed copper-gold mine in Chagai, Balochistan, operated by Canada's Barrick Mining right next to China's long-running Saindak mine. When Baloch separatist militants breach a heavily guarded foreign mining camp in Chagai, it exposes acute security fragility across the entire province and raises immediate kinetic risk for nearby Chinese CPEC personnel and Belt and Road financing.",
   "summary": "2026-12-10: Following the Dec 4-5 BLF raid on Reko Diq, Pakistan struck Nimroz (Dec 7-8) and Afghanistan announced retaliatory strikes on Nushki (Dec 8) even as US-Pakistan BPC talks Dec 10 spotlighted Reko Diq critical minerals.",
   "current": {
     "status": "Operations halted by Barrick Mining following Dec 4-5 BLF raid (8 killed, 7 attackers killed by SSG)",
-    "china_exposure": "Adjacent to China's Saindak copper-gold mine in Chagai; elevates security risk ahead of late-Dec CPEC JCC"
+    "china_exposure": "Adjacent to China's Saindak copper-gold mine in Chagai; elevates security risk ahead of late-Dec CPEC JCC",
+    "reko_diq_status": "Suspended indefinitely under Barrick force majeure (2026-12-22)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "cpec-2-0",
       "type": "security_spillover",
-      "weight": 4.23,
+      "weight": 7.5,
       "directness": 1,
-      "last_activated": "2026-12-10",
-      "activation_count": 2,
-      "context": "CONFIRMED_ACTION (+1.5): Reko Diq raid spiraled into Pak-Afghan strikes in Nimroz/Nushki next to Saindak mine as US-Pakistan BPC talks Dec 10 spotlighted Reko Diq minerals."
+      "last_activated": "2026-12-22",
+      "activation_count": 3,
+      "context": "Barrick invoked force majeure at Reko Diq (Dec 22) after Dec 4-5 BLF raid, prompting Islamabad to offer NDRC fresh mining-security pledges at 15th CPEC JCC (CONFIRMED_ACTION)."
     }
   ],
   "recent_signals": [
@@ -56,6 +57,14 @@
         "The Guardian (2026-12-05)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-22",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "Barrick invokes force majeure at Reko Diq as Islamabad offers NDRC fresh mining-security pledges at 15th CPEC JCC",
+      "detail": "Following the Dec 4-5 BLF raid, Barrick Mining invoked force majeure suspending Reko Diq indefinitely (Dawn, Dec 22), while Pakistan offered NDRC Vice Chair Zhou Haibing enhanced counterterrorism/intel pledges for Chinese ventures (Siah Diq, Gwadar Metals Park).",
+      "source": "Dawn / The Express Tribune / Energy Update (2026-12-22)"
     }
   ],
   "historical_summaries": []

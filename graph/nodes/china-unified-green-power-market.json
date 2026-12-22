@@ -4,7 +4,7 @@
   "type": "policy",
   "cluster": "economy",
   "created": "2026-11-29",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "plain_english_explainer": "China's unified green electricity trading system merges inter- and intra-provincial power grids so wind and solar from western provinces can be sold directly to eastern industrial hubs under market-clearing prices. It matters because it cuts renewable curtailment and lowers power costs for AI data centers and export factories, while exposing overbuilt solar/wind developers to spot-price competition.",
   "summary": "2026-12-18: NDRC and NEA launched monthly tradeable 'zero-carbon electricity certificates' for nuclear power starting 2027 (1,000 kWh each, 2-yr validity, separate from renewable GECs) to give Chinese exporters verifiable low-carbon baseload proof ahead of EU CBAM (CONFIRMED_ACTION).",
   "current": {
@@ -19,7 +19,7 @@
     {
       "to": "anti-involution-campaign",
       "type": "subsidy_discipline",
-      "weight": 2.11,
+      "weight": 2.04,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -28,7 +28,7 @@
     {
       "to": "china-eu-cbam-probe",
       "type": "climate_trade_leverage",
-      "weight": 1.23,
+      "weight": 1.19,
       "directness": 2,
       "last_activated": "2026-12-08",
       "activation_count": 1,
@@ -36,27 +36,6 @@
     }
   ],
   "recent_signals": [
-    {
-      "date": "2026-12-21",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "detail": "National Energy Work Conference (Dec 21) projected 2026 electricity use at a record 10.8T kWh (+~4% YoY), renewables at 4.2T kWh (~40%), wind/solar >2.1B kW, and coal-fired generation dropping below 50% of total output for the first time in history.",
-      "sources": [
-        "Yicai Global (2026-12-21)",
-        "bne IntelliNews (2026-12-21)"
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "CREA/ISETS survey (>50% see coal/oil peak; 83% see 2035 NDC beat) contrasted with Agora Energiewende and Climate Home News warnings that a coal glut and grid-flexibility/storage bottlenecks still constrain clean power during peak loads.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "CREA / ISETS (2026-12-08)",
-        "Carbon Brief (2026-12-08)",
-        "Climate Home News (2026-12-09)"
-      ],
-      "significance": "medium"
-    },
     {
       "date": "2026-12-03",
       "headline": "NDRC & NEA issued national Virtual Power Plant (VPP) trading guidelines granting independent market-entity status (building on 20.43 GW toward 50+ GW by 2030).",
@@ -77,6 +56,14 @@
         "China Daily (2026-11-26)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-22",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "HIGH",
+      "headline": "NEA penalizes 'Big Five' state power subsidiaries across 6 provinces for collusive bidding",
+      "detail": "On Dec 21, the National Energy Administration exposed and penalized subsidiaries of SPIC, Huadian, Datang, and Huaneng across Jilin, Fujian, Shandong, Anhui, Chongqing, and Xinjiang for bid-rigging and directed retail trades ahead of the 2027 unified national power market.",
+      "source": "NEA / BigGo Finance / MLex (2026-12-21/22)"
     }
   ],
   "historical_summaries": [],

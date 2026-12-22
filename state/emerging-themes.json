@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,24 +13,24 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-21",
-      "brief_appearances_14d": 24,
+      "last_seen": "2026-12-22",
+      "brief_appearances_14d": 25,
       "urgency": "high",
       "summary": "MAC barred Shanghai TAO leaders ahead of Dec 16 Twin-City Forum; Taiwan Democracy Foundation tightened >NT$1M grant vetting over KMT Chair Cheng Li-wun's China-trip bid amid KMT 'red, not blue' revolt (CONFIRMED_ACTION).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race.",
-      "latest_development": "Taiwan MOEA tightened China travel approvals across 10 chip/AI categories (Dec 21); DPP Tainan branch rebelled ahead of Dec 25 speakership vote; 48h PLA air-sortie pause (0 aircraft Dec 20-21) while Trump's 'made in China' chip remark drew Taipei rebuke (CONFIRMED_ACTION)."
+      "latest_development": "Two veteran KMT councilors quit in Keelung over Chair Cheng Li-wun and TPP strategy; 0 PLA aircraft (5 PLAN ships) Dec 21 + Kuaizhou-1A exo-atmospheric ADIZ overpass Dec 22 (CONFIRMED_ACTION)."
     },
     {
       "id": "iran-us-conflict-china-oil-sanctions",
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-21",
-      "brief_appearances_14d": 23,
+      "last_seen": "2026-12-22",
+      "brief_appearances_14d": 24,
       "urgency": "high",
       "summary": "US Treasury Sec. Bessent declared Dec 12 the naval blockade halted Iranian crude exports to China (corroborated by Iran International: loadings stopped post-Oct, non-oil trade -70% YoY); Brent plunged -7.92% 1D to $83.04/bbl as Iran's president signaled readiness to end the war (CONFIRMED_ACTION).",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions.",
-      "latest_development": "China GAC data (Dec 21) showed Hormuz naphtha/LPG disruptions pushed China's US ethane dependence to ~100% (9.2M tons Jan-Nov, +80% YoY) while Nov Saudi crude (+60% YoY to 12.04Mt) overtook Russia (9.76Mt); Brent fell -2.90% to $87.41/bbl (CONFIRMED_ACTION)."
+      "latest_development": "MOFA condemned US Operation Economic Outcast sanctions on Shanghai Breeze Shipping over Iranian petrochemicals and vowed 'necessary measures' to shield Chinese firms (CONFIRMED_ACTION)."
     },
     {
       "id": "china-antitrust-foreign-mncs",
@@ -48,12 +48,12 @@
       "title": "Kim Jong-un First Formal State Visit to China (Nov 30–Dec 3)",
       "status": "event_section",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-21",
-      "brief_appearances_14d": 16,
+      "last_seen": "2026-12-22",
+      "brief_appearances_14d": 17,
       "urgency": "high",
       "summary": "Daily NK (Dec 12) reported a Dandong rush for border-resident IDs (RMB 8,000/day duty-free trade) post-Kim visit while NK News (Dec 11) spotted two KPA attachés inspecting aero-engine hardware at Zhuhai Airshow (REPORTED).",
       "china_angle": "Tests Beijing's effort to reassert diplomatic leverage over Pyongyang amid deepening DPRK-Russia alignment ahead of 2027 US-China talks.",
-      "latest_development": "China GAC data analyzed by NK News (Dec 21) showed Nov China-DPRK trade hit $291.5M ($225.3M DPRK imports) led by labor-outsourcing inputs (human hair $14M, fabrics $12.8M, watch parts $3.3M) (CONFIRMED_ACTION)."
+      "latest_development": "Kim Jong-un ordered 2027 nuclear expansion at 9th CC 3rd Enlarged Plenary as China-DPRK trade hit a 9-year high (CONFIRMED_ACTION); Xi reportedly offered Dec 15 to broker a Trump-Kim summit (REPORTED)."
     },
     {
       "id": "mv-star-line-bay-of-bengal-proliferation",
@@ -192,12 +192,12 @@
       "title": "BLF Reko Diq Siege & Balochistan Mineral-Corridor Security Spillover",
       "status": "event_section",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-16",
-      "brief_appearances_14d": 4,
+      "last_seen": "2026-12-22",
+      "brief_appearances_14d": 5,
       "urgency": "high",
       "summary": "UNSC, Australia, and Beijing condemned the Reko Diq mine raid (9 dead); PM Sharif assured Australian PM Albanese of foreign-worker safety (Dec 8, CONFIRMED_ACTION) as Islamabad priced a $471M London bond.",
       "china_angle": "Exposes acute Chagai kinetic fragility next to China's Saindak mine and elevates security conditions on CPEC Phase-II financing.",
-      "latest_development": "Balochistan militancy killed 10 civilians (Dec 16, REPORTED), underscoring persistent CPEC corridor risk."
+      "latest_development": "Barrick Mining invoked force majeure suspending Reko Diq indefinitely after Dec 4-5 BLF raid; Islamabad offered NDRC fresh mining-security pledges at 15th CPEC JCC (CONFIRMED_ACTION)."
     },
     {
       "id": "russia-china-far-eastern-gas-route",
@@ -426,12 +426,12 @@
       "title": "Deadly 5.8-Magnitude Gansu Earthquake & Xi's Remote Miami Crisis Command",
       "status": "event_section",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-15",
-      "brief_appearances_14d": 2,
+      "last_seen": "2026-12-22",
+      "brief_appearances_14d": 3,
       "urgency": "high",
       "summary": "Shallow 5.8-mag quake struck Huining County, Gansu at 5:13 a.m. Dec 14, killing 61+ and injuring 120+ in sub-zero snow; Xi issued all-out rescue and CMC mobilization orders from Miami G20 (CONFIRMED_ACTION).",
       "china_angle": "Exposes rural northwest seismic-safety gaps, tests Beijing's disaster-response legitimacy while Xi is abroad, and strains winter reconstruction budgets.",
-      "latest_development": "Gansu quake searches wrapped up (62 dead, 7,500+ relocated, 6,300+ homes damaged) amid central China blizzard."
+      "latest_development": "Xi Jinping chaired a Dec 22 Politburo Standing Committee meeting ordering winter resettlement shelter and fire/CO safety after the Huining quake (62-64 dead) (CONFIRMED_ACTION)."
     },
     {
       "id": "japan-hokkaido-hvgp-trilateral-backlash",
@@ -584,12 +584,12 @@
       "title": "Japan ¥66.3T ($411B) FY2027–2031 Defense Overhaul",
       "status": "event_section",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
-      "brief_appearances_14d": 3,
+      "last_seen": "2026-12-22",
+      "brief_appearances_14d": 4,
       "urgency": "high",
       "summary": "PM Takaichi's Cabinet formally approved Japan's ¥66.3T ($411B, +54%) 5-year defense buildup (VLS missile subs, coastal standoff missiles, mass drones, wartime factory conversion, 2027 nuclear-sub decision track; CONFIRMED_ACTION).",
       "china_angle": "Largest Japanese military buildup since WWII directly complicates PLAN First Island Chain breakout around Taiwan.",
-      "latest_development": "Beijing warned Tokyo to 'stop crossing the line' over the Japan-Taiwan high-tech pact as Nov China rare-earth magnet exports to Japan plunged -34.5% MoM (140.61t) (CONFIRMED_ACTION)."
+      "latest_development": "Tokyo adopted its first Defense Industrial Base Strategy targeting an 18x arms-export surge to ¥1T ($6.2B) by FY2035 as He Lifeng tied Kansai rare-earth permit relief to politics (CONFIRMED_ACTION)."
     },
     {
       "id": "philippines-sara-duterte-ouster",
@@ -668,12 +668,12 @@
       "title": "US House Stalls $1.15T FY2027 NDAA Over Iran War, Jeopardizing China Chip Curbs",
       "status": "event_section",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
-      "brief_appearances_14d": 2,
+      "last_seen": "2026-12-22",
+      "brief_appearances_14d": 3,
       "urgency": "high",
       "summary": "US House voted 205–216 against the $1.15T FY2027 NDAA over Iran war funding, stalling embedded bipartisan China chip bills (AI Overwatch, Chip Security, MATCH Acts) (CONFIRMED_ACTION).",
       "china_angle": "Leaves US chip-tracking and allied-equipment curbs as reversible executive rules rather than permanent statutes.",
-      "latest_development": "Reversing the House NDAA stall, the US Senate unanimously passed the Export Controls Modernization Act of 2026 on Dec 20 (bundling AI Overwatch, Chip Security, MATCH, and Blade Acts) for a fast-track House vote (CONFIRMED_ACTION)."
+      "latest_development": "US House passed S.6088 (Export Controls Modernization Act) 331-0 on Dec 21, sending it to Trump, knocking SMIC -6.59% and ASML -3%, and sparking EU/Dutch MATCH Act rebukes; Senate stalled $1.15T FY2027 NDAA 56-42 (CONFIRMED_ACTION)."
     },
     {
       "id": "waico-shanghai-ai-org",
@@ -722,6 +722,42 @@
       "summary": "Four central ministries (incl. SAMR, MPS, Agriculture) summoned Harbin officials as police detained 60 suspects (15 arrested) and Heilongjiang discipline inspectors placed officials under liuzhi over hundreds of tons of tainted pork processed at Harbin Furun Food (CONFIRMED_ACTION).",
       "china_angle": "Food safety is a core CCP social-contract pressure point; rapid central intervention aims to contain public anger ahead of Harbin's peak winter tourism season.",
       "latest_development": "60 suspects detained (15 arrested) and 4 central ministries summoned Harbin leaders (Dec 20-21)."
+    },
+    {
+      "id": "china-draft-ai-law-2026",
+      "title": "China's First Comprehensive Draft Artificial Intelligence Law (NPC Review)",
+      "status": "event_section",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "brief_appearances_14d": 1,
+      "urgency": "high",
+      "summary": "NPC Standing Committee scheduled Dec 28-31 first reading of the State Council's Draft AI Law, replacing fragmented ministry rules with a unified national statute for data, compute, algorithms, IP, and supply-chain security (CONFIRMED_ACTION).",
+      "china_angle": "Sets binding 2027-2028 legal compliance baselines for domestic AI labs and foreign firms operating in China.",
+      "latest_development": "NPC Standing Committee 26th session scheduled Dec 28-31 under Zhao Leji for first reading (CONFIRMED_ACTION)."
+    },
+    {
+      "id": "us-latam-china-visa-sanctions",
+      "title": "US Revokes Visas of 9 LatAm/Caribbean Figures Over Alleged CCP Influence",
+      "status": "watching",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "US Sec. of State Marco Rubio revoked visas for 9 former officials/executives from Belize, Jamaica, Panama, and Trinidad & Tobago over alleged CCP influence in infrastructure, telecoms, and energy (CONFIRMED_ACTION).",
+      "china_angle": "Escalates personal-sanctions deterrence against Western Hemisphere elites facilitating Chinese infrastructure footholds, especially around the Panama Canal.",
+      "latest_development": "9 visa revocations announced Dec 22; Trinidad's former security minister Fitzgerald Hinds denied claims."
+    },
+    {
+      "id": "china-sulphuric-acid-exports-2027",
+      "title": "China to Resume Quota-Free Sulphuric Acid Exports Jan 1, 2027",
+      "status": "watching",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "SMM reported (Dec 21) China will lift its 8-month Hormuz-triggered sulphuric acid export ban on Jan 1, 2027 without strict quotas, relieving global copper-leaching and Indonesian nickel HPAL bottlenecks (REPORTED).",
+      "china_angle": "Signals Beijing's confidence that domestic chemical/fertilizer buffers have stabilized despite Hormuz disruptions.",
+      "latest_development": "Shandong copper smelters floated early-2027 FOB export offers (Dec 21)."
     }
   ]
 }
