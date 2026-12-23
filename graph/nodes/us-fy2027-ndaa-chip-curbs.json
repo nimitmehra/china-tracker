@@ -4,22 +4,23 @@
   "type": "policy_instrument",
   "cluster": "ai_semis",
   "created": "2026-12-09",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "plain_english_explainer": "The finalized Fiscal Year 2027 US National Defense Authorization Act (NDAA) embeds three bipartisan export-control laws—the AI Overwatch Act, MATCH Act, and Chip Security Act—into federal statute. It matters because it locks in an 18-month license denial for top AI chips, mandates chip location-tracking, and pressures Dutch and Japanese allies to halt advanced tool servicing at Chinese foundries like SMIC, limiting executive waivers.",
-  "summary": "US House passed the Export Controls Modernization Act (S.6088) 331-0 on Dec 21, sending statutory AI chip bans, location tracking, and 150-day MATCH Act DUV-servicing curbs to President Trump even as the Senate stalled the $1.15T FY2027 NDAA (56-42).",
+  "summary": "2026-12-23: Following US House 331-0 passage of S. 6088 (Export Controls Modernization Act), MOFCOM vowed 'resolute countermeasures' Dec 22 while CSIA published—then abruptly deleted—a WeChat call urging US chip tariffs and targeted foreign sanctions (CONFIRMED_ACTION).",
   "current": {
     "status": "Passed Senate unanimously (2026-12-20); awaiting fast-track House 2/3 vote",
     "key_provisions": "AI Overwatch Act (18-mo denial), MATCH Act (allied tool servicing), Chip Security Act (KYC/geolocation)",
     "s6088_status": "Passed US House 331-0 (2026-12-21); sent to President Trump",
     "fy2027_ndaa_status": "US Senate failed 56-42 to advance $1.15T bill (2026-12-20)",
-    "allied_reaction": "EU Commission & Netherlands rebuked MATCH Act 150-day DUV servicing ultimatum; ASML -3%"
+    "allied_reaction": "EU Commission & Netherlands rebuked MATCH Act 150-day DUV servicing ultimatum; ASML -3%",
+    "beijing_response": "MOFCOM vowed 'resolute countermeasures' Dec 22; CSIA posted then scrubbed sanctions/tariff call"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "smic",
       "type": "tool_servicing_squeeze",
-      "weight": 10.0,
+      "weight": 9.83,
       "directness": 1,
       "last_activated": "2026-12-22",
       "activation_count": 4,
@@ -28,7 +29,7 @@
     {
       "to": "nvidia-china-corridor",
       "type": "statutory_export_ban",
-      "weight": 4.03,
+      "weight": 3.96,
       "directness": 1,
       "last_activated": "2026-12-09",
       "activation_count": 2,
@@ -36,6 +37,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "MOFCOM condemned US S. 6088 and vowed countermeasures Dec 22; CSIA posted then abruptly scrubbed a WeChat call for US chip tariffs and sanctions.",
+      "sources": [
+        "AP News (2026-12-22)",
+        "SCMP / Lianhe Zaobao (2026-12-22/23)",
+        "ANI (2026-12-22)"
+      ]
+    },
     {
       "date": "2026-12-21",
       "epistemic": "CONFIRMED_ACTION",

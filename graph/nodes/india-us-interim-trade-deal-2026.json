@@ -17,7 +17,7 @@
     {
       "to": "miami-g20-trump-xi-summit",
       "type": "g20_bilateral_outcome",
-      "weight": 2.22,
+      "weight": 2.19,
       "directness": 1,
       "last_activated": "2026-12-15",
       "activation_count": 1,
@@ -26,7 +26,7 @@
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "china_plus_one_tariff_wedge",
-      "weight": 1.33,
+      "weight": 1.31,
       "directness": 2,
       "last_activated": "2026-12-15",
       "activation_count": 1,

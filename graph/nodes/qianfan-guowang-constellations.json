@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "hardtech_space",
   "created": "2026-11-26",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-23",
   "plain_english_explainer": "Qianfan (backed by the Shanghai municipal government) and Guowang (directed by China's central state) are China's two planned low-Earth orbit broadband satellite mega-constellations intended to rival SpaceX's Starlink. Together they represent tens of thousands of planned satellites aimed at securing global communications sovereignty and dual-use orbital infrastructure.",
   "summary": "2026-12-17: China inaugurated two national space-safety and orbital-debris tracking centers (SSA hubs) to manage LEO traffic and collision avoidance as Guowang and Qianfan constellations scale (CONFIRMED_ACTION).",
   "current": {
@@ -16,7 +16,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "aerospace_ecosystem",
-      "weight": 2.92,
+      "weight": 2.87,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -24,6 +24,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "ExPace Kuaizhou-1A orbited two CentiSpace-07 LEO BeiDou centimeter-level navigation augmentation satellites from Jiuquan on Dec 22.",
+      "sources": [
+        "SCIO (2026-12-22)",
+        "Friends of NASA / Tribune (2026-12-22)"
+      ]
+    },
     {
       "date": "2026-12-21",
       "epistemic": "CONFIRMED_ACTION",
@@ -65,17 +75,6 @@
         "SCMP / CSRC filings (2026-12-10)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-11-30",
-      "headline": "Long March-6C launched 4 satellites from Taiyuan (Nov 29): two Tianjiyun-01/02 'space cloud' orbital computing testbeds and two GalaxySpace X-band SAR radar craft (AIRSAT 12/13).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "China Daily Asia (2026-11-29)",
-        "Eurasia Business News (2026-11-30)",
-        "BigGo Finance (2026-11-30)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [

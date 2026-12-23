@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-23",
+  "edition": "daily",
+  "status": "PASS",
+  "claims_checked": 64,
+  "critical_issues": [],
+  "minor_issues": [
+    "Markets table column header originally read 'Move (1D / 1M)' while rows displayed '(1D) / (1W)' (SMIC) and '(1D) / (3M)' (China Vanke, Aluminum); updated header to 'Move (1D / Multi-Day)' in corrected_brief_markdown for clean alignment."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9.5,
+  "word_count": 2943,
+  "render_stats": {
+    "total_words": 2944,
+    "total_points": 12,
+    "max_point_words": 164,
+    "market_rows": 9,
+    "critical_lint_count": 0,
+    "warning_lint_count": 0
+  },
+  "elapsed_s": 256.9
+}

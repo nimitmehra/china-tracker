@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "plain_english_explainer": "CPEC is China's flagship Belt and Road overland corridor connecting Xinjiang to Pakistan's Arabian Sea port of Gwadar via highways, energy grids, and planned railways. Its \"CPEC 2.0\" rebrand shifts focus from debt-heavy infrastructure toward agriculture, IT, and Balochistan minerals, but it remains critical as a strategic bypass of the Malacca Strait and a barometer of Beijing's debt exposure in Islamabad.",
   "summary": "2026-12-20: US BIS blacklisted Pakistan's Quality Solutions (housed inside Rawalpindi's Nur Khan Airbase) alongside Chinese firms in its 51-entity update (CONFIRMED_ACTION); ML-1 financing and Chinese workforce triggers remain unchanged.",
   "current": {
@@ -23,15 +23,15 @@
         "shenzhou-24-suparco"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-22",
-      "note_2026-12-22": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No insurgent halt of Chinese CPEC workforces or bilateral ML-1 financing close; Railways Ministry tabled 5-phase $6.66B ML-1 split (CONFIRMED_ACTION) as Barrick invoked force majeure at Reko Diq."
+      "last_checked": "2026-12-23",
+      "note_2026-12-23": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No insurgent halt of Chinese CPEC workforces or bilateral ML-1 financing close; ISPR killed 20 militants in Kech/Harnai in reactive sweeps post-Reko Diq (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "hangor-class-submarines",
       "type": "iron_brother_security",
-      "weight": 6.48,
+      "weight": 6.38,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -40,7 +40,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "space_diplomacy",
-      "weight": 6.48,
+      "weight": 6.38,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -49,7 +49,7 @@
     {
       "to": "reko-diq-balochistan-security",
       "type": "corridor_security_spillover",
-      "weight": 3.96,
+      "weight": 3.89,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 2,
@@ -57,6 +57,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Pakistan ISPR reported killing 20 militants in Balochistan's Kech (Gwadar-Turbat CPEC artery) and Harnai plus 19 in Afghanistan's Paktika post-Reko Diq.",
+      "sources": [
+        "Dawn (2026-12-23)",
+        "Express Tribune (2026-12-23)",
+        "Xinhua (2026-12-23)"
+      ]
+    },
     {
       "date": "2026-12-20",
       "headline": "US BIS blacklists Pakistan's Quality Solutions (Nur Khan Airbase) alongside Chinese firms in 51-entity update",

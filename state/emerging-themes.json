@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,12 +13,12 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-22",
-      "brief_appearances_14d": 25,
+      "last_seen": "2026-12-23",
+      "brief_appearances_14d": 26,
       "urgency": "high",
       "summary": "MAC barred Shanghai TAO leaders ahead of Dec 16 Twin-City Forum; Taiwan Democracy Foundation tightened >NT$1M grant vetting over KMT Chair Cheng Li-wun's China-trip bid amid KMT 'red, not blue' revolt (CONFIRMED_ACTION).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race.",
-      "latest_development": "Two veteran KMT councilors quit in Keelung over Chair Cheng Li-wun and TPP strategy; 0 PLA aircraft (5 PLAN ships) Dec 21 + Kuaizhou-1A exo-atmospheric ADIZ overpass Dec 22 (CONFIRMED_ACTION)."
+      "latest_development": "TPP ratified Huang Kuo-chang as chair through 2030; Taiwan unveiled ROCS Chen De with Hua Yang VLS as PLA resumed 17 sorties/6 ships; TAO rebuked DPP over US reliance & Abe bust (CONFIRMED_ACTION)."
     },
     {
       "id": "iran-us-conflict-china-oil-sanctions",
@@ -146,7 +146,7 @@
     {
       "id": "min-zin-criminal-detention-leverage",
       "title": "US Scholar Min Zin Moved to Formal Criminal Detention in Yunnan",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-09",
       "brief_appearances_14d": 2,
@@ -192,12 +192,12 @@
       "title": "BLF Reko Diq Siege & Balochistan Mineral-Corridor Security Spillover",
       "status": "event_section",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-22",
-      "brief_appearances_14d": 5,
+      "last_seen": "2026-12-23",
+      "brief_appearances_14d": 6,
       "urgency": "high",
       "summary": "UNSC, Australia, and Beijing condemned the Reko Diq mine raid (9 dead); PM Sharif assured Australian PM Albanese of foreign-worker safety (Dec 8, CONFIRMED_ACTION) as Islamabad priced a $471M London bond.",
       "china_angle": "Exposes acute Chagai kinetic fragility next to China's Saindak mine and elevates security conditions on CPEC Phase-II financing.",
-      "latest_development": "Barrick Mining invoked force majeure suspending Reko Diq indefinitely after Dec 4-5 BLF raid; Islamabad offered NDRC fresh mining-security pledges at 15th CPEC JCC (CONFIRMED_ACTION)."
+      "latest_development": "Pakistan ISPR killed 20 militants in Balochistan's Kech (CPEC artery) and Harnai plus 19 in Afghanistan's Paktika post-Reko Diq force majeure (CONFIRMED_ACTION)."
     },
     {
       "id": "russia-china-far-eastern-gas-route",
@@ -213,7 +213,7 @@
     {
       "id": "us-china-biotech-coins-curbs",
       "title": "US COINS Act Biotech Curbs & Beijing Biopharma Export Controls",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-09",
       "brief_appearances_14d": 2,
@@ -226,11 +226,12 @@
       "title": "EU Dual Visits to Beijing (Tusk & Wadephul) Linking Trade to Ukraine",
       "status": "event_section",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-14",
-      "brief_appearances_14d": 4,
+      "last_seen": "2026-12-23",
+      "brief_appearances_14d": 5,
       "urgency": "high",
       "summary": "Xi clashed with von der Leyen and Costa at Miami G20 over Europe's €1B/day deficit and Ukraine while MOFCOM surgically delisted German ASML supplier Sindlhauser after Xi-Merz talks (CONFIRMED_ACTION).",
-      "china_angle": "Tests whether Beijing can wedge European capitals bilaterally while withholding MOFCOM tariff retaliation."
+      "china_angle": "Tests whether Beijing can wedge European capitals bilaterally while withholding MOFCOM tariff retaliation.",
+      "latest_development": "FM Wang Yi and EU foreign chief Kaja Kallas held Dec 22 call on Russian Black Sea ship attacks; Wang urged EU to treat China as 'partner, not rival' (CONFIRMED_ACTION)."
     },
     {
       "id": "china-transnational-repression-un",
@@ -246,7 +247,7 @@
     {
       "id": "hong-kong-iomed-global-south-law",
       "title": "Hong Kong Inaugural IOMed Forum & Global South Legal Diplomacy",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-09",
       "brief_appearances_14d": 2,
@@ -584,12 +585,12 @@
       "title": "Japan ¥66.3T ($411B) FY2027–2031 Defense Overhaul",
       "status": "event_section",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-22",
-      "brief_appearances_14d": 4,
+      "last_seen": "2026-12-23",
+      "brief_appearances_14d": 5,
       "urgency": "high",
       "summary": "PM Takaichi's Cabinet formally approved Japan's ¥66.3T ($411B, +54%) 5-year defense buildup (VLS missile subs, coastal standoff missiles, mass drones, wartime factory conversion, 2027 nuclear-sub decision track; CONFIRMED_ACTION).",
       "china_angle": "Largest Japanese military buildup since WWII directly complicates PLAN First Island Chain breakout around Taiwan.",
-      "latest_development": "Tokyo adopted its first Defense Industrial Base Strategy targeting an 18x arms-export surge to ¥1T ($6.2B) by FY2035 as He Lifeng tied Kansai rare-earth permit relief to politics (CONFIRMED_ACTION)."
+      "latest_development": "MOFCOM fined Japanese-invested Shin-Etsu (Changting) and Ganzhou Santoku RMB 519M ($77.3M) over unlicensed gallium exports (CONFIRMED_ACTION)."
     },
     {
       "id": "philippines-sara-duterte-ouster",
@@ -668,12 +669,12 @@
       "title": "US House Stalls $1.15T FY2027 NDAA Over Iran War, Jeopardizing China Chip Curbs",
       "status": "event_section",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-22",
-      "brief_appearances_14d": 3,
+      "last_seen": "2026-12-23",
+      "brief_appearances_14d": 4,
       "urgency": "high",
       "summary": "US House voted 205–216 against the $1.15T FY2027 NDAA over Iran war funding, stalling embedded bipartisan China chip bills (AI Overwatch, Chip Security, MATCH Acts) (CONFIRMED_ACTION).",
       "china_angle": "Leaves US chip-tracking and allied-equipment curbs as reversible executive rules rather than permanent statutes.",
-      "latest_development": "US House passed S.6088 (Export Controls Modernization Act) 331-0 on Dec 21, sending it to Trump, knocking SMIC -6.59% and ASML -3%, and sparking EU/Dutch MATCH Act rebukes; Senate stalled $1.15T FY2027 NDAA 56-42 (CONFIRMED_ACTION)."
+      "latest_development": "MOFCOM vowed 'resolute countermeasures' on S. 6088 Dec 22 while CSIA abruptly scrubbed its US chip-tariff call; SMIC fell -3.18% (-11% 1W) and S&P downgraded Nvidia to AA- (CONFIRMED_ACTION)."
     },
     {
       "id": "waico-shanghai-ai-org",
@@ -758,6 +759,42 @@
       "summary": "SMM reported (Dec 21) China will lift its 8-month Hormuz-triggered sulphuric acid export ban on Jan 1, 2027 without strict quotas, relieving global copper-leaching and Indonesian nickel HPAL bottlenecks (REPORTED).",
       "china_angle": "Signals Beijing's confidence that domestic chemical/fertilizer buffers have stabilized despite Hormuz disruptions.",
       "latest_development": "Shandong copper smelters floated early-2027 FOB export offers (Dec 21)."
+    },
+    {
+      "id": "hong-kong-jimmy-lai-hospitalization",
+      "title": "Jimmy Lai Hospitalization & US/UK–China Diplomatic Friction",
+      "status": "watching",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Jailed Apple Daily founder Jimmy Lai (79, UK citizen) was transferred to Queen Mary Hospital under tactical police guard; Beijing's MFA rejected US humanitarian-parole and UK release demands Dec 23 (CONFIRMED_ACTION).",
+      "china_angle": "Pressures the post-G20 UK–China thaw and creates acute reputational risk for Hong Kong under the NSL.",
+      "latest_development": "MFA spokesperson Guo Jiakun rejected US/UK calls as external interference on Dec 23 (CONFIRMED_ACTION)."
+    },
+    {
+      "id": "us-china-latam-cuba-flashpoint",
+      "title": "US Latin America Visa Revocations & Cuba Solar Sanctions",
+      "status": "watching",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "US SecState Rubio revoked visas for 9 former Latin American/Caribbean officials over CCP infrastructure influence and sanctioned Chinese–Cuban solar firm SUMAI S.A.; Beijing vowed 'all necessary measures' (CONFIRMED_ACTION).",
+      "china_angle": "Contests Chinese port and energy footprints in the Western Hemisphere where Beijing has limited practical counter-leverage.",
+      "latest_development": "MFA Guo Jiakun condemned US coercion over Caribbean visas and Cuba sanctions (Dec 22-23, CONFIRMED_ACTION)."
+    },
+    {
+      "id": "ccp-ai-foreign-propaganda-cepa",
+      "title": "CEPA Report on CCP AI-Powered Foreign Propaganda & Open-Weight Model Bias",
+      "status": "watching",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "CEPA (Dec 22) documented CCP propaganda organs exporting AI-generated synthetic media, deepfake dissident harassment, and unprompted CCP talking points embedded in DeepSeek, Qwen, and Kimi (REPORTED).",
+      "china_angle": "Highlights how global adoption of low-cost Chinese open-weight models creates a scalable foreign influence channel.",
+      "latest_development": "CEPA published 'Inside Beijing's AI-Powered Propaganda Push' on Dec 22 (REPORTED)."
     }
   ]
 }

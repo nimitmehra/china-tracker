@@ -4,7 +4,7 @@
   "type": "supply_chain_chokepoint",
   "cluster": "india_direct",
   "created": "2026-12-14",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-23",
   "plain_english_explainer": "India's Approved List of Models and Manufacturers (ALMM List-II) is a domestic-sourcing mandate enforced by the Ministry of New and Renewable Energy (MNRE) whose exemption for imported (mostly Chinese) solar cells expires December 31, 2026. Because India has ~135–235 GW of module assembly capacity but only ~23.7–49 GW of domestic cell capacity (~3.7 GW open-market), the cliff exposes the upstream 'missing middle' in India's solar decoupling from China.",
   "summary": "2026-12-14: Indian solar-module makers (REMAI) petitioned New Delhi for a 1-year extension past the Dec 31, 2026 ALMM List-II ban on imported Chinese solar cells, citing an acute upstream cell bottleneck (~3.7 GW open-market), while MNRE signals resistance (CONFIRMED_ACTION).",
   "current": {
@@ -17,7 +17,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "upstream_dependency_pinch",
-      "weight": 2.19,
+      "weight": 2.15,
       "directness": 1,
       "last_activated": "2026-12-14",
       "activation_count": 1,
@@ -25,6 +25,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-23",
+      "epistemic": "REPORTED",
+      "significance": "medium",
+      "summary": "PIB notified SPMEPCI EV and Rs 25,938 crore PLI-Auto schemes (Dec 22-23) while Indian solar makers press to extend Chinese cell imports past Dec 31 cutoff.",
+      "sources": [
+        "PIB India (2026-12-23)",
+        "OilPrice.com (2026-12-22)"
+      ]
+    },
     {
       "date": "2026-12-14",
       "headline": "Indian solar-module makers (REMAI) petition New Delhi to extend Chinese solar-cell imports 1 year past Dec 31 ALMM List-II cliff; MNRE resists.",

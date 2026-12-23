@@ -4,18 +4,19 @@
   "type": "capability",
   "cluster": "hardtech_space",
   "created": "2026-11-26",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-23",
   "plain_english_explainer": "IRON is the flagship general-purpose humanoid robot built by Chinese electric-vehicle maker XPeng, combining 1,500+ tactile sensors with the same in-house Turing AI chips that power XPeng's self-driving cars. It matters because Chinese EV manufacturers are aggressively cross-subsidizing robotics with automotive silicon and supply chains to capture physical AI leadership.",
-  "summary": "Nov 2026 baseline (04-hardtech-robotics-space): Unveiled at XPeng AI Day on 2026-11-25 with January 2027 hardware production slated for Q1 showroom trials and Q2 external release, though no retail price has been announced.",
+  "summary": "2026-12-23: XPeng opened its vision-only 'YOYO' Level 4 robotaxi service to the public in Guangzhou on Dec 22 using Turing AI chips and VLA 2.0 without LiDAR (retaining human safety drivers under local rules) (CONFIRMED_ACTION).",
   "current": {
-    "status": "Unveiled at XPeng AI Day on 2026-11-25 with January 2027 hardware production slated for Q1 showroom trials and Q2 external release, though no retail price has been announced."
+    "status": "Unveiled at XPeng AI Day on 2026-11-25 with January 2027 hardware production slated for Q1 showroom trials and Q2 external release, though no retail price has been announced.",
+    "yoyo_robotaxi": "Opened to public in Guangzhou Dec 22 (camera-only VLA 2.0 + Turing chips, with safety drivers)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "unitree-robotics",
       "type": "humanoid_ecosystem",
-      "weight": 4.86,
+      "weight": 4.78,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -23,6 +24,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "XPeng opened vision-only YOYO L4 robotaxi to the public in Guangzhou (Turing AI chips, VLA 2.0, no LiDAR, safety driver retained).",
+      "sources": [
+        "XPeng release (2026-12-22)",
+        "CnEVPost (2026-12-22)",
+        "Drive Tesla Canada (2026-12-22)"
+      ]
+    },
     {
       "date": "2026-11-29",
       "headline": "XPeng debuted IRON humanoid (76 DoF, 2,250 TOPS on 3 Turing chips, VLA 3.0 stack, ~$18k / Jan 2027 pitch), though omitted walking speed/battery specs and CATL CEO Robin Zeng rated true sulfide solid-state batteries at TRL 4/9.",

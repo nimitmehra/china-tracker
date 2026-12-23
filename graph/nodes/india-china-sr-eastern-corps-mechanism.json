@@ -4,15 +4,28 @@
   "type": "institution",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "plain_english_explainer": "The Special Representatives channel—led by Indian NSA Ajit Doval and Chinese Foreign Minister Wang Yi—is the highest political dialogue for managing the India–China boundary dispute, supported operationally by local military Corps Commander talks. In 2026, expanding Corps Commander negotiations into the Eastern Sector created a formal crisis-management valve to prevent accidental clashes ahead of winter.",
-  "summary": "2026-12-20: India formally handed the 2027 BRICS Chairship gavel to China at the Jaipur Sherpas meeting (Dec 19-20, CONFIRMED_ACTION), while China's Kolkata Consul General opened a language testing center and called ties 'progressing very well' (REPORTED).",
+  "summary": "2026-12-23: India formally handed the 2027 BRICS presidency gavel to China in Jaipur (Dec 20), while year-end reviews highlighted a widening split between diplomatic thaw and a $106B+ bilateral trade deficit plus sluggish Chinese visas for Indians (CONFIRMED_ACTION).",
   "current": {
-    "status": "Following the 25th SR Talks eight-point consensus in Beijing (Aug 25, 2026), Indian and Chinese military teams completed a second, nearly 10-day round of Eastern Sector Corps Commander talks in early-to-mid November 2026 to establish winter patrol protocols in Arunachal Pradesh."
+    "status": "Following the 25th SR Talks eight-point consensus in Beijing (Aug 25, 2026), Indian and Chinese military teams completed a second, nearly 10-day round of Eastern Sector Corps Commander talks in early-to-mid November 2026 to establish winter patrol protocols in Arunachal Pradesh.",
+    "brics_2027": "India handed 2027 BRICS Chairship gavel to China in Jaipur (Dec 20)",
+    "bilateral_trade_deficit": ">$106B (2026 year-end reviews)"
   },
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "India handed 2027 BRICS Chairship to China in Jaipur (Dec 20) amid $106B+ trade deficit and persistent Chinese visa bottlenecks.",
+      "sources": [
+        "ANI News (2026-12-20)",
+        "Economic Times (2026-12-23)",
+        "Business Standard / PTI (2026-12-23)"
+      ]
+    },
     {
       "date": "2026-12-20",
       "headline": "India formally hands 2027 BRICS Chairship gavel to China at Jaipur Sherpas meeting",

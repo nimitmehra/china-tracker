@@ -4,13 +4,15 @@
   "type": "macro_pillar",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-23",
   "plain_english_explainer": "Beijing's cross-ministerial policy campaign aimed at halting destructive, zero-sum price wars ('involution' or neijuan) driven by chronic overcapacity across Chinese manufacturing and internet platforms. Its success or failure determines whether Chinese firms restore domestic profitability and reduce the export dumping fueling U.S. and European tariff retaliation.",
-  "summary": "2026-12-16: Caixin and CPIA reported China's solar sector hit an 'L-shaped bottom' (~40% polysilicon, ~50% module utilization; TAN -12.80% 1M), shifting toward state-guided M&A consolidation, while aluminum (ALI=F) plunged -5.43% to $2,750/t on record SHFE shorting.",
+  "summary": "2026-12-23: JD.com confirmed an equity/liquidity rescue of cash-strapped robot-vacuum giant Dreame Technology (~RMB 2B REPORTED) after over-expansion, while Shanghai's Dec 20 ride-hailing cap sparked commuter queues and gig-worker backlash (CONFIRMED_ACTION).",
   "current": {
     "status": "Active across solar, EVs, steel, and digital delivery platforms in November 2026 via SAMR/MIIT cost-accounting standards and subsidy curbs, yet major solar manufacturers still booked heavy Q3 2026 losses and auto margins remain compressed.",
     "trade_surplus_11m_2026": "$1.16T record (Nov exports +30.2% YoY, imports +41.8% YoY on AI/chip price inflation)",
-    "corporate_distress": "Jinke Property below RMB 1 delisting threshold; GAC selling 51% of logistics unit (~RMB 2.2B) amid EV price war; BYD -2.57%, CATL -2.21%, Aluminum -2.11%."
+    "corporate_distress": "Jinke Property below RMB 1 delisting threshold; GAC selling 51% of logistics unit (~RMB 2.2B) amid EV price war; BYD -2.57%, CATL -2.21%, Aluminum -2.11%.",
+    "dreame_rescue": "JD.com confirmed Dec 22 equity/liquidity bailout of Dreame Technology (~RMB 2B REPORTED)",
+    "shanghai_ride_hailing_cap": "Dec 20 fleet cap raised fares and triggered backlash over shutting displaced workers out of gig work"
   },
   "active_triggers": [],
   "top_edges": [
@@ -26,7 +28,7 @@
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "us_tariff_escalation",
-      "weight": 8.1,
+      "weight": 7.97,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -35,7 +37,7 @@
     {
       "to": "byd",
       "type": "margin_pressure",
-      "weight": 6.48,
+      "weight": 6.38,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -44,7 +46,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "dumping_countermeasure",
-      "weight": 6.48,
+      "weight": 6.38,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -53,7 +55,7 @@
     {
       "to": "catl",
       "type": "overcapacity_adjustment",
-      "weight": 4.86,
+      "weight": 4.78,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -61,6 +63,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "JD.com rescued cash-strapped Dreame Technology after cross-sector over-expansion; Shanghai's ride-hailing cap sparked gig-worker backlash.",
+      "sources": [
+        "SCMP (2026-12-22)",
+        "Yicai Global (2026-12-22)",
+        "Pekingnology (2026-12-22)"
+      ]
+    },
     {
       "date": "2026-12-16",
       "headline": "China's solar sector hit an 'L-shaped bottom' (~40% polysilicon, ~50% module utilization; CPIA/Caixin) shifting to state-guided M&A, while aluminum (ALI=F) tumbled -5.43% to $2,750/t on record SHFE shorting.",
@@ -81,27 +94,6 @@
         "SCMP (2026-12-13)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-08",
-      "headline": "11M trade surplus hit record $1.16T (IC export value +112.1% vs +3.1% volume), while domestic distress deepened: Jinke neared delisting (<RMB 1), GAC sold 51% of logistics arm (~RMB 2.2B), and BYD (-2.57%)/CATL (-2.21%)/Aluminum (-2.11%) fell.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "GAC / Reuters (2026-12-08)",
-        "Caixin Global (2026-12-07)",
-        "market-data.json (2026-12-08)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Caixin reported 2,608.5 GWh of planned battery capacity announced Jan–Jul 2026 testing Beijing's capacity freeze, while NIO's Q3 operating loss doubled to RMB 750.2M on component inflation.",
-      "epistemic": "REPORTED",
-      "sources": [
-        "Caixin Global (2026-12-03)",
-        "NIO Q3 2026 Filing (2026-12-02)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [

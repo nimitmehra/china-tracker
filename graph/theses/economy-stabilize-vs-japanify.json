@@ -5,7 +5,7 @@
   "camp_b": "Fourth-year property collapse (-21.6%), stalled retail (+0.4%), and 1.62% 10Y CGB yields lock China into a prolonged balance-sheet deflation trap",
   "current_lean": "leaning_b",
   "confidence": "high",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "summary": "Weekly audit (Dec 19) maintains leaning_b: 10Y CGB yields briefly piercing <1.50% intraday and holding ~1.52% (~346 bps below US 10Y), Zhuhai Huafa contagion freezing LGFV bond sales and pushing platforms into 10% retail borrowing, Nov MoF revenue falling 0.75% YoY (11M land sales -22.5%), and Vanke approaching its Dec 28 vote / Jan 27 cliff outweigh Nuclear Zero-Carbon Certificates, IEA flat-coal plateau confirmation, +63.4% YoY green-tech export front-loading, and CSRC RMB 390M enforcement.",
   "evidence_for_a": [
     {
@@ -121,7 +121,18 @@
       "epistemic": "CONFIRMED_ACTION",
       "detail": "Nov power use hit H2 high (+4.3% YoY to 872B kWh) on EV charging (+67.2%) and data services (+36.3%), while Han Wenxiu/MoF pledged 'more proactive' 2027 ultra-long treasury bonds (Dec 20)."
     },
-    "2026-12-21 [CONFIRMED_ACTION]: National Energy Work Conference projected record 10.8T kWh 2026 electricity use with coal dropping below 50% for the first time; CFEAC's Han Wenxiu pledged 2027 pension hikes tilted to low-payout retirees; copper rallied +2.07% ($5.4945/lb)."
+    "2026-12-21 [CONFIRMED_ACTION]: National Energy Work Conference projected record 10.8T kWh 2026 electricity use with coal dropping below 50% for the first time; CFEAC's Han Wenxiu pledged 2027 pension hikes tilted to low-payout retirees; copper rallied +2.07% ($5.4945/lb).",
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "NDRC and 7 ministries opened national frontier R&D (semis, quantum, fusion, AI) to private firms; NEA unveiled first 30-year Electric Power Law overhaul (125 articles); HK tech rebounded (HSI +1.70%, Tencent +4.64%).",
+      "sources": [
+        "gov.cn",
+        "NEA",
+        "Caixin",
+        "market-data-summary.md (2026-12-23)"
+      ]
+    }
   ],
   "evidence_for_b": [
     {
@@ -253,7 +264,17 @@
       "detail": "Han Wenxiu reaffirmed hard June 2027 LGFV exit and end-2028 hidden-debt deadlines with no bailouts as 10Y CGB held ~1.50%-1.52% and aluminum fell -3.72% ($2,814/t)."
     },
     "2026-12-21 [CONFIRMED_ACTION]: PBOC held 1Y/5Y LPR flat at 3.00%/3.50% for 19th straight month (10Y CGB 1.51%-1.53%); World Bank forecast GDP slowing to 4.3% (2027) and 4.2% (2028); aluminum fell -4.65% ($2,792.75/t) and SGX iron ore sat at 4-year lows ($86-$88/t, <10% steel mills profitable).",
-    "2026-12-22 [CONFIRMED_ACTION]: 10Y CGB held ~1.53% (30Y ~1.97%, -348 bps vs US 10Y 5.01%), China Vanke fell -2.36% to HK$1.86 ahead of Dec 28 vote, and Dalian iron ore sat near 4-yr lows (614-620 CNY/mt, 156-167 Mt port stocks)—partially offset by NEA penalizing 'Big Five' power subsidiaries for bid-rigging."
+    "2026-12-22 [CONFIRMED_ACTION]: 10Y CGB held ~1.53% (30Y ~1.97%, -348 bps vs US 10Y 5.01%), China Vanke fell -2.36% to HK$1.86 ahead of Dec 28 vote, and Dalian iron ore sat near 4-yr lows (614-620 CNY/mt, 156-167 Mt port stocks)—partially offset by NEA penalizing 'Big Five' power subsidiaries for bid-rigging.",
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Restructured developer Jinke Property triggered mandatory SZSE delisting (<RMB 1 for 20 days); Vanke fell -3.23% to HK$1.80; PBOC held LPRs flat for 19th month as 10Y CGB held ~1.53% and Aluminum dropped -5.28% (-21.14% 3M).",
+      "sources": [
+        "Caixin",
+        "Trading Economics",
+        "market-data-summary.md (2026-12-23)"
+      ]
+    }
   ],
   "falsifiers": {
     "favors_a_if": [

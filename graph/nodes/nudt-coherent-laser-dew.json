@@ -1,0 +1,40 @@
+{
+  "id": "nudt-coherent-laser-dew",
+  "name": "NUDT 10,621-Beam Coherent Laser Breakthrough",
+  "type": "technology_program",
+  "cluster": "hardtech_space",
+  "created": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "plain_english_explainer": "A dual-use optics breakthrough at China's National University of Defense Technology (NUDT, the PLA's top military science university under the Central Military Commission) that locked 10,621 individual laser beams into one mid-air focal point, boosting intensity 365-fold. Bypassing single-laser heat limits removes a core physics bottleneck for both nuclear-fusion ignition and high-energy directed-energy weapons targeting drones, missiles, or satellites.",
+  "summary": "2026-12-23: NUDT researchers (Chen Jinbao, Wang Zefeng) published peer-reviewed results in Chinese Journal of Lasers synchronizing 10,621 laser beams in mid-air to boost concentrated intensity 365-fold (CONFIRMED_ACTION).",
+  "current": {
+    "channel_count": "10,621 coherently combined laser beams",
+    "intensity_gain": "365x concentrated light intensity",
+    "dual_use_scope": "Inertial confinement fusion ignition & counter-drone/anti-missile/ASAT directed-energy weapons"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "pla-asat-orbital-weapons",
+      "type": "dual_use_optics_breakthrough",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-23",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+1.5): NUDT 10,621-beam coherent laser combining (365x intensity) removes thermal bottleneck for high-energy DEWs."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "NUDT synchronized 10,621 laser beams in mid-air for a 365-fold intensity gain (Chinese Journal of Lasers, SCMP, Interesting Engineering).",
+      "sources": [
+        "Chinese Journal of Lasers (2026-12-07)",
+        "SCMP (2026-12-22)",
+        "Interesting Engineering (2026-12-23)"
+      ]
+    }
+  ]
+}

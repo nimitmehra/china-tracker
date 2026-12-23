@@ -1,0 +1,40 @@
+{
+  "id": "china-central-asia-mineral-corridor",
+  "name": "China–Central Asia Green-Mineral Supply Corridor",
+  "type": "bilateral_framework",
+  "cluster": "markets_commodities",
+  "created": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "plain_english_explainer": "An overland critical-mineral and transport alignment between Beijing and five Central Asian states (Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan) formalized at the 7th Foreign Ministers' Meeting in Quanzhou. It locks in sanctions-resilient overland supplies of rare earths, tungsten, and uranium while eroding Russian economic primacy and countering Western ex-China mineral diversification.",
+  "summary": "2026-12-23: At the 7th China–Central Asia Foreign Ministers' Meeting in Quanzhou, Wang Yi and five counterparts pledged full-chain green-mineral and Middle Corridor transport integration as 10M 2026 trade reached $96.4B (CONFIRMED_ACTION).",
+  "current": {
+    "trade_10m_2026": "$96.4B",
+    "focus_minerals": "Rare earths, tungsten, uranium, green-energy minerals",
+    "next_milestone": "2027 China–Central Asia Summit"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "mofcom-critical-mineral-controls",
+      "type": "upstream_mineral_lockin",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-23",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+1.5): Quanzhou China–Central Asia green-mineral pact ($96.4B 10M trade) locks in overland feedstock."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "7th China–Central Asia Foreign Ministers' Meeting in Quanzhou pledged full-chain green-mineral integration ($96.4B 10M trade).",
+      "sources": [
+        "SCMP (2026-12-22)",
+        "UzA / Caucasus Business Journal (2026-12-22)",
+        "Trend.az (2026-12-22)"
+      ]
+    }
+  ]
+}

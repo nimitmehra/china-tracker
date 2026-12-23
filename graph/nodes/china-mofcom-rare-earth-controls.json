@@ -4,7 +4,7 @@
   "type": "commodity_chokepoint",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "plain_english_explainer": "MOFCOM is China's central trade ministry that administers export licenses and dual-use technology controls across global supply chains. Because China controls roughly 90% of global rare-earth refining and supplies ~85% of India's permanent magnets, MOFCOM licensing decisions directly dictate production risk for Indian EV, wind, and defense manufacturers.",
   "summary": "Nov 2026 baseline (07-india-china-direct): As of November 2026, MOFCOM extended its temporary suspension of secondary rare-earth export curbs by only two months to January 10, 2027, while maintaining strict export licensing on heavy rare earths vital for permanent magnets.",
   "current": {
@@ -21,11 +21,8 @@
         "india-dgtr-igcr-trade-remedies"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-22",
-      "note_2026-12-19": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular in 36h; Jan 10, 2027 suspension cliff intact.",
-      "note_2026-12-20": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular or magnet-licensing action in 36h; Jan 10, 2027 suspension cliff intact.",
-      "note_2026-12-21": "UNCHANGED (WATCHING): No new India-specific MOFCOM rare-earth circular or magnet-licensing action in 36h; Jan 10, 2027 suspension cliff intact.",
-      "note_2026-12-22": "UNCHANGED (WATCHING): No new India-specific MOFCOM circular in 36h; Brazil Minas Gerais freeze strengthens Beijing ahead of Jan 10, 2027 cliff while BaRupOn's 6,000-TPA India plan won't start until 2028."
+      "last_checked": "2026-12-23",
+      "note_2026-12-23": "UNCHANGED (WATCHING): No new India-specific MOFCOM circular or licensing squeeze in 36h; Jan 10, 2027 cliff remains intact."
     }
   ],
   "top_edges": [
@@ -41,7 +38,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "export_control_escalation",
-      "weight": 3.35,
+      "weight": 3.3,
       "directness": 1,
       "last_activated": "2026-11-28",
       "activation_count": 2,

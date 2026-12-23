@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
   "summary": "2026-12-20: Taiwan's Coast Guard handed over confiscated 6,084-ton Chinese sand dredger Hua Yi No. 9 to its auction buyer in Kaohsiung (NT$7.28M, Dec 19), cutting illegal Chinese sand-dredging gray-zone incursions from thousands to single digits (CONFIRMED_ACTION).",
   "current": {
@@ -24,8 +24,8 @@
         "type-076-sichuan"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-22",
-      "note_2026-12-22": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption in 36h; PCG medically evacuated Chinese captain of MV Kang Hua 5 off Eastern Samar (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-23",
+      "note_2026-12-23": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption in 36h; PH DefSec Teodoro warned of escalating coercion amid Sabina Shoal media blitz (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -40,6 +40,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Philippine DefSec Teodoro warned of escalating CCG coercion (highlighting Vietnam logistics MOU) as Xinhua/Global Times ran a Sabina Shoal 'ecological' media blitz.",
+      "sources": [
+        "The Japan News / Yomiuri (2026-12-23)",
+        "Xinhua (2026-12-22)",
+        "Global Times (2026-12-23)"
+      ]
+    },
     {
       "date": "2026-12-19",
       "headline": "Taiwan Coast Guard hands over auctioned Chinese sand dredger Hua Yi No. 9 in Kaohsiung, underscoring counter-gray-zone deterrence",

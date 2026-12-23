@@ -1,0 +1,39 @@
+{
+  "id": "china-electric-power-law-overhaul",
+  "name": "China Electric Power Law 30-Year Overhaul",
+  "type": "policy_initiative",
+  "cluster": "economy",
+  "created": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "plain_english_explainer": "China's first comprehensive rewrite of its 1995 Electric Power Law in three decades, drafted by the National Energy Administration (NEA) and expanding from 75 to 125 articles. It builds the legal backbone for a unified national electricity market, dynamic spot pricing, and mass wind/solar integration—keeping power cheap for factories and AI data centers while forcing state utilities to absorb renewable volatility.",
+  "summary": "2026-12-23: NEA unveiled a 125-article draft amendment (up from 75) to China's 1995 Electric Power Law for public comment through Jan 20, 2027, codifying unified national power trading and dynamic spot pricing (CONFIRMED_ACTION).",
+  "current": {
+    "draft_scope": "125 articles (up from 75 in 1995 law)",
+    "public_comment_deadline": "2027-01-20",
+    "regulator": "National Energy Administration (NEA)"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "china-unified-green-power-market",
+      "type": "legal_market_backbone",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-23",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+1.5): 125-article Electric Power Law overhaul codifies unified national spot-pricing market."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "NEA released 125-article draft Electric Power Law overhaul (first in 30 years) for public comment through Jan 20, 2027.",
+      "sources": [
+        "NEA official draft notice (2026-12-22)",
+        "Caixin Global (2026-12-23)"
+      ]
+    }
+  ]
+}

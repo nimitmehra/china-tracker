@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "plain_english_explainer": "The Medog project is China's massive multi-dam hydropower and tunneling mega-project on the lower Yarlung Tsangpo river in southeastern Tibet before it enters India as the Siang/Brahmaputra. It poses a long-term strategic and water-security vulnerability for northeast India due to potential downstream flow manipulation and dual-use frontier engineering.",
   "summary": "2026-12-17: Union inter-ministerial teams began ground consultations in Arunachal Pradesh on Dec 17 for India's 11,200 MW SUMP buffer dam amid local Adi/SIFF non-consent protests (CONFIRMED_ACTION); no new Medog river-diversion OSINT in 36h.",
   "current": {
@@ -20,18 +20,15 @@
         "india-china-sr-eastern-corps-mechanism"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-22",
-      "note_2026-12-19": "UNCHANGED ON MEDOG TRIGGER (WATCHING): No new satellite OSINT of primary river diversion or cofferdam closure at Medog in 36h.",
-      "note_2026-12-20": "UNCHANGED ON MEDOG TRIGGER (WATCHING): No new satellite OSINT of primary river diversion or cofferdam closure at Namcha Barwa/Medog in 36h.",
-      "note_2026-12-21": "UNCHANGED ON MEDOG TRIGGER (WATCHING): No new satellite OSINT of primary river diversion or cofferdam closure at Namcha Barwa/Medog in 36h.",
-      "note_2026-12-22": "UNCHANGED ON MEDOG TRIGGER (WATCHING): No new satellite OSINT of primary river diversion or cofferdam closure at Namcha Barwa/Medog in 36h."
+      "last_checked": "2026-12-23",
+      "note_2026-12-23": "UNCHANGED ON MEDOG TRIGGER (WATCHING): No new satellite OSINT of primary river diversion or cofferdam closure at Namcha Barwa/Medog in 36h."
     }
   ],
   "top_edges": [
     {
       "to": "india-china-sr-eastern-corps-mechanism",
       "type": "water_security_friction",
-      "weight": 6.48,
+      "weight": 6.38,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,

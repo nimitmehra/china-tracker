@@ -17,7 +17,7 @@
     {
       "to": "deepseek",
       "type": "regulatory_framework",
-      "weight": 2.5,
+      "weight": 2.46,
       "directness": 1,
       "last_activated": "2026-12-22",
       "activation_count": 1,
@@ -26,7 +26,7 @@
     {
       "to": "xi-jinping",
       "type": "top_level_governance",
-      "weight": 2.5,
+      "weight": 2.46,
       "directness": 1,
       "last_activated": "2026-12-22",
       "activation_count": 1,

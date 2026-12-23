@@ -4,15 +4,16 @@
   "type": "macro_pillar",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "plain_english_explainer": "Chinese Government Bonds are Beijing's sovereign debt benchmarks and serve as the cleanest real-time gauge of domestic deflation expectations, while Local Government Financing Vehicles (LGFVs) are off-balance-sheet municipal borrowing arms used to fund infrastructure. Beijing's multi-year program swapping opaque LGFV debt into official municipal bonds lowers systemic default risk but channels cautious banks and insurers heavily into long-dated sovereign bonds.",
-  "summary": "2026-12-20: 10Y CGB held ~1.50%-1.52% (~346 bps below US 10Y 4.979%) as Han Wenxiu pledged 'more proactive' 2027 central bonds alongside a hard June 2027 LGFV exit; Nov power rose +4.3% YoY (EV charging +67.2%, data +36.3%) while ALI=F fell -3.72% ($2,814/t) (CONFIRMED_ACTION).",
+  "summary": "2026-12-23: 10Y CGB held ~1.53% floor (30Y ~1.98-1.99%, -348 bps vs US 10Y 5.01%) after PBOC held LPRs flat for a 19th month and MoF Nov broad fiscal spending contracted ~4.2% YoY (CONFIRMED_ACTION).",
   "current": {
-    "cgb_30y_yield": "~1.97% (2026-12-22)",
+    "cgb_30y_yield": "~1.98-1.99% (2026-12-23)",
     "lpr_1y_5y": "3.00% / 3.50% (19th hold)",
     "icbc_hk": "HK$7.885 (+2.34% 1D, +4.85% 1W, 2026-12-22)",
     "iron_ore_dalian": "614-620 CNY/mt; port stocks 156-167 Mt (2026-12-22)",
-    "bdry_etf": "$15.01 (+3.16% 1D, +20.76% 1M, 2026-12-21)"
+    "bdry_etf": "$15.01 (+3.16% 1D, +20.76% 1M, 2026-12-21)",
+    "cgb_10y_yield": "~1.53% (2026-12-23, -348 bps vs US 10Y 5.01%)"
   },
   "active_triggers": [
     {
@@ -25,15 +26,15 @@
         "anti-involution-campaign"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-22",
-      "note_2026-12-22": "ACTIVE (HOLDING FLOOR): 10Y CGB held ~1.53% (30Y ~1.97%, -348 bps vs US 10Y 5.01%) on Dec 22; no decisive break <1.50% (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-23",
+      "note_2026-12-23": "ACTIVE (HOLDING FLOOR): 10Y CGB held ~1.53% (30Y ~1.98-1.99%, -348 bps vs US 10Y 5.01%) on Dec 23; no decisive break <1.50% (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "zhuhai-huafa-group",
       "type": "credit_contagion",
-      "weight": 4.52,
+      "weight": 4.45,
       "directness": 1,
       "last_activated": "2026-12-16",
       "activation_count": 2,
@@ -42,7 +43,7 @@
     {
       "to": "cmrg-iron-ore-leverage",
       "type": "deflation_liquidity_divergence",
-      "weight": 3.75,
+      "weight": 3.68,
       "directness": 2,
       "last_activated": "2026-12-11",
       "activation_count": 3,
@@ -51,7 +52,7 @@
     {
       "to": "peoples-bank-of-china",
       "type": "yield_gap_easing_constraint",
-      "weight": 2.34,
+      "weight": 2.3,
       "directness": 1,
       "last_activated": "2026-12-18",
       "activation_count": 1,
@@ -59,6 +60,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "10Y CGB held ~1.53% (30Y ~1.98-1.99%, -348 bps vs US 10Y 5.01%) as PBOC froze LPRs and Nov fiscal spending fell ~4.2% YoY.",
+      "sources": [
+        "Trading Economics / ChinaMoney (2026-12-23)",
+        "market-data-summary.md (2026-12-23)"
+      ]
+    },
     {
       "date": "2026-12-20",
       "headline": "Han Wenxiu pledges 'more proactive' 2027 fiscal bonds + June 2027 LGFV cliff; Nov power +4.3% YoY vs ALI=F -3.72%",

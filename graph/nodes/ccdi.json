@@ -4,18 +4,19 @@
   "type": "institution",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-23",
   "plain_english_explainer": "The Chinese Communist Party's powerful internal anti-corruption and political-loyalty watchdog, operating outside the regular court system to detain and investigate Party officials. Its standard phrase—\"suspected serious violations of discipline and law\"—serves as the definitive public signal that a senior official's political career is over.",
-  "summary": "2026-12-20: CCDI widened its science-sector purge from defense to civilian grant gatekeepers, probing three MOST/NSFC officials (Liu Min, Liu Zhichun, Ma Jin) in under three weeks alongside the quiet removal of ~14 CAS/CAE academicians (CONFIRMED_ACTION).",
+  "summary": "2026-12-23: CCDI expelled 20th Central Committee member and former Zhejiang/Jiangxi Party Secretary Yi Lianhong from the Party and office for bribery, statistical data fraud, judicial interference, and reading banned political books (CONFIRMED_ACTION).",
   "current": {
-    "status": "Post-Fifth Plenum anti-graft and counter-espionage deterrence actively targeting Politburo technocrats (Chen Jining), central-ministry officials, and Tier-1 central SOE executives (CR Land)."
+    "status": "Post-Fifth Plenum anti-graft and counter-espionage deterrence actively targeting Politburo technocrats (Chen Jining), central-ministry officials, and Tier-1 central SOE executives (CR Land).",
+    "latest_high_profile_expulsion": "Yi Lianhong (former Zhejiang/Jiangxi Party Secretary, 20th CC) double-expelled Dec 21-22"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "chen-jining",
       "type": "purge_investigation",
-      "weight": 8.1,
+      "weight": 7.97,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -23,6 +24,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "CCDI double-expelled 20th CC member Yi Lianhong (former Zhejiang/Jiangxi boss) for bribery, data fabrication, and reading banned political books.",
+      "sources": [
+        "China Daily (2026-12-22)",
+        "Economic Times (2026-12-22)"
+      ]
+    },
     {
       "date": "2026-12-21",
       "epistemic": "CONFIRMED_ACTION",

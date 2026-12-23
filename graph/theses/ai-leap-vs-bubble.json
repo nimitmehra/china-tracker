@@ -5,7 +5,7 @@
   "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "summary": "Weekly audit (Dec 19) maintains leaning_a: the US House stalling the $1.15T FY2027 NDAA (and embedded China chip bills), ByteDance hitting RMB 6.5B enterprise AI ARR (Feishu/Doubao Work), and ongoing domestic stack resilience continue to offset BIS blacklisting 47 entities (incl. Megaspeed Indonesia), a 4-state US AI safety suit, ByteDance internal GPU rationing, and Mistral 5 open-weight competition.",
   "evidence_for_a": [
     {
@@ -140,7 +140,17 @@
       "epistemic": "CONFIRMED_ACTION",
       "detail": "FM Wang Yi opened 38-nation WAICO inaugural council plenary in Shanghai (Dec 19), institutionalizing a Global South AI governance counterweight to US Pax Silica."
     },
-    "2026-12-21 [CONFIRMED_ACTION]: DeepSeek disclosed V4.1-Flash-1214 trained jointly on Nvidia GPUs and Huawei Ascend 950DT with AI-written Ascend kernels (3.57x speedup); HK AI/tech bellwethers surged (Baidu +4.24%, Alibaba +3.68%, Kuaishou >12% on Kling 4.5)."
+    "2026-12-21 [CONFIRMED_ACTION]: DeepSeek disclosed V4.1-Flash-1214 trained jointly on Nvidia GPUs and Huawei Ascend 950DT with AI-written Ascend kernels (3.57x speedup); HK AI/tech bellwethers surged (Baidu +4.24%, Alibaba +3.68%, Kuaishou >12% on Kling 4.5).",
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Moonshot AI launched Kimi K3.2 Flash slashing API prices 85-88% ($0.30/M input, $0.006/M cached); NDRC opened national chip R&D and state testbeds to private firms.",
+      "sources": [
+        "Kimi.ai",
+        "Caixin",
+        "gov.cn (2026-12-22/23)"
+      ]
+    }
   ],
   "evidence_for_b": [
     {
@@ -274,7 +284,18 @@
       "detail": "Meta's Apache 2.0 Muse Glimmer 1.5 (30B) dethroned Alibaba Qwen 4 on Artificial Analysis v5.1 under 40B (Dec 18-19), while Taiwan MOEA and Foxconn probed ~100 stolen Nvidia AI chips."
     },
     "2026-12-21 [CONFIRMED_ACTION]: US Senate unanimously passed Export Controls Modernization Act of 2026 (AI Overwatch, Chip Security, MATCH, Blade Acts); Singapore appointed a statutory special inspector to audit Megaspeed International; Anthropic blocked future Claude models from LLM pre-training research.",
-    "2026-12-22 [CONFIRMED_ACTION]: US House unanimously passed S.6088 (Export Controls Modernization Act, 331-0) codifying AI chip bans, location tracking, and 150-day MATCH Act DUV-servicing curbs, knocking SMIC -6.59% (HK$45.94) and ASML -3%."
+    "2026-12-22 [CONFIRMED_ACTION]: US House unanimously passed S.6088 (Export Controls Modernization Act, 331-0) codifying AI chip bans, location tracking, and 150-day MATCH Act DUV-servicing curbs, knocking SMIC -6.59% (HK$45.94) and ASML -3%.",
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "S&P downgraded Nvidia to AA- (negative outlook) over Megaspeed/China-diversion governance; MOFCOM vowed S. 6088 countermeasures while CSIA scrubbed its tariff call; SMIC fell -3.18% (-11% 1W).",
+      "sources": [
+        "AP News",
+        "SCMP",
+        "Chosun Ilbo",
+        "market-data-summary.md (2026-12-22/23)"
+      ]
+    }
   ],
   "falsifiers": {
     "favors_a_if": [

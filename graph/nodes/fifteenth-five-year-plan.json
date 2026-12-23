@@ -4,18 +4,19 @@
   "type": "macro_pillar",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-23",
   "plain_english_explainer": "China's overarching five-year economic and social blueprint—drafted at the late-2025 Fourth Plenum and implemented starting in 2026—designed to pivot growth from real estate toward high-tech \"new quality productive forces\" and supply-chain security. Its political success hinges on whether industrial upgrading can absorb millions of unemployed graduates and shore up a strained domestic social contract.",
-  "summary": "Alongside industrial self-reliance drives (101st central SOE China Specialty Chemicals Group), the CCP Central Committee and State Council issued Dec 4 basic-education guidelines directing local governments to expand free preschool/senior high-school education and ease zhongkao bottlenecks—targeting demographic anxiety despite tight local budgets.",
+  "summary": "2026-12-23: NDRC and seven ministries issued a State Council-approved plan letting private firms lead major national R&D (semiconductors, quantum, fusion, AI, space, biotech) and infrastructure projects while banning discriminatory SOE bidding barriers (CONFIRMED_ACTION).",
   "current": {
-    "status": "Active 15th FYP rollout: industrial consolidation paired with Dec 4 basic-education expansion guidelines amid local fiscal strain."
+    "status": "Active 15th FYP rollout: industrial consolidation paired with Dec 4 basic-education expansion guidelines amid local fiscal strain.",
+    "private_sector_rd_plan": "NDRC + 7 ministries Dec 22-23 plan opens national frontier R&D and infrastructure to private leadership"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "anti-involution-campaign",
       "type": "policy_mandate",
-      "weight": 6.48,
+      "weight": 6.38,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -24,7 +25,7 @@
     {
       "to": "huawei-ascend-ecosystem",
       "type": "state_industrial_backing",
-      "weight": 6.48,
+      "weight": 6.38,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -33,7 +34,7 @@
     {
       "to": "xpeng-iron",
       "type": "aging_workforce_automation",
-      "weight": 4.86,
+      "weight": 4.78,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -42,7 +43,7 @@
     {
       "to": "china-unified-green-power-market",
       "type": "energy_market_reform",
-      "weight": 3.41,
+      "weight": 3.35,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -51,7 +52,7 @@
     {
       "to": "ehang-caac-low-altitude",
       "type": "pillar_industry",
-      "weight": 2.92,
+      "weight": 2.87,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -60,7 +61,7 @@
     {
       "to": "ustc-zuchongzhi-quantum",
       "type": "frontier_parity",
-      "weight": 2.92,
+      "weight": 2.87,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -68,6 +69,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "NDRC and 7 ministries issued State Council-approved plan allowing private firms to lead national R&D (semis, quantum, fusion, AI, space, biotech) and banning SOE bidding barriers.",
+      "sources": [
+        "gov.cn (2026-12-22)",
+        "SCMP (2026-12-23)",
+        "Global Times (2026-12-22)"
+      ]
+    },
     {
       "date": "2026-12-04",
       "headline": "CCP Central Committee and State Council issued basic-education reform guidelines directing local governments to explore extending compulsory education beyond 9 years, expand free preschool and senior high school, and ease zhongkao exam bottlenecks.",

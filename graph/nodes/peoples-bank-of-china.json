@@ -4,13 +4,13 @@
   "type": "institution",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-23",
   "plain_english_explainer": "China's central bank, which sets monetary policy, manages banking-system liquidity, oversees interest-rate benchmarks like the Loan Prime Rate (LPR), and guides the renminbi exchange rate. Its policy calibration determines whether credit flows revive domestic demand or stay constrained to protect commercial banks' thin net interest margins.",
-  "summary": "2026-12-18: PBOC and HKEX rolled out new global yuan measures (cross-border financing, CGB collateral, e-CNY; yuan hit 30% of Jan–Nov goods trade) while a Reuters poll unanimously expects 1Y/5Y LPR held at 3.00%/3.50% for a 19th straight month amid thin bank margins and a ~346 bps US–China 10Y yield gap (CONFIRMED_ACTION / REPORTED).",
+  "summary": "2026-12-23: PBOC held 1Y/5Y LPRs flat at 3.00%/3.50% for a 19th straight month (bank NIM ~1.41%), relying on 14-day reverse repos for year-end liquidity as Nov broad fiscal spending fell ~4.2% YoY (CONFIRMED_ACTION).",
   "current": {
     "status": "Net RMB 300B 3-month outright reverse repo injection on Dec 4 (LPRs frozen at 3.00%/3.50%); favors targeted liquidity plumbing over broad rate cuts.",
     "interbank_deposit_rate": "1.25% (eff Dec 1)",
-    "lpr_1y_5y": "3.00% / 3.50%",
+    "lpr_1y_5y": "3.00% / 3.50% (held flat Dec 21 for 19th straight month; bank NIM ~1.41%)",
     "overnight_repo_anchor": "1.25%",
     "lpr_outlook": "1Y 3.00% / 5Y 3.50% unanimously seen held for 19th month (Dec 21)",
     "yuan_trade_share": "30% of China's Jan–Nov 2026 goods trade settlements (PBOC data)",
@@ -23,7 +23,7 @@
     {
       "to": "pboc-cfets-fx-regime",
       "type": "currency_management",
-      "weight": 10.0,
+      "weight": 9.89,
       "directness": 1,
       "last_activated": "2026-11-28",
       "activation_count": 6,
@@ -32,7 +32,7 @@
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "funding_cost_compression",
-      "weight": 4.92,
+      "weight": 4.84,
       "directness": 1,
       "last_activated": "2026-12-21",
       "activation_count": 2,
@@ -41,7 +41,7 @@
     {
       "to": "pboc-iso-13133-cbdc-standard",
       "type": "global_standard_setting",
-      "weight": 2.19,
+      "weight": 2.15,
       "directness": 1,
       "last_activated": "2026-12-14",
       "activation_count": 1,
@@ -49,6 +49,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "PBOC held 1Y/5Y LPRs at 3.00%/3.50% for 19th straight month and resumed 14-day reverse repos; MoF Nov broad fiscal spending fell ~4.2% YoY.",
+      "sources": [
+        "Trading Economics / NIFC (2026-12-21)",
+        "The Edge Malaysia (2026-12-22)"
+      ]
+    },
     {
       "date": "2026-12-21",
       "epistemic": "CONFIRMED_ACTION",

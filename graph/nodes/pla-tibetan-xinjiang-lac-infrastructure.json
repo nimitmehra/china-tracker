@@ -4,18 +4,19 @@
   "type": "capability",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-23",
   "plain_english_explainer": "This network comprises hardened People's Liberation Army (PLA) airbases, surface-to-air missile shelters, drone hubs, and dual-use transport corridors spanning Tibet and southern Xinjiang opposite India's northern frontier. It matters because permanent high-altitude basing compresses Chinese mobilization timelines and neutralizes the buffer benefits of localized border disengagement.",
-  "summary": "Satellite imagery from the Mitchell Institute revealed 279 visible (~300+ total) PLAAF aircraft—including J-20s, H-6s, and Y-20 tankers—dispersed across 11 Western Theater airbases for Red Sword 2026 (+44% vs late 2025), while India inaugurated ₹8 cr Vibrant Villages border roads in Anini, Arunachal Pradesh.",
+  "summary": "2026-12-23: India's Lok Sabha PAC 56th Report confirmed 55 of 62 Indo-China Border Roads (ICBR) are physically connected, but rebuked a 36% on-time delivery rate and proposed corporatising BRO into a 100% government-owned Defence PSU (CONFIRMED_ACTION).",
   "current": {
-    "status": "As of 2026 satellite imagery assessments, China has forward-deployed 12 J-20 stealth fighters across Hotan and Damxung airbases, constructed retractable-roof HQ-9 SAM shelters near Gar County/Pangong Tso, and operationalized a 4,300m-altitude UAV test hub near Shiquanhe."
+    "status": "As of 2026 satellite imagery assessments, China has forward-deployed 12 J-20 stealth fighters across Hotan and Damxung airbases, constructed retractable-roof HQ-9 SAM shelters near Gar County/Pangong Tso, and operationalized a 4,300m-altitude UAV test hub near Shiquanhe.",
+    "india_icbr_status": "55 of 62 LAC roads physically connected (36% on-time); PAC proposed BRO Defence PSU corporatisation Dec 23"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "india-china-sr-eastern-corps-mechanism",
       "type": "tactical_thaw_vs_buildup",
-      "weight": 6.48,
+      "weight": 6.38,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -23,6 +24,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Lok Sabha PAC 56th Report confirmed 55/62 ICBR roads connected, rebuked 36% on-time rate, and proposed corporatising BRO into a Defence PSU.",
+      "sources": [
+        "Times of India (2026-12-23)",
+        "Financial Express (2026-12-23)",
+        "CNBC TV18 (2026-12-23)"
+      ]
+    },
     {
       "date": "2026-12-10",
       "headline": "CCTV Military Channel released rare Y-20 heavy transport unpaved dirt-runway takeoff/landing and icing test footage Dec 9, confirming austere-airfield airlift capability relevant to Tibetan/LAC logistics.",

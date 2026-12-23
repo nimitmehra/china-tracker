@@ -4,9 +4,9 @@
   "type": "state_entity",
   "cluster": "markets_commodities",
   "created": "2026-12-05",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-23",
   "plain_english_explainer": "China Mineral Resources Group (CMRG) is Beijing's centralized state-owned iron-ore buyer, created to pool Chinese steelmakers' purchasing power against global mining giants like BHP, Rio Tinto, and Fortescue. When CMRG freezes purchases from a miner, it uses China's ~70% share of seaborne iron-ore demand to force price concessions and shift contracts toward yuan settlement.",
-  "summary": "2026-12-17: Industrial metals split—Copper (HG=F) surged +4.47% 1D ($5.456/lb) on an SHFE delivery squeeze despite weak North China spot, while Aluminum (ALI=F) plunged -4.64% ($2,765/t, -19.78% 3M) on Chinese smelter overcapacity and iron ore stayed near 4-yr lows ($86.50–$87/t SGX, 628.50 CNY/t DCE) (CONFIRMED_ACTION).",
+  "summary": "2026-12-23: Buyer commodities split sharply—Brent fell -4.88% ($89.32), US NatGas -11.40% ($3.171), and Aluminum -5.28% ($2,702.25/t, -21.14% 3M) on 2027 smelter glut, while Copper rose +1.24% (LME >$12,000/t) on Chile/DRC curbs and iron ore hovered near 4-5yr lows as BDRY rose +3.16% (+20.76% 1M) (CONFIRMED_ACTION).",
   "current": {
     "fortescue_port_stocks_mt": 16.94,
     "total_port_iron_ore_mt": "155-167",
@@ -29,14 +29,18 @@
     "sgx_iron_ore": "$86-$88/t (4-yr lows)",
     "port_stocks": "176.66Mt",
     "aluminum_1d": "-4.65% ($2,792.75/t)",
-    "copper_1d": "+2.07% ($5.4945/lb)"
+    "copper_1d": "+2.07% ($5.4945/lb)",
+    "brent_crude": "$89.32/bbl (-4.88% 1D, 2026-12-23)",
+    "aluminum": "$2,702.25/t (-5.28% 1D, -21.14% 3M, 2026-12-23)",
+    "copper": "$5.4555/lb (+1.24% 1D, LME >$12,000/t, 2026-12-23)",
+    "bdry_freight": "$15.01 (+3.16% 1D, +20.76% 1M, 2026-12-21)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "deflation_demand_proxy",
-      "weight": 1.88,
+      "weight": 1.85,
       "directness": 1,
       "last_activated": "2026-12-05",
       "activation_count": 1,
@@ -44,6 +48,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Brent (-4.88%), NatGas (-11.40%), and Aluminum (-5.28%) plunged while Copper (+1.24%, LME >$12,000/t) and BDRY (+3.16%, +20.76% 1M) diverged upward; iron ore near 4-5yr lows.",
+      "sources": [
+        "market-data-summary.md (2026-12-23)",
+        "SMM (2026-12-22)",
+        "Trading Economics (2026-12-23)"
+      ]
+    },
     {
       "date": "2026-12-21",
       "epistemic": "CONFIRMED_ACTION",

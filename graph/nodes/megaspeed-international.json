@@ -4,9 +4,9 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-23",
   "plain_english_explainer": "Megaspeed International is a Singapore-based data-center operator and Nvidia hardware partner investigated by US authorities as a potential conduit for diverting restricted AI GPUs into China. It matters because its blacklisting—and CEO Jensen Huang's ties to former Megaspeed executive Alice Huang—became the flashpoint triggering bipartisan US congressional legislation to mandate chip location-verification and seal Southeast Asian smuggling routes.",
-  "summary": "2026-12-19: US BIS added 47 entities across 12 countries—including PT Megaspeed International Indonesia and 3 Chinese firms—to the Entity List on Dec 18 as Nvidia ordered neoclouds to audit downstream users (CONFIRMED_ACTION).",
+  "summary": "2026-12-23: S&P Global cited executive oversight failures exposed by CEO Jensen Huang's Megaspeed scandal in downgrading Nvidia from AA to AA- (negative outlook) on Dec 22, warning of further downgrades if federal probes find export-control breaches (CONFIRMED_ACTION).",
   "current": {
     "status": "On 2026-11-23, US BIS placed Megaspeed International and six Southeast Asian affiliates on the Entity List over suspected illicit Nvidia GPU diversion to China, coinciding with Jensen Huang's reinstatement as Nvidia CEO.",
     "bis_entity_list": "PT Megaspeed International Indonesia added Dec 18 (part of 47-entity sweep across 12 countries)",
@@ -26,6 +26,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "S&P Global cited Megaspeed/China-diversion governance failures in Nvidia's first major credit downgrade (AA to AA-, negative outlook).",
+      "sources": [
+        "Chosun Ilbo / NST (2026-12-22)",
+        "SCMP (2026-12-23)"
+      ]
+    },
     {
       "date": "2026-12-21",
       "epistemic": "CONFIRMED_ACTION",
@@ -65,16 +75,6 @@
         "US DOJ (2026-12-08)",
         "AP / The Guardian / PBS (2026-12-08/09)",
         "SCMP (2026-12-08)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "At a Dec 3 Senate Banking hearing, Nvidia CEO Jensen Huang admitted chips are smuggled into China while denying knowing diversion via Entity-Listed Megaspeed; Sen. Warren floated a DOJ referral.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "BBC (2026-12-04)",
-        "CBS News (2026-12-03)"
       ],
       "significance": "high"
     }

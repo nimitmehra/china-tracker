@@ -5,7 +5,7 @@
   "camp_b": "Hollowing the 7-seat CMC down to just Xi and anti-graft commissar Zhang Shengmin paralyzes joint-command trust and raises caution against high-risk kinetic war",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "summary": "Weekly audit (Dec 19) maintains balanced: Xi signed two major CMC regulations (joint foreign training & military healthcare), launched Yaogan-50 05, and stood up two orbital-tracking centers, while 5 of 7 CMC seats remain vacant, Chen Jining probe remains unresolved, and US PORCUPINE Act plus Japan ¥66.3T defense buildup sharpen external deterrence.",
   "evidence_for_a": [
     {
@@ -126,7 +126,19 @@
       "epistemic": "CONFIRMED_ACTION",
       "detail": "CCTV detailed the dual-variant GJ-12 ('eyes and fist') stealth loyal-wingman drone system paired with J-20S/J-35A fighters (Dec 19)."
     },
-    "2026-12-22 [CONFIRMED_ACTION]: PLAN carrier Liaoning completed a record 2-month+ nonstop Western Pacific/SCS patrol (30 combat modules) and Tiangong executed the world's first remote precision orbital laser-cutting test, showing zero fleet/space operational drag despite 5 of 7 CMC seats remaining vacant."
+    "2026-12-22 [CONFIRMED_ACTION]: PLAN carrier Liaoning completed a record 2-month+ nonstop Western Pacific/SCS patrol (30 combat modules) and Tiangong executed the world's first remote precision orbital laser-cutting test, showing zero fleet/space operational drag despite 5 of 7 CMC seats remaining vacant.",
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "NUDT synchronized 10,621 laser beams in mid-air (365x intensity, dual-use DEW); Kuaizhou-1A orbited 2 CentiSpace-07 BeiDou sats; PLA resumed 17-sortie Taiwan patrols; Data Abyss/Strider documented thousands of PLA-linked Nvidia chip tenders (CORROBORATED_PATTERN).",
+      "sources": [
+        "Chinese Journal of Lasers",
+        "SCMP",
+        "SCIO",
+        "Taiwan News",
+        "Newsweek (2026-12-22/23)"
+      ]
+    }
   ],
   "evidence_for_b": [
     {

@@ -4,7 +4,7 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "plain_english_explainer": "DeepSeek is a Hangzhou frontier AI laboratory spun out of a quantitative hedge fund that specializes in ultra-low-cost, open-weight Mixture-of-Experts and reasoning models. It matters because its aggressive open releases and low API pricing repeatedly compress global AI monetization margins while demonstrating China's ability to train near-frontier models despite US GPU export controls.",
   "summary": "2026-12-17/18: US Commerce Sec. Lutnick testified Trump's trade team blocked adding DeepSeek to the Entity List to protect Beijing talks, while France's Mistral 5 Flash (co-trained with Nvidia, score 40.4) matched DeepSeek V4.1 Flash (40.6) on Artificial Analysis (CONFIRMED_ACTION).",
   "current": {
@@ -24,15 +24,15 @@
         "alibaba-qwen-cloud"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-22",
-      "note_2026-12-22": "UNCHANGED ON FORMAL TRIGGER (WATCHING): Reported consumer token billing ahead of 2027 IPO and CyberWarBench #1 rank (REPORTED), but no flagship V4 open weights or Ascend-only inference audit."
+      "last_checked": "2026-12-23",
+      "note_2026-12-23": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No flagship V4 open-weight drop or independent Ascend-only inference audit in 36h; peer Moonshot AI launched Kimi K3.2 Flash (-85-88% API price cut)."
     }
   ],
   "top_edges": [
     {
       "to": "huawei-ascend-ecosystem",
       "type": "native_inference_stack",
-      "weight": 9.83,
+      "weight": 9.67,
       "directness": 1,
       "last_activated": "2026-12-21",
       "activation_count": 4,
@@ -41,7 +41,7 @@
     {
       "to": "nvidia-china-corridor",
       "type": "efficiency_shock",
-      "weight": 8.52,
+      "weight": 8.38,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 5,
@@ -50,7 +50,7 @@
     {
       "to": "alibaba-qwen-cloud",
       "type": "open_weight_competition",
-      "weight": 6.48,
+      "weight": 6.38,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -58,6 +58,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Peer lab Moonshot AI launched Kimi K3.2 Flash cutting API prices 85-88% ($0.30/M input, $0.006/M cached), intensifying Chinese inference-cost compression.",
+      "sources": [
+        "Kimi.ai (2026-12-22)",
+        "Caixin Global (2026-12-22)"
+      ]
+    },
     {
       "date": "2026-12-19",
       "headline": "Four US state AGs (RI, KY, NM, NH) sued DeepSeek, Alibaba, Moonshot AI, and Zhipu alongside US AI labs in federal court seeking injunctions on 'high-risk' training/deployment.",
@@ -79,14 +89,6 @@
         "VentureBeat / WSJ / Bloomberg (2026-12-14/15)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-22",
-      "epistemic": "REPORTED",
-      "significance": "MEDIUM",
-      "headline": "DeepSeek reportedly plans first consumer pay-as-you-go billing ahead of 2027 IPO; V4.1-Flash tops cyber benchmark",
-      "detail": "LatePost (via SCMP, Dec 21) reported DeepSeek will introduce pay-as-you-go consumer token billing ahead of a rumored 2027 Shanghai IPO; Thoughtful Lab's CyberWarBench ranked V4.1-Flash-1214 #1 in automated cyber offense ($0.23-$0.25/run, SCMP Dec 22).",
-      "source": "LatePost / Thoughtful Lab / SCMP (2026-12-21/22)"
     }
   ],
   "historical_summaries": [

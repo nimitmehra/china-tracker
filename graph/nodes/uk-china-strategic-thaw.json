@@ -4,20 +4,21 @@
   "type": "geopolitical_arena",
   "cluster": "wider_world",
   "created": "2026-12-12",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-23",
   "plain_english_explainer": "After years of diplomatic freeze over Hong Kong, Xinjiang, and espionage allegations, the UK Labour government is pursuing a pragmatic 'guardrails plus engagement' reset with Beijing ahead of the 55th anniversary of ambassadorial ties in 2027. While London seeks trade, AI, finance, and climate stability to hedge US tariff volatility, British intelligence still flags Chinese-funded university research, creating a sharp gap between Beijing's cooperative rhetoric and London's cautious deconfliction posture.",
-  "summary": "2026-12-12: UK NSA Jonathan Powell met Chinese FM Wang Yi in Beijing on Dec 11 alongside a UK–China Defense Strategic Dialogue; Beijing touted 'expanded defense cooperation' while London downplayed talks as routine deconfliction with no binding commitments.",
+  "summary": "2026-12-23: Jailed Apple Daily founder Jimmy Lai (79, UK citizen) was hospitalized at Queen Mary Hospital under heavy tactical police guard; Beijing's MFA rejected US humanitarian-parole and UK release demands, pressuring the post-G20 UK–China thaw (CONFIRMED_ACTION).",
   "current": {
     "diplomatic_status": "UK NSA Jonathan Powell met FM Wang Yi in Beijing (2026-12-11) ahead of Miami G20",
     "defense_dialogue": "UK–China Defense Strategic Dialogue held 2026-12-11; London stresses routine deconfliction only",
-    "security_friction": "UK intelligence flagged Chinese-funded university research the same week"
+    "security_friction": "UK intelligence flagged Chinese-funded university research the same week",
+    "jimmy_lai_status": "Hospitalized at Queen Mary Hospital under tactical police guard (Dec 21-23); MFA rejected US/UK release calls Dec 23"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "mss-cgtri-academic-espionage",
       "type": "security_friction",
-      "weight": 2.08,
+      "weight": 2.05,
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 1,
@@ -26,7 +27,7 @@
     {
       "to": "xi-jinping",
       "type": "diplomatic_hedging",
-      "weight": 2.08,
+      "weight": 2.05,
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 1,
@@ -35,7 +36,7 @@
     {
       "to": "miami-g20-trump-xi-summit",
       "type": "g20_bilateral",
-      "weight": 1.33,
+      "weight": 1.31,
       "directness": 2,
       "last_activated": "2026-12-15",
       "activation_count": 1,
@@ -43,6 +44,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-23",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Jimmy Lai (79) transferred to Queen Mary Hospital under heavy police guard; MFA Guo Jiakun rejected US parole and UK release calls Dec 23.",
+      "sources": [
+        "The Independent (2026-12-23)",
+        "Lianhe Zaobao (2026-12-23)",
+        "The Star (2026-12-23)"
+      ]
+    },
     {
       "date": "2026-12-15",
       "headline": "UK PM Andy Burnham holds first bilateral with Xi Jinping at Miami G20 (Dec 14), pledging a 'long-term and consistent' partnership while pressing Xi on jailed British citizen Jimmy Lai.",
