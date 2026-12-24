@@ -23,7 +23,7 @@
     {
       "to": "pboc-cfets-fx-regime",
       "type": "currency_management",
-      "weight": 9.89,
+      "weight": 9.73,
       "directness": 1,
       "last_activated": "2026-11-28",
       "activation_count": 6,
@@ -32,7 +32,7 @@
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "funding_cost_compression",
-      "weight": 4.84,
+      "weight": 4.76,
       "directness": 1,
       "last_activated": "2026-12-21",
       "activation_count": 2,
@@ -41,7 +41,7 @@
     {
       "to": "pboc-iso-13133-cbdc-standard",
       "type": "global_standard_setting",
-      "weight": 2.15,
+      "weight": 2.12,
       "directness": 1,
       "last_activated": "2026-12-14",
       "activation_count": 1,

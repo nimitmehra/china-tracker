@@ -4,9 +4,9 @@
   "type": "institution",
   "cluster": "pla_maritime",
   "created": "2026-12-07",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-24",
   "plain_english_explainer": "China's eight major state-owned defense conglomerates—including AVIC (aircraft), CETC (electronics), Norinco (land systems), CSSC (shipbuilding), and CASC/CASIC (missiles and space)—that manufacture the PLA's hardware. Tracking their annual revenues shows whether Beijing's military anti-corruption purges are actually slowing factory-floor weapons output.",
-  "summary": "2026-12-14: Airshow China 2026 closed with 298B yuan ($44.4B) in signed deals/MoUs as AVIC debuted the twin-seat J-10CSE export fighter and marketed J-10CE as 'Rafale Slayer' (CONFIRMED_ACTION).",
+  "summary": "2026-12-24: China's CATIC signed a ~$2.3B G2G contract with Bangladesh Air Force for 20 J-10CE fighters + PL-15E missiles (3rd overseas operator after Pakistan & Uzbekistan), expanding Beijing's Bay of Bengal defense sustainment footprint (CONFIRMED_ACTION).",
   "current": {
     "status": "2025 arms revenues $98.0B (+3.2% YoY, 13% global share); AVIC #8 ($21.3B, +4.6%), CETC #9 ($20.3B), Norinco #13 ($14.9B)",
     "zhuhai_export_kill_chain": "CASIC unveiled export 'Sea Defence Combat System' (YJ-12E/YJ-18E coastal kill chain, Dec 11)",
@@ -17,7 +17,7 @@
     {
       "to": "central-military-commission",
       "type": "tests",
-      "weight": 3.83,
+      "weight": 3.77,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -26,7 +26,7 @@
     {
       "to": "type-076-sichuan",
       "type": "produces",
-      "weight": 3.83,
+      "weight": 3.77,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -34,6 +34,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-24",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "CATIC signed ~$2.3B G2G contract with Bangladesh for 20 J-10CE fighters + PL-15E missiles (2027 deliveries, 10-year deferred payment).",
+      "sources": [
+        "The Daily Star (2026-12-24)",
+        "SCMP (2026-12-24)",
+        "ANI (2026-12-24)"
+      ]
+    },
     {
       "date": "2026-12-21",
       "epistemic": "REPORTED",

@@ -28,7 +28,7 @@
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "us_tariff_escalation",
-      "weight": 7.97,
+      "weight": 7.84,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -37,7 +37,7 @@
     {
       "to": "byd",
       "type": "margin_pressure",
-      "weight": 6.38,
+      "weight": 6.27,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -46,7 +46,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "dumping_countermeasure",
-      "weight": 6.38,
+      "weight": 6.27,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -55,7 +55,7 @@
     {
       "to": "catl",
       "type": "overcapacity_adjustment",
-      "weight": 4.78,
+      "weight": 4.7,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 3,

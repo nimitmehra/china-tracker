@@ -5,7 +5,7 @@
   "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "summary": "Weekly audit (Dec 19) maintains leaning_a: the US House stalling the $1.15T FY2027 NDAA (and embedded China chip bills), ByteDance hitting RMB 6.5B enterprise AI ARR (Feishu/Doubao Work), and ongoing domestic stack resilience continue to offset BIS blacklisting 47 entities (incl. Megaspeed Indonesia), a 4-state US AI safety suit, ByteDance internal GPU rationing, and Mistral 5 open-weight competition.",
   "evidence_for_a": [
     {
@@ -149,6 +149,15 @@
         "Kimi.ai",
         "Caixin",
         "gov.cn (2026-12-22/23)"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "MiniMax partnered with 4 domestic EDA firms (Empyrean, Primarius, Giga, Xpeedic) on M4 AI chip-design agents; China's 4th-gen HEPS synchrotron passed final national acceptance in Beijing; WavPub blocked Anthropic crawlers amid #DeClaude backlash.",
+      "sources": [
+        "SCMP (2026-12-23/24)",
+        "CAS / China Daily (2026-12-23)"
       ]
     }
   ],
@@ -294,6 +303,16 @@
         "SCMP",
         "Chosun Ilbo",
         "market-data-summary.md (2026-12-22/23)"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Japan's METI proposed 2027 Diet FEFTA amendments to regulate cloud computing & remote AI access; CBS News filings audit exposed $512.1M in Chinese deals for restricted Nvidia GPUs ($177.5M delivered); ASML launched lobbying against US MATCH Act DUV servicing ban.",
+      "sources": [
+        "Caixin Global (2026-12-23)",
+        "CBS News (2026-12-23)",
+        "CNBC (2026-12-23)"
       ]
     }
   ],

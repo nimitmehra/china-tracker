@@ -17,7 +17,7 @@
     {
       "to": "cpec-2-0",
       "type": "ior_port_security_alignment",
-      "weight": 2.3,
+      "weight": 2.26,
       "directness": 1,
       "last_activated": "2026-12-18",
       "activation_count": 1,
@@ -26,7 +26,7 @@
     {
       "to": "chinese-ior-dual-use-survey-fleet",
       "type": "ior_dual_flank_footprint",
-      "weight": 1.38,
+      "weight": 1.36,
       "directness": 2,
       "last_activated": "2026-12-18",
       "activation_count": 1,
@@ -35,7 +35,7 @@
     {
       "to": "hangor-class-submarines",
       "type": "naval_cooperation_anchor",
-      "weight": 1.38,
+      "weight": 1.36,
       "directness": 2,
       "last_activated": "2026-12-18",
       "activation_count": 1,

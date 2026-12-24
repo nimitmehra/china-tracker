@@ -4,15 +4,15 @@
   "type": "company_champion",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "plain_english_explainer": "One of China's largest and historically most financially conservative property developers, backed by state-owned Shenzhen Metro Group. Because markets long viewed Vanke as a bellwether for surviving state-affiliated developers, its recurring debt extensions signal how deeply the property slump continues to drain sector liquidity.",
-  "summary": "2026-12-23: China Vanke (2202.HK) fell -3.23% to HK$1.80 (-30.77% 3M) ahead of its Dec 28 creditor vote / Jan 27 grace-period cliff, as restructured peer Jinke Property triggered mandatory Shenzhen delisting after 20 days below RMB 1 (CONFIRMED_ACTION).",
+  "summary": "2026-12-24: China Vanke (2202.HK) slid -1.67% to HK$1.77 (-4.84% 1W, -30.59% 3M) ahead of its Dec 28 bondholder vote / Jan 27 cliff; creditor voting closed Dec 23 with no official tally or Shenzhen Metro bailout yet (CONFIRMED_ACTION).",
   "current": {
     "new_property_model": "Framework completed Dec 15 (shift from presales to completed-home sales); Nov Tier-1 new home prices +0.4% YoY (Shanghai +3.1%, Beijing -2.3%)",
     "rating_report": "Fitch reportedly downgraded to 'RD' (REPORTED, 2026-12-17)",
     "hk_share_price": "HK$1.93 (+3.76% 1D, +2.12% 1M, -17.87% 3M on 2026-12-18)",
     "sector_readthrough": "Jinke Property triggered mandatory SZSE par-value delisting (<RMB 1 for 20 days) 1 year after RMB 147B restructuring (9M26 rev -93.9% YoY)",
-    "hk_stock_2202": "HK$1.80 (-3.23% 1D, -2.70% 1W, -30.77% 3M as of 2026-12-23)"
+    "hk_stock_2202": "HK$1.77 (-1.67% 1D, -4.84% 1W, -30.59% 3M as of 2026-12-24)"
   },
   "active_triggers": [
     {
@@ -25,8 +25,9 @@
         "peoples-bank-of-china"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-23",
-      "note_2026-12-23": "ACTIVE (UNCHANGED ON CREDITOR VOTE): 2202.HK fell -3.23% to HK$1.80 (-30.77% 3M) on Dec 23; no creditor vote result or Shenzhen Metro bailout ahead of Dec 28 vote / Jan 27 cliff (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-24",
+      "note_2026-12-23": "ACTIVE (UNCHANGED ON CREDITOR VOTE): 2202.HK fell -3.23% to HK$1.80 (-30.77% 3M) on Dec 23; no creditor vote result or Shenzhen Metro bailout ahead of Dec 28 vote / Jan 27 cliff (CONFIRMED_ACTION).",
+      "note_2026-12-24": "ACTIVE (UNCHANGED ON VOTE RESULT): 2202.HK fell -1.67% to HK$1.77 (-4.84% 1W) on Dec 24; no official tally or Shenzhen Metro bailout ahead of Dec 28 vote / Jan 27 cliff (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -41,6 +42,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-24",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "2202.HK fell -1.67% to HK$1.77 ahead of Dec 28 bondholder vote; no official tally or Shenzhen Metro bailout yet.",
+      "sources": [
+        "market-data.json (2026-12-24)",
+        "The Edge Malaysia (2026-12-23)"
+      ]
+    },
     {
       "date": "2026-12-23",
       "epistemic": "CONFIRMED_ACTION",
@@ -73,14 +84,6 @@
         "Xinhua (2026-12-15)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-22",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "MEDIUM",
-      "headline": "China Vanke (2202.HK) slides -2.36% to HK$1.86 ahead of Dec 28 bondholder vote",
-      "detail": "Vanke extended its 3-month drop to -25.60% on Dec 22 with no mortgage-rate relief or Shenzhen Metro bailout ahead of its Dec 28 creditor vote and Jan 27, 2027 cliff.",
-      "source": "market-data.json (2026-12-22)"
     }
   ],
   "historical_summaries": [

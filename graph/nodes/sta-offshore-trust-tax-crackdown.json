@@ -1,0 +1,50 @@
+{
+  "id": "sta-offshore-trust-tax-crackdown",
+  "name": "STA Offshore-Trust & Worldwide-Income Tax Crackdown",
+  "type": "regulatory_campaign",
+  "cluster": "economy",
+  "created": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "plain_english_explainer": "China's State Taxation Administration (STA) campaign enforcing July 2026 Ministry of Finance rules that tax Chinese tax residents at 20% on worldwide income and offshore family-trust distributions. Going public with enforcement notices against prominent entrepreneurs signals Beijing's urgency to offset collapsing land-sale revenues while raising audit and capital-flight anxieties among China's private-sector elite.",
+  "summary": "2026-12-24: Beijing's Chaoyang District Tax Bureau publicly ordered SOHO China co-founder Zhang Xin (in New York) and four others to declare and pay 20% personal income tax on offshore trust earnings after a 90-day grace period expired (CONFIRMED_ACTION).",
+  "current": {
+    "policy_basis": "July 2026 MoF/STA worldwide-income & offshore-trust 20% PIT rule",
+    "flagship_case": "Public Notice of Tax Matters issued Dec 23 against SOHO China co-founder Zhang Xin & 4 others",
+    "fiscal_driver": "Offsetting collapsing land-sale revenues (-22.5% 11M) and falling budget spending (-4.2% YoY Nov)"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "china-cgb-lgfv-debt-complex",
+      "type": "fiscal_revenue_offset",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-24",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Beijing publicly ordered SOHO China's Zhang Xin to pay 20% offshore-trust tax to offset collapsing land-sale revenues."
+    },
+    {
+      "to": "china-consumption-tax-reform-2027",
+      "type": "tax_base_expansion",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-24",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Worldwide-income/offshore-trust enforcement complements 2027 consumption-tax reform under fiscal strain."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-24",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Beijing's Chaoyang District Tax Bureau publicly ordered SOHO China co-founder Zhang Xin to pay tax on offshore trust income under July 2026 rules.",
+      "sources": [
+        "China Daily (2026-12-23)",
+        "SCMP (2026-12-23)",
+        "Yicai Global (2026-12-24)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

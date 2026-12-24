@@ -5,7 +5,7 @@
   "camp_b": "Balochistan insurgent attacks, circular power debt, and stalled Gwadar/ML-1 projects turn CPEC into an unviable financial sinkhole",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "summary": "Weekly audit (Dec 19) maintains balanced: the 6th China–Pakistan Maritime Cooperation Dialogue (Dec 17) expanded Gwadar/CPEC port and Indian Ocean security coordination, counterbalanced by Dec 19 IMF SOE/project-screening benchmarks constraining ML-1 sovereign guarantees and Dec 16 Balochistan militancy killing 10 civilians.",
   "evidence_for_a": [
     {
@@ -65,7 +65,16 @@
       ]
     },
     "2026-12-18 [CONFIRMED_ACTION]: 6th China–Pakistan Maritime Cooperation Dialogue in Islamabad (Dec 17) expanded Gwadar/CPEC port, offshore energy, and Indian Ocean security coordination (7th round set for China in 2027).",
-    "2026-12-21 [CONFIRMED_ACTION]: 15th CPEC JCC (NDRC Vice Chair Zhou Haibing & Ahsan Iqbal) rolled out a $1.12B Thar Coal-to-Fertilizer corporate JV (Fauji Fertiliser + Hualu) and designated Moqpondas a priority SEZ, bypassing IMF sovereign-debt ceilings."
+    "2026-12-21 [CONFIRMED_ACTION]: 15th CPEC JCC (NDRC Vice Chair Zhou Haibing & Ahsan Iqbal) rolled out a $1.12B Thar Coal-to-Fertilizer corporate JV (Fauji Fertiliser + Hualu) and designated Moqpondas a priority SEZ, bypassing IMF sovereign-debt ceilings.",
+    {
+      "date": "2026-12-24",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Pakistani astronaut Wing Cdr. Muhammad Zeeshan Ali held first post-flight Beijing SCIO briefing (Dec 23–24) showcasing China–Pakistan Tiangong orbital cooperation.",
+      "sources": [
+        "SCMP (2026-12-24)",
+        "China Daily (2026-12-24)"
+      ]
+    }
   ],
   "evidence_for_b": [
     {
@@ -176,6 +185,14 @@
         "Dawn",
         "Express Tribune",
         "Xinhua (2026-12-23)"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "IMF warned Middle East war slowed Pakistan's economic recovery while a Khyber Pakhtunkhwa suicide blast killed 14 (Dec 24).",
+      "sources": [
+        "Dawn (2026-12-24)"
       ]
     }
   ],

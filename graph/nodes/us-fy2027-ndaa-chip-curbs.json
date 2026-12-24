@@ -4,23 +4,25 @@
   "type": "policy_instrument",
   "cluster": "ai_semis",
   "created": "2026-12-09",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "plain_english_explainer": "The finalized Fiscal Year 2027 US National Defense Authorization Act (NDAA) embeds three bipartisan export-control laws—the AI Overwatch Act, MATCH Act, and Chip Security Act—into federal statute. It matters because it locks in an 18-month license denial for top AI chips, mandates chip location-tracking, and pressures Dutch and Japanese allies to halt advanced tool servicing at Chinese foundries like SMIC, limiting executive waivers.",
-  "summary": "2026-12-23: Following US House 331-0 passage of S. 6088 (Export Controls Modernization Act), MOFCOM vowed 'resolute countermeasures' Dec 22 while CSIA published—then abruptly deleted—a WeChat call urging US chip tariffs and targeted foreign sanctions (CONFIRMED_ACTION).",
+  "summary": "2026-12-24: ASML launched a Washington lobbying push against the MATCH Act's DUV tool-servicing ban amid the 6-month Busan truce extension, while Japan's METI proposed 2027 Diet FEFTA amendments to control cloud computing and remote AI access (CONFIRMED_ACTION).",
   "current": {
     "status": "Passed Senate unanimously (2026-12-20); awaiting fast-track House 2/3 vote",
     "key_provisions": "AI Overwatch Act (18-mo denial), MATCH Act (allied tool servicing), Chip Security Act (KYC/geolocation)",
     "s6088_status": "Passed US House 331-0 (2026-12-21); sent to President Trump",
     "fy2027_ndaa_status": "US Senate failed 56-42 to advance $1.15T bill (2026-12-20)",
     "allied_reaction": "EU Commission & Netherlands rebuked MATCH Act 150-day DUV servicing ultimatum; ASML -3%",
-    "beijing_response": "MOFCOM vowed 'resolute countermeasures' Dec 22; CSIA posted then scrubbed sanctions/tariff call"
+    "beijing_response": "MOFCOM vowed 'resolute countermeasures' Dec 22; CSIA posted then scrubbed sanctions/tariff call",
+    "asml_lobbying": "ASML lobbying for case-by-case licensing & grandfathering of installed China DUV tools (Dec 23)",
+    "japan_meti_cloud": "METI proposed 2027 Diet FEFTA amendment regulating cloud compute & remote AI access (Dec 23)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "smic",
       "type": "tool_servicing_squeeze",
-      "weight": 9.83,
+      "weight": 9.67,
       "directness": 1,
       "last_activated": "2026-12-22",
       "activation_count": 4,
@@ -28,15 +30,26 @@
     },
     {
       "to": "nvidia-china-corridor",
-      "type": "statutory_export_ban",
-      "weight": 3.96,
+      "type": "export_control_enforcement",
+      "weight": 7.5,
       "directness": 1,
-      "last_activated": "2026-12-09",
-      "activation_count": 2,
-      "context": "CONFIRMED_ACTION (+2.0): Finalized FY2027 NDAA embeds AI Overwatch Act (18-mo denial) and Chip Security Act (location tracking)."
+      "last_activated": "2026-12-24",
+      "activation_count": 3,
+      "context": "CONFIRMED_ACTION (+1.5): CBS audit exposed $512.1M in Chinese filings for restricted Nvidia GPUs while ASML lobbied vs MATCH Act."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-24",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "ASML lobbied Washington against MATCH Act DUV servicing ban; Japan METI proposed 2027 cloud-compute/remote-AI export controls.",
+      "sources": [
+        "CNBC (2026-12-23)",
+        "Reuters / SCMP (2026-12-24)",
+        "Caixin Global (2026-12-23)"
+      ]
+    },
     {
       "date": "2026-12-23",
       "epistemic": "CONFIRMED_ACTION",
@@ -80,14 +93,6 @@
         "US Senate / HT (2026-12-08/09)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-22",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "headline": "US House passes Export Controls Modernization Act (S.6088) 331-0 as Senate stalls FY2027 NDAA (56-42)",
-      "detail": "On Dec 21, the US House unanimously passed S.6088 (codifying AI chip bans, location tracking, cloud loopholes, and 150-day MATCH Act DUV-servicing curbs), sending it to Trump, knocking ASML -3%, and drawing EU/Dutch rebukes and Beijing countermeasures threats. Separately, the US Senate failed 56-42 (Dec 20) to advance the $1.15T FY2027 NDAA over Iran war funding.",
-      "source": "AP / CNBC / The Guardian / Global Times / SCMP (2026-12-22)"
     }
   ],
   "historical_summaries": []

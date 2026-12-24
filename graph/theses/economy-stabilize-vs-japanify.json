@@ -5,7 +5,7 @@
   "camp_b": "Fourth-year property collapse (-21.6%), stalled retail (+0.4%), and 1.62% 10Y CGB yields lock China into a prolonged balance-sheet deflation trap",
   "current_lean": "leaning_b",
   "confidence": "high",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "summary": "Weekly audit (Dec 19) maintains leaning_b: 10Y CGB yields briefly piercing <1.50% intraday and holding ~1.52% (~346 bps below US 10Y), Zhuhai Huafa contagion freezing LGFV bond sales and pushing platforms into 10% retail borrowing, Nov MoF revenue falling 0.75% YoY (11M land sales -22.5%), and Vanke approaching its Dec 28 vote / Jan 27 cliff outweigh Nuclear Zero-Carbon Certificates, IEA flat-coal plateau confirmation, +63.4% YoY green-tech export front-loading, and CSRC RMB 390M enforcement.",
   "evidence_for_a": [
     {
@@ -131,6 +131,15 @@
         "NEA",
         "Caixin",
         "market-data-summary.md (2026-12-23)"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "US–China confirmed 6-month Busan trade truce extension to July 10, 2027 (lifting USD/CNY -0.40% to 6.6787); NDRC unveiled 46 national projects (RMB 193.1B) targeting RMB 26.8B private capital.",
+      "sources": [
+        "The Guardian (2026-12-24)",
+        "Yicai Global (2026-12-24)"
       ]
     }
   ],
@@ -273,6 +282,16 @@
         "Caixin",
         "Trading Economics",
         "market-data-summary.md (2026-12-23)"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "Beijing Chaoyang Tax Bureau publicly ordered SOHO China's Zhang Xin to pay 20% offshore-trust tax amid fiscal strain; 10Y CGB held ~1.53% (-350 bps vs US 10Y 5.028%); Vanke slid -1.67% to HK$1.77; CMRG ended 5-month Fortescue freeze unwinding ~15Mt ore overhang.",
+      "sources": [
+        "SCMP (2026-12-23)",
+        "market-data.json (2026-12-24)",
+        "Business Recorder (2026-12-24)"
       ]
     }
   ],

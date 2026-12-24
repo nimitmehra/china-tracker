@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,24 +13,24 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-23",
-      "brief_appearances_14d": 26,
+      "last_seen": "2026-12-24",
+      "brief_appearances_14d": 27,
       "urgency": "high",
       "summary": "MAC barred Shanghai TAO leaders ahead of Dec 16 Twin-City Forum; Taiwan Democracy Foundation tightened >NT$1M grant vetting over KMT Chair Cheng Li-wun's China-trip bid amid KMT 'red, not blue' revolt (CONFIRMED_ACTION).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race.",
-      "latest_development": "TPP ratified Huang Kuo-chang as chair through 2030; Taiwan unveiled ROCS Chen De with Hua Yang VLS as PLA resumed 17 sorties/6 ships; TAO rebuked DPP over US reliance & Abe bust (CONFIRMED_ACTION)."
+      "latest_development": "Trump walked back 'made in China' chip slip; Taipei set Jan 26 NT$10,000 handout; KMT–TPP held joint Justice Vigils; China launched 2nd east-of-Taiwan MSA drill + 23 PLA sorties (CONFIRMED_ACTION)."
     },
     {
       "id": "iran-us-conflict-china-oil-sanctions",
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-22",
-      "brief_appearances_14d": 24,
+      "last_seen": "2026-12-24",
+      "brief_appearances_14d": 25,
       "urgency": "high",
       "summary": "US Treasury Sec. Bessent declared Dec 12 the naval blockade halted Iranian crude exports to China (corroborated by Iran International: loadings stopped post-Oct, non-oil trade -70% YoY); Brent plunged -7.92% 1D to $83.04/bbl as Iran's president signaled readiness to end the war (CONFIRMED_ACTION).",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions.",
-      "latest_development": "MOFA condemned US Operation Economic Outcast sanctions on Shanghai Breeze Shipping over Iranian petrochemicals and vowed 'necessary measures' to shield Chinese firms (CONFIRMED_ACTION)."
+      "latest_development": "US leaders ruled out immediate Iran escalation, sending Brent -2.81% to $88.10 and US NatGas -12.90% to $3.086 (CONFIRMED_ACTION)."
     },
     {
       "id": "china-antitrust-foreign-mncs",
@@ -69,7 +69,7 @@
     {
       "id": "eu-green-tech-trade-wall-spain-shift",
       "title": "EU Green-Tech Trade Wall (SAF Probe) & Spain's Right-Wing Shift",
-      "status": "event_section",
+      "status": "retired",
       "first_seen": "2026-11-30",
       "last_seen": "2026-12-10",
       "brief_appearances_14d": 5,
@@ -226,17 +226,17 @@
       "title": "EU Dual Visits to Beijing (Tusk & Wadephul) Linking Trade to Ukraine",
       "status": "event_section",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-23",
-      "brief_appearances_14d": 5,
+      "last_seen": "2026-12-24",
+      "brief_appearances_14d": 6,
       "urgency": "high",
       "summary": "Xi clashed with von der Leyen and Costa at Miami G20 over Europe's €1B/day deficit and Ukraine while MOFCOM surgically delisted German ASML supplier Sindlhauser after Xi-Merz talks (CONFIRMED_ACTION).",
       "china_angle": "Tests whether Beijing can wedge European capitals bilaterally while withholding MOFCOM tariff retaliation.",
-      "latest_development": "FM Wang Yi and EU foreign chief Kaja Kallas held Dec 22 call on Russian Black Sea ship attacks; Wang urged EU to treat China as 'partner, not rival' (CONFIRMED_ACTION)."
+      "latest_development": "EU requested WTO consultations on China's 7.4%–11.7% dairy duties while MOFCOM held an EU business roundtable (CONFIRMED_ACTION)."
     },
     {
       "id": "china-transnational-repression-un",
       "title": "UN Pushback on China's Extraterritorial Ethnic Unity Law",
-      "status": "event_section",
+      "status": "retired",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-08",
       "brief_appearances_14d": 2,
@@ -294,12 +294,12 @@
       "title": "Miami G20 Trump–Xi Summit & Jan 10 Trade-Truce Extension",
       "status": "event_section",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-16",
-      "brief_appearances_14d": 7,
+      "last_seen": "2026-12-24",
+      "brief_appearances_14d": 8,
       "urgency": "high",
       "summary": "Xi met Chancellor Merz (yielding MOFCOM's Sindlhauser delisting) and clashed with EU chiefs von der Leyen/Costa on trade/Ukraine (CONFIRMED_ACTION), while China & Brazil led a Global South revolt against US WTO MFN text risking no joint G20 declaration (REPORTED).",
       "china_angle": "Preserves tactical tariff calm into 2027 even as structural US tech, connected-vehicle, and supply-chain walls harden.",
-      "latest_development": "China signed G20 Doral Declaration (Brazil sole holdout) after stripping anti-overcapacity/WTO clauses; Xinhua Xi–Trump dinner readout claimed US chip-export openness while omitting AI guardrails."
+      "latest_development": "US and China formally extended the Busan trade truce 6 months to July 10, 2027 (Dec 23–24), lifting USD/CNY -0.40% to 6.6787 (CONFIRMED_ACTION)."
     },
     {
       "id": "cewc-2026-ai-employment",
@@ -502,11 +502,11 @@
       "status": "watching",
       "urgency": "medium",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-24",
+      "brief_appearances_14d": 2,
       "summary": "US DOJ indicted and OFAC sanctioned Chinese national Wu Huagang and Laos Mobile Communications for bridging internet/VPNs into Myanmar's Tai Chang scam compounds (CONFIRMED_ACTION).",
       "china_angle": "Escalates US secondary-sanctions pressure on Chinese-run cross-border telecom infrastructure in Southeast Asia's borderlands.",
-      "latest_development": "DOJ unsealed indictment and OFAC sanctioned Wu Huagang and Laos Mobile Communications (Dec 15–16)."
+      "latest_development": "Extradited Chinese Myawaddy scam kingpin Su Yuanmiao ('OK Brother') arrived in US custody (Dec 23, CONFIRMED_ACTION)."
     },
     {
       "id": "zimbabwe-lithium-export-ban",
@@ -585,12 +585,12 @@
       "title": "Japan ¥66.3T ($411B) FY2027–2031 Defense Overhaul",
       "status": "event_section",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23",
-      "brief_appearances_14d": 5,
+      "last_seen": "2026-12-24",
+      "brief_appearances_14d": 6,
       "urgency": "high",
       "summary": "PM Takaichi's Cabinet formally approved Japan's ¥66.3T ($411B, +54%) 5-year defense buildup (VLS missile subs, coastal standoff missiles, mass drones, wartime factory conversion, 2027 nuclear-sub decision track; CONFIRMED_ACTION).",
       "china_angle": "Largest Japanese military buildup since WWII directly complicates PLAN First Island Chain breakout around Taiwan.",
-      "latest_development": "MOFCOM fined Japanese-invested Shin-Etsu (Changting) and Ganzhou Santoku RMB 519M ($77.3M) over unlicensed gallium exports (CONFIRMED_ACTION)."
+      "latest_development": "Tokyo unveiled 67% 5-year Japan Coast Guard budget surge to ~¥500B by FY2031; Beijing staged east-of-Taiwan MSA drill over Japan–Philippines EEZ talks (CONFIRMED_ACTION)."
     },
     {
       "id": "philippines-sara-duterte-ouster",
@@ -669,12 +669,12 @@
       "title": "US House Stalls $1.15T FY2027 NDAA Over Iran War, Jeopardizing China Chip Curbs",
       "status": "event_section",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23",
-      "brief_appearances_14d": 4,
+      "last_seen": "2026-12-24",
+      "brief_appearances_14d": 5,
       "urgency": "high",
       "summary": "US House voted 205–216 against the $1.15T FY2027 NDAA over Iran war funding, stalling embedded bipartisan China chip bills (AI Overwatch, Chip Security, MATCH Acts) (CONFIRMED_ACTION).",
       "china_angle": "Leaves US chip-tracking and allied-equipment curbs as reversible executive rules rather than permanent statutes.",
-      "latest_development": "MOFCOM vowed 'resolute countermeasures' on S. 6088 Dec 22 while CSIA abruptly scrubbed its US chip-tariff call; SMIC fell -3.18% (-11% 1W) and S&P downgraded Nvidia to AA- (CONFIRMED_ACTION)."
+      "latest_development": "ASML lobbied Washington against MATCH Act DUV servicing ban; Japan METI proposed 2027 cloud-compute export controls; CBS exposed $512.1M in Nvidia China filings (CONFIRMED_ACTION)."
     },
     {
       "id": "waico-shanghai-ai-org",
@@ -795,6 +795,66 @@
       "summary": "CEPA (Dec 22) documented CCP propaganda organs exporting AI-generated synthetic media, deepfake dissident harassment, and unprompted CCP talking points embedded in DeepSeek, Qwen, and Kimi (REPORTED).",
       "china_angle": "Highlights how global adoption of low-cost Chinese open-weight models creates a scalable foreign influence channel.",
       "latest_development": "CEPA published 'Inside Beijing's AI-Powered Propaganda Push' on Dec 22 (REPORTED)."
+    },
+    {
+      "id": "bangladesh-j10ce-fighter-deal",
+      "title": "Bangladesh Signs $2.3B G2G Contract for 20 Chinese J-10CE Fighters",
+      "status": "event_section",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "brief_appearances_14d": 1,
+      "urgency": "high",
+      "summary": "Bangladesh Air Force and CATIC signed a ~$2.3B G2G contract in Dhaka (Dec 24) for 20 J-10CE fighters + PL-15E missiles on a 10-year deferred payment schedule, making Dhaka the 3rd overseas operator (CONFIRMED_ACTION).",
+      "china_angle": "Places advanced Chinese 4.5-gen airpower and PL-15E missiles on India's eastern flank while deepening Beijing's Bay of Bengal defense sustainment footprint.",
+      "latest_development": "Signed Dec 24 at Dhaka Cantonment; deliveries start 2027."
+    },
+    {
+      "id": "sta-offshore-trust-tax-crackdown",
+      "title": "Beijing Publicly Targets SOHO China's Zhang Xin in Offshore-Trust Tax Crackdown",
+      "status": "watching",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Beijing's Chaoyang District Tax Bureau publicly ordered SOHO China co-founder Zhang Xin (in New York) to pay 20% personal income tax on offshore trust income under July 2026 rules (CONFIRMED_ACTION).",
+      "china_angle": "Signals aggressive offshore wealth hunting to offset collapsing land-sale revenues, chilling private-sector entrepreneur confidence.",
+      "latest_development": "Public Notice of Tax Matters issued Dec 23."
+    },
+    {
+      "id": "hong-kong-47-cfa-nsl-appeal",
+      "title": "Hong Kong CFA Grants 11 'Hong Kong 47' Activists Leave to Appeal NSL Convictions",
+      "status": "watching",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Hong Kong's Court of Final Appeal granted 11 jailed 'Hong Kong 47' defendants leave to appeal NSL Art. 22 subversion convictions on 4 legal points; hearing set April 7, 2027 (CONFIRMED_ACTION).",
+      "china_angle": "Highest-stakes statutory test of the NSL's boundaries since 2020, shaping foreign business assessments of Hong Kong's rule of law.",
+      "latest_development": "Leave granted Dec 24; April 7, 2027 hearing scheduled."
+    },
+    {
+      "id": "china-drone-engine-curbs-ukraine",
+      "title": "China's Mini Jet-Engine Export Curbs Squeeze Ukraine's Drone Output",
+      "status": "watching",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "FT (Dec 24) reported China's Nov 18 Notice No. 49 curbs on 400N+ mini jet engines are causing severe bottlenecks for Ukrainian long-range attack and interceptor drones (REPORTED).",
+      "china_angle": "Beijing's nominally neutral dual-use export controls asymmetrically pinch Ukraine's drone scaling.",
+      "latest_development": "FT impact report published Dec 24."
+    },
+    {
+      "id": "shanxi-dexin-chemical-blast",
+      "title": "Fatal Dexin Chemical Plant Blast in Yuncheng, Shanxi",
+      "status": "watching",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Late Dec 23 explosion at Dexin Chemical Co. in Yuncheng, Shanxi killed at least 2, left 5 missing, forced 1,000+ evacuations, and led police to detain 3 executives (CONFIRMED_ACTION).",
+      "china_angle": "High-profile inland chemical disasters typically trigger nationwide pre-Lunar New Year industrial-safety sweeps.",
+      "latest_development": "Rescue ongoing and 3 plant executives detained (Dec 24)."
     }
   ]
 }

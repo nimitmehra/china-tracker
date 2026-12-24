@@ -4,12 +4,10 @@
   "type": "commodity_chokepoint",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "plain_english_explainer": "China's Ministry of Commerce (MOFCOM) administers dual-use export licensing and bans over critical minerals—including rare earths, gallium, germanium, antimony, and graphite—where China dominates global refining and processing. By alternating between tight restrictions and short tactical pauses, MOFCOM uses supply-chain chokepoints as bilateral bargaining leverage while destabilizing the financing economics of rival Western mining projects.",
   "summary": "2026-12-23: MOFCOM fined two Japanese-invested plants in China—Shin-Etsu (Changting) RMB 445M and Ganzhou Santoku RMB 73.55M (total RMB 519M / $77.3M)—over unlicensed gallium exports, escalating mineral coercion ahead of Jan 10/27 deadlines (CONFIRMED_ACTION).",
   "current": {
-    "remx_etf": "$45.93 (-0.22% 1D, +3.87% 1W, 2026-12-21)",
-    "lit_etf": "$55.97 (+2.10% 1D on 2026-12-17)",
     "tan_etf": "$38.53 (+3.97% 1D on 2026-12-17)",
     "japan_gallium_fines": "RMB 519M ($77.3M) total fines on Shin-Etsu (Changting) and Ganzhou Santoku (Dec 23)",
     "magnet_exports_2026": "+14% YoY per SMM (Dec 22) despite targeted licensing friction"
@@ -25,8 +23,9 @@
         "china-mofcom-rare-earth-controls"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-23",
-      "note_2026-12-23": "UNCHANGED ON US-PAUSE CLIFF (WATCHING): Jan 27, 2027 US-pause cliff intact (REMX $45.93); MOFCOM fined two Japanese-invested plants RMB 519M ($77.3M) over gallium exports on Dec 23 (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-24",
+      "note_2026-12-23": "UNCHANGED ON US-PAUSE CLIFF (WATCHING): Jan 27, 2027 US-pause cliff intact (REMX $45.93); MOFCOM fined two Japanese-invested plants RMB 519M ($77.3M) over gallium exports on Dec 23 (CONFIRMED_ACTION).",
+      "note_2026-12-24": "WATCHING (ELEVATED RISK): Jan 27, 2027 US-pause cliff on Ga/Ge/Sb/graphite intact; REMX +2.08% ($47.56) on reports Beijing weighs early retaliation against US chip bill (REPORTED)."
     }
   ],
   "top_edges": [
@@ -42,7 +41,7 @@
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "asymmetric_retaliation",
-      "weight": 7.97,
+      "weight": 7.84,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -51,7 +50,7 @@
     {
       "to": "japan-2026-defense-overhaul",
       "type": "mineral_coercion_retaliation",
-      "weight": 5.0,
+      "weight": 4.92,
       "directness": 1,
       "last_activated": "2026-12-23",
       "activation_count": 2,
@@ -60,14 +59,33 @@
     {
       "to": "thailand-myanmar-hree-chemical-ban",
       "type": "upstream_vulnerability",
-      "weight": 3.52,
+      "weight": 3.47,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,
       "context": "Thai PBS data confirms China was Myanmar's top 2015–2025 mining-chemical exporter while REMX (+4.53%) rallied on ex-China Dy/Tb milestones."
+    },
+    {
+      "to": "china-robotics-export-controls-no63",
+      "type": "dual_use_perimeter_expansion",
+      "weight": 3.41,
+      "directness": 1,
+      "last_activated": "2026-12-01",
+      "activation_count": 2,
+      "context": "Beijing extended dual-use export licensing from critical minerals into physical AI/robotics hardware ahead of mid-Dec US-China talks."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-24",
+      "epistemic": "REPORTED",
+      "significance": "medium",
+      "summary": "REMX jumped +2.08% to $47.56 on Dec 23 reports Beijing is weighing broader rare-earth/mineral curbs if Trump signs US chip legislation.",
+      "sources": [
+        "Mining.com (2026-12-23)",
+        "market-data.json (2026-12-23)"
+      ]
+    },
     {
       "date": "2026-12-23",
       "epistemic": "CONFIRMED_ACTION",
@@ -77,34 +95,9 @@
         "China Daily / Xinhua (2026-12-23)",
         "Newsday / The Independent (2026-12-23)"
       ]
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "MOFCOM delisted German ASML yttrium-coating supplier Sindlhauser Materials GmbH hours after Xi-Merz Miami G20 talks (13 other July-2026 blacklisted EU firms remain); REMX -0.11% 1D / -16.58% 1M ($44.32).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "MOFCOM / BigGo Finance (2026-12-14)",
-        "Chosun Ilbo / SCMP (2026-12-14)",
-        "market-data.json (2026-12-11)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-22",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "headline": "He Lifeng conditions Japan rare-earth permit relief on politics; Brazil Minas Gerais freeze stalls ex-China heavy rare earths",
-      "detail": "Meeting an 80-member Japanese Kansai delegation on Dec 21, Vice-Premier He Lifeng tied rare-earth permit/customs relief to Tokyo's political stance on Taiwan (CONFIRMED_ACTION). Separately, Benchmark reported (Dec 21, REPORTED) a Minas Gerais licensing freeze stalled Brazil's primary non-China heavy rare-earth pipeline ahead of Beijing's Jan 10/Jan 27 cliffs.",
-      "source": "SCMP / gov.cn / Lianhe Zaobao / Benchmark Source (2026-12-21/22)"
     }
   ],
-  "historical_summaries": [
-    {
-      "period": "2026-12",
-      "summary": "Australia sued four China-linked investors in Federal Court for defying Northern Minerals heavy rare-earth divestment orders; REMX fell -2.91% ($45.42).",
-      "signal_count": 1
-    }
-  ],
+  "historical_summaries": [],
   "signals": [
     {
       "date": "2026-12-18",

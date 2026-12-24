@@ -5,7 +5,7 @@
   "camp_b": "Commercial interdependence keeps trade flowing ($105.93B 9M-2026 deficit) while tactical border/flight normalization stabilizes bilateral business",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "summary": "Weekly audit (Dec 19) maintains leaning_a: MOFCOM Jan 10 and Jan 27, 2027 critical-mineral cliffs remain intact, MOFCOM surgical delisting of German ASML supplier Sindlhauser showcased calibrated export-control leverage, and Indian solar makers petitioned to extend Chinese cell imports past Dec 31—even as India concluded an interim 17% US trade deal, signed CEPA with Canada, and levied $86/km copper-cable anti-dumping duties.",
   "evidence_for_a": [
     {
@@ -82,6 +82,15 @@
         "Economic Times",
         "Business Standard (2026-12-20/23)"
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "India's MNRE ruled out a blanket extension past the Dec 31, 2026 ALMM List-II domestic solar-cell cutoff (case-by-case relief only), absorbing short-term friction to cut Chinese cell reliance.",
+      "sources": [
+        "OPIS (2026-12)",
+        "Economic Times (2026-12)"
+      ]
     }
   ],
   "evidence_for_b": [
@@ -155,7 +164,16 @@
       "epistemic": "CONFIRMED_ACTION",
       "detail": "Beijing's MFA reacted guardedly to India's US, EU, and Canada trade pacts while state media flagged New Delhi's supply-chain diversification push."
     },
-    "2026-12-21 [CONFIRMED_ACTION]: India's electronics body ELCINA lobbied New Delhi for pre-Budget BCD cuts on PCB raw materials/machinery and ADD on Chinese passive components; South Korea's LS Cable finalized an 86-acre Virginia site for non-China magnets."
+    "2026-12-21 [CONFIRMED_ACTION]: India's electronics body ELCINA lobbied New Delhi for pre-Budget BCD cuts on PCB raw materials/machinery and ADD on Chinese passive components; South Korea's LS Cable finalized an 86-acre Virginia site for non-China magnets.",
+    {
+      "date": "2026-12-24",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "India's DPIIT eased land-border FDI compliance (cutting Annexure VII disclosures 25->17, 60-day cap for <=49% stakes in electronics/batteries/solar/rare-earths); US–China Busan truce extension pushed Jan 10, 2027 rare-earth cliff to July 10, 2027.",
+      "sources": [
+        "Business Standard (2026-12-24)",
+        "The Hindu (2026-12-24)"
+      ]
+    }
   ],
   "falsifiers": {
     "favors_a_if": [

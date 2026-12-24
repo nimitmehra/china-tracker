@@ -4,9 +4,9 @@
   "type": "institution",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "plain_english_explainer": "The Chinese Communist Party's powerful internal anti-corruption and political-loyalty watchdog, operating outside the regular court system to detain and investigate Party officials. Its standard phrase—\"suspected serious violations of discipline and law\"—serves as the definitive public signal that a senior official's political career is over.",
-  "summary": "2026-12-23: CCDI expelled 20th Central Committee member and former Zhejiang/Jiangxi Party Secretary Yi Lianhong from the Party and office for bribery, statistical data fraud, judicial interference, and reading banned political books (CONFIRMED_ACTION).",
+  "summary": "2026-12-24: CCDI expelled ex-Chongqing Mayor Hu Henghua for bribery, abuse of power, and reading banned political books (Dec 23–24), while Shanghai's watchdog probed Shanghai Land Group Chair Huang Yongping (CONFIRMED_ACTION).",
   "current": {
     "status": "Post-Fifth Plenum anti-graft and counter-espionage deterrence actively targeting Politburo technocrats (Chen Jining), central-ministry officials, and Tier-1 central SOE executives (CR Land).",
     "latest_high_profile_expulsion": "Yi Lianhong (former Zhejiang/Jiangxi Party Secretary, 20th CC) double-expelled Dec 21-22"
@@ -15,15 +15,26 @@
   "top_edges": [
     {
       "to": "chen-jining",
-      "type": "purge_investigation",
-      "weight": 7.97,
+      "type": "shanghai_municipal_probe",
+      "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-11-26",
-      "activation_count": 5,
-      "context": "Formal CCDI probe launched Nov 24, 2026 against Shanghai Party boss and sitting Politburo member."
+      "last_activated": "2026-12-24",
+      "activation_count": 6,
+      "context": "CONFIRMED_ACTION (+1.5): Shanghai watchdog probed Shanghai Land Chair Huang Yongping 1 month after Chen Jining's ouster; CCDI expelled ex-Chongqing Mayor Hu Henghua."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-24",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "CCDI expelled ex-Chongqing Mayor Hu Henghua (bribery + banned political books); Shanghai probed Shanghai Land Chair Huang Yongping.",
+      "sources": [
+        "Xinhua / CCDI (2026-12-24)",
+        "Caixin Global (2026-12-23)",
+        "Lianhe Zaobao (2026-12-23)"
+      ]
+    },
     {
       "date": "2026-12-23",
       "epistemic": "CONFIRMED_ACTION",

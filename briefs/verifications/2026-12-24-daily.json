@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-24",
+  "edition": "daily",
+  "status": "PASS",
+  "claims_checked": 68,
+  "critical_issues": [],
+  "minor_issues": [
+    "Card 1 (Busan Truce): Clarified causal phrasing in 'What happened today' so the truce extension\u2014not China's central bank\u2014is credited with lifting Hong Kong tech stocks ('...guided the yuan to its sharpest one-day gain in eight months, while the truce lifted Hong Kong tech stocks...').",
+    "Card 8 (Hong Kong 47): Changed '47 pro-democracy figures were convicted of subversion' to '47 pro-democracy figures were prosecuted for subversion' in 'The backstory' to match the Stage-1 shortlist verbatim and avoid overstating convictions."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9.2,
+  "word_count": 2911,
+  "render_stats": {
+    "total_words": 2911,
+    "total_points": 14,
+    "max_point_words": 149,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 0
+  },
+  "elapsed_s": 452.7
+}

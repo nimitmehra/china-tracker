@@ -16,7 +16,7 @@
     {
       "to": "central-military-commission",
       "type": "modernization_output",
-      "weight": 1.43,
+      "weight": 1.4,
       "directness": 2,
       "last_activated": "2026-12-20",
       "activation_count": 1,
@@ -25,7 +25,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "air_defense_penetration",
-      "weight": 1.43,
+      "weight": 1.4,
       "directness": 2,
       "last_activated": "2026-12-20",
       "activation_count": 1,

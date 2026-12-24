@@ -4,33 +4,48 @@
   "type": "diplomatic_forum",
   "cluster": "wider_world",
   "created": "2026-12-11",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-24",
   "plain_english_explainer": "The December 13–16, 2026 Miami G20 at Trump National Doral hosts Xi Jinping's fourth 2026 meeting with President Donald Trump. It matters because both leaders are using the summit to extend the bilateral tariff truce expiring January 10, 2027 and maintain military crisis guardrails, even as structural US tech, connected-vehicle, and supply-chain walls harden.",
-  "summary": "2026-12-16: G20 adopted the US-drafted 'Doral Declaration' (19 members incl. China, Russia, India; Brazil sole holdout) after Beijing/Brasilia stripped anti-overcapacity & WTO clauses; Xinhua's Dec 16 readout of Xi's 2.5-hr dinner with Trump claimed US openness to more chip exports and unchanged Taiwan policy while omitting AI guardrails and the Jan 10 tariff cliff.",
+  "summary": "2026-12-24: Washington and Beijing formally confirmed a 6-month extension of the Oct 2025 Busan trade truce to July 10, 2027, keeping tariffs and rare-earth access intact despite US AI-chip bill friction (CONFIRMED_ACTION).",
   "current": {
-    "summit_dates": "2026-12-13 to 2026-12-16 (Trump National Doral, Miami)",
-    "trade_truce_status": "Trump signaled Dec 10 extension of Jan 10, 2027 trade truce; Beijing omitted soybean claims",
-    "mil_guardrails": "20th US–China DPCT held in Beijing Dec 10–11 ahead of summit",
-    "fentanyl_deliverable": "MPS announced 26 arrests across 4 cross-border fentanyl-precursor cases (RMB 4.5M) on Dec 12",
     "military_optics": "PLA Taiwan air sorties hit 0 on Dec 12; Pentagon DPCT readout (Dec 12) maintained sharp deterrence tone",
     "doral_declaration": "Adopted Dec 15 (19 members incl. China; Brazil sole holdout) after anti-overcapacity & WTO MFN clauses stripped",
-    "xi_trump_dinner": "2.5-hr dinner Dec 15; Xinhua claimed US chip-export openness & anti-DPP Taiwan phrasing (no White House readout yet)"
+    "xi_trump_dinner": "2.5-hr dinner Dec 15; Xinhua claimed US chip-export openness & anti-DPP Taiwan phrasing (no White House readout yet)",
+    "busan_truce_extension": "Extended 6 months to 2027-07-10 (confirmed Dec 23–24 by US Treasury/USTR & MOFCOM)"
   },
   "active_triggers": [],
   "top_edges": [
     {
+      "to": "china-mofcom-rare-earth-controls",
+      "type": "truce_cliff_extension",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-24",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+2.0): 6-month Busan truce extension (Dec 23–24) pushed Jan 10, 2027 rare-earth suspension cliff to July 10, 2027."
+    },
+    {
       "to": "xi-jinping",
       "type": "leader_diplomacy",
-      "weight": 4.16,
+      "weight": 4.09,
       "directness": 1,
       "last_activated": "2026-12-12",
       "activation_count": 2,
       "context": "CONFIRMED_ACTION (+1.5): MPS announced 26 fentanyl-precursor arrests 24h before Xi–Trump Miami G20 talks."
     },
     {
+      "to": "pboc-cfets-fx-regime",
+      "type": "tariff_relief_fx_rally",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-24",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Busan truce extension + firm PBOC fix drove USD/CNY -0.40% to 6.6787 (sharpest 1D gain in 8 months)."
+    },
+    {
       "to": "nvidia-china-corridor",
       "type": "tech_control_divergence",
-      "weight": 2.22,
+      "weight": 2.19,
       "directness": 1,
       "last_activated": "2026-12-16",
       "activation_count": 1,
@@ -39,7 +54,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "diplomatic_framing",
-      "weight": 2.22,
+      "weight": 2.19,
       "directness": 1,
       "last_activated": "2026-12-16",
       "activation_count": 1,
@@ -48,7 +63,7 @@
     {
       "to": "central-military-commission",
       "type": "crisis_guardrails",
-      "weight": 2.05,
+      "weight": 2.01,
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 1,
@@ -57,7 +72,7 @@
     {
       "to": "brazil-cimce-mineral-list",
       "type": "g20_global_south_alignment",
-      "weight": 1.31,
+      "weight": 1.29,
       "directness": 2,
       "last_activated": "2026-12-15",
       "activation_count": 1,
@@ -66,7 +81,7 @@
     {
       "to": "eu-hybrid-safeguard-2026-2614",
       "type": "trade_wall_divergence",
-      "weight": 1.23,
+      "weight": 1.21,
       "directness": 2,
       "last_activated": "2026-12-11",
       "activation_count": 1,
@@ -74,6 +89,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-24",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "US and China confirmed 6-month Busan trade truce extension to July 10, 2027, lifting yuan (USD/CNY -0.40% to 6.6787) while chip-bill friction persists.",
+      "sources": [
+        "The Guardian (2026-12-24)",
+        "SCMP (2026-12-24)",
+        "The Hindu (2026-12-24)"
+      ]
+    },
     {
       "date": "2026-12-16",
       "headline": "China signed G20 'Doral Declaration' (Brazil sole holdout) after stripping anti-overcapacity/WTO clauses; Xinhua's Xi–Trump dinner readout claimed US openness to chip exports while omitting AI guardrails and Jan 10 tariff cliff.",
@@ -85,29 +111,7 @@
         "Anadolu Agency (2026-12-16)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "Brazil's Lula aligns with China and AU at Miami G20 to reject US Doral Declaration overcapacity and WTO MFN-dilution language; Modi, Trump, and Xi share optics with no Modi–Xi bilateral.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SCMP (2026-12-15)",
-        "CGTN (2026-12-15)",
-        "Times of India / DD India (2026-12-15)"
-      ],
-      "significance": "high"
     }
   ],
-  "historical_summaries": [
-    {
-      "period": "2026-12",
-      "summary": "China's MPS announced 26 arrests in cross-border fentanyl-precursor cases (RMB 4.5M) on Dec 12—a timed deliverable 24h before Xi–Trump Miami G20 talks.",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
-      "summary": "MFA spokeswoman Mao Ning confirmed Dec 11 Xi Jinping will attend the Miami G20 (Dec 13–16) after Trump's Dec 10 call signaling extension of the Jan 10 trade truce; 'Free Jimmy Lai' billboards went up ",
-      "signal_count": 1
-    }
-  ]
+  "historical_summaries": []
 }

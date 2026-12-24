@@ -4,9 +4,9 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
-  "summary": "2026-12-20: Taiwan's Coast Guard handed over confiscated 6,084-ton Chinese sand dredger Hua Yi No. 9 to its auction buyer in Kaohsiung (NT$7.28M, Dec 19), cutting illegal Chinese sand-dredging gray-zone incursions from thousands to single digits (CONFIRMED_ACTION).",
+  "summary": "2026-12-24: China's Ministry of Transport (Fujian/Shanghai MSA + Donghai Rescue) launched its 2nd east-of-Taiwan law-enforcement operation over Japan–Philippines EEZ talks alongside 23 PLA sorties (19 median-line crossings) and 6 PLAN ships; no kinetic red-line crossed (CONFIRMED_ACTION).",
   "current": {
     "status": "In November 2026, the CMM sustained 240+ daily average hulls in the South China Sea—contributing to a post-ASEAN rebound to 48 Chinese maritime/naval vessels in the West Philippine Sea—while expanding gray-zone patrols near Taiwan's eastern and southwestern coasts.",
     "regional_deterrence": "PH–Vietnam non-lethal MLSA signed Dec 9–10; US–Japan–PH SCS sail; Japan Type 25 HVGP on Hokkaido; US 9th Fleet stood up",
@@ -24,8 +24,9 @@
         "type-076-sichuan"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-23",
-      "note_2026-12-23": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption in 36h; PH DefSec Teodoro warned of escalating coercion amid Sabina Shoal media blitz (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-24",
+      "note_2026-12-23": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption in 36h; PH DefSec Teodoro warned of escalating coercion amid Sabina Shoal media blitz (CONFIRMED_ACTION).",
+      "note_2026-12-24": "WATCHING (UNCHANGED ON KINETIC RED-LINE): No fatal collision, resupply blockade, or subsea cable disruption; Dec 23–24 east-of-Taiwan MSA operation stayed outside Taiwan's restricted waters alongside 23 PLA sorties (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -37,9 +38,38 @@
       "last_activated": "2026-12-16",
       "activation_count": 13,
       "context": "CONFIRMED_ACTION (+1.5): AFP confirmed China expanded integrated PLAN/CCG/militia/bomber ops to the Philippine Rise and northern islands near Luzon Strait."
+    },
+    {
+      "to": "japan-2026-defense-overhaul",
+      "type": "maritime_counter_buildup",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-24",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Japan unveiled 67% 5-year JCG budget surge (~¥500B) to counter CCG Senkaku patrols."
+    },
+    {
+      "to": "taiwan-cross-strait-politics",
+      "type": "east_taiwan_gray_zone",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-24",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Transport Ministry launched 2nd east-of-Taiwan MSA law-enforcement drill alongside 23 PLA sorties."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-24",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "China Transport Ministry launched 2nd civilian MSA law-enforcement operation east of Taiwan over Japan–Philippines EEZ talks alongside 23 PLA sorties.",
+      "sources": [
+        "SCMP (2026-12-24)",
+        "Focus Taiwan (2026-12-24)",
+        "China Daily HK (2026-12-24)"
+      ]
+    },
     {
       "date": "2026-12-23",
       "epistemic": "CONFIRMED_ACTION",
@@ -50,44 +80,9 @@
         "Xinhua (2026-12-22)",
         "Global Times (2026-12-23)"
       ]
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "Taiwan Coast Guard hands over auctioned Chinese sand dredger Hua Yi No. 9 in Kaohsiung, underscoring counter-gray-zone deterrence",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Focus Taiwan (2026-12-19)",
-        "Taipei Times (2026-12-19)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "AFP confirmed China expanded integrated PLAN/CCG/militia/bomber ops to the Philippine Rise (east of Luzon) and northern islands near Luzon Strait; US–PH wrapped Sama Sama with thinner US hull footprint.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "ABS-CBN News (2026-12-16)",
-        "GMA Network (2026-12-16)",
-        "PNA / USNI News (2026-12-15)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-22",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "LOW",
-      "headline": "Philippine Coast Guard rescues Chinese captain of MV Kang Hua 5 amid gray-zone warnings",
-      "detail": "PCG medically evacuated the Chinese captain of Comoros-flagged coal carrier MV Kang Hua 5 off Eastern Samar (Dec 20-21), contrasting with AFP warnings of a 'new normal' Chinese gray-zone front near Benham Rise.",
-      "source": "Inquirer.net / GMA Network / Global Times (2026-12-21/22)"
     }
   ],
-  "historical_summaries": [
-    {
-      "period": "2026-12",
-      "summary": "CCG entered Senkaku territorial waters for 4th straight day (Dec 8, CONFIRMED_ACTION), AMTI logged 39 Yellow Sea PMZ China–ROK encounters (CORROBORATED_PATTERN), and NZ joined US/PH condemning Dec 5 w",
-      "signal_count": 1
-    }
-  ],
+  "historical_summaries": [],
   "signals": [
     {
       "date": "2026-12-17",

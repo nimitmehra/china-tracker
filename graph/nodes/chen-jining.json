@@ -4,11 +4,12 @@
   "type": "person",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "plain_english_explainer": "A 62-year-old UK-trained environmental scientist who rose from Tsinghua University President and Beijing Mayor to become Shanghai Communist Party Secretary and a sitting member of China's 24-seat Politburo. Because the Shanghai Party chief post is a traditional launching pad to China's supreme Politburo Standing Committee, his sudden purge jolts both 2027 succession math and foreign business confidence.",
   "summary": "Placed under formal CCDI investigation on 2026-11-24; Beijing ended the 13-day Shanghai Party Secretary vacancy on Dec 7–8 by dispatching Vice Premier Zhang Guoqing concurrently, while probe-expansion risk to municipal/Tsinghua technocrats remains open.",
   "current": {
-    "status": "Under CCDI investigation (Nov 24); Shanghai Party Secretary vacancy filled Dec 7–8 by concurrent Vice Premier Zhang Guoqing."
+    "status": "Under CCDI investigation (Nov 24); Shanghai Party Secretary vacancy filled Dec 7–8 by concurrent Vice Premier Zhang Guoqing.",
+    "shanghai_spillover": "Shanghai watchdog probed Shanghai Land Group Chair Huang Yongping on Dec 23 — first senior Shanghai land/housing official targeted post-Chen ouster"
   },
   "active_triggers": [
     {
@@ -21,8 +22,9 @@
         "xi-jinping"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-23",
-      "note_2026-12-23": "UNCHANGED ON FORMAL TRIGGER (WATCHING): Vice-Premier Zhang Guoqing remains concurrent Shanghai Party Secretary; no permanent replacement or expanded Shanghai/Tsinghua CCDI charges in 36h."
+      "last_checked": "2026-12-24",
+      "note_2026-12-23": "UNCHANGED ON FORMAL TRIGGER (WATCHING): Vice-Premier Zhang Guoqing remains concurrent Shanghai Party Secretary; no permanent replacement or expanded Shanghai/Tsinghua CCDI charges in 36h.",
+      "note_2026-12-24": "WATCHING (PARTIAL MUNICIPAL DELTA): Vice-Premier Zhang Guoqing remains concurrent Shanghai Party Secretary with no permanent replacement; Shanghai watchdog probed Shanghai Land Chair Huang Yongping Dec 23 (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -38,7 +40,7 @@
     {
       "to": "twentieth-politburo",
       "type": "elite_attrition",
-      "weight": 6.38,
+      "weight": 6.27,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -46,6 +48,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-24",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Shanghai watchdog probed Shanghai Land Group Chairman Huang Yongping (Dec 23), widening municipal land scrutiny 1 month after Chen Jining's ouster.",
+      "sources": [
+        "Caixin Global (2026-12-23)",
+        "Lianhe Zaobao (2026-12-23)"
+      ]
+    },
     {
       "date": "2026-12-13",
       "headline": "WSJ links Chen Jining purge to AI-policy clashes with Xi; CCDI summons Shanghai AI execs — Single-origin WSJ scoop (Dec 13 via open digests) linked Chen's Nov 24 detention to clashes over Shanghai's market-oriented AI hub (Moonshot, MiniMax, Z.ai) and smuggled Nvidia chips; StepFun and Infinigence halted HK IPOs.",

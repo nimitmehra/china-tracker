@@ -5,7 +5,7 @@
   "camp_b": "Hollowing the 7-seat CMC down to just Xi and anti-graft commissar Zhang Shengmin paralyzes joint-command trust and raises caution against high-risk kinetic war",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "summary": "Weekly audit (Dec 19) maintains balanced: Xi signed two major CMC regulations (joint foreign training & military healthcare), launched Yaogan-50 05, and stood up two orbital-tracking centers, while 5 of 7 CMC seats remain vacant, Chen Jining probe remains unresolved, and US PORCUPINE Act plus Japan ¥66.3T defense buildup sharpen external deterrence.",
   "evidence_for_a": [
     {
@@ -137,6 +137,16 @@
         "SCIO",
         "Taiwan News",
         "Newsweek (2026-12-22/23)"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "epistemic": "CONFIRMED_ACTION",
+      "evidence": "China's Transport Ministry launched 2nd east-of-Taiwan MSA law-enforcement operation alongside 23 PLA sorties (19 median-line crossings); CATIC signed $2.3B G2G contract with Bangladesh for 20 J-10CE fighters.",
+      "sources": [
+        "SCMP (2026-12-24)",
+        "Focus Taiwan (2026-12-24)",
+        "ANI (2026-12-24)"
       ]
     }
   ],

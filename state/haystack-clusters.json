@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -541,6 +541,14 @@
           "weight": 0.0,
           "detail": "CEPA (Dec 22) flagged AI deepfake harassment of overseas HK/Chinese dissidents in UK/Australia and CCP talking points in open-weight models; viral Weibo/YouTube footage of BYD Seal 06 smoking at 1,500-kW Flash Charger (no forensics); Reddit flagged refuted PRC readout claiming US criticism of Taiwan Pres. Lai (all 0.0 weight).",
           "source": "CEPA / Interesting Engineering / Reddit / Desks 04, 06, 08 (2026-12-22/23)"
+        },
+        {
+          "date": "2026-12-24",
+          "channel": "Paywalled Intel Trade / Canadian Investigative Press",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "[HEADLINE ONLY — DO NOT PROMOTE] Intelligence Online (Dec 24) flagged Beijing appointing a PLA-linked drone pioneer to lead an AI initiative; Sam Cooper's The Bureau (Dec 23) alleged CCP elite-capture operations in Canada (both logged at 0.0 weight).",
+          "source": "Intelligence Online / The Bureau / Desks 05 & 08 (2026-12-23/24)"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

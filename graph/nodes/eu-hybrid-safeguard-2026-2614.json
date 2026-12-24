@@ -4,9 +4,9 @@
   "type": "macro_pillar",
   "cluster": "wider_world",
   "created": "2026-11-26",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "plain_english_explainer": "This European Commission trade regulation imposes strict quantitative border caps on imported hybrid vehicles (HEVs, PHEVs, and MHEVs) entering the EU under WTO safeguard rules. It matters because it closes the major tariff loophole Chinese automakers used after Brussels levied up to 45% anti-subsidy duties on pure electric cars, blocking excess units outright rather than merely taxing them.",
-  "summary": "2026-12-11: French FM Jean-Noël Barrot warned Wang Yi in Beijing (Dec 10) that the EU's ~€1B/day China trade deficit is 'unsustainable' and pressed on Ukraine and Strait of Hormuz reopening; MOFCOM has still issued no retaliatory duties.",
+  "summary": "2026-12-24: EU requested WTO consultations over China's 7.4%–11.7% dairy duties while MOFCOM hosted an EU business roundtable; Rotterdam court dismissed JLR's copyright suit against BYD Ti7, but The Hague's EU-wide sales ban holds (CONFIRMED_ACTION).",
   "current": {
     "status": "ACTIVE (effective 2026-12-01): 191,780-unit 200-day hard quota live; MOFCOM withholding immediate retaliatory duties.",
     "eu_diplomacy": "French FM Barrot warned Wang Yi Dec 10 of 'unsustainable' €1B/day EU deficit; pressed on Ukraine & Hormuz"
@@ -23,8 +23,9 @@
         "byd"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-23",
-      "note_2026-12-23": "UNCHANGED ON RETALIATION (ACTIVE): No MOFCOM retaliatory duties in 36h; Dec 22 Wang Yi–Kaja Kallas call kept EU-China dialogue open (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-24",
+      "note_2026-12-23": "UNCHANGED ON RETALIATION (ACTIVE): No MOFCOM retaliatory duties in 36h; Dec 22 Wang Yi–Kaja Kallas call kept EU-China dialogue open (CONFIRMED_ACTION).",
+      "note_2026-12-24": "ACTIVE (UNCHANGED ON AUTO RETALIATION): No new MOFCOM auto duties; EU filed WTO dairy consultations while MOFCOM held EU business roundtable; Hague BYD Ti7 ban holds (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -39,6 +40,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-24",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "EU took China's dairy duties to WTO while MOFCOM courted EU firms; Rotterdam court dismissed JLR copyright suit vs BYD Ti7 but Hague EU sales ban remains.",
+      "sources": [
+        "European Commission (2026-12-21)",
+        "Global Times (2026-12-24)",
+        "Caixin Global (2026-12-23)"
+      ]
+    },
     {
       "date": "2026-12-23",
       "epistemic": "CONFIRMED_ACTION",
@@ -81,14 +93,6 @@
         "Arab News (2026-12-11)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-22",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "headline": "EU/Dutch leaders rebuke US MATCH Act while Brussels floats Japan/ROK auto alignment against Chinese EVs",
-      "detail": "Von der Leyen, Costa, and the Dutch government rebuked the US MATCH Act's 150-day DUV servicing ultimatum (Dec 22), while Brussels floated counting Japan/ROK auto parts as locally sourced if aligned against Chinese EV overcapacity (Japan Times, Dec 21).",
-      "source": "The Guardian / DW / FT / Japan Times (2026-12-21/22)"
     }
   ],
   "historical_summaries": [

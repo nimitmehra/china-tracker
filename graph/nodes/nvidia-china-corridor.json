@@ -4,9 +4,9 @@
   "type": "corridor_zone",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "plain_english_explainer": "This corridor encompasses US Commerce Department (BIS) export controls governing Nvidia's AI chips—from banned flagship Blackwell processors to contested H20/H200 licenses and overseas cloud rentals—and their spillover onto global partners like TSMC and ASML. It matters because every tightening or loophole in this policy corridor directly dictates both Chinese frontier AI compute access and the pace of Beijing's irreversible pivot to domestic silicon.",
-  "summary": "2026-12-23: S&P Global downgraded Nvidia to AA- (negative outlook) Dec 22 over Megaspeed/China-smuggling governance failures (CONFIRMED_ACTION), while Newsweek/Data Abyss/Strider documented thousands of PLA-linked tenders seeking restricted Nvidia chips for war-gaming and battlefield medicine (CORROBORATED_PATTERN).",
+  "summary": "2026-12-24: CBS News audit of 9M pages of stock filings exposed $512.1M in Chinese deals (2023–Aug 2026) for restricted Nvidia GPUs ($177.5M delivered, incl. Zhipu AI & Yovole); separately, Chinese clouds reportedly pledged $16B–$22B for 2M Intel 'Crescent Island' inference GPUs (CONFIRMED_ACTION / REPORTED).",
   "current": {
     "pla_tenders": "Strider/Jamestown: 304 PLA-linked Nvidia procurement projects (64 restricted GPUs + Jetson AGX Orin edge AI)",
     "policy_status": "White House confirmed 'no change' in US chip policy (2026-12-17)",
@@ -14,7 +14,10 @@
     "ndaa_status": "US House rejected $1.15T FY2027 NDAA (205–216) over Iran war funding, stalling AI Overwatch/Chip Security/MATCH Acts",
     "intel_hedging": "Non-binding >2M Intel Crescent Island commitments ($16B-$22B) reported 2026-12-22",
     "sp_credit_rating": "AA- (negative outlook, downgraded Dec 22 from AA over Megaspeed governance)",
-    "pla_tender_trail": "Data Abyss/Strider (2023-2026) documented thousands of PLA/university tenders for restricted Nvidia GPUs"
+    "pla_tender_trail": "Data Abyss/Strider (2023-2026) documented thousands of PLA/university tenders for restricted Nvidia GPUs",
+    "nvda_stock": "$140.81 (+4.36% 1D, +14.22% 1W, -14.69% 1M on 2026-12-23)",
+    "cbs_filings_audit": "23 contracts worth $512.1M ($177.5M delivered) for A100/H200/B300 in HK/CN/TW filings",
+    "intel_crescent_island": "Alibaba/ByteDance/Tencent reportedly pledged $16B–$22B for 2M LPDDR5X inference GPUs (REPORTED)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -30,7 +33,7 @@
     {
       "to": "smic",
       "type": "compute_wall_spillover",
-      "weight": 8.75,
+      "weight": 8.61,
       "directness": 1,
       "last_activated": "2026-12-15",
       "activation_count": 4,
@@ -39,7 +42,7 @@
     {
       "to": "deepseek",
       "type": "export_control_sliding_ceiling",
-      "weight": 6.9,
+      "weight": 6.79,
       "directness": 1,
       "last_activated": "2026-12-18",
       "activation_count": 3,
@@ -48,7 +51,7 @@
     {
       "to": "megaspeed-international",
       "type": "export_control_leakage",
-      "weight": 6.04,
+      "weight": 5.94,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 3,
@@ -56,6 +59,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-24",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "CBS News filings audit exposed $512.1M in Chinese deals for restricted Nvidia GPUs ($177.5M delivered); NVDA rebounded +4.36% to $140.81 on truce relief.",
+      "sources": [
+        "CBS News (2026-12-23)",
+        "market-data.json (2026-12-23)",
+        "The Elec (2026-12-24)"
+      ]
+    },
     {
       "date": "2026-12-23",
       "epistemic": "CONFIRMED_ACTION",
@@ -74,17 +88,6 @@
       "sources": [
         "Reuters (2026-12-19)",
         "Taipei Times (2026-12-19)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "Trump said Bessent and Lutnick resolved their China chip dispute (NVDA +2.50% to $141.22), while BIS drafted a Jan 2027 GPS-tracking rule and the US House stalled the $1.15T NDAA/statutory chip curbs.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Reuters (2026-12-19)",
-        "SCMP (2026-12-19)",
-        "CNBC (2026-12-18)"
       ],
       "significance": "high"
     }

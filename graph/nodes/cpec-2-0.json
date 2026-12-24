@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "plain_english_explainer": "CPEC is China's flagship Belt and Road overland corridor connecting Xinjiang to Pakistan's Arabian Sea port of Gwadar via highways, energy grids, and planned railways. Its \"CPEC 2.0\" rebrand shifts focus from debt-heavy infrastructure toward agriculture, IT, and Balochistan minerals, but it remains critical as a strategic bypass of the Malacca Strait and a barometer of Beijing's debt exposure in Islamabad.",
   "summary": "2026-12-20: US BIS blacklisted Pakistan's Quality Solutions (housed inside Rawalpindi's Nur Khan Airbase) alongside Chinese firms in its 51-entity update (CONFIRMED_ACTION); ML-1 financing and Chinese workforce triggers remain unchanged.",
   "current": {
@@ -23,15 +23,16 @@
         "shenzhou-24-suparco"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-23",
-      "note_2026-12-23": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No insurgent halt of Chinese CPEC workforces or bilateral ML-1 financing close; ISPR killed 20 militants in Kech/Harnai in reactive sweeps post-Reko Diq (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-24",
+      "note_2026-12-23": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No insurgent halt of Chinese CPEC workforces or bilateral ML-1 financing close; ISPR killed 20 militants in Kech/Harnai in reactive sweeps post-Reko Diq (CONFIRMED_ACTION).",
+      "note_2026-12-24": "WATCHING (UNCHANGED): No insurgent halt of Chinese CPEC workforces or bilateral ML-1 financing close in 36h; IMF warned Middle East war slowed Pakistan recovery & Khyber blast killed 14 (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "hangor-class-submarines",
       "type": "iron_brother_security",
-      "weight": 6.38,
+      "weight": 6.27,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -40,7 +41,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "space_diplomacy",
-      "weight": 6.38,
+      "weight": 6.27,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -49,7 +50,7 @@
     {
       "to": "reko-diq-balochistan-security",
       "type": "corridor_security_spillover",
-      "weight": 3.89,
+      "weight": 3.83,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 2,
@@ -88,14 +89,6 @@
         "The Current (2026-12-19)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-22",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "MEDIUM",
-      "headline": "Pakistan Railways Ministry splits $6.66B ML-1 upgrade into 5 phases with no bilateral financing close",
-      "detail": "Pakistan's Railways Ministry told parliament (Dec 21-22) the $6.66B ML-1 Karachi-Peshawar rail upgrade will be split into five phases, confirming no bilateral Chinese financing close yet.",
-      "source": "Dawn / Dunya News (2026-12-21/22)"
     }
   ],
   "historical_summaries": [
