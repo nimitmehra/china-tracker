@@ -4,7 +4,7 @@
   "type": "person",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "plain_english_explainer": "A 62-year-old UK-trained environmental scientist who rose from Tsinghua University President and Beijing Mayor to become Shanghai Communist Party Secretary and a sitting member of China's 24-seat Politburo. Because the Shanghai Party chief post is a traditional launching pad to China's supreme Politburo Standing Committee, his sudden purge jolts both 2027 succession math and foreign business confidence.",
   "summary": "Placed under formal CCDI investigation on 2026-11-24; Beijing ended the 13-day Shanghai Party Secretary vacancy on Dec 7–8 by dispatching Vice Premier Zhang Guoqing concurrently, while probe-expansion risk to municipal/Tsinghua technocrats remains open.",
   "current": {
@@ -22,9 +22,9 @@
         "xi-jinping"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-24",
-      "note_2026-12-23": "UNCHANGED ON FORMAL TRIGGER (WATCHING): Vice-Premier Zhang Guoqing remains concurrent Shanghai Party Secretary; no permanent replacement or expanded Shanghai/Tsinghua CCDI charges in 36h.",
-      "note_2026-12-24": "WATCHING (PARTIAL MUNICIPAL DELTA): Vice-Premier Zhang Guoqing remains concurrent Shanghai Party Secretary with no permanent replacement; Shanghai watchdog probed Shanghai Land Chair Huang Yongping Dec 23 (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-25",
+      "note_2026-12-24": "WATCHING (PARTIAL MUNICIPAL DELTA): Vice-Premier Zhang Guoqing remains concurrent Shanghai Party Secretary with no permanent replacement; Shanghai watchdog probed Shanghai Land Chair Huang Yongping Dec 23 (CONFIRMED_ACTION).",
+      "note_2026-12-25": "WATCHING (UNCHANGED): No permanent Shanghai Party Secretary named and no new municipal probes beyond Dec 23's Shanghai Land Chair Huang Yongping."
     }
   ],
   "top_edges": [

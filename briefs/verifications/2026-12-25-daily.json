@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-25",
+  "edition": "daily",
+  "status": "FLAG",
+  "claims_checked": 118,
+  "critical_issues": [],
+  "minor_issues": [
+    "Takeaway 4: Changed 'while auditing winter gaps on its Himalayan border roads' to 'while lawmakers demanded an audit of winter gaps on its Himalayan border roads' to accurately reflect that the parliamentary committee called for a quality audit rather than conducting one.",
+    "Card 9 (Space): Changed 'four space-station supply flights' to 'four space-station crew and cargo flights' because the four Tiangong upkeep flights include two crewed Shenzhou missions (Shenzhou-25/26) and two cargo ships (Tianzhou-11, Qingzhou-1).",
+    "Markets Table (USD/CNY): Clarified 'guide its daily fix weaker at 6.7004' to 'guide its daily fix weaker than market trading at 6.7004' so readers do not confuse the weaker-than-spot lean against appreciation with the prior day's fix (6.7040).",
+    "Markets Table (China 10Y Bond Yield): Replaced '-348 bps' with '-3.48 percentage points' for plain-English clarity.",
+    "Subtitle: Replaced 'GPU smuggling' with 'AI-chip smuggling' for plain-English consistency with Takeaway 2."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9.2,
+  "word_count": 3452,
+  "render_stats": {
+    "total_words": 3443,
+    "total_points": 14,
+    "max_point_words": 174,
+    "market_rows": 9,
+    "critical_lint_count": 0,
+    "warning_lint_count": 1
+  },
+  "elapsed_s": 489.9
+}

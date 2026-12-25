@@ -4,12 +4,14 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "plain_english_explainer": "CMEC is China's strategic corridor linking landlocked Yunnan province to the Bay of Bengal via oil-gas pipelines, planned railways, and the Kyaukphyu deep-sea port and Special Economic Zone in Myanmar's Rakhine State. It gives Beijing vital Indian Ocean access bypassing the Malacca Strait, making Myanmar's civil war a direct threat to Chinese energy security.",
-  "summary": "2026-12-12: Mandalay anti-junta fighters (Myingyan PDF) destroyed a regime guard post protecting a China–Myanmar oil/gas pipeline offtake station near Taung Tha (Irrawaddy, REPORTED), triggering junta airstrikes; no Arakan Army breach at Kyaukphyu.",
+  "summary": "2026-12-25: Myanmar junta chief Min Aung Hlaing set to visit Guilin Dec 27-29 for 5th LMC Leaders' Meeting (CONFIRMED_ACTION); Naypyitaw reportedly rejected full statehood for China-linked UWSA, offering 'Union Territory' status instead (REPORTED).",
   "current": {
     "status": "In early Nov 2026, Chinese Foreign Minister Wang Yi pressed junta Investment Minister Aung Kyaw Hoe to accelerate CMEC and protect Chinese assets even as the Arakan Army encircles Kyaukphyu.",
-    "inland_security": "Myingyan PDF destroyed junta guard post at China–Myanmar pipeline offtake near Taung Tha (Irrawaddy, Dec 11, REPORTED)"
+    "inland_security": "Myingyan PDF destroyed junta guard post at China–Myanmar pipeline offtake near Taung Tha (Irrawaddy, Dec 11, REPORTED)",
+    "guilin_lmc_visit": "Min Aung Hlaing visiting Guilin Dec 27-29 for 5th LMC Leaders' Meeting",
+    "uwsa_friction": "Junta reportedly rejected Wa statehood, proposing 'Union Territory' status (The Irrawaddy, Dec 24, REPORTED)"
   },
   "active_triggers": [
     {
@@ -22,9 +24,9 @@
         "chinese-ior-dual-use-survey-fleet"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-24",
-      "note_2026-12-23": "UNCHANGED ON ARAKAN ARMY / RAKHINE BREACH (WATCHING): No AA breach of Kyaukphyu port or Rakhine pipelines in 36h; Naypyitaw trade expo flopped and fighting flared in Southern Shan (CONFIRMED_ACTION).",
-      "note_2026-12-24": "WATCHING (UNCHANGED): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines in 36h; junta declared 36h Christmas ceasefire and scam kingpin Su Yuanmiao reached US custody (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-25",
+      "note_2026-12-24": "WATCHING (UNCHANGED): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines in 36h; junta declared 36h Christmas ceasefire and scam kingpin Su Yuanmiao reached US custody (CONFIRMED_ACTION).",
+      "note_2026-12-25": "WATCHING (UNCHANGED): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines in 36h; Min Aung Hlaing set for Dec 27-29 Guilin LMC summit (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -39,6 +41,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-25",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Min Aung Hlaing confirmed for Dec 27-29 Guilin LMC summit; junta reportedly rejected UWSA statehood for 'Union Territory' status.",
+      "sources": [
+        "The Irrawaddy (2026-12-24)",
+        "PRC MFA / gov.cn (2026-12-24)"
+      ]
+    },
     {
       "date": "2026-12-23",
       "epistemic": "CONFIRMED_ACTION",
@@ -66,36 +78,22 @@
         "The Irrawaddy (2026-12-18/19)"
       ],
       "significance": "low"
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "US DOJ indicted & OFAC sanctioned Chinese national Wu Huagang and Laos Mobile Communications for bridging telecom/VPNs into Myanmar's Tai Chang scam hubs; Myanmar topped 2026 Global Conflict Index.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "US DOJ (2026-12-15)",
-        "The Record (2026-12-16)",
-        "The Irrawaddy (2026-12-15)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-22",
-      "epistemic": "REPORTED",
-      "significance": "MEDIUM",
-      "headline": "Myanmar junta still blocking Chinese cargos in northern Shan despite Min Aung Hlaing's Dec 15 pledge",
-      "detail": "The Irrawaddy (Dec 21) reported regime forces continue blocking and seizing Chinese cargos at Muse gates (Nandaw, Sinphyu) to recapture customs taxes despite Min Aung Hlaing's Dec 15 trade-reopening pledge.",
-      "source": "The Irrawaddy (2026-12-21)"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
-      "summary": "Mandalay resistance fighters destroyed a junta guard post protecting a China–Myanmar pipeline offtake station near Taung Tha, triggering airstrikes (REPORTED; no confirmed flow halt).",
+      "summary": "Thai immigration detained ULA/Arakan Army second vice-chairman Kyaw Han in Bangkok on Dec 5 (reported Dec 8) on a Myanmar junta warrant; Czech refugee status complicates extradition while raising dipl",
       "signal_count": 1
     },
     {
       "period": "2026-12",
-      "summary": "Thai immigration detained ULA/Arakan Army second vice-chairman Kyaw Han in Bangkok on Dec 5 (reported Dec 8) on a Myanmar junta warrant; Czech refugee status complicates extradition while raising dipl",
+      "summary": "US DOJ indicted & OFAC sanctioned Chinese national Wu Huagang and Laos Mobile Communications for bridging telecom/VPNs into Myanmar's Tai Chang scam hubs; Myanmar topped 2026 Globa",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "Myanmar junta still blocking Chinese cargos in northern Shan despite Min Aung Hlaing's Dec 15 pledge",
       "signal_count": 1
     }
   ]

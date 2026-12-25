@@ -4,14 +4,15 @@
   "type": "geopolitical_arena",
   "cluster": "wider_world",
   "created": "2026-12-12",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-25",
   "plain_english_explainer": "After years of diplomatic freeze over Hong Kong, Xinjiang, and espionage allegations, the UK Labour government is pursuing a pragmatic 'guardrails plus engagement' reset with Beijing ahead of the 55th anniversary of ambassadorial ties in 2027. While London seeks trade, AI, finance, and climate stability to hedge US tariff volatility, British intelligence still flags Chinese-funded university research, creating a sharp gap between Beijing's cooperative rhetoric and London's cautious deconfliction posture.",
-  "summary": "2026-12-23: Jailed Apple Daily founder Jimmy Lai (79, UK citizen) was hospitalized at Queen Mary Hospital under heavy tactical police guard; Beijing's MFA rejected US humanitarian-parole and UK release demands, pressuring the post-G20 UK–China thaw (CONFIRMED_ACTION).",
+  "summary": "2026-12-25: UK lawmakers urged PM Andy Burnham (The Times, Dec 24) to cancel his China visit unless hospitalized Apple Daily founder Jimmy Lai is freed, while US officials renewed humanitarian release calls; Beijing/HK rejected calls as 'foreign interference' (CONFIRMED_ACTION).",
   "current": {
     "diplomatic_status": "UK NSA Jonathan Powell met FM Wang Yi in Beijing (2026-12-11) ahead of Miami G20",
     "defense_dialogue": "UK–China Defense Strategic Dialogue held 2026-12-11; London stresses routine deconfliction only",
     "security_friction": "UK intelligence flagged Chinese-funded university research the same week",
-    "jimmy_lai_status": "Hospitalized at Queen Mary Hospital under tactical police guard (Dec 21-23); MFA rejected US/UK release calls Dec 23"
+    "jimmy_lai_status": "Hospitalized at Queen Mary Hospital under tactical police guard (Dec 21-23); MFA rejected US/UK release calls Dec 23",
+    "jimmy_lai_tripwire": "UK lawmakers urged PM Burnham to cancel China visit unless hospitalized Jimmy Lai is freed (Dec 24)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -45,6 +46,16 @@
   ],
   "recent_signals": [
     {
+      "date": "2026-12-25",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "UK lawmakers urged PM Andy Burnham to cancel his China visit unless hospitalized Jimmy Lai is freed; Beijing rejected calls as foreign interference.",
+      "sources": [
+        "The Times (2026-12-24)",
+        "SCMP (2026-12-24)"
+      ]
+    },
+    {
       "date": "2026-12-23",
       "epistemic": "CONFIRMED_ACTION",
       "significance": "high",
@@ -74,18 +85,13 @@
         "Newswav / Investing.com (2026-12-12)"
       ],
       "significance": "high"
-    },
+    }
+  ],
+  "historical_summaries": [
     {
-      "date": "2026-12-11",
-      "headline": "UK NSA Jonathan Powell met FM Wang Yi in Beijing and UK–China defense ministries held a Defense Strategic Dialogue; Beijing framed talks as expanding defense cooperation while London downplayed them as routine deconfliction with no binding commitments.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SCMP (2026-12-12)",
-        "The Straits Times (2026-12-11)",
-        "China Daily (2026-12-11)",
-        "Anadolu Agency (2026-12-11)"
-      ],
-      "significance": "high"
+      "period": "2026-12",
+      "summary": "UK NSA Jonathan Powell met FM Wang Yi in Beijing and UK–China defense ministries held a Defense Strategic Dialogue; Beijing framed talks as expanding defense cooperation while Lond",
+      "signal_count": 1
     }
   ]
 }

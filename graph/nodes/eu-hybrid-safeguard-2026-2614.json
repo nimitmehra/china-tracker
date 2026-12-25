@@ -4,7 +4,7 @@
   "type": "macro_pillar",
   "cluster": "wider_world",
   "created": "2026-11-26",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "plain_english_explainer": "This European Commission trade regulation imposes strict quantitative border caps on imported hybrid vehicles (HEVs, PHEVs, and MHEVs) entering the EU under WTO safeguard rules. It matters because it closes the major tariff loophole Chinese automakers used after Brussels levied up to 45% anti-subsidy duties on pure electric cars, blocking excess units outright rather than merely taxing them.",
   "summary": "2026-12-24: EU requested WTO consultations over China's 7.4%–11.7% dairy duties while MOFCOM hosted an EU business roundtable; Rotterdam court dismissed JLR's copyright suit against BYD Ti7, but The Hague's EU-wide sales ban holds (CONFIRMED_ACTION).",
   "current": {
@@ -23,9 +23,9 @@
         "byd"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-24",
-      "note_2026-12-23": "UNCHANGED ON RETALIATION (ACTIVE): No MOFCOM retaliatory duties in 36h; Dec 22 Wang Yi–Kaja Kallas call kept EU-China dialogue open (CONFIRMED_ACTION).",
-      "note_2026-12-24": "ACTIVE (UNCHANGED ON AUTO RETALIATION): No new MOFCOM auto duties; EU filed WTO dairy consultations while MOFCOM held EU business roundtable; Hague BYD Ti7 ban holds (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-25",
+      "note_2026-12-24": "ACTIVE (UNCHANGED ON AUTO RETALIATION): No new MOFCOM auto duties; EU filed WTO dairy consultations while MOFCOM held EU business roundtable; Hague BYD Ti7 ban holds (CONFIRMED_ACTION).",
+      "note_2026-12-25": "ACTIVE (UNCHANGED ON AUTO RETALIATION): No new MOFCOM auto retaliatory duties in 36h."
     }
   ],
   "top_edges": [
@@ -82,23 +82,17 @@
         "ISI Markets (2026-12-18)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-12-11",
-      "headline": "French FM Jean-Noël Barrot warned Wang Yi in Beijing (Dec 10) that the EU's ~€1B/day China deficit is 'unsustainable' and urged Ukraine restraint and Hormuz reopening; no MOFCOM retaliatory duties.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SCMP (2026-12-11)",
-        "Lianhe Zaobao (2026-12-10)",
-        "Arab News (2026-12-11)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
       "summary": "Polish PM Donald Tusk and German FM Johann Wadephul arrived in Beijing (Dec 7–9) linking EU–China trade/tariffs to Ukraine peace leverage; no MOFCOM retaliation to Dec 1 hybrid cap or Dec 4 tyre dutie",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "French FM Jean-Noël Barrot warned Wang Yi in Beijing (Dec 10) that the EU's ~€1B/day China deficit is 'unsustainable' and urged Ukraine restraint and Hormuz reopening; no MOFCOM re",
       "signal_count": 1
     }
   ]

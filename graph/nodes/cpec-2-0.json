@@ -4,13 +4,15 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "plain_english_explainer": "CPEC is China's flagship Belt and Road overland corridor connecting Xinjiang to Pakistan's Arabian Sea port of Gwadar via highways, energy grids, and planned railways. Its \"CPEC 2.0\" rebrand shifts focus from debt-heavy infrastructure toward agriculture, IT, and Balochistan minerals, but it remains critical as a strategic bypass of the Malacca Strait and a barometer of Beijing's debt exposure in Islamabad.",
-  "summary": "2026-12-20: US BIS blacklisted Pakistan's Quality Solutions (housed inside Rawalpindi's Nur Khan Airbase) alongside Chinese firms in its 51-entity update (CONFIRMED_ACTION); ML-1 financing and Chinese workforce triggers remain unchanged.",
+  "summary": "2026-12-25: Pakistan set a May 2027 bid deadline to privatize 3 state power distributors (Discos) under its $7B IMF program (affecting CPEC power arrears), while the Dec 24 Khyber Bara funeral suicide blast toll topped 20 killed (CONFIRMED_ACTION).",
   "current": {
     "status": "In Nov 2026, Beijing rolled over $4 billion in Pakistani loans to maintain liquidity while Gwadar underutilization, ML-1 financing delays, and Balochistan insurgent threats keep physical expansion stalled.",
     "us_pakistan_hedge": "FM Aurangzeb signaled imminent US tariff/trade & critical-minerals pact (2026-12-10)",
-    "imf_disbursement": "$1.2B approved Dec 12 ($1B EFF + $205M RSF; ~$6B total disbursed)"
+    "imf_disbursement": "$1.2B approved Dec 12 ($1B EFF + $205M RSF; ~$6B total disbursed)",
+    "disco_privatization": "May 2027 bid deadline for 3 state power distributors under $7B IMF program (Dec 24-25)",
+    "security_toll": "Khyber Bara funeral suicide blast toll rose past 20 killed, 30 injured (Dec 25)"
   },
   "active_triggers": [
     {
@@ -23,9 +25,9 @@
         "shenzhou-24-suparco"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-24",
-      "note_2026-12-23": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No insurgent halt of Chinese CPEC workforces or bilateral ML-1 financing close; ISPR killed 20 militants in Kech/Harnai in reactive sweeps post-Reko Diq (CONFIRMED_ACTION).",
-      "note_2026-12-24": "WATCHING (UNCHANGED): No insurgent halt of Chinese CPEC workforces or bilateral ML-1 financing close in 36h; IMF warned Middle East war slowed Pakistan recovery & Khyber blast killed 14 (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-25",
+      "note_2026-12-24": "WATCHING (UNCHANGED): No insurgent halt of Chinese CPEC workforces or bilateral ML-1 financing close in 36h; IMF warned Middle East war slowed Pakistan recovery & Khyber blast killed 14 (CONFIRMED_ACTION).",
+      "note_2026-12-25": "WATCHING (UNCHANGED): No insurgent halt of Chinese CPEC workforces or ML-1 financing close in 36h; May 2027 Disco privatization set & Khyber toll topped 20 (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -58,6 +60,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-25",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Pakistan set May 2027 IMF-mandated Disco privatization bids; Khyber Bara funeral blast toll topped 20 killed.",
+      "sources": [
+        "Dawn (2026-12-25)",
+        "Xinhua (2026-12-25)"
+      ]
+    },
     {
       "date": "2026-12-23",
       "epistemic": "CONFIRMED_ACTION",

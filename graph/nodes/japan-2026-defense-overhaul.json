@@ -4,24 +4,22 @@
   "type": "geopolitical_flashpoint",
   "cluster": "wider_world",
   "created": "2026-12-18",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "plain_english_explainer": "On December 18, 2026, Japanese Prime Minister Sanae Takaichi's Cabinet formally approved revised national security documents committing ¥66.3 trillion (~$411 billion, a 54% jump) over five years starting FY2027. Drawing on Ukraine war lessons, Tokyo is funding civilian-factory munitions conversion, mass autonomous drones, coastal standoff missiles, vertical-launch missile submarines, and a 2027 decision track on nuclear-powered submarines. It is Japan's largest military buildup since WWII and directly complicates PLA Navy breakout through the First Island Chain around Taiwan.",
-  "summary": "2026-12-24: PM Takaichi's government unveiled a 67% 5-year Japan Coast Guard budget surge to ~¥500B by FY2031 (patrol ships + air/surface/underwater drones) to counter CCG Senkaku patrols, while Beijing staged an east-of-Taiwan MSA drill over Japan–Philippines EEZ talks (CONFIRMED_ACTION).",
+  "summary": "2026-12-25: Japan agreed to hike 5-year US troop host-nation support >50% to a record ¥1.66T ($10.25B) for FY2027-2031; Beijing protested Tokyo court's suspended sentence for an ex-GSDF embassy intruder while fining 2 Japanese units $77.3M over gallium (CONFIRMED_ACTION).",
   "current": {
-    "budget_5yr": "¥66.3 trillion (~$411B, +54% over prior block, toward ~3% GDP)",
-    "effective_window": "FY2027–FY2031",
     "key_capabilities": "VLS missile subs, coastal standoff missiles, mass drones, civilian-factory munitions conversion, 2027 nuclear-sub decision track",
     "beijing_reaction": "Xinhua/MFA/Global Times condemned as 'remilitarization' abandoning pacifist constitution",
     "dibs_target": "Y1T ($6.2B) annual arms exports by FY2035 (18x 2024), 75% domestic production",
-    "jcg_budget_surge": "~67% 5-year increase to ~¥500B by FY2031 (drones + large patrol ships)"
+    "jcg_budget_surge": "~67% 5-year increase to ~¥500B by FY2031 (drones + large patrol ships)",
+    "us_host_nation_support": "¥1.66T ($10.25B) for FY2027-2031 (+>50% vs ~¥1.05-1.1T), funding base resilience & USFJ joint HQ (Dec 25)"
   },
   "active_triggers": [
     {
       "condition": "Japan formally approves nuclear-powered submarine acquisition in FY2027 or deploys long-range counterstrike missiles to southwestern islands facing Taiwan",
       "status": "watching",
-      "last_checked": "2026-12-24",
-      "note_2026-12-23": "UNCHANGED ON NUCLEAR SUBS/MISSILES (WATCHING): No nuclear-sub approval or southwestern missile deployment in 36h; Beijing fined two Japanese-invested plants RMB 519M over gallium exports (CONFIRMED_ACTION).",
-      "note_2026-12-24": "WATCHING (UNCHANGED ON NUCLEAR SUBS/MISSILES): No nuclear-sub approval or southwestern missile deployment; Tokyo unveiled 67% 5-year JCG budget surge to ~¥500B by FY2031 (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-25",
+      "note_2026-12-25": "WATCHING (ALLIANCE DELTA): No nuclear-sub approval or southwestern missile deployment; Tokyo hiked 5-year US troop host-nation support >50% to record ¥1.66T ($10.25B) on Dec 25 (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -53,21 +51,18 @@
       "context": "CONFIRMED_ACTION (+1.5): Japan's counterstrike missiles and VLS subs directly complicate PLAN Fujian breakout."
     }
   ],
-  "signals": [
-    {
-      "date": "2026-12-18",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "headline": "Japan Cabinet approves ¥66.3T ($411B) five-year defense overhaul targeting PLA & Taiwan contingencies",
-      "detail": "PM Takaichi's Cabinet approved revised NSS/NDS/DBP (+54% starting FY2027), funding wartime factory conversion, mass drones, coastal standoff missiles, VLS missile subs, and a 2027 nuclear-sub decision track; Beijing denounced it as revived militarism.",
-      "sources": [
-        "CNA (2026-12-18)",
-        "Xinhua (2026-12-18)",
-        "The Defense Post (2026-12-18)"
-      ]
-    }
-  ],
   "recent_signals": [
+    {
+      "date": "2026-12-25",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Japan hiked 5-year US troop host-nation support >50% to record ¥1.66T ($10.25B) for FY2027-2031; Beijing protested Tokyo embassy-intruder verdict.",
+      "sources": [
+        "Al Jazeera (2026-12-25)",
+        "The Straits Times (2026-12-25)",
+        "The Japan Times (2026-12-24)"
+      ]
+    },
     {
       "date": "2026-12-24",
       "epistemic": "CONFIRMED_ACTION",
@@ -77,26 +72,6 @@
         "Nippon.com (2026-12-24)",
         "Financial News KR (2026-12-24)",
         "SCMP (2026-12-24)"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "Beijing escalated mineral coercion against Tokyo with RMB 519M ($77.3M) MOFCOM gallium fines on Shin-Etsu and Ganzhou Santoku plants in China.",
-      "sources": [
-        "China Daily (2026-12-23)",
-        "The Independent (2026-12-23)"
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "detail": "Beijing protested Japan-Taiwan high-tech pact as China Daily urged curbing Japan's remilitarization; Nov China customs data showed rare-earth magnet exports to Japan plunged -34.5% MoM (140.61t) amid bilateral defense friction.",
-      "sources": [
-        "China Daily (2026-12-21)",
-        "SCMP / China Customs (2026-12-21)"
       ]
     }
   ]

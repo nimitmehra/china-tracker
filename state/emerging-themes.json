@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,24 +13,24 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-24",
-      "brief_appearances_14d": 27,
+      "last_seen": "2026-12-25",
+      "brief_appearances_14d": 28,
       "urgency": "high",
       "summary": "MAC barred Shanghai TAO leaders ahead of Dec 16 Twin-City Forum; Taiwan Democracy Foundation tightened >NT$1M grant vetting over KMT Chair Cheng Li-wun's China-trip bid amid KMT 'red, not blue' revolt (CONFIRMED_ACTION).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race.",
-      "latest_development": "Trump walked back 'made in China' chip slip; Taipei set Jan 26 NT$10,000 handout; KMT–TPP held joint Justice Vigils; China launched 2nd east-of-Taiwan MSA drill + 23 PLA sorties (CONFIRMED_ACTION)."
+      "latest_development": "Newly elected mayors and councils took office Dec 25 (DPP held Kaohsiung council; KMT-TPP aligned in Taipei); MAC rejected '1C2S' as 4 CCG cutters intruded into Kinmen restricted waters (CONFIRMED_ACTION)."
     },
     {
       "id": "iran-us-conflict-china-oil-sanctions",
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-24",
-      "brief_appearances_14d": 25,
+      "last_seen": "2026-12-25",
+      "brief_appearances_14d": 26,
       "urgency": "high",
       "summary": "US Treasury Sec. Bessent declared Dec 12 the naval blockade halted Iranian crude exports to China (corroborated by Iran International: loadings stopped post-Oct, non-oil trade -70% YoY); Brent plunged -7.92% 1D to $83.04/bbl as Iran's president signaled readiness to end the war (CONFIRMED_ACTION).",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions.",
-      "latest_development": "US leaders ruled out immediate Iran escalation, sending Brent -2.81% to $88.10 and US NatGas -12.90% to $3.086 (CONFIRMED_ACTION)."
+      "latest_development": "Trump touted US naval blockade squeezing Iranian seaborne oil to near-zero (Dec 24, REPORTED), forcing China onto reserves and alternative suppliers; Brent held $90.80 (+0.17%)."
     },
     {
       "id": "china-antitrust-foreign-mncs",
@@ -315,7 +315,7 @@
     {
       "id": "mss-cgtri-academic-espionage",
       "title": "MI5/Reuters CGTRI Academic Espionage & US Senate $312B Cartel-Laundering Nexus",
-      "status": "event_section",
+      "status": "retired",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
       "brief_appearances_14d": 1,
@@ -326,7 +326,7 @@
     {
       "id": "shandong-yanggu-heating-failure",
       "title": "Shandong Yanggu County Coal-to-Clean-Heat Outage (100,000+ Freezing)",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
       "brief_appearances_14d": 1,
@@ -337,7 +337,7 @@
     {
       "id": "novatek-china-lng-pivot",
       "title": "Russia's Novatek Redirecting Yamal LNG to China Ahead of EU Jan 1 Ban",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
       "brief_appearances_14d": 1,
@@ -585,12 +585,12 @@
       "title": "Japan ¥66.3T ($411B) FY2027–2031 Defense Overhaul",
       "status": "event_section",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-24",
-      "brief_appearances_14d": 6,
+      "last_seen": "2026-12-25",
+      "brief_appearances_14d": 7,
       "urgency": "high",
       "summary": "PM Takaichi's Cabinet formally approved Japan's ¥66.3T ($411B, +54%) 5-year defense buildup (VLS missile subs, coastal standoff missiles, mass drones, wartime factory conversion, 2027 nuclear-sub decision track; CONFIRMED_ACTION).",
       "china_angle": "Largest Japanese military buildup since WWII directly complicates PLAN First Island Chain breakout around Taiwan.",
-      "latest_development": "Tokyo unveiled 67% 5-year Japan Coast Guard budget surge to ~¥500B by FY2031; Beijing staged east-of-Taiwan MSA drill over Japan–Philippines EEZ talks (CONFIRMED_ACTION)."
+      "latest_development": "Japan hiked 5-year US troop host-nation support >50% to record ¥1.66T ($10.25B) for FY2027-2031 while Beijing fined 2 Japanese units $77.3M over gallium (CONFIRMED_ACTION)."
     },
     {
       "id": "philippines-sara-duterte-ouster",
@@ -669,12 +669,12 @@
       "title": "US House Stalls $1.15T FY2027 NDAA Over Iran War, Jeopardizing China Chip Curbs",
       "status": "event_section",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-24",
-      "brief_appearances_14d": 5,
+      "last_seen": "2026-12-25",
+      "brief_appearances_14d": 6,
       "urgency": "high",
       "summary": "US House voted 205–216 against the $1.15T FY2027 NDAA over Iran war funding, stalling embedded bipartisan China chip bills (AI Overwatch, Chip Security, MATCH Acts) (CONFIRMED_ACTION).",
       "china_angle": "Leaves US chip-tracking and allied-equipment curbs as reversible executive rules rather than permanent statutes.",
-      "latest_development": "ASML lobbied Washington against MATCH Act DUV servicing ban; Japan METI proposed 2027 cloud-compute export controls; CBS exposed $512.1M in Nvidia China filings (CONFIRMED_ACTION)."
+      "latest_development": "Trump confirmed Dec 24 he will sign the Export Controls Modernization Act of 2026 (selective 'elite' tech enforcement); Beijing vowed 'resolute countermeasures' as A-shares hit a 2-month low (CONFIRMED_ACTION)."
     },
     {
       "id": "waico-shanghai-ai-org",
@@ -855,6 +855,30 @@
       "summary": "Late Dec 23 explosion at Dexin Chemical Co. in Yuncheng, Shanxi killed at least 2, left 5 missing, forced 1,000+ evacuations, and led police to detain 3 executives (CONFIRMED_ACTION).",
       "china_angle": "High-profile inland chemical disasters typically trigger nationwide pre-Lunar New Year industrial-safety sweeps.",
       "latest_development": "Rescue ongoing and 3 plant executives detained (Dec 24)."
+    },
+    {
+      "id": "harbin-diseased-pork-scandal",
+      "title": "Harbin Diseased Pork Scandal, Central Supervision & Censorship",
+      "status": "watching",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Following The Paper's exposé of Harbin slaughterhouses processing dying pigs with forged ear tags, the State Council placed the case under special supervision (60 criminal detentions, 5 officials under liuzhi) while censors scrubbed reporting (CONFIRMED_ACTION).",
+      "china_angle": "Hits ahead of Lunar New Year pork demand, reviving 2008 melamine-style public distrust in local regulatory oversight.",
+      "latest_development": "60 criminal detentions, 15 arrests, 5 officials under liuzhi, and mainland article scrubbing documented Dec 24-25 (CONFIRMED_ACTION)."
+    },
+    {
+      "id": "china-ukraine-microjet-curbs",
+      "title": "China's Mini Jet-Engine Curbs Squeezing Ukrainian Drone Makers",
+      "status": "watching",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Ukrainian officials and drone makers report Beijing's Nov 2026 controls on miniature turbojet engines block bulk Ukrainian orders and NATO-country payments while Russian buyers continue overland sourcing (REPORTED).",
+      "china_angle": "Illustrates asymmetric dual-use export enforcement bottlenecking Ukraine's high-speed interceptor drone production.",
+      "latest_development": "FT scoop (syndicated Dec 24-25) detailed customs blocks on 1,000-unit Ukrainian orders and NATO payment rejections (REPORTED)."
     }
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "id": "lancang-mekong-cooperation-2-0",
+  "name": "Lancang-Mekong Cooperation (LMC 2.0) Summit & Myanmar Diplomacy",
+  "type": "regional_institution",
+  "cluster": "sasia_influence",
+  "created": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "plain_english_explainer": "The Lancang-Mekong Cooperation (LMC) is Beijing's 10-year-old regional forum linking China with Myanmar, Thailand, Laos, Cambodia, and Vietnam around cross-border trade, hydropower, and connectivity. Hosting Myanmar's ASEAN-barred junta chief Min Aung Hlaing at the 5th LMC Leaders' Meeting in Guilin gives Naypyitaw rare multilateral legitimacy while preserving Beijing's leverage over northern Shan border trade and the CMEC corridor.",
+  "summary": "2026-12-25: Myanmar junta chief Min Aung Hlaing will visit Guilin, China (Dec 27-29) for the 5th LMC Leaders' Meeting co-chaired by Premier Li Qiang and Thai PM Anutin Charnvirakul under Beijing's 'LMC 2.0' connectivity agenda (CONFIRMED_ACTION).",
+  "current": {
+    "summit": "5th LMC Leaders' Meeting, Guilin (Guangxi), Dec 27-29, 2026",
+    "co_chairs": "Chinese Premier Li Qiang & Thai PM Anutin Charnvirakul",
+    "myanmar_angle": "Min Aung Hlaing attends despite ASEAN summit ban; northern Shan border-trade friction unresolved"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "cmec-kyaukphyu",
+      "type": "regional_legitimacy_leverage",
+      "weight": 2.0,
+      "directness": 1,
+      "last_activated": "2026-12-25",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): Guilin LMC 2.0 summit grants Min Aung Hlaing multilateral legitimacy while reinforcing Beijing's CMEC leverage."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-25",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Myanmar junta chief Min Aung Hlaing confirmed for Dec 27-29 Guilin 5th LMC Leaders' Meeting co-chaired by Premier Li Qiang.",
+      "sources": [
+        "The Irrawaddy (2026-12-24)",
+        "PRC MFA / gov.cn (2026-12-24)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

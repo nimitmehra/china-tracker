@@ -4,27 +4,23 @@
   "type": "arena",
   "cluster": "wider_world",
   "created": "2026-11-29",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "plain_english_explainer": "Taiwan's domestic electoral balance between the independence-leaning Democratic Progressive Party (DPP) and the Beijing-friendly Kuomintang (KMT) directly shapes Beijing's cross-strait coercion versus United Front outreach. It matters because local mayoral races serve as a mid-term referendum ahead of the 2028 presidential election, while energy votes determine Taiwan's resilience against a potential PLA blockade.",
-  "summary": "2026-12-24: Trump walked back his 'made in China' chip slip ('it all comes out of Taiwan'), Taipei set Jan 26 for NT$10,000 handouts, KMT–TPP held joint 'Justice Vigils' over a commuted death sentence, and TAO/MAC clashed on PRC 'successor state' claims alongside 23 PLA sorties (CONFIRMED_ACTION).",
+  "summary": "2026-12-25: Taiwan's post-election local mayors and councils took office Dec 25 (DPP held Kaohsiung council; KMT-TPP cooperated in Taipei); MAC rejected Beijing's 'one country, two systems' pitch and rebutted TAO's WWII succession claim as 4 CCG cutters intruded into Kinmen restricted waters (CONFIRMED_ACTION).",
   "current": {
-    "by_elections": "KMT & DPP mobilized for 8 March 2027 legislative by-elections; Taiwan mandated 4-yr reservist training",
-    "lithuania_friction": "MOFA defended €21M investment as Vilnius weighed renaming 'Taiwanese Representative Office'",
-    "pla_daily_sorties": "0 aircraft, 5 PLAN warships + 1 official vessel (24h ending 6 a.m. Dec 20)",
-    "legislature": "KMT decoupled NT$235.7B for universal NT$10,000 cash handout (Dec 18)",
     "opposition_2028": "KMT-TPP exploring 2028 joint ticket (late-Mar 2027 deadline); TPP SG Chou Yu-hsiu named New Taipei deputy mayor",
     "tpp_leadership": "Huang Kuo-chang ratified as TPP chair through Dec 31, 2030 (6,141 votes, unopposed)",
     "naval_upgrade": "ROCS Chen De unveiled with 8-cell domestic Hua Yang VLS (32 Sea Sword II SAMs)",
-    "pla_tempo": "17 PLA aircraft (14 median-line crossings) + 6 PLAN ships in 24h ending 06:00 Dec 23"
+    "pla_tempo": "17 PLA aircraft (14 median-line crossings) + 6 PLAN ships in 24h ending 06:00 Dec 23",
+    "local_inaugurations": "Mayors/councils sworn in Dec 25 (DPP kept Kaohsiung council; KMT-TPP aligned in Taipei); MAC rejected '1C2S'"
   },
   "active_triggers": [
     {
       "condition": "Beijing announces new cross-strait trade/ECFA tariff suspensions or large-scale Joint Sword encirclement drills explicitly tied to Taiwan's post-election political trajectory",
       "status": "watching",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "note": "No new ECFA tariff cuts or Joint Sword drill; CCG Zhujiajian patrolled east of Taiwan (Nov 30) while PLA air sorties dropped near zero (0 Nov 29; 3 Nov 30).",
-      "note_2026-12-23": "UNCHANGED ON ECFA/KINETIC RED-LINES (WATCHING): No ECFA suspensions or Joint Sword drills; PLA resumed 17 sorties/6 ships, Taiwan unveiled Hua Yang VLS frigate, TPP ratified Huang Kuo-chang through 2030 (CONFIRMED_ACTION).",
-      "note_2026-12-24": "WATCHING (UNCHANGED ON ECFA/KINETIC RED-LINES): No ECFA suspensions or Joint Sword drills; 23 PLA sorties + east-of-Taiwan MSA drill; Trump walked back chip remark; Taipei set Jan 26 NT$10,000 handout (CONFIRMED_ACTION)."
+      "note_2026-12-25": "WATCHING (INAUGURATION DELTA): No ECFA suspensions or Joint Sword drills; Dec 25 local inaugurations completed alongside MAC's '1C2S' rebuttal and 4-cutter Kinmen intrusion (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -58,6 +54,17 @@
   ],
   "recent_signals": [
     {
+      "date": "2026-12-25",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Taiwan local governments took office Dec 25 (KMT-TPP aligned in Taipei, DPP held Kaohsiung); MAC rejected 'one country, two systems' and rebutted TAO's WWII claim.",
+      "sources": [
+        "Taiwan News (2026-12-25)",
+        "Taipei Times (2026-12-24)",
+        "Radio Taiwan International (2026-12-24)"
+      ]
+    },
+    {
       "date": "2026-12-24",
       "epistemic": "CONFIRMED_ACTION",
       "significance": "medium",
@@ -67,33 +74,7 @@
         "Taipei Times (2026-12-23)",
         "RTI (2026-12-23)"
       ]
-    },
-    {
-      "date": "2026-12-23",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "Taiwan unveiled ROCS Chen De with Hua Yang VLS as PLA resumed 17 sorties/6 ships; TPP ratified Huang Kuo-chang through 2030; TAO rebuked DPP.",
-      "sources": [
-        "USNI News (2026-12-22)",
-        "Taiwan News (2026-12-23)",
-        "Focus Taiwan (2026-12-23)",
-        "China Daily (2026-12-23)"
-      ]
     }
   ],
-  "historical_summaries": [],
-  "signals": [
-    {
-      "date": "2026-12-18",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "headline": "US rejects Beijing's Miami Taiwan readout; Taiwan receives 3 F-16V jets; Honduras votes >80% for Taiwan group",
-      "detail": "State Dept called Xinhua's Trump quote 'inaccurate'; ROCAF received 3 Block 70 F-16Vs at Taitung amid low 3-aircraft PLA daily sorties; TPP floated open 2028 nomination.",
-      "sources": [
-        "The Guardian (2026-12-18)",
-        "Focus Taiwan (2026-12-18)",
-        "Taiwan MND (2026-12-17)"
-      ]
-    }
-  ]
+  "historical_summaries": []
 }

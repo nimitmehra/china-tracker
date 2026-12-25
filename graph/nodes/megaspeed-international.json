@@ -4,14 +4,16 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-25",
   "plain_english_explainer": "Megaspeed International is a Singapore-based data-center operator and Nvidia hardware partner investigated by US authorities as a potential conduit for diverting restricted AI GPUs into China. It matters because its blacklisting—and CEO Jensen Huang's ties to former Megaspeed executive Alice Huang—became the flashpoint triggering bipartisan US congressional legislation to mandate chip location-verification and seal Southeast Asian smuggling routes.",
-  "summary": "2026-12-23: S&P Global cited executive oversight failures exposed by CEO Jensen Huang's Megaspeed scandal in downgrading Nvidia from AA to AA- (negative outlook) on Dec 22, warning of further downgrades if federal probes find export-control breaches (CONFIRMED_ACTION).",
+  "summary": "2026-12-25: Singapore State Court (SC-910264-2026) filed two criminal CDSA 1992 charges against Megaspeed International (hearing Dec 28, fines up to S$1M or 2x proceeds), alongside a Dec 24 NYT/DOJ exposé detailing ~$2.5B in restricted Nvidia AI servers routed to China via Supermicro partners (CONFIRMED_ACTION).",
   "current": {
     "status": "On 2026-11-23, US BIS placed Megaspeed International and six Southeast Asian affiliates on the Entity List over suspected illicit Nvidia GPU diversion to China, coinciding with Jensen Huang's reinstatement as Nvidia CEO.",
     "bis_entity_list": "PT Megaspeed International Indonesia added Dec 18 (part of 47-entity sweep across 12 countries)",
     "taiwan_smuggling_bust": "Taiwan police detained ~12 over ~100 stolen Nvidia chips from Foxconn's Ingrasys",
-    "singapore_audit": "Statutory special inspector appointed (2026-12-20)"
+    "singapore_audit": "Statutory special inspector appointed (2026-12-20)",
+    "singapore_charges": "2 criminal CDSA 1992 charges (SC-910264-2026), first hearing Dec 28, 2026",
+    "supermicro_conduit": "~$2.5B in restricted Nvidia AI servers routed to China over 2 years via Supermicro intermediaries (Dec 24)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -26,6 +28,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-25",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Singapore filed two criminal CDSA charges against Megaspeed International (hearing Dec 28) as a Dec 24 exposé detailed ~$2.5B in restricted Nvidia servers routed via Supermicro partners.",
+      "sources": [
+        "Singapore Judiciary / CNA (2026-12-25)",
+        "SCMP (2026-12-25)",
+        "Chosun Ilbo / NYT syndication (2026-12-24)"
+      ]
+    },
     {
       "date": "2026-12-23",
       "epistemic": "CONFIRMED_ACTION",
@@ -56,48 +69,22 @@
         "CNBC (2026-12-18)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "US Cabinet feud: Lutnick privately blames Bessent for Nvidia smuggling ahead of Dec 17 hearing — Punchbowl/WSJ reported Commerce Sec. Lutnick urged GOP senators to blame Treasury Sec. Bessent for Megaspeed chip-smuggling lapses (both agencies denied); Nvidia overhauled regional cloud sales to retain hardware ownership.",
-      "epistemic": "REPORTED",
-      "sources": [
-        "Punchbowl News / WSJ via Times of India & AI Weekly (2026-12-12/13)",
-        "The Hindu (2026-12-12)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-09",
-      "headline": "US DOJ unsealed a Dec 8 superseding indictment charging Chinese executive Shuwei 'Sam' Shao (Megaspeed) alongside Super Micro co-founder Yih-Shyan Liaw and Ruei-Tsang Chang in a $2.5B Nvidia B200/H200 smuggling scheme to China.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "US DOJ (2026-12-08)",
-        "AP / The Guardian / PBS (2026-12-08/09)",
-        "SCMP (2026-12-08)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
-      "period": "2026-12",
-      "summary": "Nvidia GC Tim Teter contradicted CEO Jensen Huang in a 9+ hr House deposition over Megaspeed due diligence and internal 'no-sell lists'.",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
-      "summary": "Leaked 2024–2025 Megaspeed records exposed $13.3B in Nvidia AI-chip contracts and deposits involving Entity-Listed Alibaba Singapore unit Apex Enterprise Solutions and Inspur-linke",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-11",
-      "summary": "Gigabyte serial-number audit traced the Shanghai Blackwell GB300 NVL72 servers linked to Megaspeed executive Alice Huang to an unnamed Malaysian customer shipped in late 2025.",
-      "signal_count": 1
-    },
-    {
       "period": "2026-11",
       "summary": "Open-text corroboration of Shanghai bank-loan filings confirmed banned Nvidia Blackwell GB300 NVL72 (Shanghai Shuoyao) and GB200 (Shanghai Kezhan) racks inside Shanghai's Yangtze R",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "US Cabinet feud: Lutnick privately blames Bessent for Nvidia smuggling ahead of Dec 17 hearing — Punchbowl/WSJ reported Commerce Sec. Lutnick urged GOP senators to blame Treasury S",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "US DOJ unsealed a Dec 8 superseding indictment charging Chinese executive Shuwei 'Sam' Shao (Megaspeed) alongside Super Micro co-founder Yih-Shyan Liaw and Ruei-Tsang Chang in a $2",
       "signal_count": 1
     }
   ]

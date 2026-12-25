@@ -1,0 +1,41 @@
+{
+  "id": "cmsa-2027-lunar-manifest",
+  "name": "CMSA 2027 Eight-Mission Lunar & Reusable-Rocket Manifest",
+  "type": "program_milestone",
+  "cluster": "hardtech_space",
+  "created": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "plain_english_explainer": "The China Manned Space Agency's (CMSA) 2027 flight schedule is Beijing's decisive hardware-testing year ahead of its goal to land Chinese astronauts on the Moon before 2030. It compresses four major lunar tests—the Lanyue-1 lander, Long March-10 reusable booster recovery, Mengzhou-1 crew capsule, and rescheduled Chang'e-7 south-pole probe—into one calendar year, creating a direct schedule race with NASA's Artemis program.",
+  "summary": "2026-12-25: CMSA unveiled an 8-mission 2027 manifest featuring the Lanyue-1 lunar lander maiden flight, Long March-10 orbital + first-stage booster-recovery test, Mengzhou-1 orbital test, rescheduled Chang'e-7 south-pole mission, and 4 Tiangong upkeep flights (CONFIRMED_ACTION).",
+  "current": {
+    "manifest_2027": "8 missions: Lanyue-1, Long March-10 (orbital + recovery), Mengzhou-1, Chang'e-7, plus Shenzhou-25/26, Tianzhou-11, Qingzhou-1",
+    "change7_status": "Rescheduled to 2027 after missing Aug 2026 window due to pre-flight readiness checks",
+    "crewed_lunar_target": "Before 2030"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "tiangong-in-orbit-servicing",
+      "type": "crewed_space_roadmap",
+      "weight": 2.0,
+      "directness": 1,
+      "last_activated": "2026-12-25",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): CMSA 2027 manifest pairs 4 Tiangong station missions with 4 core lunar hardware tests."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-25",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "CMSA published its 8-mission 2027 manifest stacking Lanyue-1 lander debut, Long March-10 booster recovery, Mengzhou-1, and rescheduled Chang'e-7.",
+      "sources": [
+        "CMSA / gov.cn (2026-12-24)",
+        "SCMP (2026-12-24)",
+        "FlightGlobal (2026-12-25)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

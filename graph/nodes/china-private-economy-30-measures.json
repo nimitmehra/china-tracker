@@ -1,0 +1,50 @@
+{
+  "id": "china-private-economy-30-measures",
+  "name": "China 30 Rule-of-Law Private-Economy Measures & Deep-Tech Opening",
+  "type": "policy_instrument",
+  "cluster": "economy",
+  "created": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "plain_english_explainer": "A joint directive issued by seven central Chinese agencies—led by the NDRC (top economic planner) and Supreme People's Court—to implement China's Private Economy Promotion Law. It matters because it explicitly bans cash-strapped local governments from using arbitrary fines and cross-regional police asset seizures ('deep-sea fishing') as fiscal revenue, while opening 46 national infrastructure projects and frontier quantum, fusion, and biotech megaprojects to private firms.",
+  "summary": "2026-12-25: Seven central agencies (NDRC, SPC, SPP, MoJ, PBOC, SAMR, NFRA) issued 30 measures banning revenue-driven local fines and 'deep-sea fishing' asset seizures, paired with 46 national projects (RMB 90.1B; RMB 8.8B open to private capital) and clearance for private firms to lead quantum, fusion, and biomanufacturing megaprojects (CONFIRMED_ACTION).",
+  "current": {
+    "issuing_agencies": "NDRC, SPC, SPP, MoJ, PBOC, SAMR, NFRA (Dec 24, 2026)",
+    "core_prohibitions": "Bans revenue-driven fines and cross-regional 'deep-sea fishing' (yuanyang bulao) arrests/asset freezes",
+    "private_project_opening": "46 national projects (RMB 90.1B total; RMB 8.8B open to private capital) + quantum/fusion/biotech lead-contractor access"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "china-cgb-lgfv-debt-complex",
+      "type": "fiscal_enforcement_tension",
+      "weight": 2.0,
+      "directness": 1,
+      "last_activated": "2026-12-25",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): Central ban on local revenue-driven fines collides with municipal LGFV fiscal stress."
+    },
+    {
+      "to": "spc-data-sovereignty-ruling",
+      "type": "judicial_framework_alignment",
+      "weight": 1.5,
+      "directness": 1,
+      "last_activated": "2026-12-25",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): SPC co-authored the 30 private-economy measures alongside its 2026-2030 Judicial Work Plan."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-25",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Seven central agencies issued 30 rule-of-law measures banning 'deep-sea fishing' local fines, opened 46 national projects (RMB 8.8B private access), and cleared private firms to lead quantum, fusion, and biomanufacturing megaprojects.",
+      "sources": [
+        "Caixin Global (2026-12-24)",
+        "Lianhe Zaobao (2026-12-24)",
+        "Yicai Global (2026-12-24)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

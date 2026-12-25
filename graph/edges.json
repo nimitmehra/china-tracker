@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "edges": [
     {
       "from": "anti-involution-campaign",
@@ -47,10 +47,10 @@
       "to": "china-cgb-lgfv-debt-complex",
       "type": "property_credit_stress",
       "directness": 1,
-      "activation_count": 13,
-      "last_activated": "2026-12-23",
+      "activation_count": 14,
+      "last_activated": "2026-12-25",
       "weight": 10.0,
-      "context": "CONFIRMED_ACTION (+1.5): Vanke fell -3.23% to HK$1.80 and Jinke triggered mandatory SZSE delisting as 10Y CGB held ~1.53%."
+      "context": "CONFIRMED_ACTION (+1.5): Vanke (2202.HK) fell -2.22% to HK$1.76 ahead of Dec 28 bond vote as 10Y CGB held flat at 1.54%."
     },
     {
       "from": "eu-hybrid-safeguard-2026-2614",
@@ -67,10 +67,10 @@
       "to": "nvidia-china-corridor",
       "type": "smuggling_enforcement",
       "directness": 1,
-      "activation_count": 14,
-      "last_activated": "2026-12-19",
+      "activation_count": 15,
+      "last_activated": "2026-12-25",
       "weight": 10.0,
-      "context": "CONFIRMED_ACTION (+2.0): US BIS blacklisted 47 entities incl. PT Megaspeed International Indonesia on Dec 18 as Nvidia ordered neocloud KYC audits.",
+      "context": "CONFIRMED_ACTION (+1.5): Singapore State Court filed 2 criminal CDSA charges vs Megaspeed (hearing Dec 28) alongside $2.5B Supermicro smuggling exposé.",
       "note": "Lutnick-Bessent cabinet feud over Megaspeed smuggling as Nvidia retains regional cloud hardware ownership (REPORTED)."
     },
     {
@@ -150,10 +150,10 @@
       "to": "smic",
       "type": "tool_servicing_squeeze",
       "directness": 1,
-      "last_activated": "2026-12-22",
-      "activation_count": 4,
-      "context": "US House 331-0 passage of S.6088 (MATCH Act DUV servicing curbs) triggered a -6.59% plunge in SMIC (0981.HK) to HK$45.94 on Dec 22 (CONFIRMED_ACTION).",
-      "weight": 9.67
+      "last_activated": "2026-12-25",
+      "activation_count": 5,
+      "context": "CONFIRMED_ACTION (+1.5): Trump confirmed signature on Export Controls Modernization Act of 2026; SMIC (0981.HK) fell -0.99% 1D (-12.10% 1W) to HK$44.04.",
+      "weight": 10.0
     },
     {
       "from": "deepseek",
@@ -260,10 +260,10 @@
       "to": "nvidia-china-corridor",
       "type": "export_control_enforcement",
       "directness": 1,
-      "last_activated": "2026-12-24",
-      "activation_count": 3,
-      "context": "CONFIRMED_ACTION (+1.5): CBS audit exposed $512.1M in Chinese filings for restricted Nvidia GPUs while ASML lobbied vs MATCH Act.",
-      "weight": 7.5
+      "last_activated": "2026-12-25",
+      "activation_count": 4,
+      "context": "CONFIRMED_ACTION (+1.5): Trump confirmed signature on US chip-curb law as Beijing vowed 'resolute countermeasures'.",
+      "weight": 9.0
     },
     {
       "from": "reko-diq-balochistan-security",
@@ -1190,11 +1190,11 @@
       "from": "china-maritime-militia",
       "to": "taiwan-cross-strait-politics",
       "type": "east_taiwan_gray_zone",
-      "weight": 2.5,
+      "weight": 4.0,
       "directness": 1,
-      "last_activated": "2026-12-24",
-      "activation_count": 1,
-      "context": "CONFIRMED_ACTION (+1.5): Transport Ministry launched 2nd east-of-Taiwan MSA law-enforcement drill alongside 23 PLA sorties."
+      "last_activated": "2026-12-25",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+1.5): Four CCG cutters intruded into Kinmen restricted waters (~3h) Dec 24 alongside 7 PLA sorties/8 PLAN warships."
     },
     {
       "from": "chinese-ior-dual-use-survey-fleet",
@@ -2415,6 +2415,56 @@
       "last_activated": "2026-12-02",
       "activation_count": 1,
       "context": "Orbital kinetic strike capability complements China's expanding LEO mega-constellations."
+    },
+    {
+      "from": "china-private-economy-30-measures",
+      "to": "china-cgb-lgfv-debt-complex",
+      "type": "fiscal_enforcement_tension",
+      "directness": 1,
+      "activation_count": 1,
+      "last_activated": "2026-12-25",
+      "weight": 2.0,
+      "context": "CONFIRMED_ACTION (+2.0): Seven central agencies banned revenue-driven local fines and 'deep-sea fishing' asset seizures amid municipal LGFV fiscal stress."
+    },
+    {
+      "from": "china-private-economy-30-measures",
+      "to": "spc-data-sovereignty-ruling",
+      "type": "judicial_framework_alignment",
+      "directness": 1,
+      "activation_count": 1,
+      "last_activated": "2026-12-25",
+      "weight": 1.5,
+      "context": "CONFIRMED_ACTION (+1.5): SPC co-authored the 30 private-economy measures alongside its 54-article 2026-2030 Judicial Work Plan."
+    },
+    {
+      "from": "cmsa-2027-lunar-manifest",
+      "to": "tiangong-in-orbit-servicing",
+      "type": "crewed_space_roadmap",
+      "directness": 1,
+      "activation_count": 1,
+      "last_activated": "2026-12-25",
+      "weight": 2.0,
+      "context": "CONFIRMED_ACTION (+2.0): CMSA 8-mission 2027 manifest pairs 4 Tiangong flights with Lanyue-1, Long March-10 recovery, Mengzhou-1, and Chang'e-7."
+    },
+    {
+      "from": "lancang-mekong-cooperation-2-0",
+      "to": "cmec-kyaukphyu",
+      "type": "regional_legitimacy_leverage",
+      "directness": 1,
+      "activation_count": 1,
+      "last_activated": "2026-12-25",
+      "weight": 2.0,
+      "context": "CONFIRMED_ACTION (+2.0): Guilin 5th LMC Leaders' Meeting (Dec 27-29) hosts Myanmar's Min Aung Hlaing under 'LMC 2.0' while preserving Beijing's CMEC leverage."
+    },
+    {
+      "from": "japan-2026-defense-overhaul",
+      "to": "mofcom-critical-mineral-controls",
+      "type": "bilateral_economic_coercion",
+      "directness": 1,
+      "activation_count": 1,
+      "last_activated": "2026-12-25",
+      "weight": 1.5,
+      "context": "CONFIRMED_ACTION (+1.5): Japan hiked 5-yr US troop hosting budget >50% to ¥1.66T as MOFCOM fined 2 Japanese units $77.3M over unlicensed gallium exports."
     }
   ]
 }

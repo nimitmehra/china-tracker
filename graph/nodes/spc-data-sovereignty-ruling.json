@@ -4,13 +4,15 @@
   "type": "legal_precedent",
   "cluster": "economy",
   "created": "2026-12-05",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-25",
   "plain_english_explainer": "China's Supreme People's Court (SPC) is the country's highest judicial body, which reviews lower-court refusals to enforce foreign arbitration awards. In December 2026, an SPC-backed Shanghai court ruling established that Beijing's data-sovereignty and export-control laws can override international commercial arbitration awards under the New York Convention.",
-  "summary": "Disclosed Dec 4, 2026, Shanghai No. 1 Intermediate People's Court—backed by SPC review—refused to enforce a US$70M American Arbitration Association award won by US firm UiPath against Shanghai AI startup Encoo after MOFCOM barred source-code export, sharply raising legal-enforceability risk for foreign tech multinationals.",
+  "summary": "2026-12-25: Supreme People's Court released its 54-article Five-Year Judicial Work Plan (2026-2030) prioritizing anti-graft, tech self-reliance, digital-economy protection, and expanded 'foreign-related adjudication,' ahead of NPC Standing Committee's Dec 28-31 session (Draft AI Law, Financial Law, PBOC Law) (CONFIRMED_ACTION).",
   "current": {
     "award_blocked_usd": "70M",
     "parties": "UiPath (US) vs. Encoo (Shanghai AI startup)",
-    "legal_basis": "Data sovereignty, national security, and MOFCOM export-control license denial"
+    "legal_basis": "Data sovereignty, national security, and MOFCOM export-control license denial",
+    "spc_5yr_plan": "54-article 2026-2030 Judicial Work Plan released Dec 25 (tech self-reliance, foreign-related adjudication)",
+    "npc_session": "Dec 28-31 NPCSC session to deliberate Draft AI Law (1st reading), Financial Law (3rd), PBOC Law"
   },
   "active_triggers": [],
   "top_edges": [
@@ -25,6 +27,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-25",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "SPC unveiled 54-article 2026-2030 Judicial Work Plan expanding foreign-related adjudication ahead of Dec 28-31 NPCSC AI/Financial Law session.",
+      "sources": [
+        "China Daily (2026-12-25)",
+        "CGTN / CCTV (2026-12-24)"
+      ]
+    },
     {
       "date": "2026-12-04",
       "epistemic": "CONFIRMED_ACTION",

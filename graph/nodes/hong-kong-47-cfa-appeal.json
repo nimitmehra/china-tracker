@@ -4,7 +4,7 @@
   "type": "judicial_flashpoint",
   "cluster": "ccp",
   "created": "2026-12-24",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "plain_english_explainer": "A landmark appeal before Hong Kong's Court of Final Appeal (CFA)—the city's highest court—testing the statutory boundaries of Beijing's 2020 National Security Law (NSL). By granting 11 jailed 'Hong Kong 47' pro-democracy defendants leave to appeal their subversion convictions on four legal points, the CFA will determine how much common-law procedural autonomy survives in Hong Kong.",
   "summary": "2026-12-24: Hong Kong's Court of Final Appeal granted 11 'Hong Kong 47' activists (incl. Leung Kwok-hung, Gwyneth Ho, Owen Chow, Gordon Ng) leave to appeal NSL Article 22 subversion convictions on four certified legal points; hearing set for April 7, 2027 (CONFIRMED_ACTION).",
   "current": {
@@ -23,8 +23,9 @@
         "xi-jinping"
       ],
       "added": "2026-12-24",
-      "last_checked": "2026-12-24",
-      "note_2026-12-24": "WATCHING: Leave granted Dec 24 on 4 legal points; April 7, 2027 hearing set (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-25",
+      "note_2026-12-24": "WATCHING: Leave granted Dec 24 on 4 legal points; April 7, 2027 hearing set (CONFIRMED_ACTION).",
+      "note_2026-12-25": "WATCHING (UNCHANGED): No new filings or NPC interpretation since Dec 24's leave-to-appeal ruling for April 7, 2027; Tam Yiu-chung signaled CE criteria & US/UK escalated Jimmy Lai pressure."
     }
   ],
   "top_edges": [

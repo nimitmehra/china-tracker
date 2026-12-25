@@ -4,13 +4,14 @@
   "type": "commodity_chokepoint",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "plain_english_explainer": "China's Ministry of Commerce (MOFCOM) administers dual-use export licensing and bans over critical minerals—including rare earths, gallium, germanium, antimony, and graphite—where China dominates global refining and processing. By alternating between tight restrictions and short tactical pauses, MOFCOM uses supply-chain chokepoints as bilateral bargaining leverage while destabilizing the financing economics of rival Western mining projects.",
-  "summary": "2026-12-23: MOFCOM fined two Japanese-invested plants in China—Shin-Etsu (Changting) RMB 445M and Ganzhou Santoku RMB 73.55M (total RMB 519M / $77.3M)—over unlicensed gallium exports, escalating mineral coercion ahead of Jan 10/27 deadlines (CONFIRMED_ACTION).",
+  "summary": "2026-12-25: MOFCOM fined two Japanese-funded units in China—Shin-Etsu (Changting) (RMB 445M / ~$66M, record under 2020 Export Control Law) and Ganzhou Santoku (RMB 73.55M / ~$11M)—over unlicensed gallium exports; Jan 27, 2027 US-pause cliff intact with elevated retaliation risk after Trump confirmed US chip-bill signature (CONFIRMED_ACTION).",
   "current": {
     "tan_etf": "$38.53 (+3.97% 1D on 2026-12-17)",
-    "japan_gallium_fines": "RMB 519M ($77.3M) total fines on Shin-Etsu (Changting) and Ganzhou Santoku (Dec 23)",
-    "magnet_exports_2026": "+14% YoY per SMM (Dec 22) despite targeted licensing friction"
+    "japan_gallium_fines": "Shin-Etsu Changting (RMB 445M) + Ganzhou Santoku (RMB 73.55M) fined ~$77.3M total for unlicensed gallium exports (Dec 24)",
+    "magnet_exports_2026": "+14% YoY per SMM (Dec 22) despite targeted licensing friction",
+    "us_pause_cliff": "2027-01-27 intact; elevated early snap-back risk after Trump confirmed US chip-bill signature"
   },
   "active_triggers": [
     {
@@ -23,9 +24,8 @@
         "china-mofcom-rare-earth-controls"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-24",
-      "note_2026-12-23": "UNCHANGED ON US-PAUSE CLIFF (WATCHING): Jan 27, 2027 US-pause cliff intact (REMX $45.93); MOFCOM fined two Japanese-invested plants RMB 519M ($77.3M) over gallium exports on Dec 23 (CONFIRMED_ACTION).",
-      "note_2026-12-24": "WATCHING (ELEVATED RISK): Jan 27, 2027 US-pause cliff on Ga/Ge/Sb/graphite intact; REMX +2.08% ($47.56) on reports Beijing weighs early retaliation against US chip bill (REPORTED)."
+      "last_checked": "2026-12-25",
+      "note_2026-12-25": "WATCHING (ELEVATED RISK): Jan 27, 2027 US-pause cliff on Ga/Ge/Sb/graphite intact; MOFCOM fined 2 Japanese units $77.3M over gallium & MFA vowed chip-bill countermeasures (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -77,6 +77,17 @@
   ],
   "recent_signals": [
     {
+      "date": "2026-12-25",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "MOFCOM fined two Japanese-funded units RMB 518.55M (~$77.3M) over unlicensed gallium exports; US chip-bill signature keeps Jan 27 cliff snap-back risk elevated.",
+      "sources": [
+        "SCMP (2026-12-24)",
+        "Caixin Global / Nippon.com (2026-12-24)",
+        "market-data.json (2026-12-24)"
+      ]
+    },
+    {
       "date": "2026-12-24",
       "epistemic": "REPORTED",
       "significance": "medium",
@@ -85,30 +96,7 @@
         "Mining.com (2026-12-23)",
         "market-data.json (2026-12-23)"
       ]
-    },
-    {
-      "date": "2026-12-23",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "MOFCOM fined Japanese-invested Shin-Etsu (Changting) RMB 445M and Ganzhou Santoku RMB 73.55M for unlicensed gallium exports.",
-      "sources": [
-        "China Daily / Xinhua (2026-12-23)",
-        "Newsday / The Independent (2026-12-23)"
-      ]
     }
   ],
-  "historical_summaries": [],
-  "signals": [
-    {
-      "date": "2026-12-18",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "MEDIUM",
-      "headline": "Critical-mineral & clean-tech proxies rally (REMX +3.71%, TAN +3.97%, LIT +2.10%) ahead of Jan 2027 cliffs",
-      "detail": "U.S. risk-on and Brazil Serra Verde curb deliberations lifted ex-China mineral proxies even as China lithium carbonate held near 1-year lows (~CNY 91,850/t).",
-      "sources": [
-        "market-data.json (2026-12-17)",
-        "Trading Economics (2026-12-18)"
-      ]
-    }
-  ]
+  "historical_summaries": []
 }

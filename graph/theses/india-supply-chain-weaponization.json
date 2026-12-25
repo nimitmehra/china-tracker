@@ -5,7 +5,7 @@
   "camp_b": "Commercial interdependence keeps trade flowing ($105.93B 9M-2026 deficit) while tactical border/flight normalization stabilizes bilateral business",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "summary": "Weekly audit (Dec 19) maintains leaning_a: MOFCOM Jan 10 and Jan 27, 2027 critical-mineral cliffs remain intact, MOFCOM surgical delisting of German ASML supplier Sindlhauser showcased calibrated export-control leverage, and Indian solar makers petitioned to extend Chinese cell imports past Dec 31—even as India concluded an interim 17% US trade deal, signed CEPA with Canada, and levied $86/km copper-cable anti-dumping duties.",
   "evidence_for_a": [
     {
@@ -173,7 +173,8 @@
         "Business Standard (2026-12-24)",
         "The Hindu (2026-12-24)"
       ]
-    }
+    },
+    "2026-12-25 (CONFIRMED_ACTION): India's MoF notified 5-year anti-dumping duties on Chinese 3.175 mm PCB drills (17% CIF) and mobile covers ($72/1,000 pcs) with third-country anti-circumvention clauses."
   ],
   "falsifiers": {
     "favors_a_if": [

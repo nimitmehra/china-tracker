@@ -4,7 +4,7 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "plain_english_explainer": "DeepSeek is a Hangzhou frontier AI laboratory spun out of a quantitative hedge fund that specializes in ultra-low-cost, open-weight Mixture-of-Experts and reasoning models. It matters because its aggressive open releases and low API pricing repeatedly compress global AI monetization margins while demonstrating China's ability to train near-frontier models despite US GPU export controls.",
   "summary": "2026-12-17/18: US Commerce Sec. Lutnick testified Trump's trade team blocked adding DeepSeek to the Entity List to protect Beijing talks, while France's Mistral 5 Flash (co-trained with Nvidia, score 40.4) matched DeepSeek V4.1 Flash (40.6) on Artificial Analysis (CONFIRMED_ACTION).",
   "current": {
@@ -24,9 +24,9 @@
         "alibaba-qwen-cloud"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-24",
-      "note_2026-12-23": "UNCHANGED ON FORMAL TRIGGER (WATCHING): No flagship V4 open-weight drop or independent Ascend-only inference audit in 36h; peer Moonshot AI launched Kimi K3.2 Flash (-85-88% API price cut).",
-      "note_2026-12-24": "WATCHING (UNCHANGED): No flagship V4 open-weight drop or independent Ascend-only inference audit in 36h."
+      "last_checked": "2026-12-25",
+      "note_2026-12-24": "WATCHING (UNCHANGED): No flagship V4 open-weight drop or independent Ascend-only inference audit in 36h.",
+      "note_2026-12-25": "WATCHING (UNCHANGED): No flagship V4 open-weight drop or independent Ascend-only inference audit in 36h."
     }
   ],
   "top_edges": [

@@ -4,17 +4,19 @@
   "type": "macro_pillar",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "plain_english_explainer": "Chinese Government Bonds are Beijing's sovereign debt benchmarks and serve as the cleanest real-time gauge of domestic deflation expectations, while Local Government Financing Vehicles (LGFVs) are off-balance-sheet municipal borrowing arms used to fund infrastructure. Beijing's multi-year program swapping opaque LGFV debt into official municipal bonds lowers systemic default risk but channels cautious banks and insurers heavily into long-dated sovereign bonds.",
-  "summary": "2026-12-24: 10Y CGB yield eased ~1 bp to 1.53% (30Y 1.96%, -350 bps vs US 10Y 5.028%) holding above 1.50%; NDRC unveiled 46 national projects (RMB 193.1B, targeting RMB 26.8B private capital) while STA escalated offshore-trust tax enforcement (CONFIRMED_ACTION).",
+  "summary": "2026-12-25: 10Y CGB held flat at 1.54% (30Y 1.98%, -348 bps vs US 10Y 5.028%) despite MoF National Fiscal Work Conference (Lan Fo'an) pledging faster, household-focused 2027 fiscal expansion; central SOE assets topped RMB 100T ($14.9T) while 2027 consumer trade-in subsidies narrow (CONFIRMED_ACTION).",
   "current": {
     "cgb_30y_yield": "~1.98-1.99% (2026-12-23)",
     "lpr_1y_5y": "3.00% / 3.50% (19th hold)",
     "icbc_hk": "HK$7.885 (+2.34% 1D, +4.85% 1W, 2026-12-22)",
     "iron_ore_dalian": "614-620 CNY/mt; port stocks 156-167 Mt (2026-12-22)",
     "bdry_etf": "$15.01 (+3.16% 1D, +20.76% 1M, 2026-12-21)",
-    "cgb_10y_yield": "1.53% (30Y 1.96%, -350 bps vs US 10Y 5.028% on 2026-12-24)",
-    "ndrc_private_projects": "46 national projects totaling RMB 193.1B ($28.9B), seeking RMB 26.8B ($4B, 13.9%) private capital (Dec 24)"
+    "cgb_10y_yield": "1.54% (30Y 1.98%, -348 bps vs US 10Y 5.028% on 2026-12-25)",
+    "ndrc_private_projects": "46 national projects totaling RMB 193.1B ($28.9B), seeking RMB 26.8B ($4B, 13.9%) private capital (Dec 24)",
+    "mof_2027_pledge": "Faster, household-focused 2027 fiscal expansion (pensions, childcare, local transfers, hidden-debt swaps)",
+    "central_soe_assets": "Topped RMB 100 trillion ($14.9T) for the first time (SASAC, Dec 24)"
   },
   "active_triggers": [
     {
@@ -27,9 +29,9 @@
         "anti-involution-campaign"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-24",
-      "note_2026-12-23": "ACTIVE (HOLDING FLOOR): 10Y CGB held ~1.53% (30Y ~1.98-1.99%, -348 bps vs US 10Y 5.01%) on Dec 23; no decisive break <1.50% (CONFIRMED_ACTION).",
-      "note_2026-12-24": "ACTIVE (HOLDING FLOOR): 10Y CGB eased ~1 bp to 1.53% (30Y 1.96%, -350 bps vs US 10Y 5.028%) on Dec 24; no decisive break <1.50% (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-25",
+      "note_2026-12-24": "ACTIVE (HOLDING FLOOR): 10Y CGB eased ~1 bp to 1.53% (30Y 1.96%, -350 bps vs US 10Y 5.028%) on Dec 24; no decisive break <1.50% (CONFIRMED_ACTION).",
+      "note_2026-12-25": "ACTIVE (HOLDING FLOOR): 10Y CGB held flat at 1.54% (30Y 1.98%, -348 bps vs US 10Y 5.028%) on Dec 25 despite MoF 2027 fiscal pledge; no break <1.50% (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -62,6 +64,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-25",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "10Y CGB held flat at 1.54% (30Y 1.98%) shrugging off MoF's 2027 household-focused fiscal expansion pledge; central SOE assets topped RMB 100T while 2027 trade-in subsidies narrow.",
+      "sources": [
+        "ChinaMoney / CFETS (2026-12-25)",
+        "State Council / MoF (2026-12-25)",
+        "Caixin Global (2026-12-25)"
+      ]
+    },
     {
       "date": "2026-12-24",
       "epistemic": "CONFIRMED_ACTION",

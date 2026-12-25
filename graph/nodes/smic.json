@@ -4,9 +4,9 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-25",
   "plain_english_explainer": "SMIC is China's largest state-backed contract semiconductor foundry, responsible for fabricating advanced logic chips for domestic designers cut off from Taiwan's TSMC. It matters because SMIC's ability to squeeze 5nm-class output out of older Deep Ultraviolet (DUV) lithography machines sets the physical volume ceiling for China's domestic AI accelerators.",
-  "summary": "2026-12-23: SMIC (0981.HK) slid -3.18% (-11.00% 1W, -30.28% 3M) to HK$44.48 on US S. 6088 chip-bill overhang, as Counterpoint Research flagged ~40% large-die 7nm yields and NDRC opened national chip R&D testbeds to private firms (CONFIRMED_ACTION).",
+  "summary": "2026-12-25: SMIC (0981.HK) fell -0.99% 1D (-12.10% 1W) to HK$44.04 on Trump's chip-bill confirmation (CONFIRMED_ACTION); SemiAnalysis reported Dec 24 that component shortages stalled top domestic immersion DUV maker Yuliangsheng to ~5 units vs 12 target (REPORTED).",
   "current": {
     "status": "0981.HK surged +16.39% 1D (+18.77% 1M) to HK$53.40 on domestic-chip policy tailwinds and Dutch ASML servicing pushback.",
     "hk_price": "HK$50.85 (+0.49% 1D, +10.35% 1M, 2026-12-15)",
@@ -15,8 +15,9 @@
     "capacity_signal": "Huawei Eric Xu (Dec 12) flagged wafer-fab capacity and equipment as primary Ascend scaling bottleneck",
     "change_1d": "-2.63%",
     "change_3m": "-20.74%",
-    "hk_stock_0981": "HK$44.48 (-3.18% 1D, -11.00% 1W, -30.28% 3M as of 2026-12-23)",
-    "yield_assessment": "Counterpoint Research estimates ~40% SMIC 7nm large-die (~400mm2) yields"
+    "hk_stock_0981": "HK$44.04 (-0.99% 1D, -12.10% 1W, -30.97% 3M as of 2026-12-24)",
+    "yield_assessment": "Counterpoint Research estimates ~40% SMIC 7nm large-die (~400mm2) yields",
+    "domestic_duv_bottleneck": "SemiAnalysis (Dec 24, REPORTED): Yuliangsheng immersion DUV output stalled at ~5 units vs 12 target"
   },
   "active_triggers": [],
   "top_edges": [
@@ -31,6 +32,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-25",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "SMIC (0981.HK) fell -0.99% 1D (-12.10% 1W) to HK$44.04 on US chip-bill confirmation; SemiAnalysis (REPORTED) cut Yuliangsheng immersion DUV output to ~5 units.",
+      "sources": [
+        "market-data.json (2026-12-24)",
+        "SCMP / BigGo citing SemiAnalysis (2026-12-24)"
+      ]
+    },
     {
       "date": "2026-12-23",
       "epistemic": "CONFIRMED_ACTION",

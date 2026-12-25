@@ -4,13 +4,14 @@
   "type": "commodity_chokepoint",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "plain_english_explainer": "MOFCOM is China's central trade ministry that administers export licenses and dual-use technology controls across global supply chains. Because China controls roughly 90% of global rare-earth refining and supplies ~85% of India's permanent magnets, MOFCOM licensing decisions directly dictate production risk for Indian EV, wind, and defense manufacturers.",
-  "summary": "2026-12-24: US–China 6-month Busan truce extension formally pushes the Jan 10, 2027 secondary rare-earth suspension cliff to July 10, 2027 (easing immediate Indian OEM risk), though Dec 23 reports indicate Beijing is weighing early rare-earth retaliation if Trump signs the US chip bill (CONFIRMED_ACTION / REPORTED).",
+  "summary": "2026-12-25: REMX eased -0.59% 1D to $47.28 (+8.12% 1M) as the Busan truce keeps the formal rare-earth cliff at Jul 10, 2027; however, Trump's chip-bill confirmation and Beijing's countermeasure vow keep early retaliation risk elevated for Indian/global OEMs (CONFIRMED_ACTION).",
   "current": {
     "status": "As of November 2026, MOFCOM extended its temporary suspension of secondary rare-earth export curbs by only two months to January 10, 2027, while maintaining strict export licensing on heavy rare earths vital for permanent magnets.",
     "suspension_cliff": "Extended from 2027-01-10 to 2027-07-10 via Busan truce extension (2026-12-24)",
-    "remx_etf": "$47.56 (+2.08% 1D, +6.16% 1W on 2026-12-23)"
+    "remx_etf": "$47.28 (-0.59% 1D, +8.12% 1M on 2026-12-24)",
+    "formal_cliff": "2027-07-10 under Busan truce (early retaliation risk elevated)"
   },
   "active_triggers": [
     {
@@ -23,9 +24,9 @@
         "india-dgtr-igcr-trade-remedies"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-24",
-      "note_2026-12-23": "UNCHANGED (WATCHING): No new India-specific MOFCOM circular or licensing squeeze in 36h; Jan 10, 2027 cliff remains intact.",
-      "note_2026-12-24": "WATCHING (CLIFF SHIFTED TO JUL 10, 2027): Busan truce extension pushed Jan 10, 2027 rare-earth cliff to July 10, 2027; REMX +2.08% ($47.56) on reported chip-bill retaliation risk (CONFIRMED_ACTION / REPORTED)."
+      "last_checked": "2026-12-25",
+      "note_2026-12-24": "WATCHING (CLIFF SHIFTED TO JUL 10, 2027): Busan truce extension pushed Jan 10, 2027 rare-earth cliff to July 10, 2027; REMX +2.08% ($47.56) on reported chip-bill retaliation risk (CONFIRMED_ACTION / REPORTED).",
+      "note_2026-12-25": "WATCHING (UNCHANGED ON CIRCULARS): Formal cliff remains Jul 10, 2027 under Busan truce; REMX -0.59% ($47.28), though US chip-bill retaliation risk stays elevated (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -49,6 +50,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-25",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "REMX eased -0.59% to $47.28; formal rare-earth cliff remains Jul 10, 2027, though US chip-bill retaliation risk stays elevated.",
+      "sources": [
+        "market-data.json (2026-12-24)",
+        "SCMP (2026-12-25)",
+        "Mining.com (2026-12-25)"
+      ]
+    },
     {
       "date": "2026-12-24",
       "epistemic": "CONFIRMED_ACTION",

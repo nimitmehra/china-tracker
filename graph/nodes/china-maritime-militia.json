@@ -4,14 +4,15 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
-  "summary": "2026-12-24: China's Ministry of Transport (Fujian/Shanghai MSA + Donghai Rescue) launched its 2nd east-of-Taiwan law-enforcement operation over Japan–Philippines EEZ talks alongside 23 PLA sorties (19 median-line crossings) and 6 PLAN ships; no kinetic red-line crossed (CONFIRMED_ACTION).",
+  "summary": "2026-12-25: Four CCG cutters intruded into Kinmen's restricted waters for ~3h Dec 24 alongside 7 PLA sorties, 8 PLAN warships, and 5 official ships (Dec 25 MND tally); CCG Wanshan rescued 4 Malaysian sailors 110 nm NW of Scarborough Shoal (CONFIRMED_ACTION) while posting undated Sabina Shoal patrol video (REPORTED).",
   "current": {
-    "status": "In November 2026, the CMM sustained 240+ daily average hulls in the South China Sea—contributing to a post-ASEAN rebound to 48 Chinese maritime/naval vessels in the West Philippine Sea—while expanding gray-zone patrols near Taiwan's eastern and southwestern coasts.",
     "regional_deterrence": "PH–Vietnam non-lethal MLSA signed Dec 9–10; US–Japan–PH SCS sail; Japan Type 25 HVGP on Hokkaido; US 9th Fleet stood up",
     "allied_scs_patrol": "US–Japan–PH Sama Sama SCS group sail (Dec 12); USS George Washington (CVN-73) returned to Yokosuka",
-    "amti_tan_suo_2": "CSIS AMTI (Dec 11, CORROBORATED_PATTERN): Beijing's 'legitimate MSR' defense of Tan Suo 2 asserts unilateral EEZ rights"
+    "amti_tan_suo_2": "CSIS AMTI (Dec 11, CORROBORATED_PATTERN): Beijing's 'legitimate MSR' defense of Tan Suo 2 asserts unilateral EEZ rights",
+    "kinmen_intrusion": "4 CCG cutters entered Kinmen restricted waters ~3h Dec 24; 7 PLA sorties, 8 PLAN warships, 5 official ships (Dec 25 MND)",
+    "scs_activity": "CCG Wanshan rescued 4 Malaysian sailors 110 nm NW of Scarborough Shoal (Dec 24); undated Sabina Shoal patrol video"
   },
   "active_triggers": [
     {
@@ -24,9 +25,8 @@
         "type-076-sichuan"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-24",
-      "note_2026-12-23": "UNCHANGED ON KINETIC RED-LINE (WATCHING): No fatal collision, resupply blockade, or subsea cable disruption in 36h; PH DefSec Teodoro warned of escalating coercion amid Sabina Shoal media blitz (CONFIRMED_ACTION).",
-      "note_2026-12-24": "WATCHING (UNCHANGED ON KINETIC RED-LINE): No fatal collision, resupply blockade, or subsea cable disruption; Dec 23–24 east-of-Taiwan MSA operation stayed outside Taiwan's restricted waters alongside 23 PLA sorties (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-25",
+      "note_2026-12-25": "WATCHING (UNCHANGED ON KINETIC RED-LINE): No fatal collision, resupply blockade, or cable disruption; 4 CCG cutters intruded into Kinmen restricted waters ~3h Dec 24 and exited peacefully (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -60,6 +60,17 @@
   ],
   "recent_signals": [
     {
+      "date": "2026-12-25",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Four CCG cutters intruded into Kinmen restricted waters (~3h) alongside 7 PLA sorties/8 PLAN warships; CCG rescued 4 Malaysian sailors near Scarborough Shoal.",
+      "sources": [
+        "Radio Taiwan International (2026-12-25)",
+        "Taiwan MND (2026-12-25)",
+        "Malay Mail / Xinhua (2026-12-25)"
+      ]
+    },
+    {
       "date": "2026-12-24",
       "epistemic": "CONFIRMED_ACTION",
       "significance": "high",
@@ -69,32 +80,7 @@
         "Focus Taiwan (2026-12-24)",
         "China Daily HK (2026-12-24)"
       ]
-    },
-    {
-      "date": "2026-12-23",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "medium",
-      "summary": "Philippine DefSec Teodoro warned of escalating CCG coercion (highlighting Vietnam logistics MOU) as Xinhua/Global Times ran a Sabina Shoal 'ecological' media blitz.",
-      "sources": [
-        "The Japan News / Yomiuri (2026-12-23)",
-        "Xinhua (2026-12-22)",
-        "Global Times (2026-12-23)"
-      ]
     }
   ],
-  "historical_summaries": [],
-  "signals": [
-    {
-      "date": "2026-12-17",
-      "epistemic": "CORROBORATED_PATTERN",
-      "significance": "HIGH",
-      "headline": "Windward OSINT flags synchronized 4-cutter 'dark-to-light' CCG group off Kinmen; Taiwan NSB probes 630+ sites",
-      "detail": "Four CCG cutters leave Xiamen/Jinjiang AIS-dark and switch transponders on simultaneously ~10 nm from Kinmen; Taiwan NSB simultaneously probed 630+ commercial sites near bases for PLA targeting links (CONFIRMED_ACTION).",
-      "sources": [
-        "Windward (2026-12-17)",
-        "Taipei Times (2026-12-17)",
-        "Focus Taiwan / CNA (2026-12-16)"
-      ]
-    }
-  ]
+  "historical_summaries": []
 }

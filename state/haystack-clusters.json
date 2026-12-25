@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -134,6 +134,14 @@
           "weight": 0.0,
           "detail": "China-nexus APT StormBamboo abused a compromised Nepali Bagmati Provincial Government email and Indian government/academic web servers to deploy Sliver via Nepal-Tibet flood lures against 200+ targets.",
           "source": "The Hacker News / TokenPost / Desk 07 & 08 (2026-12-13)"
+        },
+        {
+          "date": "2026-12-25",
+          "channel": "Digital Forensics / Regional Press (DFRAC / Firstpost)",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "DFRAC (Dec 24) tracked synchronized Chinese state-media and social narratives targeting India on LAC friction, intermediate reliance, and Quad instability; Firstpost (Dec 24) labeled Pakistani media project 'Dar-e-Nijaat' a cultural influence op (both 0.0 weight).",
+          "source": "DFRAC / Firstpost / Desks 07 & 08 (2026-12-24)"
         }
       ],
       "falsifier": "Independent attribution showing campaigns are purely commercial click-farms unrelated to CCP United Front / MPS networks."
@@ -249,6 +257,14 @@
           "weight": 0.0,
           "detail": "Coordinated Xinhua and Global Times 'ecological environment' photo blitz on Xianbin Jiao (Sabina Shoal) Dec 22-23, mirroring narrative prep before tighter CCG assertion.",
           "source": "Xinhua / Global Times / Desk 05 (2026-12-22/23)"
+        },
+        {
+          "date": "2026-12-25",
+          "channel": "CCG Social Media Framing",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "Undated CCG Sabina Shoal (Xianbin Jiao) patrol video posted Dec 23-24 extends the Dec 22-23 Xinhua/Global Times 'ecological/routine' narrative blitz (0.0 trigger weight).",
+          "source": "SCMP / CCG / Desk 05 (2026-12-24)"
         }
       ],
       "falsifier": "No official MFA/CCG echo and absence of CMM/CCG patrol expansion north of Luzon over next 90 days."
@@ -549,6 +565,14 @@
           "weight": 0.0,
           "detail": "[HEADLINE ONLY — DO NOT PROMOTE] Intelligence Online (Dec 24) flagged Beijing appointing a PLA-linked drone pioneer to lead an AI initiative; Sam Cooper's The Bureau (Dec 23) alleged CCP elite-capture operations in Canada (both logged at 0.0 weight).",
           "source": "Intelligence Online / The Bureau / Desks 05 & 08 (2026-12-23/24)"
+        },
+        {
+          "date": "2026-12-25",
+          "channel": "Mainland Social Rumor / UK Political Allegation",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "Unverified Chinese social-media claims of 40% layoffs at Tencent Hunyuan (denied by Tencent); former UK lawmaker claimed he was kept in the dark over an alleged China-Russia spy plot (VOA, Dec 25) (both 0.0 weight).",
+          "source": "SCMP / VOA / Desks 03 & 06 (2026-12-25)"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

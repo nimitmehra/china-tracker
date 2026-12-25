@@ -4,13 +4,15 @@
   "type": "tech_platform",
   "cluster": "ai_semis",
   "created": "2026-12-16",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-25",
   "plain_english_explainer": "Doubao Work is ByteDance's enterprise AI 'digital employee' office-agent platform integrated with its Feishu (Lark) workplace suite. It matters because after mobile-app rivals blocked ByteDance's consumer phone agent, Doubao Work's rapid paid adoption shows Chinese AI labs can generate recurring enterprise software revenue to help fund domestic AI infrastructure.",
-  "summary": "2026-12-20: ByteDance's Seedance 2.6 (native 4K video) sparked a public partner break from AI short-drama platform Jurilu over ecosystem lock-in and pricing (~RMB 45 vs Alibaba HappyWan's ~RMB 18 per 30s) (REPORTED).",
+  "summary": "2026-12-25: ByteDance Seed AI chief Wu Yonghui (ex-Google DeepMind VP) resigned weeks after CEO Liang Rubo's Dec 8 takeover; Tencent restructured Hunyuan and shut down QClaw (migrating to WorkBuddy) amid a >RMB 1B AI-office subsidy war with Alibaba and ByteDance (CONFIRMED_ACTION).",
   "current": {
     "workday_active_users": "12M+ (113 days post-Aug 25 launch)",
     "combined_arr": ">RMB 6.5B (~$970M, Feishu + Doubao Work)",
-    "anchor_clients": "SAIC, Bosch, Hisense, Luckin Coffee, MINISO, Master Kong"
+    "anchor_clients": "SAIC, Bosch, Hisense, Luckin Coffee, MINISO, Master Kong",
+    "seed_leadership": "Seed AI chief Wu Yonghui resigned (Dec 24-25) weeks after CEO Liang Rubo took direct control",
+    "ai_office_war": ">RMB 1B 6-month AI-office subsidy war with Alibaba & Tencent (Tencent shut QClaw, pivoted to WorkBuddy)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -25,6 +27,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-25",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "ByteDance Seed AI chief Wu Yonghui resigned; Tencent restructured Hunyuan and shut down QClaw in a >RMB 1B AI-office subsidy war.",
+      "sources": [
+        "Caixin Global (2026-12-25)",
+        "SCMP (2026-12-25)",
+        "36Kr (2026-12-24)"
+      ]
+    },
     {
       "date": "2026-12-20",
       "headline": "ByteDance Seedance 2.6 triggers partner revolt (Jurilu) over lock-in amid Alibaba HappyWan price undercut",

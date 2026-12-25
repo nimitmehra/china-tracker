@@ -4,20 +4,15 @@
   "type": "corridor_zone",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "plain_english_explainer": "This corridor encompasses US Commerce Department (BIS) export controls governing Nvidia's AI chips—from banned flagship Blackwell processors to contested H20/H200 licenses and overseas cloud rentals—and their spillover onto global partners like TSMC and ASML. It matters because every tightening or loophole in this policy corridor directly dictates both Chinese frontier AI compute access and the pace of Beijing's irreversible pivot to domestic silicon.",
-  "summary": "2026-12-24: CBS News audit of 9M pages of stock filings exposed $512.1M in Chinese deals (2023–Aug 2026) for restricted Nvidia GPUs ($177.5M delivered, incl. Zhipu AI & Yovole); separately, Chinese clouds reportedly pledged $16B–$22B for 2M Intel 'Crescent Island' inference GPUs (CONFIRMED_ACTION / REPORTED).",
+  "summary": "2026-12-25: Singapore criminally charged Megaspeed International (SC-910264-2026, hearing Dec 28) as a Dec 24 exposé detailed ~$2.5B in restricted Nvidia AI servers routed to China via Supermicro partners; Trump confirmed signature on US chip-curb law; NVDA +0.72% ($141.83) (CONFIRMED_ACTION).",
   "current": {
-    "pla_tenders": "Strider/Jamestown: 304 PLA-linked Nvidia procurement projects (64 restricted GPUs + Jetson AGX Orin edge AI)",
-    "policy_status": "White House confirmed 'no change' in US chip policy (2026-12-17)",
-    "us_export_ceiling": "Nvidia H200 / AMD MI325X sliding ceiling (Bessent, 2026-12-17/18)",
-    "ndaa_status": "US House rejected $1.15T FY2027 NDAA (205–216) over Iran war funding, stalling AI Overwatch/Chip Security/MATCH Acts",
-    "intel_hedging": "Non-binding >2M Intel Crescent Island commitments ($16B-$22B) reported 2026-12-22",
-    "sp_credit_rating": "AA- (negative outlook, downgraded Dec 22 from AA over Megaspeed governance)",
-    "pla_tender_trail": "Data Abyss/Strider (2023-2026) documented thousands of PLA/university tenders for restricted Nvidia GPUs",
     "nvda_stock": "$140.81 (+4.36% 1D, +14.22% 1W, -14.69% 1M on 2026-12-23)",
     "cbs_filings_audit": "23 contracts worth $512.1M ($177.5M delivered) for A100/H200/B300 in HK/CN/TW filings",
-    "intel_crescent_island": "Alibaba/ByteDance/Tencent reportedly pledged $16B–$22B for 2M LPDDR5X inference GPUs (REPORTED)"
+    "intel_crescent_island": "Alibaba/ByteDance/Tencent reportedly pledged $16B–$22B for 2M LPDDR5X inference GPUs (REPORTED)",
+    "nvda_price": "$141.83 (+0.72% 1D, +2.95% 1W, -8.72% 1M on 2026-12-24)",
+    "enforcement_shock": "Singapore CDSA charges vs Megaspeed (Dec 25) + $2.5B Supermicro smuggling exposé (Dec 24)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -60,6 +55,17 @@
   ],
   "recent_signals": [
     {
+      "date": "2026-12-25",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Singapore criminally charged Megaspeed (Dec 28 hearing) alongside a $2.5B Supermicro smuggling exposé; Trump confirmed US chip-curb bill signature.",
+      "sources": [
+        "CNA / CNN (2026-12-25)",
+        "SCMP (2026-12-25)",
+        "market-data.json (2026-12-24)"
+      ]
+    },
+    {
       "date": "2026-12-24",
       "epistemic": "CONFIRMED_ACTION",
       "significance": "high",
@@ -69,27 +75,6 @@
         "market-data.json (2026-12-23)",
         "The Elec (2026-12-24)"
       ]
-    },
-    {
-      "date": "2026-12-23",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "S&P downgraded Nvidia to AA- (negative outlook) over Megaspeed/China governance; Data Abyss/Strider documented thousands of PLA-linked Nvidia tenders.",
-      "sources": [
-        "Chosun Ilbo / NST (2026-12-22)",
-        "SCMP (2026-12-23)",
-        "Newsweek (2026-12-22)"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "Trump declares Bessent-Lutnick Nvidia feud 'straightened out'; Taiwan MOEA & Foxconn probe AI chip smuggling",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Reuters (2026-12-19)",
-        "Taipei Times (2026-12-19)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
@@ -97,20 +82,6 @@
       "period": "2026-12",
       "summary": "DOJ indicted Megaspeed-linked executive Shuwei Shao in $2.5B Nvidia smuggling case (Dec 8) hours before Congress released finalized FY2027 NDAA text codifying 18-month top-AI-chip denials and location",
       "signal_count": 1
-    }
-  ],
-  "signals": [
-    {
-      "date": "2026-12-18",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "headline": "Bessent sets rising H200 China ceiling; NVDA surges +11.75% to $137.77",
-      "detail": "Bessent framed H200 as a sliding ceiling keeping China 1–2 generations behind; Lutnick's Senate hearing yielded no immediate new penalties and AG Blanche disavowed imminent Megaspeed indictment claim.",
-      "sources": [
-        "Reuters (2026-12-18)",
-        "PBS NewsHour (2026-12-17)",
-        "market-data.json (2026-12-17)"
-      ]
     }
   ]
 }
