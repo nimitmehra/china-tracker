@@ -19,7 +19,7 @@
     {
       "to": "mss-cgtri-academic-espionage",
       "type": "security_friction",
-      "weight": 2.01,
+      "weight": 1.95,
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 1,
@@ -28,7 +28,7 @@
     {
       "to": "xi-jinping",
       "type": "diplomatic_hedging",
-      "weight": 2.01,
+      "weight": 1.95,
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 1,
@@ -37,7 +37,7 @@
     {
       "to": "miami-g20-trump-xi-summit",
       "type": "g20_bilateral",
-      "weight": 1.29,
+      "weight": 1.25,
       "directness": 2,
       "last_activated": "2026-12-15",
       "activation_count": 1,

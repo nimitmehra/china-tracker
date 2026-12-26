@@ -23,20 +23,20 @@
     {
       "to": "smic",
       "type": "tool_servicing_squeeze",
-      "weight": 9.67,
+      "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-12-22",
-      "activation_count": 4,
-      "context": "US House 331-0 passage of S.6088 (MATCH Act DUV servicing curbs) triggered a -6.59% plunge in SMIC (0981.HK) to HK$45.94 on Dec 22 (CONFIRMED_ACTION)."
+      "last_activated": "2026-12-25",
+      "activation_count": 5,
+      "context": "CONFIRMED_ACTION (+1.5): Trump confirmed signature on Export Controls Modernization Act of 2026; SMIC (0981.HK) fell -0.99% 1D (-12.10% 1W) to HK$44.04."
     },
     {
       "to": "nvidia-china-corridor",
       "type": "export_control_enforcement",
-      "weight": 7.5,
+      "weight": 9.83,
       "directness": 1,
-      "last_activated": "2026-12-24",
-      "activation_count": 3,
-      "context": "CONFIRMED_ACTION (+1.5): CBS audit exposed $512.1M in Chinese filings for restricted Nvidia GPUs while ASML lobbied vs MATCH Act."
+      "last_activated": "2026-12-25",
+      "activation_count": 4,
+      "context": "CONFIRMED_ACTION (+1.5): Trump confirmed signature on US chip-curb law as Beijing vowed 'resolute countermeasures'."
     }
   ],
   "recent_signals": [

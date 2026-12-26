@@ -1,0 +1,48 @@
+{
+  "id": "us-china-ai-training-data-decoupling",
+  "name": "US–China AI Training-Data Decoupling",
+  "type": "tech_chokepoint",
+  "cluster": "ai_semis",
+  "created": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "plain_english_explainer": "Beyond physical chips and cloud rentals, frontier AI models rely on human-written code, reasoning benchmarks, and reinforcement-learning feedback (RLHF) supplied by specialized US data-labeling vendors. Under bipartisan US congressional pressure over an estimated $500 million/year spent by Chinese AI labs on American data firms, leading US vendors are exiting China—forcing labs like DeepSeek, Qwen, and Kimi onto domestic annotators or synthetic data.",
+  "summary": "2026-12-26: US AI data startup SourceX confirmed it halted all Chinese business, joining Mercor and Surge AI under bipartisan US congressional pressure over ~$500M/yr in Chinese AI lab spending on US human-expertise training data (CONFIRMED_ACTION).",
+  "current": {
+    "exiting_vendors": "SourceX, Mercor, Surge AI",
+    "estimated_spend": "~$500M/year by Chinese AI labs on US data-labeling & coding-eval services",
+    "congressional_driver": "US House China Committee Chair John Moolenaar & bipartisan inquiries"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "deepseek",
+      "type": "data_supply_bottleneck",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-26",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): SourceX, Mercor, and Surge AI China exits cut off ~$500M/yr US RLHF/coding-eval data pipeline."
+    },
+    {
+      "to": "nvidia-china-corridor",
+      "type": "decoupling_expansion",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-26",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): US–China AI decoupling expands beyond physical GPUs into human-expertise training data."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "SourceX confirmed Dec 25 it halted all China business, joining Mercor and Surge AI under US congressional scrutiny of ~$500M/yr in Chinese AI lab spending on US RLHF/coding data.",
+      "sources": [
+        "SCMP (2026-12-25)",
+        "Fortune / Business Insider (2026-12-25)"
+      ]
+    }
+  ]
+}

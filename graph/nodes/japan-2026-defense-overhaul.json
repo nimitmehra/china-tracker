@@ -4,29 +4,41 @@
   "type": "geopolitical_flashpoint",
   "cluster": "wider_world",
   "created": "2026-12-18",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "plain_english_explainer": "On December 18, 2026, Japanese Prime Minister Sanae Takaichi's Cabinet formally approved revised national security documents committing ¥66.3 trillion (~$411 billion, a 54% jump) over five years starting FY2027. Drawing on Ukraine war lessons, Tokyo is funding civilian-factory munitions conversion, mass autonomous drones, coastal standoff missiles, vertical-launch missile submarines, and a 2027 decision track on nuclear-powered submarines. It is Japan's largest military buildup since WWII and directly complicates PLA Navy breakout through the First Island Chain around Taiwan.",
-  "summary": "2026-12-25: Japan agreed to hike 5-year US troop host-nation support >50% to a record ¥1.66T ($10.25B) for FY2027-2031; Beijing protested Tokyo court's suspended sentence for an ex-GSDF embassy intruder while fining 2 Japanese units $77.3M over gallium (CONFIRMED_ACTION).",
+  "summary": "2026-12-26: PM Takaichi's Cabinet approved a record ¥151.7T ($937B, +24% YoY) FY2027 draft budget on Dec 25—boosting defense nearly 50% to ¥13.4T ($82.7B)—alongside a ¥370B ($2.3B) 5-year Minamitori deep-sea rare-earth program (CONFIRMED_ACTION).",
   "current": {
     "key_capabilities": "VLS missile subs, coastal standoff missiles, mass drones, civilian-factory munitions conversion, 2027 nuclear-sub decision track",
     "beijing_reaction": "Xinhua/MFA/Global Times condemned as 'remilitarization' abandoning pacifist constitution",
     "dibs_target": "Y1T ($6.2B) annual arms exports by FY2035 (18x 2024), 75% domestic production",
     "jcg_budget_surge": "~67% 5-year increase to ~¥500B by FY2031 (drones + large patrol ships)",
-    "us_host_nation_support": "¥1.66T ($10.25B) for FY2027-2031 (+>50% vs ~¥1.05-1.1T), funding base resilience & USFJ joint HQ (Dec 25)"
+    "us_host_nation_support": "¥1.66T ($10.25B) for FY2027-2031 (+>50% vs ~¥1.05-1.1T), funding base resilience & USFJ joint HQ (Dec 25)",
+    "fy2027_draft_budget": "Record ¥151.7T ($937B, +24% YoY), including ¥13.4T ($82.7B, +~50%) defense budget approved Dec 25",
+    "minamitori_rare_earths": "¥370B ($2.3B) 5-year deep-sea rare-earth extraction program targeting FY2031 commercial output"
   },
   "active_triggers": [
     {
       "condition": "Japan formally approves nuclear-powered submarine acquisition in FY2027 or deploys long-range counterstrike missiles to southwestern islands facing Taiwan",
       "status": "watching",
-      "last_checked": "2026-12-25",
-      "note_2026-12-25": "WATCHING (ALLIANCE DELTA): No nuclear-sub approval or southwestern missile deployment; Tokyo hiked 5-year US troop host-nation support >50% to record ¥1.66T ($10.25B) on Dec 25 (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-26",
+      "note_2026-12-25": "WATCHING (ALLIANCE DELTA): No nuclear-sub approval or southwestern missile deployment; Tokyo hiked 5-year US troop host-nation support >50% to record ¥1.66T ($10.25B) on Dec 25 (CONFIRMED_ACTION).",
+      "note_2026-12-26": "WATCHING (BUDGET DELTA): No nuclear-sub approval or southwestern missile deployment; Cabinet approved record ¥151.7T FY2027 budget (¥13.4T defense, +~50%) + ¥370B Minamitori rare-earth push Dec 25 (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
+      "to": "mofcom-critical-mineral-controls",
+      "type": "bilateral_economic_coercion",
+      "weight": 2.46,
+      "directness": 1,
+      "last_activated": "2026-12-25",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Japan hiked 5-yr US troop hosting budget >50% to ¥1.66T as MOFCOM fined 2 Japanese units $77.3M over unlicensed gallium exports."
+    },
+    {
       "to": "sanae-takaichi",
       "type": "flagship_defense_policy",
-      "weight": 2.26,
+      "weight": 2.19,
       "directness": 1,
       "last_activated": "2026-12-18",
       "activation_count": 1,
@@ -35,7 +47,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "first_island_chain_deterrence",
-      "weight": 2.26,
+      "weight": 2.19,
       "directness": 1,
       "last_activated": "2026-12-18",
       "activation_count": 1,
@@ -44,7 +56,7 @@
     {
       "to": "type-003-fujian",
       "type": "counter_carrier_deterrence",
-      "weight": 1.36,
+      "weight": 1.31,
       "directness": 2,
       "last_activated": "2026-12-18",
       "activation_count": 1,
@@ -52,6 +64,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Japan Cabinet approved record ¥151.7T FY2027 budget (¥13.4T defense, +~50%) and ¥370B ($2.3B) Minamitori deep-sea rare-earth program.",
+      "sources": [
+        "Nikkei Asia (2026-12-25/26)",
+        "Taipei Times (2026-12-25)",
+        "WAM / Anadolu Agency (2026-12-25)"
+      ]
+    },
     {
       "date": "2026-12-25",
       "epistemic": "CONFIRMED_ACTION",

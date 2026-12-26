@@ -1,0 +1,58 @@
+{
+  "id": "miit-2027-solar-battery-capacity-curbs",
+  "name": "MIIT 2027 Solar PV & Lithium-Battery Capacity Curbs",
+  "type": "policy_regime",
+  "cluster": "economy",
+  "created": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "plain_english_explainer": "China's Ministry of Industry and Information Technology (MIIT)—the cabinet ministry overseeing manufacturing and tech supply chains—controls policy for sectors where China holds ~80%+ of global solar-module and lithium-battery output. By curbing new capacity, abolishing battery VAT export rebates on Jan 1, 2027, introducing digital battery passports, and adding a 2% PV-cell consumption tax on Apr 1, 2027, Beijing aims to halt ruinous domestic price wars (neijuan) while raising global floor prices for EV and solar buyers.",
+  "summary": "2026-12-26: At its Dec 25–26 National Industry & IT Work Conference, MIIT elevated solar PV and lithium-battery capacity regulation to a top 2027 priority, pairing volume caps and digital battery passports with Jan 1 battery VAT export-rebate repeal and an Apr 1 2% PV-cell consumption tax (CONFIRMED_ACTION).",
+  "current": {
+    "mandate": "Top 2027 MIIT priority: halt pure volume expansion, raise efficiency floors, deploy digital battery passports",
+    "tax_changes": "Jan 1, 2027 full repeal of lithium-battery VAT export rebates; Apr 1, 2027 2% PV-cell consumption tax (4% in 2028)",
+    "market_reaction": "TAN Solar ETF +11.72% 1M ($38.52); China lithium carbonate spot 84,640–91,400 CNY/t (LIT $55.42)"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "anti-involution-campaign",
+      "type": "supply_side_enforcement",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-26",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): MIIT elevated 2027 solar/battery capacity curbs & Jan 1 VAT-rebate repeal to top industrial priority."
+    },
+    {
+      "to": "catl",
+      "type": "consolidation_tailwind",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-26",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Capacity caps and VAT-rebate repeal squeeze tier-2 cell makers while stabilizing margins for leaders like CATL."
+    },
+    {
+      "to": "india-solar-almm-chinese-cells",
+      "type": "upstream_cost_squeeze",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-26",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): MIIT capacity shakeout + Apr 1 2% PV-cell tax raise landed costs as India's Dec 31 cell cutoff hits."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "MIIT Dec 25–26 annual work conference locked in 2027 solar PV and lithium-battery capacity curbs, digital battery passports, Jan 1 battery VAT-rebate repeal, and Apr 1 2% PV-cell tax.",
+      "sources": [
+        "Lianhe Zaobao (2026-12-26)",
+        "Global Times / SCIO (2026-12-26)",
+        "ESS News / SunSirs (2026-12-25/26)"
+      ]
+    }
+  ]
+}

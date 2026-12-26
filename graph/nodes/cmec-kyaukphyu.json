@@ -4,9 +4,9 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "plain_english_explainer": "CMEC is China's strategic corridor linking landlocked Yunnan province to the Bay of Bengal via oil-gas pipelines, planned railways, and the Kyaukphyu deep-sea port and Special Economic Zone in Myanmar's Rakhine State. It gives Beijing vital Indian Ocean access bypassing the Malacca Strait, making Myanmar's civil war a direct threat to Chinese energy security.",
-  "summary": "2026-12-25: Myanmar junta chief Min Aung Hlaing set to visit Guilin Dec 27-29 for 5th LMC Leaders' Meeting (CONFIRMED_ACTION); Naypyitaw reportedly rejected full statehood for China-linked UWSA, offering 'Union Territory' status instead (REPORTED).",
+  "summary": "2026-12-26: Joint China–Myanmar–Thailand police sweeps repatriated 478 Myawaddy scam suspects ahead of Min Aung Hlaing's Dec 27–29 Guilin LMC summit, even as The Irrawaddy flagged Beijing's impatience over junta blockades of rebel-held northern Shan border trade gates (CONFIRMED_ACTION).",
   "current": {
     "status": "In early Nov 2026, Chinese Foreign Minister Wang Yi pressed junta Investment Minister Aung Kyaw Hoe to accelerate CMEC and protect Chinese assets even as the Arakan Army encircles Kyaukphyu.",
     "inland_security": "Myingyan PDF destroyed junta guard post at China–Myanmar pipeline offtake near Taung Tha (Irrawaddy, Dec 11, REPORTED)",
@@ -24,16 +24,17 @@
         "chinese-ior-dual-use-survey-fleet"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-26",
       "note_2026-12-24": "WATCHING (UNCHANGED): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines in 36h; junta declared 36h Christmas ceasefire and scam kingpin Su Yuanmiao reached US custody (CONFIRMED_ACTION).",
-      "note_2026-12-25": "WATCHING (UNCHANGED): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines in 36h; Min Aung Hlaing set for Dec 27-29 Guilin LMC summit (CONFIRMED_ACTION)."
+      "note_2026-12-25": "WATCHING (UNCHANGED): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines in 36h; Min Aung Hlaing set for Dec 27-29 Guilin LMC summit (CONFIRMED_ACTION).",
+      "note_2026-12-26": "WATCHING (UNCHANGED ON KYAUKPHYU): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines; 478 Myawaddy scam suspects repatriated ahead of Dec 27–29 Guilin LMC summit amid border-trade friction (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "cpec-2-0",
       "type": "malacca_bypass_pair",
-      "weight": 6.27,
+      "weight": 6.07,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -41,6 +42,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "China–Myanmar–Thailand repatriated 478 Myawaddy scam suspects ahead of Dec 27–29 Guilin LMC summit amid Chinese frustration over junta northern border-trade blockades.",
+      "sources": [
+        "China Daily / CGTN (2026-12-25)",
+        "Lianhe Zaobao (2026-12-26)",
+        "The Irrawaddy (2026-12-26)"
+      ]
+    },
     {
       "date": "2026-12-25",
       "epistemic": "CONFIRMED_ACTION",

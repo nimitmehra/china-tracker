@@ -18,7 +18,7 @@
     {
       "to": "china-mofcom-rare-earth-controls",
       "type": "truce_cliff_extension",
-      "weight": 5.0,
+      "weight": 4.84,
       "directness": 1,
       "last_activated": "2026-12-24",
       "activation_count": 2,
@@ -27,7 +27,7 @@
     {
       "to": "xi-jinping",
       "type": "leader_diplomacy",
-      "weight": 4.09,
+      "weight": 3.96,
       "directness": 1,
       "last_activated": "2026-12-12",
       "activation_count": 2,
@@ -36,7 +36,7 @@
     {
       "to": "pboc-cfets-fx-regime",
       "type": "tariff_relief_fx_rally",
-      "weight": 2.5,
+      "weight": 2.42,
       "directness": 1,
       "last_activated": "2026-12-24",
       "activation_count": 1,
@@ -45,7 +45,7 @@
     {
       "to": "nvidia-china-corridor",
       "type": "tech_control_divergence",
-      "weight": 2.19,
+      "weight": 2.12,
       "directness": 1,
       "last_activated": "2026-12-16",
       "activation_count": 1,
@@ -54,7 +54,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "diplomatic_framing",
-      "weight": 2.19,
+      "weight": 2.12,
       "directness": 1,
       "last_activated": "2026-12-16",
       "activation_count": 1,
@@ -63,7 +63,7 @@
     {
       "to": "central-military-commission",
       "type": "crisis_guardrails",
-      "weight": 2.01,
+      "weight": 1.95,
       "directness": 1,
       "last_activated": "2026-12-11",
       "activation_count": 1,
@@ -72,7 +72,7 @@
     {
       "to": "brazil-cimce-mineral-list",
       "type": "g20_global_south_alignment",
-      "weight": 1.29,
+      "weight": 1.25,
       "directness": 2,
       "last_activated": "2026-12-15",
       "activation_count": 1,
@@ -81,7 +81,7 @@
     {
       "to": "eu-hybrid-safeguard-2026-2614",
       "type": "trade_wall_divergence",
-      "weight": 1.21,
+      "weight": 1.17,
       "directness": 2,
       "last_activated": "2026-12-11",
       "activation_count": 1,

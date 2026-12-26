@@ -19,7 +19,7 @@
     {
       "to": "anti-involution-campaign",
       "type": "subsidy_discipline",
-      "weight": 1.98,
+      "weight": 1.91,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -28,7 +28,7 @@
     {
       "to": "china-eu-cbam-probe",
       "type": "climate_trade_leverage",
-      "weight": 1.15,
+      "weight": 1.11,
       "directness": 2,
       "last_activated": "2026-12-08",
       "activation_count": 1,

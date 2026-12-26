@@ -4,18 +4,19 @@
   "type": "institution",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-26",
   "plain_english_explainer": "The 24-member executive council elected at the 2022 20th Party Congress that sits atop China's Party-state and oversees major political, economic, and military decisions. Losing four sitting members in a single five-year term marks an unprecedented rate of elite turnover in post-Mao Chinese politics.",
-  "summary": "2026-12-07: Chaired by Xi Jinping (20 active of 24 seats), the pre-CEWC Politburo upgraded 2027 fiscal policy to 'more proactive and effective,' retained 'moderately loose' monetary policy, elevated 'employment-first' and halting investment decline, pledged property stabilization and a 'capital market stabilization mechanism,' and reviewed CCDI's 2027 anti-graft report.",
+  "summary": "2026-12-26: Xi Jinping chaired the Dec 24–25 Politburo 'democratic life meeting' (purged Shanghai chief Chen Jining absent), ordering cadres to 'resist predatory luring and corrosive influence' and treat Eight-Point Rules as 'ironclad' ahead of 2027's 21st Party Congress (CONFIRMED_ACTION).",
   "current": {
-    "status": "20 active seats (4 purged since 2022); Dec 7 meeting set pro-growth 2027 fiscal/equity tone alongside CCDI discipline."
+    "status": "20 active seats (4 purged since 2022); Dec 7 meeting set pro-growth 2027 fiscal/equity tone alongside CCDI discipline.",
+    "dec25_democratic_life_meeting": "Xi ordered 'ironclad' Eight-Point Rules enforcement & family-conduct policing ahead of 2027 21st Party Congress; Chen Jining absent"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "ccdi",
       "type": "directs",
-      "weight": 3.77,
+      "weight": 3.64,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -24,7 +25,7 @@
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "steers",
-      "weight": 3.77,
+      "weight": 3.64,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -33,7 +34,7 @@
     {
       "to": "china-vanke",
       "type": "supports",
-      "weight": 2.26,
+      "weight": 2.19,
       "directness": 2,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -41,6 +42,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Xi chaired Dec 24–25 Politburo democratic life meeting (Chen Jining absent), linking 'ironclad' anti-graft discipline to 2027's 21st Party Congress.",
+      "sources": [
+        "Xinhua/Gov.cn (2026-12-25)",
+        "SCMP (2026-12-26)",
+        "Lianhe Zaobao (2026-12-26)"
+      ]
+    },
     {
       "date": "2026-12-07",
       "headline": "Dec 7 Politburo meeting upgraded 2027 fiscal guidance to 'more proactive and effective,' kept 'moderately loose' monetary policy, pledged property/equity stabilization, and reviewed CCDI 2027 work report.",

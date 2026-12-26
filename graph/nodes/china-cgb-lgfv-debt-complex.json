@@ -4,19 +4,18 @@
   "type": "macro_pillar",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "plain_english_explainer": "Chinese Government Bonds are Beijing's sovereign debt benchmarks and serve as the cleanest real-time gauge of domestic deflation expectations, while Local Government Financing Vehicles (LGFVs) are off-balance-sheet municipal borrowing arms used to fund infrastructure. Beijing's multi-year program swapping opaque LGFV debt into official municipal bonds lowers systemic default risk but channels cautious banks and insurers heavily into long-dated sovereign bonds.",
-  "summary": "2026-12-25: 10Y CGB held flat at 1.54% (30Y 1.98%, -348 bps vs US 10Y 5.028%) despite MoF National Fiscal Work Conference (Lan Fo'an) pledging faster, household-focused 2027 fiscal expansion; central SOE assets topped RMB 100T ($14.9T) while 2027 consumer trade-in subsidies narrow (CONFIRMED_ACTION).",
+  "summary": "2026-12-26: PBOC's Dec 25 Q4 MPC readout paired an explicit 'capital market stabilization mechanism' upgrade with its first-ever warning against 'irrational trading' in sovereign bonds as 10Y CGB held 1.54%–1.56% (30Y 1.95%–1.97%, -348 bps vs US 10Y 5.028%) and provinces unveiled ~RMB 1.30T in Q1 2027 local bond front-loading (CONFIRMED_ACTION).",
   "current": {
-    "cgb_30y_yield": "~1.98-1.99% (2026-12-23)",
     "lpr_1y_5y": "3.00% / 3.50% (19th hold)",
-    "icbc_hk": "HK$7.885 (+2.34% 1D, +4.85% 1W, 2026-12-22)",
-    "iron_ore_dalian": "614-620 CNY/mt; port stocks 156-167 Mt (2026-12-22)",
-    "bdry_etf": "$15.01 (+3.16% 1D, +20.76% 1M, 2026-12-21)",
-    "cgb_10y_yield": "1.54% (30Y 1.98%, -348 bps vs US 10Y 5.028% on 2026-12-25)",
-    "ndrc_private_projects": "46 national projects totaling RMB 193.1B ($28.9B), seeking RMB 26.8B ($4B, 13.9%) private capital (Dec 24)",
+    "iron_ore_dalian": "619–628.5 CNY/t (SGX $84.90–$88.81/t; 3rd weekly loss)",
+    "bdry_etf": "$14.86 (+0.20% 1D, +17.47% 1M; SCFI 3,812.91 on 2026-12-24/25)",
+    "cgb_10y_yield": "1.54%–1.56% (30Y 1.95%–1.97%, -348 bps vs US 10Y 5.028% on 2026-12-25)",
     "mof_2027_pledge": "Faster, household-focused 2027 fiscal expansion (pensions, childcare, local transfers, hidden-debt swaps)",
-    "central_soe_assets": "Topped RMB 100 trillion ($14.9T) for the first time (SASAC, Dec 24)"
+    "central_soe_assets": "Topped RMB 100 trillion ($14.9T) for the first time (SASAC, Dec 24)",
+    "pboc_q4_mpc": "Explicit equity stabilization backstop + first warning against 'irrational' bond trading (Dec 25)",
+    "q1_2027_local_bonds": "~RMB 1.30T planned Q1 front-loading (led by Qingdao RMB 11.26B Jan 4)"
   },
   "active_triggers": [
     {
@@ -29,16 +28,25 @@
         "anti-involution-campaign"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-25",
-      "note_2026-12-24": "ACTIVE (HOLDING FLOOR): 10Y CGB eased ~1 bp to 1.53% (30Y 1.96%, -350 bps vs US 10Y 5.028%) on Dec 24; no decisive break <1.50% (CONFIRMED_ACTION).",
-      "note_2026-12-25": "ACTIVE (HOLDING FLOOR): 10Y CGB held flat at 1.54% (30Y 1.98%, -348 bps vs US 10Y 5.028%) on Dec 25 despite MoF 2027 fiscal pledge; no break <1.50% (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-26",
+      "note_2026-12-25": "ACTIVE (HOLDING FLOOR): 10Y CGB held flat at 1.54% (30Y 1.98%, -348 bps vs US 10Y 5.028%) on Dec 25 despite MoF 2027 fiscal pledge; no break <1.50% (CONFIRMED_ACTION).",
+      "note_2026-12-26": "ACTIVE (PBOC WARNING): 10Y CGB held 1.54%–1.56% (-348 bps vs US 10Y 5.028%); PBOC Dec 25 MPC warned against 'irrational trading' as Q1 local bonds front-load to RMB 1.30T; no break <1.50% (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
+      "to": "peoples-bank-of-china",
+      "type": "yield_gap_easing_constraint",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2026-12-26",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+1.5): PBOC Dec 25 Q4 MPC issued first warning against 'irrational' bond trading as 10Y CGB held 1.54%–1.56% (-348 bps vs US 10Y)."
+    },
+    {
       "to": "zhuhai-huafa-group",
       "type": "credit_contagion",
-      "weight": 4.38,
+      "weight": 4.23,
       "directness": 1,
       "last_activated": "2026-12-16",
       "activation_count": 2,
@@ -47,23 +55,25 @@
     {
       "to": "cmrg-iron-ore-leverage",
       "type": "deflation_liquidity_divergence",
-      "weight": 3.62,
+      "weight": 3.5,
       "directness": 2,
       "last_activated": "2026-12-11",
       "activation_count": 3,
       "context": "CONFIRMED_ACTION (+1.5): 1.53% 10Y CGB enabled Fortescue's 2.5% RMB 3B Panda bond even as iron ore slipped to $88.5–$89.2/t on muted CEWC stimulus."
-    },
-    {
-      "to": "peoples-bank-of-china",
-      "type": "yield_gap_easing_constraint",
-      "weight": 2.26,
-      "directness": 1,
-      "last_activated": "2026-12-18",
-      "activation_count": 1,
-      "context": "CONFIRMED_ACTION (+1.5): 10Y CGB ~1.51% vs US 10Y 4.971% (~346 bps spread) keeps LPRs frozen for 19th month."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "PBOC Q4 MPC warned against 'irrational' bond buying and upgraded equity backstop; 10Y CGB held 1.54%–1.56% as provinces unveiled ~RMB 1.30T Q1 local bond plans.",
+      "sources": [
+        "PBOC / CFETS / ChinaMoney (2026-12-25)",
+        "Caixin Global (2026-12-25)",
+        "Lianhe Zaobao (2026-12-25)"
+      ]
+    },
     {
       "date": "2026-12-25",
       "epistemic": "CONFIRMED_ACTION",
@@ -84,34 +94,13 @@
         "market-data.json (2026-12-24)",
         "Yicai Global (2026-12-24)"
       ]
-    },
-    {
-      "date": "2026-12-23",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "10Y CGB held ~1.53% (30Y ~1.98-1.99%, -348 bps vs US 10Y 5.01%) as PBOC froze LPRs and Nov fiscal spending fell ~4.2% YoY.",
-      "sources": [
-        "Trading Economics / ChinaMoney (2026-12-23)",
-        "market-data-summary.md (2026-12-23)"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "headline": "Han Wenxiu pledges 'more proactive' 2027 fiscal bonds + June 2027 LGFV cliff; Nov power +4.3% YoY vs ALI=F -3.72%",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "CCTV / Yicai Global (2026-12-20)",
-        "NEA / China Daily (2026-12-20)",
-        "market-data.json (2026-12-20)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
       "summary": "Nov NBS CPI eased to +0.6% YoY (-0.2% MoM; food -3.7%, AI hardware surging) and PPI to +5.3% YoY (-0.3% MoM); 10Y CGB held 1.55%–1.56% (~345 bps below US 10Y 5.004%) as Zhuhai Huafa contagion cancelle",
-      "signal_count": 1
+      "signal_count": 3
     }
   ]
 }

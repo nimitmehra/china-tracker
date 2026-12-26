@@ -24,7 +24,7 @@
     {
       "to": "catl-debrecen",
       "type": "eu_localization",
-      "weight": 6.27,
+      "weight": 6.07,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -33,7 +33,7 @@
     {
       "to": "catl-indonesia-karawang",
       "type": "asean_localization",
-      "weight": 2.12,
+      "weight": 2.05,
       "directness": 1,
       "last_activated": "2026-12-14",
       "activation_count": 1,

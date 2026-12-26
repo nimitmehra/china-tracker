@@ -4,7 +4,7 @@
   "type": "company_champion",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "plain_english_explainer": "One of China's largest and historically most financially conservative property developers, backed by state-owned Shenzhen Metro Group. Because markets long viewed Vanke as a bellwether for surviving state-affiliated developers, its recurring debt extensions signal how deeply the property slump continues to drain sector liquidity.",
   "summary": "2026-12-25: China Vanke (2202.HK) slid -2.22% 1D to HK$1.76 (-5.38% 1W, -30.98% 3M) ahead of its Dec 28 bondholder vote with no official tally or Shenzhen Metro bailout; MOHURD (Dec 23-24) mandated an orderly shift to completed-home sales and strict presale escrow (CONFIRMED_ACTION).",
   "current": {
@@ -13,7 +13,8 @@
     "hk_share_price": "HK$1.93 (+3.76% 1D, +2.12% 1M, -17.87% 3M on 2026-12-18)",
     "sector_readthrough": "Jinke Property triggered mandatory SZSE par-value delisting (<RMB 1 for 20 days) 1 year after RMB 147B restructuring (9M26 rev -93.9% YoY)",
     "hk_stock_2202": "HK$1.76 (-2.22% 1D, -5.38% 1W, -30.98% 3M as of 2026-12-24)",
-    "mohurd_2027_rules": "Orderly shift from presales to completed-home sales + strict project-level escrow (Dec 23-24)"
+    "mohurd_2027_rules": "Orderly shift from presales to completed-home sales + strict project-level escrow (Dec 23-24)",
+    "stock_2202_hk": "HK$1.76 (-2.22% 1D, -5.38% 1W, -30.98% 3M as of 2026-12-24)"
   },
   "active_triggers": [
     {
@@ -26,9 +27,9 @@
         "peoples-bank-of-china"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-25",
-      "note_2026-12-24": "ACTIVE (UNCHANGED ON VOTE RESULT): 2202.HK fell -1.67% to HK$1.77 (-4.84% 1W) on Dec 24; no official tally or Shenzhen Metro bailout ahead of Dec 28 vote / Jan 27 cliff (CONFIRMED_ACTION).",
-      "note_2026-12-25": "ACTIVE (SLIPPING AHEAD OF VOTE): 2202.HK fell -2.22% to HK$1.76 (-5.38% 1W) ahead of Dec 28 bondholder vote; no official tally or Shenzhen Metro bailout yet (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-26",
+      "note_2026-12-25": "ACTIVE (SLIPPING AHEAD OF VOTE): 2202.HK fell -2.22% to HK$1.76 (-5.38% 1W) ahead of Dec 28 bondholder vote; no official tally or Shenzhen Metro bailout yet (CONFIRMED_ACTION).",
+      "note_2026-12-26": "ACTIVE (UNCHANGED AHEAD OF DEC 28 VOTE): 2202.HK closed HK$1.76 (-2.22% 1D) Dec 24; no new bondholder vote tally or Shenzhen Metro bailout in 36h (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -37,9 +38,9 @@
       "type": "property_credit_stress",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-12-23",
-      "activation_count": 13,
-      "context": "CONFIRMED_ACTION (+1.5): Vanke fell -3.23% to HK$1.80 and Jinke triggered mandatory SZSE delisting as 10Y CGB held ~1.53%."
+      "last_activated": "2026-12-25",
+      "activation_count": 14,
+      "context": "CONFIRMED_ACTION (+1.5): Vanke (2202.HK) fell -2.22% to HK$1.76 ahead of Dec 28 bond vote as 10Y CGB held flat at 1.54%."
     }
   ],
   "recent_signals": [
@@ -74,24 +75,13 @@
         "Caixin Global (2026-12-22)",
         "BigGo Finance (2026-12-22)"
       ]
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "Vanke (2202.HK) rose +3.76% to HK$1.93 on technical bounce ahead of Dec 28 bond vote with no bailout; PE firm PAG's HK$2.88B bid for Agile's A-Living underscores distressed property carve-outs.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Yahoo Finance (2026-12-18)",
-        "SCMP (2026-12-19)",
-        "Yicai Global (2026-12-18)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
       "summary": "Vanke (2202.HK) slipped -0.79% to HK$1.885 (-14.12% 1M) as bondholder voting on its 5% upfront / 95% 3-year extension for RMB 1.2B '22 Vanke MTN004' continued toward the Dec 10 deadline (>90% approval",
-      "signal_count": 1
+      "signal_count": 2
     },
     {
       "period": "2026-12",

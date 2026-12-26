@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,24 +13,24 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-25",
-      "brief_appearances_14d": 28,
+      "last_seen": "2026-12-26",
+      "brief_appearances_14d": 29,
       "urgency": "high",
       "summary": "MAC barred Shanghai TAO leaders ahead of Dec 16 Twin-City Forum; Taiwan Democracy Foundation tightened >NT$1M grant vetting over KMT Chair Cheng Li-wun's China-trip bid amid KMT 'red, not blue' revolt (CONFIRMED_ACTION).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race.",
-      "latest_development": "Newly elected mayors and councils took office Dec 25 (DPP held Kaohsiung council; KMT-TPP aligned in Taipei); MAC rejected '1C2S' as 4 CCG cutters intruded into Kinmen restricted waters (CONFIRMED_ACTION)."
+      "latest_development": "Taiwan banned Chinese drone parts from govt procurement by 2028, faced backlash over doubling 2027 reservists to 214k, and saw Taipei Mayor Chiang Wan-an exit 2028 polls urging KMT to fast-track nomination rules (CONFIRMED_ACTION)."
     },
     {
       "id": "iran-us-conflict-china-oil-sanctions",
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-25",
-      "brief_appearances_14d": 26,
+      "last_seen": "2026-12-26",
+      "brief_appearances_14d": 27,
       "urgency": "high",
       "summary": "US Treasury Sec. Bessent declared Dec 12 the naval blockade halted Iranian crude exports to China (corroborated by Iran International: loadings stopped post-Oct, non-oil trade -70% YoY); Brent plunged -7.92% 1D to $83.04/bbl as Iran's president signaled readiness to end the war (CONFIRMED_ACTION).",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions.",
-      "latest_development": "Trump touted US naval blockade squeezing Iranian seaborne oil to near-zero (Dec 24, REPORTED), forcing China onto reserves and alternative suppliers; Brent held $90.80 (+0.17%)."
+      "latest_development": "US naval blockades slashed Iranian crude to China from ~1.4M bpd to <100k bpd, handing share to Saudi (~2.93M bpd) and Iraq (~1.2M bpd), even as Speaker Qalibaf courted Beijing for a US-free regional order (CORROBORATED_PATTERN)."
     },
     {
       "id": "china-antitrust-foreign-mncs",
@@ -135,7 +135,7 @@
     {
       "id": "china-global-climate-ocean-diplomacy",
       "title": "UN High Seas Treaty (BBNJ) Secretariat Contest & Post-COP31 Climate Friction",
-      "status": "event_section",
+      "status": "retired",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-12",
       "brief_appearances_14d": 4,
@@ -179,7 +179,7 @@
     {
       "id": "china-ai-content-governance-microdramas",
       "title": "NRTA Purge of ~500,000 AI Microdramas & Xi's Qiushi Cyberspace Mandate",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-12",
       "brief_appearances_14d": 2,
@@ -281,7 +281,7 @@
     {
       "id": "state-council-crypto-gambling-rules",
       "title": "State Council Crypto & Cross-Border Gambling Capital-Flight Decree",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-12",
       "brief_appearances_14d": 2,
@@ -348,7 +348,7 @@
     {
       "id": "cnpc-niger-oil-sanctions",
       "title": "Niger Junta Sanctions CNPC in $5B Sahel Oil Stand-Off",
-      "status": "event_section",
+      "status": "retired",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
       "brief_appearances_14d": 1,
@@ -359,7 +359,7 @@
     {
       "id": "openai-shanghai-supply-chain",
       "title": "OpenAI Registers First Mainland China Hardware Supply-Chain Unit",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
       "brief_appearances_14d": 1,
@@ -370,7 +370,7 @@
     {
       "id": "miit-humanoid-ethics-rules",
       "title": "MIIT Drafts Consumer Humanoid Robot Ethics Rules ('Emotional Kill Switch')",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
       "brief_appearances_14d": 1,
@@ -381,7 +381,7 @@
     {
       "id": "kazsat-3r-china-space-export",
       "title": "CGWIC Wins Kazakhstan's KazSat-3R Satellite Tender, Displacing Russia",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
       "brief_appearances_14d": 1,
@@ -499,14 +499,14 @@
     {
       "id": "myanmar-chinese-scam-telecom-enablers",
       "title": "US DOJ/OFAC Target Chinese Telecom Enablers of Myanmar Scam Compounds",
-      "status": "watching",
+      "status": "event_section",
       "urgency": "medium",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-24",
-      "brief_appearances_14d": 2,
+      "last_seen": "2026-12-26",
+      "brief_appearances_14d": 3,
       "summary": "US DOJ indicted and OFAC sanctioned Chinese national Wu Huagang and Laos Mobile Communications for bridging internet/VPNs into Myanmar's Tai Chang scam compounds (CONFIRMED_ACTION).",
       "china_angle": "Escalates US secondary-sanctions pressure on Chinese-run cross-border telecom infrastructure in Southeast Asia's borderlands.",
-      "latest_development": "Extradited Chinese Myawaddy scam kingpin Su Yuanmiao ('OK Brother') arrived in US custody (Dec 23, CONFIRMED_ACTION)."
+      "latest_development": "Joint China–Myanmar–Thailand sweeps repatriated 478 Myawaddy scam suspects ahead of Min Aung Hlaing's Dec 27–29 Guilin LMC summit (CONFIRMED_ACTION)."
     },
     {
       "id": "zimbabwe-lithium-export-ban",
@@ -585,12 +585,12 @@
       "title": "Japan ¥66.3T ($411B) FY2027–2031 Defense Overhaul",
       "status": "event_section",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-25",
-      "brief_appearances_14d": 7,
+      "last_seen": "2026-12-26",
+      "brief_appearances_14d": 8,
       "urgency": "high",
       "summary": "PM Takaichi's Cabinet formally approved Japan's ¥66.3T ($411B, +54%) 5-year defense buildup (VLS missile subs, coastal standoff missiles, mass drones, wartime factory conversion, 2027 nuclear-sub decision track; CONFIRMED_ACTION).",
       "china_angle": "Largest Japanese military buildup since WWII directly complicates PLAN First Island Chain breakout around Taiwan.",
-      "latest_development": "Japan hiked 5-year US troop host-nation support >50% to record ¥1.66T ($10.25B) for FY2027-2031 while Beijing fined 2 Japanese units $77.3M over gallium (CONFIRMED_ACTION)."
+      "latest_development": "PM Takaichi's Cabinet approved record ¥151.7T ($937B) FY2027 budget (¥13.4T defense, +~50%) + ¥370B ($2.3B) Minamitori deep-sea rare-earth push on Dec 25 (CONFIRMED_ACTION)."
     },
     {
       "id": "philippines-sara-duterte-ouster",
@@ -631,14 +631,14 @@
     {
       "id": "china-mers-urumqi-2026",
       "title": "China Confirms First MERS Cases Since 2015 in Urumqi (1 Death)",
-      "status": "watching",
+      "status": "event_section",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
-      "brief_appearances_14d": 2,
+      "last_seen": "2026-12-26",
+      "brief_appearances_14d": 3,
       "urgency": "medium",
       "summary": "China CDC confirmed 3 MERS cases in Urumqi, Xinjiang (1 death, 2 recovering) after a 17-day lag from Nov 30 hospitalization, with infection source still undisclosed (CONFIRMED_ACTION).",
       "china_angle": "Tests domestic and international trust in China's post-COVID infectious-disease transparency.",
-      "latest_development": "WHO and Al Jazeera (Dec 21) confirmed Urumqi MERS strain matches Kazakhstan camel lineage (clade B, lineage 5) and all 367 close contacts cleared with zero secondary spread (CONFIRMED_ACTION)."
+      "latest_development": "WHO TAG-VE confirmed China CDC shared near-complete Urumqi MERS genome (99.87% match to Kazakhstan camel strain); all 367 contacts tested negative with zero secondary spread (CONFIRMED_ACTION)."
     },
     {
       "id": "dune-3-censorship-dalai-lama",
@@ -801,24 +801,24 @@
       "title": "Bangladesh Signs $2.3B G2G Contract for 20 Chinese J-10CE Fighters",
       "status": "event_section",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-26",
+      "brief_appearances_14d": 2,
       "urgency": "high",
       "summary": "Bangladesh Air Force and CATIC signed a ~$2.3B G2G contract in Dhaka (Dec 24) for 20 J-10CE fighters + PL-15E missiles on a 10-year deferred payment schedule, making Dhaka the 3rd overseas operator (CONFIRMED_ACTION).",
       "china_angle": "Places advanced Chinese 4.5-gen airpower and PL-15E missiles on India's eastern flank while deepening Beijing's Bay of Bengal defense sustainment footprint.",
-      "latest_development": "Signed Dec 24 at Dhaka Cantonment; deliveries start 2027."
+      "latest_development": "Dhaka defence adviser and BNP publicly defended the $2.2–2.3B J-10CE deal as a 'sovereignty' shield while Indian press flagged Beijing's 'Operation Sindoor' sales pitch (CONFIRMED_ACTION)."
     },
     {
       "id": "sta-offshore-trust-tax-crackdown",
       "title": "Beijing Publicly Targets SOHO China's Zhang Xin in Offshore-Trust Tax Crackdown",
       "status": "watching",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-26",
+      "brief_appearances_14d": 2,
       "urgency": "medium",
       "summary": "Beijing's Chaoyang District Tax Bureau publicly ordered SOHO China co-founder Zhang Xin (in New York) to pay 20% personal income tax on offshore trust income under July 2026 rules (CONFIRMED_ACTION).",
       "china_angle": "Signals aggressive offshore wealth hunting to offset collapsing land-sale revenues, chilling private-sector entrepreneur confidence.",
-      "latest_development": "Public Notice of Tax Matters issued Dec 23."
+      "latest_development": "Offshore-trust 20% tax enforcement drove RMB 160B+ in back-tax declarations, putting 2026 personal income tax on track for a record ~RMB 2T ($300B) (CONFIRMED_ACTION)."
     },
     {
       "id": "hong-kong-47-cfa-nsl-appeal",
@@ -879,6 +879,54 @@
       "summary": "Ukrainian officials and drone makers report Beijing's Nov 2026 controls on miniature turbojet engines block bulk Ukrainian orders and NATO-country payments while Russian buyers continue overland sourcing (REPORTED).",
       "china_angle": "Illustrates asymmetric dual-use export enforcement bottlenecking Ukraine's high-speed interceptor drone production.",
       "latest_development": "FT scoop (syndicated Dec 24-25) detailed customs blocks on 1,000-unit Ukrainian orders and NATO payment rejections (REPORTED)."
+    },
+    {
+      "id": "china-korea-goguryeo-balhae-dispute",
+      "title": "China Opens Goguryeo–Balhae Institutes, Triggering ROK 'Northeast Project' Alarm",
+      "status": "watching",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Yanbian University and Dalian Minzu University opened Goguryeo and Balhae research centers under Beijing's 'cultural security' push, drawing South Korean press warnings of a revived 'Northeast Project' (CONFIRMED_ACTION).",
+      "china_angle": "State-backed frontier history drives risk reigniting nationalist friction with Seoul just as both capitals seek economic stabilization.",
+      "latest_development": "Centers launched Dec 25–26 alongside Jilin's Balhae UNESCO heritage preparations (CONFIRMED_ACTION)."
+    },
+    {
+      "id": "ndrc-crypto-mining-supply-chain-ban",
+      "title": "NDRC Draft Expands Crypto-Mining Ban to Entire ASIC Hardware Supply Chain",
+      "status": "watching",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "NDRC draft revision (comments through Jan 21, 2027) prohibits 8 crypto-mining supply-chain activities including ASIC manufacturing, storage, repair, and mining pools (CONFIRMED_ACTION).",
+      "china_angle": "Closes loopholes in the 2021 ban while pushing remaining Chinese ASIC production and repair offshore.",
+      "latest_development": "Draft widely reported Dec 25–26; public comment open through Jan 21, 2027 (CONFIRMED_ACTION)."
+    },
+    {
+      "id": "novo-nordisk-itc-china-india-semaglutide",
+      "title": "Novo Nordisk US ITC Section 337 Complaint Targets 32 Chinese & Indian Peptide Labs",
+      "status": "watching",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Novo Nordisk filed a US ITC Section 337 complaint against 32 Chinese and Indian peptide/chemical labs to block unauthorized semaglutide API imports at the US border (CONFIRMED_ACTION).",
+      "china_angle": "Exposes Chinese and Indian bulk GLP-1 API exporters to coordinated US border-exclusion enforcement.",
+      "latest_development": "US Federal Register docket published Dec 25 (CONFIRMED_ACTION)."
+    },
+    {
+      "id": "china-open-weight-ai-cyber-cairn",
+      "title": "Palo Alto Networks Links DeepSeek & Zhipu GLM Open Weights to 19-Target Cyber Campaign",
+      "status": "watching",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Palo Alto Networks / FT (Dec 25) reported an attacker paired open-weight DeepSeek and Zhipu GLM models with Cairn to hit 19 targets simultaneously, breaching 10 (REPORTED).",
+      "china_angle": "Hands US lawmakers operational ammunition for download-tracking/KYC rules on Chinese open-weight models.",
+      "latest_development": "Disclosed Dec 25 via FT and open syndications (REPORTED)."
     }
   ]
 }

@@ -4,14 +4,14 @@
   "type": "macro_pillar",
   "cluster": "wider_world",
   "created": "2026-12-10",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-26",
   "plain_english_explainer": "China is the world's largest crude oil importer, making its fuel demand a primary driver of global oil prices and Middle East geopolitical risk. Sinopec's Economics & Development Research Institute (SEDRI)—the research arm of China's top state refiner—projected in December 2026 that China's oil demand fell a record ~8% in 2026 to 716M metric tons as Iran-war Hormuz disruptions collided with rapid EV adoption, implying Chinese oil demand peaked in 2025 five years ahead of Beijing's 2030 goal.",
-  "summary": "2026-12-19: US 'Operation Economic Outcast' sanctioned China's Shanghai Breeze Shipping plus Indian, Pakistani, and UAE firms over Iranian petrochemicals, lifting Brent crude to $90.02/bbl (+0.40% 1D, +6.19% 1W) (CONFIRMED_ACTION).",
+  "summary": "2026-12-26: US naval blockades slashed Iranian crude exports to China from ~1.4M bpd to <100k bpd, handing major refinery share to Saudi Arabia (~2.3–2.93M bpd) and Iraq (~1.2M bpd), even as Iranian Speaker Qalibaf courted Beijing in Xinhua/CGTN interviews for a US-free regional order (CORROBORATED_PATTERN).",
   "current": {
     "demand_2026_proj": "716M metric tons (-8% YoY, steepest drop on record)",
     "demand_2027_proj": "~720M metric tons (slight rebound)",
     "peak_assessment": "2025 (5 years ahead of Beijing's 2030 goal)",
-    "brent_crude": "$87.41 (-2.90% 1D, 2026-12-21)",
+    "brent_crude": "$90.80/bbl (+0.17% 1D, 2026-12-24)",
     "teapot_quotas": "Shandong independent refiners swapping Iraqi Basrah cargoes before Dec 31 quota cutoffs",
     "africa_supply_risk": "Niger junta sanctioned CNPC over $5B oil proceeds, revoking undeveloped Agadem rights",
     "expert_consensus": ">50% in CREA/ISETS Dec 8 survey say China coal & oil peaked; 83% expect exceeding 2035 NDC",
@@ -22,14 +22,16 @@
     "bdry_etf": "$14.08 (+3.07% 1D, +11.75% 1M)",
     "bdry_shipping": "$14.43 (+2.49% 1D, +12.21% 1M on 2026-12-17)",
     "nov_top_crude_supplier": "Saudi Arabia (12.04Mt) > Russia (9.76Mt)",
-    "us_ethane_share": "~100% (9.2Mt Jan-Nov, +80% YoY)"
+    "us_ethane_share": "~100% (9.2Mt Jan-Nov, +80% YoY)",
+    "iran_crude_to_china": "<100,000 bpd (down from ~1.4M bpd under US naval blockades)",
+    "replacement_suppliers": "Saudi Arabia ~2.3–2.93M bpd (+~60% YoY); Iraq ~1.2M bpd (+>50% YoY)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "byd",
       "type": "ev_oil_displacement",
-      "weight": 1.98,
+      "weight": 1.91,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 1,
@@ -38,7 +40,7 @@
     {
       "to": "china-unified-green-power-market",
       "type": "energy_transition_link",
-      "weight": 1.91,
+      "weight": 1.85,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 1,
@@ -46,6 +48,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "epistemic": "CORROBORATED_PATTERN",
+      "significance": "high",
+      "summary": "Iranian crude to China plunged <100k bpd as Saudi (~2.93M bpd) and Iraq (~1.2M bpd) captured teapot share; Iranian Speaker Qalibaf courted Beijing for US-free regional order.",
+      "sources": [
+        "Al-Monitor (2026-12-26)",
+        "Middle East Eye (2026-12-25)",
+        "CGTN / Xinhua (2026-12-26)"
+      ]
+    },
     {
       "date": "2026-12-21",
       "epistemic": "CONFIRMED_ACTION",
@@ -64,25 +77,13 @@
       "headline": "IEA Coal 2026 confirmed China coal demand stayed flat for a second consecutive year amid global 8.9B-tonne record",
       "detail": "Despite an early winter cold snap lifting coal power +3.9% temporarily, IEA Coal 2026 confirmed China overall coal demand plateaued for a second year and trimmed late-2026 seaborne thermal coal import forecasts.",
       "source": "IEA Coal 2026 / Down To Earth (2026-12-15/18)"
-    },
-    {
-      "date": "2026-12-18",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "headline": "US confirms early crude-to-China refining talks; Brent drops -2.92% to $87.04 amid Hormuz mine strikes",
-      "detail": "Energy Sec. Wright confirmed early private commercial talks to send US crude to Chinese refineries, easing Hormuz mine-strike war premiums.",
-      "sources": [
-        "Mining.com (2026-12-18)",
-        "The Business Times (2026-12-18)",
-        "market-data.json (2026-12-18)"
-      ]
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
       "summary": "Sinopec SEDRI projected China's 2026 oil demand will fall a record ~8% to 716M metric tons (gasoline -9.5%, diesel -12%) amid Iran-war Hormuz disruptions and EV adoption, signaling a 2025 peak.",
-      "signal_count": 1
+      "signal_count": 2
     },
     {
       "period": "2026-12",

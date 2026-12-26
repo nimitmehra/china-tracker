@@ -4,7 +4,7 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "plain_english_explainer": "SMIC is China's largest state-backed contract semiconductor foundry, responsible for fabricating advanced logic chips for domestic designers cut off from Taiwan's TSMC. It matters because SMIC's ability to squeeze 5nm-class output out of older Deep Ultraviolet (DUV) lithography machines sets the physical volume ceiling for China's domestic AI accelerators.",
   "summary": "2026-12-25: SMIC (0981.HK) fell -0.99% 1D (-12.10% 1W) to HK$44.04 on Trump's chip-bill confirmation (CONFIRMED_ACTION); SemiAnalysis reported Dec 24 that component shortages stalled top domestic immersion DUV maker Yuliangsheng to ~5 units vs 12 target (REPORTED).",
   "current": {
@@ -17,14 +17,16 @@
     "change_3m": "-20.74%",
     "hk_stock_0981": "HK$44.04 (-0.99% 1D, -12.10% 1W, -30.97% 3M as of 2026-12-24)",
     "yield_assessment": "Counterpoint Research estimates ~40% SMIC 7nm large-die (~400mm2) yields",
-    "domestic_duv_bottleneck": "SemiAnalysis (Dec 24, REPORTED): Yuliangsheng immersion DUV output stalled at ~5 units vs 12 target"
+    "domestic_duv_bottleneck": "SemiAnalysis (Dec 24, REPORTED): Yuliangsheng immersion DUV output stalled at ~5 units vs 12 target",
+    "stock_0981_hk": "HK$44.04 (-0.99% 1D, -12.10% 1W, -30.97% 3M as of 2026-12-24)",
+    "s6088_servicing_risk": "US S.6088 / MATCH Act threatens ASML DUV Installed Base Management servicing for Chinese fabs"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "huawei-ascend-ecosystem",
       "type": "foundry_ceiling",
-      "weight": 7.84,
+      "weight": 7.58,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -32,6 +34,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "epistemic": "REPORTED",
+      "significance": "medium",
+      "summary": "Market/policy analysis highlighted US S.6088 threat to ASML DUV servicing at Chinese fabs alongside Beijing's floated 'China-FDPR' counter-threat; 0981.HK -12.10% 1W.",
+      "sources": [
+        "TradingView / TradingKey (2026-12-26)",
+        "Pekingnology (2026-12-25)",
+        "market-data.json (2026-12-24)"
+      ]
+    },
     {
       "date": "2026-12-25",
       "epistemic": "CONFIRMED_ACTION",
@@ -51,29 +64,14 @@
         "market-data-summary.md (2026-12-23)",
         "Counterpoint Research / Desk 03 (2026-12-23)"
       ]
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "SMIC co-founder Xie Zhifeng admitted China's leading-edge chipmaking slipped 5-6 years behind TSMC due to EUV, inspection, EDA, and chemical curbs, needing 5+ years for self-sufficiency (0981.HK +1.10% 1D to HK$50.6).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Tom's Hardware / Tencent News (2026-12-13)",
-        "TrendForce (2026-12-14)",
-        "market-data.json (2026-12-14)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "SMIC (0981.HK) slips -2.63% 1D to HK$50.05 (-20.74% 3M) on chip-equipment bottlenecks — Offshore semiconductor bellwether lagged the Meituan/KWEB rebound amid persistent Western lithography and export-control pressure.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "market-data.json (2026-12-11)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
+    {
+      "period": "2026-12",
+      "summary": "SMIC co-founder Xie Zhifeng admitted China's leading-edge chipmaking slipped 5-6 years behind TSMC due to EUV, inspection, EDA, and chemical",
+      "signal_count": 2
+    },
     {
       "period": "2026-11",
       "summary": "SMIC has pushed into pilot and early production on 5nm-class (N+3) processors for domestic clients like Huawei via DUV multi-patterning, trading high fabrication costs and lower yields for strategic self-reliance.",

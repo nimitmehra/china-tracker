@@ -4,9 +4,9 @@
   "type": "defense_export_deal",
   "cluster": "sasia_influence",
   "created": "2026-12-24",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "plain_english_explainer": "A government-to-government defense contract signed in Dhaka on Dec 24, 2026 between the Bangladesh Air Force and China's state military aviation exporter CATIC for 20 J-10CE 4.5-generation fighters and PL-15E long-range missiles. Structured on a 10-year deferred payment schedule to protect Bangladesh's IMF-monitored forex reserves, it makes Bangladesh the third foreign J-10CE operator after Pakistan and Uzbekistan and places advanced Chinese airpower on India's eastern flank.",
-  "summary": "2026-12-24: Bangladesh Air Force and China's CATIC signed a ~$2.3B G2G contract at Dhaka Cantonment for 20 J-10CE fighters, PL-15E missiles, training, and logistics (2027 deliveries, 2035–2036 support, 10-year deferred payment) (CONFIRMED_ACTION).",
+  "summary": "2026-12-26: Bangladesh PM's Defence Adviser and BNP publicly defended the Dec 24 $2.2–2.3B J-10CE fighter contract as a 'sovereignty' shield, while Indian press flagged Beijing's 'Operation Sindoor' sales pitch and Siliguri Corridor risks (CONFIRMED_ACTION).",
   "current": {
     "contract_value": "~$2.3B G2G package (10-year deferred payment)",
     "platforms": "20 J-10CE 4.5-gen fighters + PL-15E long-range AAMs",
@@ -24,16 +24,17 @@
         "teesta-mongla-corridor"
       ],
       "added": "2026-12-24",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-26",
       "note_2026-12-24": "WATCHING: Contract signed Dec 24 in Dhaka; first deliveries slated for 2027 (CONFIRMED_ACTION).",
-      "note_2026-12-25": "WATCHING (UNCHANGED ON CONTRACT): Dec 24 $2.3B/20-jet deal drew Dec 25 Indian scrutiny on Siliguri Corridor readiness; no delivery or IMF-arrears delta."
+      "note_2026-12-25": "WATCHING (UNCHANGED ON CONTRACT): Dec 24 $2.3B/20-jet deal drew Dec 25 Indian scrutiny on Siliguri Corridor readiness; no delivery or IMF-arrears delta.",
+      "note_2026-12-26": "WATCHING (UNCHANGED ON DELIVERY/IMF): No delivery or IMF-arrears delta; Dhaka defence adviser & BNP defended J-10CE deal Dec 26 while Indian press flagged 'Ops Sindoor' pitch (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "china-defense-industrial-base-sipri",
       "type": "defense_export_contract",
-      "weight": 5.0,
+      "weight": 4.84,
       "directness": 1,
       "last_activated": "2026-12-24",
       "activation_count": 2,
@@ -42,7 +43,7 @@
     {
       "to": "teesta-mongla-corridor",
       "type": "bay_of_bengal_alignment",
-      "weight": 1.5,
+      "weight": 1.45,
       "directness": 2,
       "last_activated": "2026-12-24",
       "activation_count": 1,
@@ -50,6 +51,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Dhaka defence adviser and BNP defended $2.2–2.3B J-10CE buy as sovereignty shield while Indian press flagged Beijing's 'Operation Sindoor' marketing pitch.",
+      "sources": [
+        "The Daily Star (2026-12-26)",
+        "Times of India (2026-12-26)",
+        "Hindustan Times (2026-12-26)"
+      ]
+    },
     {
       "date": "2026-12-24",
       "epistemic": "CONFIRMED_ACTION",

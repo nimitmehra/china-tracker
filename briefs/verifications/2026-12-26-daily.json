@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-26",
+  "edition": "daily",
+  "status": "PASS",
+  "claims_checked": 78,
+  "critical_issues": [],
+  "minor_issues": [
+    "Takeaway 1 originally said Beijing 'collected over $24 billion in back taxes'; tightened inline to 'prompted over $24 billion in back-tax declarations' to match Stage-1 ground truth and Card 6 exactly.",
+    "Markets table USD/CNY row omitted the 1M move (+0.24%) from the 'Move (1D / 1M)' column; added '/ +0.24% (1M)' inline for consistency with compact market data.",
+    "Python linter flagged a non-critical length warning (3,332 words vs. 3,200 target cap)."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9.5,
+  "word_count": 3333,
+  "render_stats": {
+    "total_words": 3332,
+    "total_points": 13,
+    "max_point_words": 171,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 1
+  },
+  "elapsed_s": 287.6
+}

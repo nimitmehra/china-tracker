@@ -4,15 +4,18 @@
   "type": "macro_pillar",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-26",
   "plain_english_explainer": "Beijing's cross-ministerial policy campaign aimed at halting destructive, zero-sum price wars ('involution' or neijuan) driven by chronic overcapacity across Chinese manufacturing and internet platforms. Its success or failure determines whether Chinese firms restore domestic profitability and reduce the export dumping fueling U.S. and European tariff retaliation.",
-  "summary": "2026-12-23: JD.com confirmed an equity/liquidity rescue of cash-strapped robot-vacuum giant Dreame Technology (~RMB 2B REPORTED) after over-expansion, while Shanghai's Dec 20 ride-hailing cap sparked commuter queues and gig-worker backlash (CONFIRMED_ACTION).",
+  "summary": "2026-12-26: MIIT's Dec 25–26 annual work conference made 2027 solar PV and lithium-battery capacity curbs a top priority (paired with Jan 1 battery VAT-rebate repeal and Apr 1 2% PV-cell tax; TAN +11.72% 1M), while China's CSPT copper smelters skipped Q1 TC/RC guidance for an 8th quarter and mulled >=10% cuts (CONFIRMED_ACTION).",
   "current": {
     "status": "Active across solar, EVs, steel, and digital delivery platforms in November 2026 via SAMR/MIIT cost-accounting standards and subsidy curbs, yet major solar manufacturers still booked heavy Q3 2026 losses and auto margins remain compressed.",
     "trade_surplus_11m_2026": "$1.16T record (Nov exports +30.2% YoY, imports +41.8% YoY on AI/chip price inflation)",
     "corporate_distress": "Jinke Property below RMB 1 delisting threshold; GAC selling 51% of logistics unit (~RMB 2.2B) amid EV price war; BYD -2.57%, CATL -2.21%, Aluminum -2.11%.",
     "dreame_rescue": "JD.com confirmed Dec 22 equity/liquidity bailout of Dreame Technology (~RMB 2B REPORTED)",
-    "shanghai_ride_hailing_cap": "Dec 20 fleet cap raised fares and triggered backlash over shutting displaced workers out of gig work"
+    "shanghai_ride_hailing_cap": "Dec 20 fleet cap raised fares and triggered backlash over shutting displaced workers out of gig work",
+    "miit_2027_curbs": "Solar PV & lithium-battery capacity caps, digital battery passports, Jan 1 VAT-rebate repeal, Apr 1 2% PV-cell tax",
+    "copper_smelters_cspt": "Skipped Q1 2027 TC/RC guidance (8th quarter); mulling >=10% capacity cuts amid negative spot TC/RCs",
+    "tan_solar_etf": "$38.52 (+0.78% 1D, +11.72% 1M, 2026-12-24)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -28,7 +31,7 @@
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "us_tariff_escalation",
-      "weight": 7.84,
+      "weight": 7.58,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -37,7 +40,7 @@
     {
       "to": "byd",
       "type": "margin_pressure",
-      "weight": 6.27,
+      "weight": 6.07,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -46,7 +49,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "dumping_countermeasure",
-      "weight": 6.27,
+      "weight": 6.07,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -55,7 +58,7 @@
     {
       "to": "catl",
       "type": "overcapacity_adjustment",
-      "weight": 4.7,
+      "weight": 4.55,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -63,6 +66,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "MIIT locked in 2027 solar/battery capacity curbs (TAN +11.72% 1M); CSPT copper smelters skipped Q1 TC/RC guidance for 8th quarter and weighed >=10% cuts.",
+      "sources": [
+        "Lianhe Zaobao (2026-12-26)",
+        "Mining.com / SMM (2026-12-25)",
+        "market-data.json (2026-12-24)"
+      ]
+    },
     {
       "date": "2026-12-23",
       "epistemic": "CONFIRMED_ACTION",
@@ -73,30 +87,14 @@
         "Yicai Global (2026-12-22)",
         "Pekingnology (2026-12-22)"
       ]
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "China's solar sector hit an 'L-shaped bottom' (~40% polysilicon, ~50% module utilization; CPIA/Caixin) shifting to state-guided M&A, while aluminum (ALI=F) tumbled -5.43% to $2,750/t on record SHFE shorting.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Caixin Global (2026-12-15)",
-        "TaiyangNews / CPIA (2026-12-15)",
-        "market-data-summary.md (2026-12-16)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "Xi targets 3 platform abuses at CEWC; automakers bypass price-war rules with 18%-20%+ perks — Xi singled out excessive commissions, forced price reductions, and algorithmic inducement (CONFIRMED_ACTION, backing NDRC/SAMR/CAC). Meanwhile, Tesla, Leapmotor, and Li Auto rolled out 0% loans and perks worth 18%-20%+ of sticker price (REPORTED).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Pekingnology (2026-12-12)",
-        "SCMP (2026-12-13)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
+    {
+      "period": "2026-12",
+      "summary": "Xi targets 3 platform abuses at CEWC; automakers bypass price-war rules with 18%-20%+ perks — Xi singled out excessive commissions, forced p",
+      "signal_count": 1
+    },
     {
       "period": "2026-11",
       "summary": "Active across solar, EVs, steel, and digital delivery platforms in November 2026 via SAMR/MIIT cost-accounting standards and subsidy curbs, yet major solar manufacturers still booked heavy Q3 2026 losses and auto margins remain compressed.",

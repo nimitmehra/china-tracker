@@ -4,19 +4,20 @@
   "type": "space_capability",
   "cluster": "hardtech_space",
   "created": "2026-12-22",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-26",
   "plain_english_explainer": "China's orbital maintenance and robotic servicing capability aboard the Tiangong space station, highlighted by the world's first remotely operated precision laser-cutting experiment in space (Dec 2026). In-orbit servicing lets China repair micrometeoroid debris damage and extend Tiangong's operational lifespan as the International Space Station nears retirement. Strategically, precision orbital robotics and laser-cutting tools also carry dual-use utility for inspecting, grappling, or disabling foreign satellites.",
-  "summary": "Chinese researchers (HUST & Shanghai Institute of Space Power Supply) executed the world's first remote precision laser-cutting experiment aboard Tiangong on Dec 22, 2026, advancing dual-use in-orbit servicing.",
+  "summary": "2026-12-26: Shenzhou-23 commander Zhu Yangzhu broke China's single-flight spaceflight record with 216 consecutive days in orbit aboard Tiangong as part of CMSA's first one-year continuous orbital stay experiment (CONFIRMED_ACTION).",
   "current": {
     "milestone": "World's first remote precision orbital laser-cutting test (mm positioning, um cutting) aboard Tiangong (2026-12-22)",
-    "leads": "Huazhong University of Science and Technology (HUST) & Shanghai Institute of Space Power Supply"
+    "leads": "Huazhong University of Science and Technology (HUST) & Shanghai Institute of Space Power Supply",
+    "endurance_record": "Zhu Yangzhu reached 216 consecutive days in orbit Dec 26 (beating 210-day Shenzhou-21 record) in 1-year stay test"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "pla-asat-orbital-weapons",
       "type": "dual_use_orbital_capability",
-      "weight": 1.45,
+      "weight": 1.4,
       "directness": 2,
       "last_activated": "2026-12-22",
       "activation_count": 1,
@@ -24,6 +25,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Shenzhou-23 commander Zhu Yangzhu reached 216 consecutive days aboard Tiangong (new Chinese single-flight record) in China's first 1-year orbital stay.",
+      "sources": [
+        "Chosun Ilbo (2026-12-26)",
+        "3News (2026-12-26)",
+        "CGTN (2026-12-25)"
+      ]
+    },
     {
       "date": "2026-12-22",
       "epistemic": "CONFIRMED_ACTION",

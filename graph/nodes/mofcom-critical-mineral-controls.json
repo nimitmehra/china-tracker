@@ -4,7 +4,7 @@
   "type": "commodity_chokepoint",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "plain_english_explainer": "China's Ministry of Commerce (MOFCOM) administers dual-use export licensing and bans over critical minerals—including rare earths, gallium, germanium, antimony, and graphite—where China dominates global refining and processing. By alternating between tight restrictions and short tactical pauses, MOFCOM uses supply-chain chokepoints as bilateral bargaining leverage while destabilizing the financing economics of rival Western mining projects.",
   "summary": "2026-12-25: MOFCOM fined two Japanese-funded units in China—Shin-Etsu (Changting) (RMB 445M / ~$66M, record under 2020 Export Control Law) and Ganzhou Santoku (RMB 73.55M / ~$11M)—over unlicensed gallium exports; Jan 27, 2027 US-pause cliff intact with elevated retaliation risk after Trump confirmed US chip-bill signature (CONFIRMED_ACTION).",
   "current": {
@@ -24,8 +24,9 @@
         "china-mofcom-rare-earth-controls"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-25",
-      "note_2026-12-25": "WATCHING (ELEVATED RISK): Jan 27, 2027 US-pause cliff on Ga/Ge/Sb/graphite intact; MOFCOM fined 2 Japanese units $77.3M over gallium & MFA vowed chip-bill countermeasures (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-26",
+      "note_2026-12-25": "WATCHING (ELEVATED RISK): Jan 27, 2027 US-pause cliff on Ga/Ge/Sb/graphite intact; MOFCOM fined 2 Japanese units $77.3M over gallium & MFA vowed chip-bill countermeasures (CONFIRMED_ACTION).",
+      "note_2026-12-26": "WATCHING (UNCHANGED): No new MOFCOM circulars in 36h; Jan 27, 2027 US-pause cliff intact (REMX -0.59%, $47.28); Japan approved ¥370B Minamitori deep-sea rare-earth counter-program."
     }
   ],
   "top_edges": [
@@ -41,7 +42,7 @@
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "asymmetric_retaliation",
-      "weight": 7.84,
+      "weight": 7.58,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -50,7 +51,7 @@
     {
       "to": "japan-2026-defense-overhaul",
       "type": "mineral_coercion_retaliation",
-      "weight": 4.92,
+      "weight": 4.76,
       "directness": 1,
       "last_activated": "2026-12-23",
       "activation_count": 2,
@@ -59,7 +60,7 @@
     {
       "to": "thailand-myanmar-hree-chemical-ban",
       "type": "upstream_vulnerability",
-      "weight": 3.47,
+      "weight": 3.35,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,
@@ -68,7 +69,7 @@
     {
       "to": "china-robotics-export-controls-no63",
       "type": "dual_use_perimeter_expansion",
-      "weight": 3.41,
+      "weight": 3.3,
       "directness": 1,
       "last_activated": "2026-12-01",
       "activation_count": 2,

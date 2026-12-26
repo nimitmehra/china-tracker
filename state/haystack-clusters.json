@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -573,6 +573,14 @@
           "weight": 0.0,
           "detail": "Unverified Chinese social-media claims of 40% layoffs at Tencent Hunyuan (denied by Tencent); former UK lawmaker claimed he was kept in the dark over an alleged China-Russia spy plot (VOA, Dec 25) (both 0.0 weight).",
           "source": "SCMP / VOA / Desks 03 & 06 (2026-12-25)"
+        },
+        {
+          "date": "2026-12-26",
+          "channel": "Dark Web / Regional Press / Defense Blog / Tech Blog",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "Dark-web listing of 230M China Merchants Bank customer records (CMB denied as fake, Caixin Dec 25); Seoul Economic Daily (Dec 26) uncorroborated claim of Chinese orbital interceptor test; Military Watch Magazine (Dec 25) unverified J-20 SCS brigade delivery claim; tech blogs (Dec 25) recirculated unconfirmed Moonshot AI Google/Meta distillation rumor (all 0.0 weight).",
+          "source": "Caixin / Seoul Economic Daily / Military Watch Magazine / Desks 01, 03, 04, 05 (2026-12-25/26)"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

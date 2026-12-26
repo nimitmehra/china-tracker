@@ -4,7 +4,7 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "plain_english_explainer": "DeepSeek is a Hangzhou frontier AI laboratory spun out of a quantitative hedge fund that specializes in ultra-low-cost, open-weight Mixture-of-Experts and reasoning models. It matters because its aggressive open releases and low API pricing repeatedly compress global AI monetization margins while demonstrating China's ability to train near-frontier models despite US GPU export controls.",
   "summary": "2026-12-17/18: US Commerce Sec. Lutnick testified Trump's trade team blocked adding DeepSeek to the Entity List to protect Beijing talks, while France's Mistral 5 Flash (co-trained with Nvidia, score 40.4) matched DeepSeek V4.1 Flash (40.6) on Artificial Analysis (CONFIRMED_ACTION).",
   "current": {
@@ -24,16 +24,16 @@
         "alibaba-qwen-cloud"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-25",
-      "note_2026-12-24": "WATCHING (UNCHANGED): No flagship V4 open-weight drop or independent Ascend-only inference audit in 36h.",
-      "note_2026-12-25": "WATCHING (UNCHANGED): No flagship V4 open-weight drop or independent Ascend-only inference audit in 36h."
+      "last_checked": "2026-12-26",
+      "note_2026-12-25": "WATCHING (UNCHANGED): No flagship V4 open-weight drop or independent Ascend-only inference audit in 36h.",
+      "note_2026-12-26": "WATCHING (UNCHANGED): No flagship V4 open-weight drop or independent Ascend-only inference audit in 36h; Palo Alto Networks linked DeepSeek/GLM open weights to automated 19-target cyber campaign (REPORTED)."
     }
   ],
   "top_edges": [
     {
       "to": "huawei-ascend-ecosystem",
       "type": "native_inference_stack",
-      "weight": 9.51,
+      "weight": 9.2,
       "directness": 1,
       "last_activated": "2026-12-21",
       "activation_count": 4,
@@ -42,7 +42,7 @@
     {
       "to": "nvidia-china-corridor",
       "type": "efficiency_shock",
-      "weight": 8.24,
+      "weight": 7.97,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 5,
@@ -51,7 +51,7 @@
     {
       "to": "alibaba-qwen-cloud",
       "type": "open_weight_competition",
-      "weight": 6.27,
+      "weight": 6.07,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -59,6 +59,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "epistemic": "REPORTED",
+      "significance": "medium",
+      "summary": "Palo Alto Networks / FT (Dec 25) reported an attacker paired open-weight DeepSeek and Zhipu GLM with Cairn framework to target 19 organizations (10 breached, one in 25 min).",
+      "sources": [
+        "Palo Alto Networks / FT syndication (2026-12-25)"
+      ]
+    },
     {
       "date": "2026-12-23",
       "epistemic": "CONFIRMED_ACTION",
@@ -79,24 +88,13 @@
         "Caixin Global (2026-12-18)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "DeepSeek publishes MIT-licensed DeepSeek-V4.1-Flash-1214 on Hugging Face, disclosing first hybrid Nvidia GPU + Huawei Ascend 950DT training run and early RSI kernel optimization.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "DeepSeek / Hugging Face (2026-12-14)",
-        "SCMP (2026-12-14)",
-        "VentureBeat / WSJ / Bloomberg (2026-12-14/15)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
       "summary": "DeepSeek published a 3-tier safety policy (L1–L3) late Dec 3 signaling it will withhold open-weight downloads for frontier L3 models unless unguarded audits prove an internally documented safety margi",
-      "signal_count": 1
+      "signal_count": 2
     }
   ],
   "signals": [

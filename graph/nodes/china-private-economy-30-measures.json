@@ -17,20 +17,20 @@
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "fiscal_enforcement_tension",
-      "weight": 2.0,
+      "weight": 2.46,
       "directness": 1,
       "last_activated": "2026-12-25",
       "activation_count": 1,
-      "context": "CONFIRMED_ACTION (+2.0): Central ban on local revenue-driven fines collides with municipal LGFV fiscal stress."
+      "context": "CONFIRMED_ACTION (+2.0): Seven central agencies banned revenue-driven local fines and 'deep-sea fishing' asset seizures amid municipal LGFV fiscal stress."
     },
     {
       "to": "spc-data-sovereignty-ruling",
       "type": "judicial_framework_alignment",
-      "weight": 1.5,
+      "weight": 2.46,
       "directness": 1,
       "last_activated": "2026-12-25",
       "activation_count": 1,
-      "context": "CONFIRMED_ACTION (+1.5): SPC co-authored the 30 private-economy measures alongside its 2026-2030 Judicial Work Plan."
+      "context": "CONFIRMED_ACTION (+1.5): SPC co-authored the 30 private-economy measures alongside its 54-article 2026-2030 Judicial Work Plan."
     }
   ],
   "recent_signals": [

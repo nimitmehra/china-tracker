@@ -4,19 +4,20 @@
   "type": "capability",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-26",
   "plain_english_explainer": "These civilian-flagged Chinese oceanographic, geophysical, and space-tracking ships operate across the Indian Ocean officially for marine science and satellite telemetry. Indian and Western navies classify them as dual-use military-civil fusion assets because seabed bathymetry and thermal-layer mapping directly support People's Liberation Army Navy (PLAN) submarine operations and missile-test monitoring.",
-  "summary": "2026-12-12: Indian Navy Chief Adm. Krishna Swaminathan warned Dec 11 (REPORTED) that China's expanding Indian Ocean footprint is a permanent reality and regional states could tilt toward Beijing if New Delhi fails to match their capacity needs.",
+  "summary": "2026-12-26: China's MNR dispatched research vessel Deep Sea No. 1 with the 7,000m Jiaolong manned submersible from Shenzhen Dec 25 for a 50-day Central Indian Ridge / Saya de Malha Bank seabed-mapping mission with Sri Lankan and Seychelles scientists aboard (CONFIRMED_ACTION).",
   "current": {
     "status": "In 2026, Beijing's survey vessels sustain persistent Indian Ocean sweeps and shifted port replenishment calls from Sri Lanka to President Mohamed Muizzu's Maldives under continuous Indian Navy surveillance.",
-    "indian_navy_warning": "Adm. Swaminathan (Dec 11, REPORTED): China IOR reach is permanent reality; neighbors may tilt to Beijing if India falls short"
+    "indian_navy_warning": "Adm. Swaminathan (Dec 11, REPORTED): China IOR reach is permanent reality; neighbors may tilt to Beijing if India falls short",
+    "active_ior_mission": "Deep Sea No. 1 + Jiaolong submersible departed Shenzhen Dec 25 for 50-day Central Indian Ridge / Saya de Malha Bank survey (101st expedition)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "pla-tibetan-xinjiang-lac-infrastructure",
       "type": "two_front_maritime_land",
-      "weight": 2.82,
+      "weight": 2.73,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -25,7 +26,7 @@
     {
       "to": "cmec-kyaukphyu",
       "type": "monitors",
-      "weight": 2.5,
+      "weight": 2.42,
       "directness": 2,
       "last_activated": "2026-12-13",
       "activation_count": 2,
@@ -34,14 +35,34 @@
     {
       "to": "india-s5-ssbn-deterrent",
       "type": "deterrence_response",
-      "weight": 1.82,
+      "weight": 1.76,
       "directness": 1,
       "last_activated": "2026-12-05",
       "activation_count": 1,
       "context": "Growing PLAN IOR deployments accelerated India's sea-based second-strike S-5 SSBN confirmation."
+    },
+    {
+      "to": "sri-lanka-research-vessel-moratorium",
+      "type": "regional_science_diplomacy",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-26",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Deep Sea No. 1 + Jiaolong 50-day central Indian Ocean mission embedded Sri Lankan & Seychelles scientists."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Deep Sea No. 1 and 7,000m Jiaolong submersible departed Shenzhen Dec 25 for 50-day central Indian Ocean seabed-mapping mission with Sri Lankan/Seychelles scientists.",
+      "sources": [
+        "China Daily (2026-12-25)",
+        "Global Times (2026-12-25)",
+        "India Gazette (2026-12-26)"
+      ]
+    },
     {
       "date": "2026-12-13",
       "headline": "Indian Navy Chief warns nations aiding Chinese forces in conflict will be treated as 'belligerents' — CNS Adm. Krishna Swaminathan warned at VIF (Dec 11, reported Dec 12-13) that third countries offering military support/ports to China in wartime become belligerents and dual-use ports are 'not very difficult to target.'",
@@ -62,39 +83,14 @@
         "News18 (2026-12-11)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "India MoD signed ₹650-crore HAL contract Dec 9 to install upgraded day/night EO/IR sensors on 32 Coast Guard Dorniers to sharpen IOR tracking of Chinese dual-use survey vessels and naval deployments.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "The Hindu (2026-12-09)",
-        "India Today (2026-12-09)",
-        "Economic Times (2026-12-09)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-02",
-      "headline": "Indian Navy Chief Adm. Krishna Swaminathan stated (Dec 2) that China's expanding IOR presence since 2008 has not posed a direct naval threat so far, while confirming India's 230-ship, 500-aircraft, and 3-carrier roadmap.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Hindustan Times (2026-12-02)",
-        "India Gazette / Economic Times (2026-12-02)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "In 2026, Beijing's survey vessels sustain persistent Indian Ocean sweeps and shifted port replenishment calls from Sri Lanka to President Mohamed Muizzu's Maldives under continuous Indian Navy surveillance.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 07-india-china-direct (2026-11-26)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
+    {
+      "period": "2026-12",
+      "summary": "In 2026, Beijing's survey vessels sustain persistent Indian Ocean sweeps and shifted port replenishment calls from Sri Lanka to President Mohamed Muizzu's Maldives under continuous",
+      "signal_count": 3
+    },
     {
       "period": "2026-11",
       "summary": "In 2026, Beijing's survey vessels sustain persistent Indian Ocean sweeps and shifted port replenishment calls from Sri Lanka to President Mohamed Muizzu's Maldives under continuous Indian Navy surveillance.",

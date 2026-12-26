@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "hardtech_space",
   "created": "2026-11-26",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-26",
   "plain_english_explainer": "IRON is the flagship general-purpose humanoid robot built by Chinese electric-vehicle maker XPeng, combining 1,500+ tactile sensors with the same in-house Turing AI chips that power XPeng's self-driving cars. It matters because Chinese EV manufacturers are aggressively cross-subsidizing robotics with automotive silicon and supply chains to capture physical AI leadership.",
   "summary": "2026-12-23: XPeng opened its vision-only 'YOYO' Level 4 robotaxi service to the public in Guangzhou on Dec 22 using Turing AI chips and VLA 2.0 without LiDAR (retaining human safety drivers under local rules) (CONFIRMED_ACTION).",
   "current": {
@@ -16,7 +16,7 @@
     {
       "to": "unitree-robotics",
       "type": "humanoid_ecosystem",
-      "weight": 4.7,
+      "weight": 4.55,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -24,6 +24,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "epistemic": "REPORTED",
+      "significance": "medium",
+      "summary": "XPeng Vice Chairman Brian Gu sold $10.1M (HK$79.3M) in EV shares to invest in XPeng's robotics and Turing AI chip unit.",
+      "sources": [
+        "Caixin Global (2026-12-25)"
+      ]
+    },
     {
       "date": "2026-12-23",
       "epistemic": "CONFIRMED_ACTION",

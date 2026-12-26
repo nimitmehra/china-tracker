@@ -17,11 +17,11 @@
     {
       "to": "tiangong-in-orbit-servicing",
       "type": "crewed_space_roadmap",
-      "weight": 2.0,
+      "weight": 2.46,
       "directness": 1,
       "last_activated": "2026-12-25",
       "activation_count": 1,
-      "context": "CONFIRMED_ACTION (+2.0): CMSA 2027 manifest pairs 4 Tiangong station missions with 4 core lunar hardware tests."
+      "context": "CONFIRMED_ACTION (+2.0): CMSA 8-mission 2027 manifest pairs 4 Tiangong flights with Lanyue-1, Long March-10 recovery, Mengzhou-1, and Chang'e-7."
     }
   ],
   "recent_signals": [

@@ -4,15 +4,17 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
-  "summary": "2026-12-25: Four CCG cutters intruded into Kinmen's restricted waters for ~3h Dec 24 alongside 7 PLA sorties, 8 PLAN warships, and 5 official ships (Dec 25 MND tally); CCG Wanshan rescued 4 Malaysian sailors 110 nm NW of Scarborough Shoal (CONFIRMED_ACTION) while posting undated Sabina Shoal patrol video (REPORTED).",
+  "summary": "2026-12-26: Taipei escalated Dec 25–26 against China's east-of-Taiwan Transport Ministry/CCG 2102 deployment, ordering merchant ships to defy Chinese traffic-control hails and shadowing with CGA cutters; CCG also publicized Sabina Shoal patrols (CONFIRMED_ACTION).",
   "current": {
     "regional_deterrence": "PH–Vietnam non-lethal MLSA signed Dec 9–10; US–Japan–PH SCS sail; Japan Type 25 HVGP on Hokkaido; US 9th Fleet stood up",
     "allied_scs_patrol": "US–Japan–PH Sama Sama SCS group sail (Dec 12); USS George Washington (CVN-73) returned to Yokosuka",
     "amti_tan_suo_2": "CSIS AMTI (Dec 11, CORROBORATED_PATTERN): Beijing's 'legitimate MSR' defense of Tan Suo 2 asserts unilateral EEZ rights",
     "kinmen_intrusion": "4 CCG cutters entered Kinmen restricted waters ~3h Dec 24; 7 PLA sorties, 8 PLAN warships, 5 official ships (Dec 25 MND)",
-    "scs_activity": "CCG Wanshan rescued 4 Malaysian sailors 110 nm NW of Scarborough Shoal (Dec 24); undated Sabina Shoal patrol video"
+    "scs_activity": "CCG Wanshan rescued 4 Malaysian sailors 110 nm NW of Scarborough Shoal (Dec 24); undated Sabina Shoal patrol video",
+    "east_of_taiwan_standoff": "Taipei ordered commercial ships to defy Chinese traffic-control hails & deployed CGA cutters Cijin/Ji'an to shadow CCG 2102 + MOT vessels (Dec 25–26)",
+    "sabina_shoal": "CCG publicized routine cutter Yongshu patrols at Sabina Shoal (Dec 25–26)"
   },
   "active_triggers": [
     {
@@ -25,8 +27,9 @@
         "type-076-sichuan"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-25",
-      "note_2026-12-25": "WATCHING (UNCHANGED ON KINETIC RED-LINE): No fatal collision, resupply blockade, or cable disruption; 4 CCG cutters intruded into Kinmen restricted waters ~3h Dec 24 and exited peacefully (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-26",
+      "note_2026-12-25": "WATCHING (UNCHANGED ON KINETIC RED-LINE): No fatal collision, resupply blockade, or cable disruption; 4 CCG cutters intruded into Kinmen restricted waters ~3h Dec 24 and exited peacefully (CONFIRMED_ACTION).",
+      "note_2026-12-26": "WATCHING (GRAY-ZONE ESCALATION, NO KINETIC BREACH): No fatal collision, blockade, or cable cut; Taipei ordered merchant ships to defy Chinese MOT/CCG 2102 traffic orders east of Taiwan & CCG publicized Sabina Shoal patrols (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -40,25 +43,36 @@
       "context": "CONFIRMED_ACTION (+1.5): AFP confirmed China expanded integrated PLAN/CCG/militia/bomber ops to the Philippine Rise and northern islands near Luzon Strait."
     },
     {
+      "to": "taiwan-cross-strait-politics",
+      "type": "east_taiwan_gray_zone",
+      "weight": 4.92,
+      "directness": 1,
+      "last_activated": "2026-12-25",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+1.5): Four CCG cutters intruded into Kinmen restricted waters (~3h) Dec 24 alongside 7 PLA sorties/8 PLAN warships."
+    },
+    {
       "to": "japan-2026-defense-overhaul",
       "type": "maritime_counter_buildup",
-      "weight": 2.5,
+      "weight": 2.42,
       "directness": 1,
       "last_activated": "2026-12-24",
       "activation_count": 1,
       "context": "CONFIRMED_ACTION (+1.5): Japan unveiled 67% 5-year JCG budget surge (~¥500B) to counter CCG Senkaku patrols."
-    },
-    {
-      "to": "taiwan-cross-strait-politics",
-      "type": "east_taiwan_gray_zone",
-      "weight": 2.5,
-      "directness": 1,
-      "last_activated": "2026-12-24",
-      "activation_count": 1,
-      "context": "CONFIRMED_ACTION (+1.5): Transport Ministry launched 2nd east-of-Taiwan MSA law-enforcement drill alongside 23 PLA sorties."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Taipei told commercial ships to defy Chinese maritime traffic-control orders east of Taiwan and shadowed CCG 2102/MOT vessels; CCG spotlighted Sabina Shoal patrols.",
+      "sources": [
+        "Focus Taiwan (2026-12-25)",
+        "Taipei Times (2026-12-26)",
+        "Lianhe Zaobao (2026-12-26)"
+      ]
+    },
     {
       "date": "2026-12-25",
       "epistemic": "CONFIRMED_ACTION",

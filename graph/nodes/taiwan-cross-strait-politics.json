@@ -4,30 +4,34 @@
   "type": "arena",
   "cluster": "wider_world",
   "created": "2026-11-29",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "plain_english_explainer": "Taiwan's domestic electoral balance between the independence-leaning Democratic Progressive Party (DPP) and the Beijing-friendly Kuomintang (KMT) directly shapes Beijing's cross-strait coercion versus United Front outreach. It matters because local mayoral races serve as a mid-term referendum ahead of the 2028 presidential election, while energy votes determine Taiwan's resilience against a potential PLA blockade.",
-  "summary": "2026-12-25: Taiwan's post-election local mayors and councils took office Dec 25 (DPP held Kaohsiung council; KMT-TPP cooperated in Taipei); MAC rejected Beijing's 'one country, two systems' pitch and rebutted TAO's WWII succession claim as 4 CCG cutters intruded into Kinmen restricted waters (CONFIRMED_ACTION).",
+  "summary": "2026-12-26: Taiwan barred all Chinese drone components from government procurement starting 2028; doubling 2027 reservist call-ups (113k→214k) sparked wage-loss backlash; Taipei Mayor Chiang Wan-an exited 2028 presidential polls and urged KMT Chair Cheng Li-wun to fast-track nomination rules (CONFIRMED_ACTION).",
   "current": {
     "opposition_2028": "KMT-TPP exploring 2028 joint ticket (late-Mar 2027 deadline); TPP SG Chou Yu-hsiu named New Taipei deputy mayor",
     "tpp_leadership": "Huang Kuo-chang ratified as TPP chair through Dec 31, 2030 (6,141 votes, unopposed)",
     "naval_upgrade": "ROCS Chen De unveiled with 8-cell domestic Hua Yang VLS (32 Sea Sword II SAMs)",
     "pla_tempo": "17 PLA aircraft (14 median-line crossings) + 6 PLAN ships in 24h ending 06:00 Dec 23",
-    "local_inaugurations": "Mayors/councils sworn in Dec 25 (DPP kept Kaohsiung council; KMT-TPP aligned in Taipei); MAC rejected '1C2S'"
+    "local_inaugurations": "Mayors/councils sworn in Dec 25 (DPP kept Kaohsiung council; KMT-TPP aligned in Taipei); MAC rejected '1C2S'",
+    "drone_ban_2028": "Executive Yuan PCC removed all exemptions; Chinese drone parts banned in govt procurement from 2028",
+    "reservist_surge": "2027 call-ups nearly doubled from 113,000 to record 214,000 amid wage-loss backlash",
+    "kmt_2028_race": "Taipei Mayor Chiang Wan-an exited 2028 polls and urged KMT to fast-track nomination rules"
   },
   "active_triggers": [
     {
       "condition": "Beijing announces new cross-strait trade/ECFA tariff suspensions or large-scale Joint Sword encirclement drills explicitly tied to Taiwan's post-election political trajectory",
       "status": "watching",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-26",
       "note": "No new ECFA tariff cuts or Joint Sword drill; CCG Zhujiajian patrolled east of Taiwan (Nov 30) while PLA air sorties dropped near zero (0 Nov 29; 3 Nov 30).",
-      "note_2026-12-25": "WATCHING (INAUGURATION DELTA): No ECFA suspensions or Joint Sword drills; Dec 25 local inaugurations completed alongside MAC's '1C2S' rebuttal and 4-cutter Kinmen intrusion (CONFIRMED_ACTION)."
+      "note_2026-12-25": "WATCHING (INAUGURATION DELTA): No ECFA suspensions or Joint Sword drills; Dec 25 local inaugurations completed alongside MAC's '1C2S' rebuttal and 4-cutter Kinmen intrusion (CONFIRMED_ACTION).",
+      "note_2026-12-26": "WATCHING (POLICY/POLITICAL DELTA): No ECFA suspensions or Joint Sword drills; Taipei banned Chinese drone parts by 2028, doubled 2027 reservists to 214k, and Chiang Wan-an exited 2028 KMT polls (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "nvidia-china-corridor",
       "type": "enforces",
-      "weight": 3.77,
+      "weight": 3.64,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -36,7 +40,7 @@
     {
       "to": "luzon-strait-bashi-channel",
       "type": "blockade_resilience",
-      "weight": 1.98,
+      "weight": 1.91,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -45,7 +49,7 @@
     {
       "to": "china-maritime-militia",
       "type": "gray_zone_quarantine",
-      "weight": 1.68,
+      "weight": 1.62,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -53,6 +57,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Taiwan banned Chinese drone parts from govt procurement by 2028, faced backlash over 214,000 reservist call-ups, and saw Taipei Mayor Chiang Wan-an exit 2028 polls.",
+      "sources": [
+        "Taipei Times (2026-12-25)",
+        "SCMP (2026-12-26)",
+        "Taiwan News / ICRT (2026-12-26)"
+      ]
+    },
     {
       "date": "2026-12-25",
       "epistemic": "CONFIRMED_ACTION",

@@ -16,7 +16,7 @@
     {
       "to": "anti-involution-campaign",
       "type": "policy_mandate",
-      "weight": 6.27,
+      "weight": 6.07,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -25,7 +25,7 @@
     {
       "to": "huawei-ascend-ecosystem",
       "type": "state_industrial_backing",
-      "weight": 6.27,
+      "weight": 6.07,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -34,7 +34,7 @@
     {
       "to": "xpeng-iron",
       "type": "aging_workforce_automation",
-      "weight": 4.7,
+      "weight": 4.55,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -43,7 +43,7 @@
     {
       "to": "china-unified-green-power-market",
       "type": "energy_market_reform",
-      "weight": 3.3,
+      "weight": 3.19,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -52,7 +52,7 @@
     {
       "to": "ehang-caac-low-altitude",
       "type": "pillar_industry",
-      "weight": 2.82,
+      "weight": 2.73,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -61,7 +61,7 @@
     {
       "to": "ustc-zuchongzhi-quantum",
       "type": "frontier_parity",
-      "weight": 2.82,
+      "weight": 2.73,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,

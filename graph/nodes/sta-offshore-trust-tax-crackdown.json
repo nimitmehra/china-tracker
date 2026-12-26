@@ -4,20 +4,22 @@
   "type": "regulatory_campaign",
   "cluster": "economy",
   "created": "2026-12-24",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-26",
   "plain_english_explainer": "China's State Taxation Administration (STA) campaign enforcing July 2026 Ministry of Finance rules that tax Chinese tax residents at 20% on worldwide income and offshore family-trust distributions. Going public with enforcement notices against prominent entrepreneurs signals Beijing's urgency to offset collapsing land-sale revenues while raising audit and capital-flight anxieties among China's private-sector elite.",
-  "summary": "2026-12-24: Beijing's Chaoyang District Tax Bureau publicly ordered SOHO China co-founder Zhang Xin (in New York) and four others to declare and pay 20% personal income tax on offshore trust earnings after a 90-day grace period expired (CONFIRMED_ACTION).",
+  "summary": "2026-12-26: China is on track for a record ~RMB 2T ($300B) 2026 personal income tax haul after ultra-wealthy citizens declared RMB 160B+ ($24B+) in back taxes on offshore trusts following the Oct 22 deadline (+90% YoY Oct surge), rattling Hong Kong's wealth-hub appeal (CONFIRMED_ACTION).",
   "current": {
     "policy_basis": "July 2026 MoF/STA worldwide-income & offshore-trust 20% PIT rule",
     "flagship_case": "Public Notice of Tax Matters issued Dec 23 against SOHO China co-founder Zhang Xin & 4 others",
-    "fiscal_driver": "Offsetting collapsing land-sale revenues (-22.5% 11M) and falling budget spending (-4.2% YoY Nov)"
+    "fiscal_driver": "Offsetting collapsing land-sale revenues (-22.5% 11M) and falling budget spending (-4.2% YoY Nov)",
+    "2026_iit_projection": "~RMB 2 trillion ($300B) record personal income tax haul",
+    "offshore_declarations": "RMB 160B+ ($24B+) declared in back taxes; Oct IIT receipts +90% YoY"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "fiscal_revenue_offset",
-      "weight": 2.5,
+      "weight": 2.42,
       "directness": 1,
       "last_activated": "2026-12-24",
       "activation_count": 1,
@@ -26,7 +28,7 @@
     {
       "to": "china-consumption-tax-reform-2027",
       "type": "tax_base_expansion",
-      "weight": 1.5,
+      "weight": 1.45,
       "directness": 2,
       "last_activated": "2026-12-24",
       "activation_count": 1,
@@ -34,6 +36,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Offshore-trust 20% tax crackdown drives RMB 160B+ in back-tax declarations and puts 2026 personal income tax on track for record ~RMB 2T ($300B).",
+      "sources": [
+        "FT / Straits Times (2026-12-26)",
+        "SCMP / WealthBriefingAsia (2026-12-25/26)"
+      ]
+    },
     {
       "date": "2026-12-24",
       "epistemic": "CONFIRMED_ACTION",

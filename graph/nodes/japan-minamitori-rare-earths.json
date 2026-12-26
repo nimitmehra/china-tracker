@@ -1,0 +1,49 @@
+{
+  "id": "japan-minamitori-rare-earths",
+  "name": "Japan Minamitori Deep-Sea Rare-Earth Program",
+  "type": "supply_chain_counter",
+  "cluster": "wider_world",
+  "created": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "plain_english_explainer": "Minamitori Island lies 1,900 km southeast of Tokyo and sits atop vast seabed deposits of rare-earth-rich mud critical for EV motors, defense sensors, and semiconductors. Approved days after Beijing fined two Japanese units $77.3M over gallium, Japan's ¥370 billion ($2.3 billion) five-year extraction program aims to break China's processing monopoly with commercial output targeted by FY2031.",
+  "summary": "2026-12-26: PM Takaichi's Cabinet approved a ¥370B ($2.3B) five-year deep-sea rare-earth extraction program near Minamitori Island targeting FY2031 commercial output, days after MOFCOM's $77.3M gallium fines on Japanese units (CONFIRMED_ACTION).",
+  "current": {
+    "budget": "¥370B ($2.3B) over 5 years (approved Dec 25, 2026)",
+    "target_timeline": "Commercial rare-earth mud output by FY2031",
+    "strategic_driver": "Countering Beijing's critical-mineral leverage after $77.3M gallium fines"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "japan-2026-defense-overhaul",
+      "type": "economic_security_pillar",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-26",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Approved alongside record ¥151.7T FY2027 budget (¥13.4T defense) on Dec 25."
+    },
+    {
+      "to": "mofcom-critical-mineral-controls",
+      "type": "supply_chain_counter",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-26",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): ¥370B ($2.3B) 5-year deep-sea rare-earth program targets FY2031 output to counter Beijing's mineral leverage after $77.3M gallium fines."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Japan Cabinet approved ¥370B ($2.3B) 5-year Minamitori deep-sea rare-earth program alongside record ¥151.7T FY2027 draft budget.",
+      "sources": [
+        "Nikkei Asia (2026-12-25/26)",
+        "Taipei Times (2026-12-25)",
+        "WAM / Anadolu Agency (2026-12-25)"
+      ]
+    }
+  ]
+}

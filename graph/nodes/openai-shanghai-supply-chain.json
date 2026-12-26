@@ -17,7 +17,7 @@
     {
       "to": "nvidia-china-corridor",
       "type": "hardware_decoupling_paradox",
-      "weight": 1.23,
+      "weight": 1.19,
       "directness": 2,
       "last_activated": "2026-12-12",
       "activation_count": 1,
@@ -26,7 +26,7 @@
     {
       "to": "us-china-business-advisory-2026",
       "type": "dual_compliance_exposure",
-      "weight": 1.23,
+      "weight": 1.19,
       "directness": 2,
       "last_activated": "2026-12-12",
       "activation_count": 1,

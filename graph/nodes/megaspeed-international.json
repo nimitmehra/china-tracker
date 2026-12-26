@@ -22,9 +22,9 @@
       "type": "smuggling_enforcement",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-12-19",
-      "activation_count": 14,
-      "context": "CONFIRMED_ACTION (+2.0): US BIS blacklisted 47 entities incl. PT Megaspeed International Indonesia on Dec 18 as Nvidia ordered neocloud KYC audits."
+      "last_activated": "2026-12-25",
+      "activation_count": 15,
+      "context": "CONFIRMED_ACTION (+1.5): Singapore State Court filed 2 criminal CDSA charges vs Megaspeed (hearing Dec 28) alongside $2.5B Supermicro smuggling exposé."
     }
   ],
   "recent_signals": [

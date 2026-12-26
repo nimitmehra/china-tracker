@@ -5,7 +5,7 @@
   "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "summary": "Weekly audit (Dec 19) maintains leaning_a: the US House stalling the $1.15T FY2027 NDAA (and embedded China chip bills), ByteDance hitting RMB 6.5B enterprise AI ARR (Feishu/Doubao Work), and ongoing domestic stack resilience continue to offset BIS blacklisting 47 entities (incl. Megaspeed Indonesia), a 4-state US AI safety suit, ByteDance internal GPU rationing, and Mistral 5 open-weight competition.",
   "evidence_for_a": [
     {
@@ -315,7 +315,8 @@
         "CNBC (2026-12-23)"
       ]
     },
-    "2026-12-25 (CONFIRMED_ACTION): Trump confirmed signature on the Export Controls Modernization Act of 2026; Singapore filed 2 criminal CDSA charges against Megaspeed alongside a $2.5B Supermicro smuggling exposé; ByteDance Seed AI chief Wu Yonghui resigned."
+    "2026-12-25 (CONFIRMED_ACTION): Trump confirmed signature on the Export Controls Modernization Act of 2026; Singapore filed 2 criminal CDSA charges against Megaspeed alongside a $2.5B Supermicro smuggling exposé; ByteDance Seed AI chief Wu Yonghui resigned.",
+    "2026-12-26: US AI training-data vendors SourceX, Mercor, and Surge AI exited China under bipartisan congressional pressure over ~$500M/yr in Chinese lab spending, extending decoupling from chips to RLHF/coding data (CONFIRMED_ACTION)."
   ],
   "falsifiers": {
     "favors_a_if": [

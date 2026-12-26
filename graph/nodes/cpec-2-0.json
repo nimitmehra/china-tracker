@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "plain_english_explainer": "CPEC is China's flagship Belt and Road overland corridor connecting Xinjiang to Pakistan's Arabian Sea port of Gwadar via highways, energy grids, and planned railways. Its \"CPEC 2.0\" rebrand shifts focus from debt-heavy infrastructure toward agriculture, IT, and Balochistan minerals, but it remains critical as a strategic bypass of the Malacca Strait and a barometer of Beijing's debt exposure in Islamabad.",
   "summary": "2026-12-25: Pakistan set a May 2027 bid deadline to privatize 3 state power distributors (Discos) under its $7B IMF program (affecting CPEC power arrears), while the Dec 24 Khyber Bara funeral suicide blast toll topped 20 killed (CONFIRMED_ACTION).",
   "current": {
@@ -25,16 +25,16 @@
         "shenzhou-24-suparco"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-25",
-      "note_2026-12-24": "WATCHING (UNCHANGED): No insurgent halt of Chinese CPEC workforces or bilateral ML-1 financing close in 36h; IMF warned Middle East war slowed Pakistan recovery & Khyber blast killed 14 (CONFIRMED_ACTION).",
-      "note_2026-12-25": "WATCHING (UNCHANGED): No insurgent halt of Chinese CPEC workforces or ML-1 financing close in 36h; May 2027 Disco privatization set & Khyber toll topped 20 (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-26",
+      "note_2026-12-25": "WATCHING (UNCHANGED): No insurgent halt of Chinese CPEC workforces or ML-1 financing close in 36h; May 2027 Disco privatization set & Khyber toll topped 20 (CONFIRMED_ACTION).",
+      "note_2026-12-26": "WATCHING (UNCHANGED): No insurgent halt of Chinese CPEC workforces or ML-1 financing close; Dawn disclosed 596/778 PSDP projects delayed >40 months & only 15% of Hangzhou MoUs in execution (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "hangor-class-submarines",
       "type": "iron_brother_security",
-      "weight": 6.27,
+      "weight": 6.07,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -43,7 +43,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "space_diplomacy",
-      "weight": 6.27,
+      "weight": 6.07,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -52,7 +52,7 @@
     {
       "to": "reko-diq-balochistan-security",
       "type": "corridor_security_spillover",
-      "weight": 3.83,
+      "weight": 3.7,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 2,
@@ -60,6 +60,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Pakistani parliamentary disclosures (Dawn, Dec 26) showed 596 of 778 PSDP 2026–27 projects delayed >40 months and only 15% ($1.2B of $7.96B) of Hangzhou China–Pakistan MoUs in execution.",
+      "sources": [
+        "Dawn (2026-12-26)"
+      ]
+    },
     {
       "date": "2026-12-25",
       "epistemic": "CONFIRMED_ACTION",
@@ -80,34 +89,13 @@
         "Express Tribune (2026-12-23)",
         "Xinhua (2026-12-23)"
       ]
-    },
-    {
-      "date": "2026-12-20",
-      "headline": "US BIS blacklists Pakistan's Quality Solutions (Nur Khan Airbase) alongside Chinese firms in 51-entity update",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Business Today (2026-12-20)",
-        "ETV Bharat (2026-12-20)",
-        "News18 (2026-12-20)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "Pakistan accepted 5 IMF structural benchmarks (Dec 19) aligning Pakistan Railways and WAPDA with the SOE Act and tightening project screening, constraining CPEC ML-1 sovereign guarantees.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Dawn (2026-12-19)",
-        "The Current (2026-12-19)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
       "summary": "Pakistan priced its inaugural $471M (Rs 130B) rupee-linked London bond (12.50% coupon) ahead of Dec 10 US–Pakistan talks, widening non-China liquidity as UNSC and Beijing condemned the Reko Diq raid.",
-      "signal_count": 1
+      "signal_count": 3
     }
   ]
 }
