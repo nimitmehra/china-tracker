@@ -4,11 +4,12 @@
   "type": "institution",
   "cluster": "wider_world",
   "created": "2026-11-26",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-12-26",
   "plain_english_explainer": "A high-level bilateral forum between the finance ministries and financial regulators of China and Russia designed to coordinate macroeconomic policy and sanctions-resistant payment channels. It matters because it provides the institutional backbone allowing Beijing and Moscow to sustain record energy trade and dual-use commerce despite Western secondary sanctions.",
-  "summary": "Nov 2026 baseline (06-china-wider-world): Held its 12th session in late November 2026, with Russian and Chinese finance ministers pledging expanded non-Western financial infrastructure amid G7 dual-use warnings and EU shadow-fleet sanctions.",
+  "summary": "2026-12-26: China GAC data showed Jan–Nov 2026 Russia–China bilateral merchandise trade surged +33.4% YoY to a record $271.8B ($271.79B), surpassing prior full-year totals as Gulf war disruptions deepened Moscow's yuan-settled energy and industrial reliance on Beijing (CONFIRMED_ACTION).",
   "current": {
-    "status": "Held its 12th session in late November 2026, with Russian and Chinese finance ministers pledging expanded non-Western financial infrastructure amid G7 dual-use warnings and EU shadow-fleet sanctions."
+    "status": "Held its 12th session in late November 2026, with Russian and Chinese finance ministers pledging expanded non-Western financial infrastructure amid G7 dual-use warnings and EU shadow-fleet sanctions.",
+    "bilateral_trade_11m26": "$271.8B (+33.4% YoY, surpassing prior full-year records; GAC data)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -32,6 +33,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "headline": "Russia–China 11M26 bilateral trade surged +33.4% YoY to a record $271.8B ($271.79B) as Gulf war disruptions deepened yuan-settled energy and dual-use commerce.",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "China GAC / IntelliNews (2026-12-26)",
+        "BRICS Business (2026-12-26)",
+        "IBTimes (2026-12-26)"
+      ],
+      "significance": "high"
+    },
     {
       "date": "2026-11-26",
       "headline": "Held its 12th session in late November 2026, with Russian and Chinese finance ministers pledging expanded non-Western financial infrastructure amid G7 dual-use warnings and EU shadow-fleet sanctions.",

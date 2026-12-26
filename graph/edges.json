@@ -600,11 +600,11 @@
       "from": "byd",
       "to": "eu-hybrid-safeguard-2026-2614",
       "type": "export_surge_friction",
-      "weight": 5.84,
+      "weight": 7.34,
       "directness": 1,
-      "last_activated": "2026-12-11",
-      "activation_count": 3,
-      "context": "CONFIRMED_ACTION (+1.5): China's Jan–Nov auto exports topped 10.303M units (50.2% NEV), intensifying EU/US non-tariff walls."
+      "last_activated": "2026-12-26",
+      "activation_count": 4,
+      "context": "CONFIRMED_ACTION (+1.5): Rotterdam rejected JLR copyright bid vs BYD Ti7 (Dec 22–23), but The Hague's EU-wide design-rights sales ban remains in force alongside EU hybrid curbs."
     },
     {
       "from": "nvidia-china-corridor",
@@ -2545,6 +2545,16 @@
       "last_activated": "2026-12-02",
       "activation_count": 1,
       "context": "Orbital kinetic strike capability complements China's expanding LEO mega-constellations."
+    },
+    {
+      "from": "russia-china-financial-dialogue",
+      "to": "china-peak-oil-iran-shock",
+      "type": "energy_trade_realignment",
+      "weight": 2.0,
+      "directness": 1,
+      "last_activated": "2026-12-26",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): 11M26 Russia–China bilateral trade surged +33.4% YoY to record $271.8B as US–Israel–Iran Gulf war disruptions slashed Iranian crude to China by >90%."
     }
   ]
 }

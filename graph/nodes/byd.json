@@ -4,9 +4,9 @@
   "type": "company_champion",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-26",
   "plain_english_explainer": "BYD is China's largest electric-vehicle and plug-in hybrid automaker, vertically integrated from battery cells to finished cars. Its pricing behavior and overseas factory acquisitions serve as a real-time diagnostic of China's domestic auto price war and Beijing's strategy for routing industrial exports around Western tariff barriers.",
-  "summary": "2026-12-16: BYD (1211.HK) dropped -4.47% to HK$55.55 (-13.41% 1M, -29.86% 3M) amid domestic EV price-war pressure, while CABIA reported Nov China EV battery installations topped 100 GWh for the first time (123.3 GWh; CATL 42.74% vs BYD 18.65%, REPORTED).",
+  "summary": "2026-12-26: Rotterdam District Court rejected JLR's emergency copyright injunction against BYD's Fangchengbao Ti7 (Dec 22–23, ordering JLR to pay costs), but The Hague's separate EU-wide design-rights sales ban remains in force; 1211.HK closed HK$57.00 (+0.80% 1D, +3.07% 1W, -28.30% 3M) on Dec 24 (CONFIRMED_ACTION).",
   "current": {
     "status": "1211.HK HK$55.75 (-6.93% 1D, -22.94% 1M); Nov sales 500,170 (domestic ~-6% YoY, exports +31% YoY to 172,834); likely to miss 5.0M–5.5M 2026 target.",
     "hk_price": "HK$58.15 (-2.10% 1D, -10.68% 1M, 2026-12-15)",
@@ -16,7 +16,8 @@
     "sodium_ion_safety": "BYD sodium-ion BESS passed UL 9540A-2026 fire test (2026-12-10)",
     "change_1d": "+1.63%",
     "change_1m": "-16.88%",
-    "share_price_hk": "HK$55.55 (-4.47% 1D, -13.41% 1M, 2026-12-16)"
+    "share_price_hk": "HK$57.00 (+0.80% 1D, +3.07% 1W, -28.30% 3M, 2026-12-24)",
+    "eu_ip_litigation": "Rotterdam rejected JLR copyright bid vs Fangchengbao Ti7 (Dec 22–23), but The Hague EU-wide design-rights sales ban holds"
   },
   "active_triggers": [],
   "top_edges": [
@@ -40,6 +41,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "headline": "Rotterdam court rejected JLR's emergency copyright bid against BYD Fangchengbao Ti7 (Dec 22–23), but The Hague's EU-wide design-rights sales ban remains in force; 1211.HK at HK$57.00 (+3.07% 1W).",
+      "epistemic": "CONFIRMED_ACTION",
+      "sources": [
+        "Caixin Global (2026-12-22/23)",
+        "Autocar Professional (2026-12-23)",
+        "market-data.json (2026-12-24)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-16",
       "headline": "BYD (1211.HK) tumbled -4.47% to HK$55.55 (-13.41% 1M) as CABIA reported Nov China EV battery installations hit a record 123.3 GWh (CATL 42.74% vs BYD 18.65%, REPORTED).",

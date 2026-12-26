@@ -12,7 +12,8 @@
     "dpct_talks": "20th US–China Defense Policy Coordination Talks held in Beijing Dec 10–11",
     "zhuhai_debuts": "PLAN confirmed YJ-20 skip-glide Mach 5+ VLS profile; CS-200/CS-500 swarm drones showcased",
     "dpct_readout_delta": "war.gov (Dec 12) reaffirmed Pacific defense readiness & strategic stability—omitted in Beijing's readout",
-    "elite_continuity": "Peng Liyuan re-elected CFLAC vice-chair (Dec 10) after rare PLA major-general uniform appearance"
+    "elite_continuity": "Peng Liyuan re-elected CFLAC vice-chair (Dec 10) after rare PLA major-general uniform appearance",
+    "plaaf_tanker_order": "PLAAF reportedly ordered Russian Il-78MK-90A aerial refueling tankers (2027 deliveries) alongside domestic YY-20s (REPORTED, Janes/SCMP)"
   },
   "active_triggers": [
     {
@@ -71,6 +72,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "headline": "PLAAF reportedly ordered modernized Russian Il-78MK-90A aerial refueling tankers (2027 initial deliveries) alongside domestic YY-20 production to close long-range endurance gaps ahead of 2027.",
+      "epistemic": "REPORTED",
+      "sources": [
+        "Janes via SCMP (2026-12-26)",
+        "IndiaTimes (2026-12-26)"
+      ],
+      "significance": "medium"
+    },
     {
       "date": "2026-12-19",
       "headline": "Xi signed CMC Regulations on Chinese-Foreign Joint Military Training (eff Jan 1, 2027) and Military Healthcare (eff Feb 1, 2027) despite 5 of 7 CMC seats staying vacant.",

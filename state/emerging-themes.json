@@ -927,6 +927,18 @@
       "summary": "Palo Alto Networks / FT (Dec 25) reported an attacker paired open-weight DeepSeek and Zhipu GLM models with Cairn to hit 19 targets simultaneously, breaching 10 (REPORTED).",
       "china_angle": "Hands US lawmakers operational ammunition for download-tracking/KYC rules on Chinese open-weight models.",
       "latest_development": "Disclosed Dec 25 via FT and open syndications (REPORTED)."
+    },
+    {
+      "id": "eu-tiktok-dsa-fine-2026",
+      "title": "EU Record €1.91B TikTok DSA Fine & Beijing Ownership-Takeover Fears",
+      "status": "watching",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "European Commission hit ByteDance-owned TikTok with a record €1.91B ($2B) DSA fine (Dec 17) over addictive design harming minors, ordering endless scrolling disabled; Beijing commentator Ming Jinwei (Dec 20, REPORTED) warned it is coordinated with Berlin/Vienna to force a European ownership takeover (CONFIRMED_ACTION).",
+      "china_angle": "Reinforces Beijing's view that EU tech regulation is converging with US-style forced divestment against Chinese digital platforms.",
+      "latest_development": "TikTok is appealing the Dec 17 €1.91B DSA ruling while Beijing establishment commentary frames it as an ownership-takeover squeeze."
     }
   ]
 }

@@ -4,7 +4,7 @@
   "type": "tech_platform",
   "cluster": "ai_semis",
   "created": "2026-12-16",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "plain_english_explainer": "Doubao Work is ByteDance's enterprise AI 'digital employee' office-agent platform integrated with its Feishu (Lark) workplace suite. It matters because after mobile-app rivals blocked ByteDance's consumer phone agent, Doubao Work's rapid paid adoption shows Chinese AI labs can generate recurring enterprise software revenue to help fund domestic AI infrastructure.",
   "summary": "2026-12-25: ByteDance Seed AI chief Wu Yonghui (ex-Google DeepMind VP) resigned weeks after CEO Liang Rubo's Dec 8 takeover; Tencent restructured Hunyuan and shut down QClaw (migrating to WorkBuddy) amid a >RMB 1B AI-office subsidy war with Alibaba and ByteDance (CONFIRMED_ACTION).",
   "current": {
@@ -12,7 +12,8 @@
     "combined_arr": ">RMB 6.5B (~$970M, Feishu + Doubao Work)",
     "anchor_clients": "SAIC, Bosch, Hisense, Luckin Coffee, MINISO, Master Kong",
     "seed_leadership": "Seed AI chief Wu Yonghui resigned (Dec 24-25) weeks after CEO Liang Rubo took direct control",
-    "ai_office_war": ">RMB 1B 6-month AI-office subsidy war with Alibaba & Tencent (Tencent shut QClaw, pivoted to WorkBuddy)"
+    "ai_office_war": ">RMB 1B 6-month AI-office subsidy war with Alibaba & Tencent (Tencent shut QClaw, pivoted to WorkBuddy)",
+    "eu_dsa_fine": "European Commission fined ByteDance-owned TikTok a record €1.91B ($2B) under DSA (Dec 17) over addictive design; appealed"
   },
   "active_triggers": [],
   "top_edges": [
@@ -27,6 +28,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "European Commission hit ByteDance-owned TikTok with a record €1.91B ($2B) DSA fine (Dec 17) over addictive design; Beijing commentator Ming Jinwei (Dec 20, REPORTED) warned it aims to force a European ownership takeover.",
+      "sources": [
+        "European Commission / The Guardian (2026-12-17)",
+        "The Hindu (2026-12-17)",
+        "Pekingnology (2026-12-20)"
+      ]
+    },
     {
       "date": "2026-12-25",
       "epistemic": "CONFIRMED_ACTION",

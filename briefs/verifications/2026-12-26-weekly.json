@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-26",
+  "edition": "weekly",
+  "status": "FLAG",
+  "claims_checked": 84,
+  "critical_issues": [],
+  "minor_issues": [
+    "Section VI ('The Big Picture: One Idea to Remember') contained literal '\\\\n\\\\n' escape sequences instead of real paragraph breaks \u2014 converted to proper Markdown paragraphs inline.",
+    "Domestic Economy Card #2 headline converted RMB 160 billion to 'passed $22 billion' (at USD/CNY 6.6803, RMB 160B is ~$24B, and the shortlist cites RMB 160B+ without a $22B figure) \u2014 updated headline to 'topped RMB 160 billion' to match ground-truth provenance verbatim.",
+    "Python soft lint warnings: Domestic Economy Card #1 'What happened this week' was 132 words (target <=115) and total brief was 6,522 words (target <=6,500) \u2014 lightly tightened Card #1 by ~20 words without dropping any facts.",
+    "Minor plain-English polish: glossed 'force majeure' inline in the China-Pakistan card (and simplified in Debate #2) and replaced 'embodied-AI software' with 'robot-control AI software' in Section VII."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9.2,
+  "word_count": 6512,
+  "render_stats": {
+    "total_words": 6522,
+    "total_points": 17,
+    "max_point_words": 272,
+    "market_rows": 10,
+    "critical_lint_count": 0,
+    "warning_lint_count": 2
+  },
+  "elapsed_s": 614.4
+}

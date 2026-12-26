@@ -4,12 +4,13 @@
   "type": "macro_pillar",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-26",
   "plain_english_explainer": "China's overarching five-year economic and social blueprint—drafted at the late-2025 Fourth Plenum and implemented starting in 2026—designed to pivot growth from real estate toward high-tech \"new quality productive forces\" and supply-chain security. Its political success hinges on whether industrial upgrading can absorb millions of unemployed graduates and shore up a strained domestic social contract.",
   "summary": "2026-12-23: NDRC and seven ministries issued a State Council-approved plan letting private firms lead major national R&D (semiconductors, quantum, fusion, AI, space, biotech) and infrastructure projects while banning discriminatory SOE bidding barriers (CONFIRMED_ACTION).",
   "current": {
     "status": "Active 15th FYP rollout: industrial consolidation paired with Dec 4 basic-education expansion guidelines amid local fiscal strain.",
-    "private_sector_rd_plan": "NDRC + 7 ministries Dec 22-23 plan opens national frontier R&D and infrastructure to private leadership"
+    "private_sector_rd_plan": "NDRC + 7 ministries Dec 22-23 plan opens national frontier R&D and infrastructure to private leadership",
+    "qiushi_anchor": "Qiushi Issue No. 24 compiled Xi's 2017–2026 remarks on 'solidly building a modern industrial system,' codifying no return to property-led stimulus"
   },
   "active_triggers": [],
   "top_edges": [
@@ -69,6 +70,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-26",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Qiushi Issue No. 24 published Xi Jinping's 2017–2026 remarks on 'solidly building a modern industrial system,' codifying Beijing's refusal to return to property-led stimulus.",
+      "sources": [
+        "Qiushi Issue No. 24 / Xinhua (2026-12)"
+      ]
+    },
     {
       "date": "2026-12-23",
       "epistemic": "CONFIRMED_ACTION",
