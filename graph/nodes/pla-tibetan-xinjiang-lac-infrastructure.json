@@ -4,19 +4,20 @@
   "type": "capability",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-27",
   "plain_english_explainer": "This network comprises hardened People's Liberation Army (PLA) airbases, surface-to-air missile shelters, drone hubs, and dual-use transport corridors spanning Tibet and southern Xinjiang opposite India's northern frontier. It matters because permanent high-altitude basing compresses Chinese mobilization timelines and neutralizes the buffer benefits of localized border disengagement.",
-  "summary": "2026-12-23: India's Lok Sabha PAC 56th Report confirmed 55 of 62 Indo-China Border Roads (ICBR) are physically connected, but rebuked a 36% on-time delivery rate and proposed corporatising BRO into a 100% government-owned Defence PSU (CONFIRMED_ACTION).",
+  "summary": "2026-12-27: PM Modi's year-end Mann Ki Baat broadcast spotlighted Vibrant Villages Programme (VVP) civilian repopulation and homestay construction in LAC-adjacent Uttarakhand hamlets (Milam, Jadung, Mana), countering China's Xiaokang border villages (CONFIRMED_ACTION).",
   "current": {
     "status": "As of 2026 satellite imagery assessments, China has forward-deployed 12 J-20 stealth fighters across Hotan and Damxung airbases, constructed retractable-roof HQ-9 SAM shelters near Gar County/Pangong Tso, and operationalized a 4,300m-altitude UAV test hub near Shiquanhe.",
-    "india_icbr_status": "55 of 62 LAC roads physically connected (36% on-time); PAC proposed BRO Defence PSU corporatisation Dec 23"
+    "india_icbr_status": "55 of 62 LAC roads physically connected (36% on-time); PAC proposed BRO Defence PSU corporatisation Dec 23",
+    "india_vvp_counterweight": "PM Modi highlighted civilian repopulation & homestays in Milam, Jadung, Mana (Uttarakhand) on Dec 27"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "india-china-sr-eastern-corps-mechanism",
       "type": "tactical_thaw_vs_buildup",
-      "weight": 6.07,
+      "weight": 5.97,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -24,6 +25,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-27",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "PM Modi's Dec 27 Mann Ki Baat showcased Vibrant Villages Programme civilian repopulation and homestay upgrades in LAC-adjacent Uttarakhand hamlets (Milam, Jadung, Mana).",
+      "sources": [
+        "PIB India PRID=2355617 (2026-12-27)",
+        "ANI News (2026-12-27)",
+        "DD News (2026-12-27)"
+      ]
+    },
     {
       "date": "2026-12-23",
       "epistemic": "CONFIRMED_ACTION",
@@ -64,15 +76,6 @@
         "Prameya News (2026-11-29)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "As of 2026 satellite imagery assessments, China has forward-deployed 12 J-20 stealth fighters across Hotan and Damxung airbases, constructed retractable-roof HQ-9 SAM shelters near Gar County/Pangong Tso, and operationalized a 4,300m-altitude UAV test hub near Shiquanhe.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Baseline Backfill Desk 07-india-china-direct (2026-11-26)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,24 +13,24 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-26",
-      "brief_appearances_14d": 29,
+      "last_seen": "2026-12-27",
+      "brief_appearances_14d": 30,
       "urgency": "high",
       "summary": "MAC barred Shanghai TAO leaders ahead of Dec 16 Twin-City Forum; Taiwan Democracy Foundation tightened >NT$1M grant vetting over KMT Chair Cheng Li-wun's China-trip bid amid KMT 'red, not blue' revolt (CONFIRMED_ACTION).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race.",
-      "latest_development": "Taiwan banned Chinese drone parts from govt procurement by 2028, faced backlash over doubling 2027 reservists to 214k, and saw Taipei Mayor Chiang Wan-an exit 2028 polls urging KMT to fast-track nomination rules (CONFIRMED_ACTION)."
+      "latest_development": "Honduras completed formal review on restoring Taiwan ties (welcomed by MOFA Dec 26), Taipei rebuked São Tomé Dec 27, and late-Dec polls show President Lai leading 2028 matchups (CONFIRMED_ACTION)."
     },
     {
       "id": "iran-us-conflict-china-oil-sanctions",
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-26",
-      "brief_appearances_14d": 27,
+      "last_seen": "2026-12-27",
+      "brief_appearances_14d": 28,
       "urgency": "high",
       "summary": "US Treasury Sec. Bessent declared Dec 12 the naval blockade halted Iranian crude exports to China (corroborated by Iran International: loadings stopped post-Oct, non-oil trade -70% YoY); Brent plunged -7.92% 1D to $83.04/bbl as Iran's president signaled readiness to end the war (CONFIRMED_ACTION).",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions.",
-      "latest_development": "US naval blockades slashed Iranian crude to China from ~1.4M bpd to <100k bpd, handing share to Saudi (~2.93M bpd) and Iraq (~1.2M bpd), even as Speaker Qalibaf courted Beijing for a US-free regional order (CORROBORATED_PATTERN)."
+      "latest_development": "Strait of Hormuz LNG shipping recovered to ~50% of pre-crisis levels via an aging ~50-ship pool, easing winter fuel pressure on China/Asia while leaving Gulf gas exposed (CONFIRMED_ACTION)."
     },
     {
       "id": "china-antitrust-foreign-mncs",
@@ -48,12 +48,12 @@
       "title": "Kim Jong-un First Formal State Visit to China (Nov 30–Dec 3)",
       "status": "event_section",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-22",
-      "brief_appearances_14d": 17,
+      "last_seen": "2026-12-27",
+      "brief_appearances_14d": 18,
       "urgency": "high",
       "summary": "Daily NK (Dec 12) reported a Dandong rush for border-resident IDs (RMB 8,000/day duty-free trade) post-Kim visit while NK News (Dec 11) spotted two KPA attachés inspecting aero-engine hardware at Zhuhai Airshow (REPORTED).",
       "china_angle": "Tests Beijing's effort to reassert diplomatic leverage over Pyongyang amid deepening DPRK-Russia alignment ahead of 2027 US-China talks.",
-      "latest_development": "Kim Jong-un ordered 2027 nuclear expansion at 9th CC 3rd Enlarged Plenary as China-DPRK trade hit a 9-year high (CONFIRMED_ACTION); Xi reportedly offered Dec 15 to broker a Trump-Kim summit (REPORTED)."
+      "latest_development": "Kim Jong Un opened the Samjiyon border ski resort near Mount Paektu targeting hard-currency Chinese tour groups despite UN sanctions (CONFIRMED_ACTION)."
     },
     {
       "id": "mv-star-line-bay-of-bengal-proliferation",
@@ -258,7 +258,7 @@
     {
       "id": "china-commercial-hts-fusion-hh70",
       "title": "China Commercial HTS Fusion Milestone (Energy Singularity HH70)",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-13",
       "brief_appearances_14d": 2,
@@ -392,7 +392,7 @@
     {
       "id": "india-canada-cepa-china-diversification",
       "title": "India–Canada CEPA & North American Tariff Edge Over China",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "brief_appearances_14d": 1,
@@ -403,7 +403,7 @@
     {
       "id": "stormbamboo-himalayan-cyber-ops",
       "title": "StormBamboo China-Nexus Cyber Espionage via Nepal–Tibet Flood Lures",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "brief_appearances_14d": 1,
@@ -414,7 +414,7 @@
     {
       "id": "pla-africa-arms-exports-sahel",
       "title": "Chinese Precision-Strike & Air-Defense Arms Exports to Sahel Juntas",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "brief_appearances_14d": 1,
@@ -585,12 +585,12 @@
       "title": "Japan ¥66.3T ($411B) FY2027–2031 Defense Overhaul",
       "status": "event_section",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-26",
-      "brief_appearances_14d": 8,
+      "last_seen": "2026-12-27",
+      "brief_appearances_14d": 9,
       "urgency": "high",
       "summary": "PM Takaichi's Cabinet formally approved Japan's ¥66.3T ($411B, +54%) 5-year defense buildup (VLS missile subs, coastal standoff missiles, mass drones, wartime factory conversion, 2027 nuclear-sub decision track; CONFIRMED_ACTION).",
       "china_angle": "Largest Japanese military buildup since WWII directly complicates PLAN First Island Chain breakout around Taiwan.",
-      "latest_development": "PM Takaichi's Cabinet approved record ¥151.7T ($937B) FY2027 budget (¥13.4T defense, +~50%) + ¥370B ($2.3B) Minamitori deep-sea rare-earth push on Dec 25 (CONFIRMED_ACTION)."
+      "latest_development": "Japan designated 35 more civilian airports and seaports (92 total) for SDF/JCG emergency use (CONFIRMED_ACTION) while NATO proposed a first joint defense-procurement treaty (REPORTED)."
     },
     {
       "id": "philippines-sara-duterte-ouster",
@@ -669,12 +669,12 @@
       "title": "US House Stalls $1.15T FY2027 NDAA Over Iran War, Jeopardizing China Chip Curbs",
       "status": "event_section",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-25",
-      "brief_appearances_14d": 6,
+      "last_seen": "2026-12-27",
+      "brief_appearances_14d": 7,
       "urgency": "high",
       "summary": "US House voted 205–216 against the $1.15T FY2027 NDAA over Iran war funding, stalling embedded bipartisan China chip bills (AI Overwatch, Chip Security, MATCH Acts) (CONFIRMED_ACTION).",
       "china_angle": "Leaves US chip-tracking and allied-equipment curbs as reversible executive rules rather than permanent statutes.",
-      "latest_development": "Trump confirmed Dec 24 he will sign the Export Controls Modernization Act of 2026 (selective 'elite' tech enforcement); Beijing vowed 'resolute countermeasures' as A-shares hit a 2-month low (CONFIRMED_ACTION)."
+      "latest_development": "S&P downgraded Nvidia to AA- (negative outlook) on China-export compliance probes as MOFCOM/MFA warned Dec 25-26 of 'resolute countermeasures' and supply-chain 'chaos' over S.6088 (CONFIRMED_ACTION)."
     },
     {
       "id": "waico-shanghai-ai-org",
@@ -939,6 +939,54 @@
       "summary": "European Commission hit ByteDance-owned TikTok with a record €1.91B ($2B) DSA fine (Dec 17) over addictive design harming minors, ordering endless scrolling disabled; Beijing commentator Ming Jinwei (Dec 20, REPORTED) warned it is coordinated with Berlin/Vienna to force a European ownership takeover (CONFIRMED_ACTION).",
       "china_angle": "Reinforces Beijing's view that EU tech regulation is converging with US-style forced divestment against Chinese digital platforms.",
       "latest_development": "TikTok is appealing the Dec 17 €1.91B DSA ruling while Beijing establishment commentary frames it as an ownership-takeover squeeze."
+    },
+    {
+      "id": "bangladesh-hasina-return-crisis",
+      "title": "Bangladesh Benapole Border Lockdown Ahead of Hasina's Dec 28 Return",
+      "status": "event_section",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "brief_appearances_14d": 1,
+      "urgency": "high",
+      "summary": "Bangladesh's chief prosecutor vowed immediate arrest if ousted PM Sheikh Hasina attempts her Dec 28 return via Benapole; BGB/BSF locked down the border and Dhaka restricted airport entry while Beijing stayed silent to protect its $2.3B J-10CE deal (CONFIRMED_ACTION).",
+      "china_angle": "India–Bangladesh border friction strengthens Beijing's defense and BRI leverage in Dhaka.",
+      "latest_development": "BGB deployed drones/bunkers at Benapole and BSF tightened West Bengal border security ahead of Dec 28 (CONFIRMED_ACTION)."
+    },
+    {
+      "id": "hamilton-china-tour-block",
+      "title": "Beijing & Hong Kong Block Hamilton's 2027 Tour Amid Cultural Freeze",
+      "status": "watching",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Producers cancelled Hamilton's 2027 runs in Shanghai, Beijing, and Hong Kong after mainland regulators ignored permits and HK venues cited a 'policy change,' widening a cultural freeze alongside Dune: Part Three cancellations (CONFIRMED_ACTION).",
+      "china_angle": "Shows Beijing's ideological red lines extending into Hong Kong's commercial arts calendar ahead of the 2027 21st Party Congress.",
+      "latest_development": "Lead producer Jeffrey Seller cancelled 2027 Shanghai, Beijing, and Hong Kong runs on Dec 26 (CONFIRMED_ACTION)."
+    },
+    {
+      "id": "sino-russian-far-east-nationalism",
+      "title": "Russian FSB & Court Fine Chinese Tourist Over Vladivostok WeChat Video",
+      "status": "watching",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Vladivostok's Leninsky District Court fined a Heilongjiang tourist 10,000 roubles after Russia's FSB flagged his WeChat video calling the Russian Far East 'historically Chinese' (Haishenwai) and Russians 'occupiers' (CONFIRMED_ACTION).",
+      "china_angle": "Exposes grassroots border-irredentism friction and active FSB policing of Chinese apps despite record Sino-Russian trade.",
+      "latest_development": "Fine reported Dec 26-27 just as the Heilongjiang River ice crossing reopened (CONFIRMED_ACTION)."
+    },
+    {
+      "id": "china-no-claude-license-backlash",
+      "title": "Chinese AI Labs Adopt 'No Claude' (MITNC-1.0) Licenses Against Anthropic",
+      "status": "watching",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Ant Group's InclusionAI (RefineICL-2), StartLux (StartLux-Prism), and WavPub adopted 'MIT + No Claude' licenses or crawler blocks to lock Anthropic out of their models and data (CONFIRMED_ACTION).",
+      "china_angle": "Escalates US–China AI decoupling into reciprocal open-source software licensing.",
+      "latest_development": "InclusionAI, StartLux, and WavPub enacted MITNC-1.0 / crawler blocks (Dec 26-27, CONFIRMED_ACTION)."
     }
   ]
 }

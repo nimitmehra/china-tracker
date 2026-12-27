@@ -23,17 +23,18 @@
         "xi-jinping"
       ],
       "added": "2026-12-24",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-27",
       "note_2026-12-24": "WATCHING: Leave granted Dec 24 on 4 legal points; April 7, 2027 hearing set (CONFIRMED_ACTION).",
       "note_2026-12-25": "WATCHING (UNCHANGED): No new filings or NPC interpretation since Dec 24's leave-to-appeal ruling for April 7, 2027; Tam Yiu-chung signaled CE criteria & US/UK escalated Jimmy Lai pressure.",
-      "note_2026-12-26": "WATCHING (UNCHANGED): No new filings or NPC interpretation since Dec 24 leave-to-appeal ruling for April 7, 2027; US/UK/Taiwan renewed Jimmy Lai parole calls."
+      "note_2026-12-26": "WATCHING (UNCHANGED): No new filings or NPC interpretation since Dec 24 leave-to-appeal ruling for April 7, 2027; US/UK/Taiwan renewed Jimmy Lai parole calls.",
+      "note_2026-12-27": "WATCHING (UNCHANGED): No new CFA filings or NPC Standing Committee NSL interpretation in 36h; pro-Beijing elder Tam Yiu-chung opened 2027 HK CE succession chatter."
     }
   ],
   "top_edges": [
     {
       "to": "uk-china-strategic-thaw",
       "type": "hk_rule_of_law_friction",
-      "weight": 1.45,
+      "weight": 1.43,
       "directness": 2,
       "last_activated": "2026-12-24",
       "activation_count": 1,
@@ -42,7 +43,7 @@
     {
       "to": "xi-jinping",
       "type": "nsl_judicial_boundary",
-      "weight": 1.45,
+      "weight": 1.43,
       "directness": 2,
       "last_activated": "2026-12-24",
       "activation_count": 1,

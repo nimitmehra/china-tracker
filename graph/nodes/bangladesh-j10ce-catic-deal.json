@@ -24,17 +24,18 @@
         "teesta-mongla-corridor"
       ],
       "added": "2026-12-24",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-27",
       "note_2026-12-24": "WATCHING: Contract signed Dec 24 in Dhaka; first deliveries slated for 2027 (CONFIRMED_ACTION).",
       "note_2026-12-25": "WATCHING (UNCHANGED ON CONTRACT): Dec 24 $2.3B/20-jet deal drew Dec 25 Indian scrutiny on Siliguri Corridor readiness; no delivery or IMF-arrears delta.",
-      "note_2026-12-26": "WATCHING (UNCHANGED ON DELIVERY/IMF): No delivery or IMF-arrears delta; Dhaka defence adviser & BNP defended J-10CE deal Dec 26 while Indian press flagged 'Ops Sindoor' pitch (CONFIRMED_ACTION)."
+      "note_2026-12-26": "WATCHING (UNCHANGED ON DELIVERY/IMF): No delivery or IMF-arrears delta; Dhaka defence adviser & BNP defended J-10CE deal Dec 26 while Indian press flagged 'Ops Sindoor' pitch (CONFIRMED_ACTION).",
+      "note_2026-12-27": "WATCHING (UNCHANGED ON DELIVERY/IMF): No airframe delivery or IMF-arrears delta; Bangladesh locked down Benapole border & Dhaka airport ahead of Hasina's Dec 28 return while Beijing stayed silent to protect J-10CE deal (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "china-defense-industrial-base-sipri",
       "type": "defense_export_contract",
-      "weight": 4.84,
+      "weight": 4.76,
       "directness": 1,
       "last_activated": "2026-12-24",
       "activation_count": 2,
@@ -43,7 +44,7 @@
     {
       "to": "teesta-mongla-corridor",
       "type": "bay_of_bengal_alignment",
-      "weight": 1.45,
+      "weight": 1.43,
       "directness": 2,
       "last_activated": "2026-12-24",
       "activation_count": 1,

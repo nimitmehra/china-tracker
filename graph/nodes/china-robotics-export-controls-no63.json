@@ -22,17 +22,18 @@
         "mofcom-critical-mineral-controls"
       ],
       "added": "2026-12-01",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-27",
       "note_2026-12-24": "WATCHING (UNCHANGED): 5 days ahead of 2026-12-29 effective date; no new MOFCOM circulars, exemptions, or OEM shipment blocks in 36h.",
       "note_2026-12-25": "WATCHING (UNCHANGED): 4 days ahead of 2026-12-29 effective date; no new MOFCOM circulars, exemptions, or OEM shipment blocks in 36h.",
-      "note_2026-12-26": "WATCHING (UNCHANGED): 3 days ahead of 2026-12-29 effective date; no new MOFCOM circulars, exemptions, or OEM shipment blocks in 36h."
+      "note_2026-12-26": "WATCHING (UNCHANGED): 3 days ahead of 2026-12-29 effective date; no new MOFCOM circulars, exemptions, or OEM shipment blocks in 36h.",
+      "note_2026-12-27": "WATCHING (UNCHANGED): 2 days ahead of 2026-12-29 effective date; no postponement or new MOFCOM exemptions issued in 36h."
     }
   ],
   "top_edges": [
     {
       "to": "unitree-robotics",
       "type": "export_licensing_drag",
-      "weight": 3.3,
+      "weight": 3.24,
       "directness": 1,
       "last_activated": "2026-12-01",
       "activation_count": 2,

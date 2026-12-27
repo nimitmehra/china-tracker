@@ -4,7 +4,7 @@
   "type": "company_champion",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "plain_english_explainer": "One of China's largest and historically most financially conservative property developers, backed by state-owned Shenzhen Metro Group. Because markets long viewed Vanke as a bellwether for surviving state-affiliated developers, its recurring debt extensions signal how deeply the property slump continues to drain sector liquidity.",
   "summary": "2026-12-25: China Vanke (2202.HK) slid -2.22% 1D to HK$1.76 (-5.38% 1W, -30.98% 3M) ahead of its Dec 28 bondholder vote with no official tally or Shenzhen Metro bailout; MOHURD (Dec 23-24) mandated an orderly shift to completed-home sales and strict presale escrow (CONFIRMED_ACTION).",
   "current": {
@@ -27,9 +27,10 @@
         "peoples-bank-of-china"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-27",
       "note_2026-12-25": "ACTIVE (SLIPPING AHEAD OF VOTE): 2202.HK fell -2.22% to HK$1.76 (-5.38% 1W) ahead of Dec 28 bondholder vote; no official tally or Shenzhen Metro bailout yet (CONFIRMED_ACTION).",
-      "note_2026-12-26": "ACTIVE (UNCHANGED AHEAD OF DEC 28 VOTE): 2202.HK closed HK$1.76 (-2.22% 1D) Dec 24; no new bondholder vote tally or Shenzhen Metro bailout in 36h (CONFIRMED_ACTION)."
+      "note_2026-12-26": "ACTIVE (UNCHANGED AHEAD OF DEC 28 VOTE): 2202.HK closed HK$1.76 (-2.22% 1D) Dec 24; no new bondholder vote tally or Shenzhen Metro bailout in 36h (CONFIRMED_ACTION).",
+      "note_2026-12-27": "ACTIVE (UNCHANGED AHEAD OF DEC 28 MATURITY): Weekend closure; 2202.HK at HK$1.76 (-2.22% 1D, -5.38% 1W); no new bondholder tally or Shenzhen Metro bailout in 36h (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [

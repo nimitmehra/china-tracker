@@ -1,0 +1,49 @@
+{
+  "id": "geespace-geely-leo-constellation",
+  "name": "Geespace (Geely) Commercial LEO Satellite Constellation",
+  "type": "capability",
+  "cluster": "hardtech_space",
+  "created": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "plain_english_explainer": "Geespace is the commercial satellite subsidiary of Chinese automaker Geely Holding Group, building a low-Earth orbit (LEO) constellation for direct-to-vehicle connectivity, autonomous-driving navigation, IoT relays, and low-altitude eVTOL tracking. It matters because automaker-owned constellations give Chinese EVs and emerging air-mobility platforms sovereign satellite communications outside Western networks like Starlink while accelerating China's commercial sea-launch tempo.",
+  "summary": "2026-12-27: China's Smart Dragon-3 solid rocket launched 12 Geely-07 commercial LEO satellites from a sea barge off Haiyang, Shandong on Dec 27 (13th flight), pushing China's 2026 orbital launch tally near a record 100 (CONFIRMED_ACTION).",
+  "current": {
+    "latest_launch": "12 Geely-07 LEO satellites via Smart Dragon-3 sea launch off Haiyang, Shandong (2026-12-27)",
+    "china_2026_cadence": "Approaching 100 orbital launches in 2026",
+    "applications": "Direct-to-vehicle connectivity, IoT relays, inter-satellite links, low-altitude transport tracking"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "ehang-caac-low-altitude",
+      "type": "low_altitude_comms",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-27",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Geely-07 LEO satellites provide direct-to-vehicle and low-altitude transport tracking outside Starlink."
+    },
+    {
+      "to": "qianfan-guowang-constellations",
+      "type": "commercial_leo_complement",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-27",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Smart Dragon-3 sea launch of 12 Geely-07 satellites expands China's commercial LEO stack as 2026 launches near 100."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-27",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Smart Dragon-3 sea launch deployed 12 Geely-07 satellites off Shandong, expanding Geely's satellite-to-vehicle network as China's 2026 launch count nears 100.",
+      "sources": [
+        "Xinhua (2026-12-27)",
+        "Global Times (2026-12-27)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

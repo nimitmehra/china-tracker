@@ -22,22 +22,22 @@
   "active_triggers": [],
   "top_edges": [
     {
+      "to": "eu-hybrid-safeguard-2026-2614",
+      "type": "export_surge_friction",
+      "weight": 9.83,
+      "directness": 1,
+      "last_activated": "2026-12-26",
+      "activation_count": 4,
+      "context": "CONFIRMED_ACTION (+1.5): Rotterdam rejected JLR copyright bid vs BYD Ti7 (Dec 22–23), but The Hague's EU-wide design-rights sales ban remains in force alongside EU hybrid curbs."
+    },
+    {
       "to": "byd-global-factories",
       "type": "tariff_bypass_expansion",
-      "weight": 6.07,
+      "weight": 5.97,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
       "context": "BYD builds Hungary & Brazil complexes (plus INEOS France talks) to bypass EU/LatAm tariffs."
-    },
-    {
-      "to": "eu-hybrid-safeguard-2026-2614",
-      "type": "export_surge_friction",
-      "weight": 5.84,
-      "directness": 1,
-      "last_activated": "2026-12-11",
-      "activation_count": 3,
-      "context": "CONFIRMED_ACTION (+1.5): China's Jan–Nov auto exports topped 10.303M units (50.2% NEV), intensifying EU/US non-tariff walls."
     }
   ],
   "recent_signals": [

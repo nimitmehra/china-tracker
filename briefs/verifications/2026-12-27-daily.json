@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-27",
+  "edition": "daily",
+  "status": "PASS",
+  "claims_checked": 72,
+  "critical_issues": [],
+  "minor_issues": [
+    "Card 4 (What happens next): China Vanke was mentioned before the Markets table introduced it; added inline gloss 'state-linked property developer China Vanke's' for cold-reader clarity.",
+    "Card 5 (What happens next) and Markets table (USD/CNY): Clarified 'Busan trade-truce' / 'Busan truce' as 'US-China Busan trade-truce' / 'US-China Busan truce' for readers who did not read prior briefs.",
+    "Card 8 (What happened today): Replaced mildly technical phrase 'inference code' with plain-English 'model-running code'.",
+    "Python linter noted 5 non-critical word-count warnings (3,355 total words vs. 3,200 target; 4 cards between 187 and 202 words vs. 185 target)."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9.3,
+  "word_count": 3359,
+  "render_stats": {
+    "total_words": 3355,
+    "total_points": 12,
+    "max_point_words": 202,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 5
+  },
+  "elapsed_s": 276.8
+}

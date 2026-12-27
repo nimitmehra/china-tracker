@@ -16,7 +16,7 @@
     {
       "to": "tianwan-nuclear-unit-8",
       "type": "sanctions_insulated_energy",
-      "weight": 3.19,
+      "weight": 3.14,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -25,11 +25,20 @@
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "sanctions_friction",
-      "weight": 2.73,
+      "weight": 2.68,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
       "context": "12th Russia-China Financial Dialogue expands non-Western payment rails amid G7 dual-use warnings."
+    },
+    {
+      "to": "china-peak-oil-iran-shock",
+      "type": "energy_trade_realignment",
+      "weight": 2.46,
+      "directness": 1,
+      "last_activated": "2026-12-26",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): 11M26 Russia–China bilateral trade surged +33.4% YoY to record $271.8B as US–Israel–Iran Gulf war disruptions slashed Iranian crude to China by >90%."
     }
   ],
   "recent_signals": [

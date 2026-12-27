@@ -1,0 +1,50 @@
+{
+  "id": "russia-china-power-of-siberia-gas",
+  "name": "Russia–China Power of Siberia & Far Eastern Gas Corridors",
+  "type": "commodity_chokepoint",
+  "cluster": "wider_world",
+  "created": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "plain_english_explainer": "The Power of Siberia and newly finalized Far Eastern gas pipelines carry overland natural gas from Russia's Gazprom directly into China's domestic grid. They matter because record overland Russian gas insulates China from maritime choke points like the Strait of Hormuz and US sanctions on seaborne LNG, allowing Beijing to curb expensive spot LNG purchases while keeping leverage over Moscow on the stalled Power of Siberia 2 pipeline.",
+  "summary": "2026-12-27: Gazprom's Power of Siberia gas deliveries to China hit an all-time annual record of 39.5 bcm in 2026 (up from 38.84 bcm in 2025) alongside the finalized Far Eastern route, curbing Chinese spot LNG buying as US NatGas plunged -11.77% 1D (CONFIRMED_ACTION).",
+  "current": {
+    "power_of_siberia_2026": "Record 39.5 bcm annual deliveries (up from 38.84 bcm in 2025)",
+    "far_eastern_route": "Finalized ahead of Jan 2027 flows (+12 bcm/yr)",
+    "market_impact": "Curbed Chinese spot LNG buying; NG=F -11.77% 1D ($3.126); Brent -2.99% 1D ($87.94/bbl)"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "china-peak-oil-iran-shock",
+      "type": "overland_energy_hedge",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-27",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): Record 39.5 bcm Power of Siberia gas + finalized Far Eastern route insulate China from Hormuz LNG shocks."
+    },
+    {
+      "to": "russia-china-financial-dialogue",
+      "type": "bilateral_energy_lockin",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-27",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Record 39.5 bcm Gazprom pipeline flows reinforce Sino-Russian energy interdependence."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-27",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Gazprom's Power of Siberia deliveries to China hit a record 39.5 bcm in 2026 as China curbed spot LNG buying amid mild winter and full inventories.",
+      "sources": [
+        "Interfax (2026-12-26)",
+        "OilPrice.com / S&P Global (2026-12-26)",
+        "market-data.json (2026-12-24)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -142,6 +142,14 @@
           "weight": 0.0,
           "detail": "DFRAC (Dec 24) tracked synchronized Chinese state-media and social narratives targeting India on LAC friction, intermediate reliance, and Quad instability; Firstpost (Dec 24) labeled Pakistani media project 'Dar-e-Nijaat' a cultural influence op (both 0.0 weight).",
           "source": "DFRAC / Firstpost / Desks 07 & 08 (2026-12-24)"
+        },
+        {
+          "date": "2026-12-27",
+          "channel": "Fact-Check Year-in-Review (NewsMeter)",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "NewsMeter (2026-12-26) published a 2026 year-in-review documenting AI deepfake campaigns targeting Indian political and military leadership; no verified Chinese attribution in this window.",
+          "source": "NewsMeter / Desk 07 (2026-12-26)"
         }
       ],
       "falsifier": "Independent attribution showing campaigns are purely commercial click-farms unrelated to CCP United Front / MPS networks."
@@ -265,6 +273,14 @@
           "weight": 0.0,
           "detail": "Undated CCG Sabina Shoal (Xianbin Jiao) patrol video posted Dec 23-24 extends the Dec 22-23 Xinhua/Global Times 'ecological/routine' narrative blitz (0.0 trigger weight).",
           "source": "SCMP / CCG / Desk 05 (2026-12-24)"
+        },
+        {
+          "date": "2026-12-27",
+          "channel": "Social / Security Thread (Reddit)",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "Reddit security threads (r/Wing_Kong_Exchange) circulated unverified chatter alleging PRC-linked cyber reconnaissance against Taiwanese political entities and regional coast guards.",
+          "source": "Reddit / Desk 05 (2026-12-27)"
         }
       ],
       "falsifier": "No official MFA/CCG echo and absence of CMM/CCG patrol expansion north of Luzon over next 90 days."
@@ -581,6 +597,14 @@
           "weight": 0.0,
           "detail": "Dark-web listing of 230M China Merchants Bank customer records (CMB denied as fake, Caixin Dec 25); Seoul Economic Daily (Dec 26) uncorroborated claim of Chinese orbital interceptor test; Military Watch Magazine (Dec 25) unverified J-20 SCS brigade delivery claim; tech blogs (Dec 25) recirculated unconfirmed Moonshot AI Google/Meta distillation rumor (all 0.0 weight).",
           "source": "Caixin / Seoul Economic Daily / Military Watch Magazine / Desks 01, 03, 04, 05 (2026-12-25/26)"
+        },
+        {
+          "date": "2026-12-27",
+          "channel": "Tech Press / Unverified Rumor / LatAm Press",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "The Defiant (Dec 27, citing NYT) flagged PRC front-company/talent-poaching networks targeting TSMC (REPORTED); unverified shattered.io Jensen Huang resignation rumor ([HEADLINE ONLY — DO NOT PROMOTE]); Latin Times (Dec 26) flagged deepening China-Russia-Iran ties in Nicaragua (REPORTED) (all 0.0 weight).",
+          "source": "The Defiant / Latin Times / Desks 03 & 06 (2026-12-26/27)"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

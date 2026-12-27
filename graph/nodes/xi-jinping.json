@@ -4,7 +4,7 @@
   "type": "person",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-27",
   "plain_english_explainer": "General Secretary of the Chinese Communist Party, President of China, and Chairman of the Central Military Commission, serving as China's paramount leader since 2012. His governance relies on centralized ideological discipline and relentless anti-corruption purges that increasingly target even senior technocrats and military officers he personally promoted.",
   "summary": "2026-12-20: Hong Kong CE John Lee (final shuzhi before 2027 election) and Macau CE Sam Hou Fai began Dec 20-22 Beijing duty visits to report to Xi, while CCDI expanded science purges into MOST/NSFC civilian grant agencies (CONFIRMED_ACTION).",
   "current": {
@@ -16,7 +16,7 @@
     {
       "to": "ccdi",
       "type": "institutional_control",
-      "weight": 7.58,
+      "weight": 7.46,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -25,7 +25,7 @@
     {
       "to": "central-military-commission",
       "type": "command_purge",
-      "weight": 7.58,
+      "weight": 7.46,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -34,7 +34,7 @@
     {
       "to": "fifteenth-five-year-plan",
       "type": "strategic_direction",
-      "weight": 6.07,
+      "weight": 5.97,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -43,7 +43,7 @@
     {
       "to": "miami-g20-trump-xi-summit",
       "type": "leads",
-      "weight": 4.03,
+      "weight": 3.96,
       "directness": 1,
       "last_activated": "2026-12-13",
       "activation_count": 2,
@@ -52,7 +52,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "cross_strait_coercion",
-      "weight": 3.19,
+      "weight": 3.14,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -60,6 +60,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-27",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Pro-Beijing elder Tam Yiu-chung opened 2027 HK CE succession chatter after Xi praised John Lee without signaling a second term; FS Paul Chan urged 'bottom-line thinking'; NCHA recovered final Zidanku Silk Manuscript volume from US.",
+      "sources": [
+        "Lianhe Zaobao (2026-12-26)",
+        "The Standard HK / SCMP (2026-12-27)",
+        "The Straits Times (2026-12-26)"
+      ]
+    },
     {
       "date": "2026-12-23",
       "epistemic": "CONFIRMED_ACTION",

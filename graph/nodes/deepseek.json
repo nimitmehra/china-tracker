@@ -24,16 +24,17 @@
         "alibaba-qwen-cloud"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-27",
       "note_2026-12-25": "WATCHING (UNCHANGED): No flagship V4 open-weight drop or independent Ascend-only inference audit in 36h.",
-      "note_2026-12-26": "WATCHING (UNCHANGED): No flagship V4 open-weight drop or independent Ascend-only inference audit in 36h; Palo Alto Networks linked DeepSeek/GLM open weights to automated 19-target cyber campaign (REPORTED)."
+      "note_2026-12-26": "WATCHING (UNCHANGED): No flagship V4 open-weight drop or independent Ascend-only inference audit in 36h; Palo Alto Networks linked DeepSeek/GLM open weights to automated 19-target cyber campaign (REPORTED).",
+      "note_2026-12-27": "WATCHING (UNCHANGED): No flagship V4 open-weight drop or independent Huawei Ascend-only inference audit in 36h; Ant Group InclusionAI/StartLux/WavPub adopted 'No Claude' MITNC-1.0 licenses escalating US-China open-source decoupling."
     }
   ],
   "top_edges": [
     {
       "to": "huawei-ascend-ecosystem",
       "type": "native_inference_stack",
-      "weight": 9.2,
+      "weight": 9.05,
       "directness": 1,
       "last_activated": "2026-12-21",
       "activation_count": 4,
@@ -42,7 +43,7 @@
     {
       "to": "nvidia-china-corridor",
       "type": "efficiency_shock",
-      "weight": 7.97,
+      "weight": 7.84,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 5,
@@ -51,7 +52,7 @@
     {
       "to": "alibaba-qwen-cloud",
       "type": "open_weight_competition",
-      "weight": 6.07,
+      "weight": 5.97,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,

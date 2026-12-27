@@ -24,17 +24,16 @@
         "chinese-ior-dual-use-survey-fleet"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-26",
-      "note_2026-12-24": "WATCHING (UNCHANGED): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines in 36h; junta declared 36h Christmas ceasefire and scam kingpin Su Yuanmiao reached US custody (CONFIRMED_ACTION).",
-      "note_2026-12-25": "WATCHING (UNCHANGED): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines in 36h; Min Aung Hlaing set for Dec 27-29 Guilin LMC summit (CONFIRMED_ACTION).",
-      "note_2026-12-26": "WATCHING (UNCHANGED ON KYAUKPHYU): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines; 478 Myawaddy scam suspects repatriated ahead of Dec 27–29 Guilin LMC summit amid border-trade friction (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-27",
+      "note_2026-12-26": "WATCHING (UNCHANGED ON KYAUKPHYU): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines; 478 Myawaddy scam suspects repatriated ahead of Dec 27–29 Guilin LMC summit amid border-trade friction (CONFIRMED_ACTION).",
+      "note_2026-12-27": "WATCHING (UNCHANGED ON KYAUKPHYU): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines; Min Aung Hlaing opened Dec 27-29 Guilin LMC summit talks with Chinese officials (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "cpec-2-0",
       "type": "malacca_bypass_pair",
-      "weight": 6.07,
+      "weight": 5.97,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -72,40 +71,12 @@
         "The Irrawaddy (2026-12-22)",
         "Global New Light of Myanmar / Xinhua (2026-12-20)"
       ]
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "Irrawaddy flags junta-Beijing friction, Tanintharyi 'conflict tin' routing via Thailand to Chinese smelters, and dispersed 'Scams 3.0' hubs",
-      "epistemic": "REPORTED",
-      "sources": [
-        "The Irrawaddy (2026-12-19)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "Naypyitaw Chinese consumer expo underwhelmed local shoppers while US targeted Myanmar scam-syndicate telecoms and border 'conflict tin' friction persisted.",
-      "epistemic": "REPORTED",
-      "sources": [
-        "The Irrawaddy (2026-12-18/19)"
-      ],
-      "significance": "low"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
       "summary": "Thai immigration detained ULA/Arakan Army second vice-chairman Kyaw Han in Bangkok on Dec 5 (reported Dec 8) on a Myanmar junta warrant; Czech refugee status complicates extradition while raising dipl",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
-      "summary": "US DOJ indicted & OFAC sanctioned Chinese national Wu Huagang and Laos Mobile Communications for bridging telecom/VPNs into Myanmar's Tai Chang scam hubs; Myanmar topped 2026 Globa",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
-      "summary": "Myanmar junta still blocking Chinese cargos in northern Shan despite Min Aung Hlaing's Dec 15 pledge",
       "signal_count": 1
     }
   ]

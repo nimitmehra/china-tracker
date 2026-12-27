@@ -22,10 +22,11 @@
         "xi-jinping"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-27",
       "note_2026-12-24": "WATCHING (PARTIAL MUNICIPAL DELTA): Vice-Premier Zhang Guoqing remains concurrent Shanghai Party Secretary with no permanent replacement; Shanghai watchdog probed Shanghai Land Chair Huang Yongping Dec 23 (CONFIRMED_ACTION).",
       "note_2026-12-25": "WATCHING (UNCHANGED): No permanent Shanghai Party Secretary named and no new municipal probes beyond Dec 23's Shanghai Land Chair Huang Yongping.",
-      "note_2026-12-26": "WATCHING (UNCHANGED): Absent from Dec 24–25 Politburo democratic life meeting; no permanent Shanghai Party Secretary named and no new municipal probes in 36h."
+      "note_2026-12-26": "WATCHING (UNCHANGED): Absent from Dec 24–25 Politburo democratic life meeting; no permanent Shanghai Party Secretary named and no new municipal probes in 36h.",
+      "note_2026-12-27": "WATCHING (UNCHANGED): No permanent Shanghai Party Secretary named and no new municipal/Tsinghua probes in 36h."
     }
   ],
   "top_edges": [
@@ -41,7 +42,7 @@
     {
       "to": "twentieth-politburo",
       "type": "elite_attrition",
-      "weight": 6.07,
+      "weight": 5.97,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,

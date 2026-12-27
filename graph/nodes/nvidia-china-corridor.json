@@ -4,15 +4,16 @@
   "type": "corridor_zone",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-27",
   "plain_english_explainer": "This corridor encompasses US Commerce Department (BIS) export controls governing Nvidia's AI chips—from banned flagship Blackwell processors to contested H20/H200 licenses and overseas cloud rentals—and their spillover onto global partners like TSMC and ASML. It matters because every tightening or loophole in this policy corridor directly dictates both Chinese frontier AI compute access and the pace of Beijing's irreversible pivot to domestic silicon.",
-  "summary": "2026-12-25: Singapore criminally charged Megaspeed International (SC-910264-2026, hearing Dec 28) as a Dec 24 exposé detailed ~$2.5B in restricted Nvidia AI servers routed to China via Supermicro partners; Trump confirmed signature on US chip-curb law; NVDA +0.72% ($141.83) (CONFIRMED_ACTION).",
+  "summary": "2026-12-27: S&P Global Ratings cut Nvidia's long-term credit rating from AA to AA- (negative outlook) citing internal control weaknesses and US SEC/DOJ China-export compliance probes (NVDA $141.83, +0.72% 1D, -36.98% 3M; CONFIRMED_ACTION).",
   "current": {
     "nvda_stock": "$140.81 (+4.36% 1D, +14.22% 1W, -14.69% 1M on 2026-12-23)",
     "cbs_filings_audit": "23 contracts worth $512.1M ($177.5M delivered) for A100/H200/B300 in HK/CN/TW filings",
     "intel_crescent_island": "Alibaba/ByteDance/Tencent reportedly pledged $16B–$22B for 2M LPDDR5X inference GPUs (REPORTED)",
-    "nvda_price": "$141.83 (+0.72% 1D, +2.95% 1W, -8.72% 1M on 2026-12-24)",
-    "enforcement_shock": "Singapore CDSA charges vs Megaspeed (Dec 25) + $2.5B Supermicro smuggling exposé (Dec 24)"
+    "nvda_price": "$141.83 (+0.72% 1D, -36.98% 3M on 2026-12-24)",
+    "enforcement_shock": "Singapore CDSA charges vs Megaspeed (Dec 25) + $2.5B Supermicro smuggling exposé (Dec 24)",
+    "sp_rating": "AA- (negative outlook, downgraded from AA on 2026-12-27)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -28,7 +29,7 @@
     {
       "to": "smic",
       "type": "compute_wall_spillover",
-      "weight": 8.32,
+      "weight": 8.19,
       "directness": 1,
       "last_activated": "2026-12-15",
       "activation_count": 4,
@@ -37,7 +38,7 @@
     {
       "to": "deepseek",
       "type": "export_control_sliding_ceiling",
-      "weight": 6.56,
+      "weight": 6.46,
       "directness": 1,
       "last_activated": "2026-12-18",
       "activation_count": 3,
@@ -46,7 +47,7 @@
     {
       "to": "megaspeed-international",
       "type": "export_control_leakage",
-      "weight": 5.74,
+      "weight": 5.65,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 3,
@@ -54,6 +55,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-27",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "S&P downgraded Nvidia to AA- (negative outlook) citing US SEC/DOJ China-export routing probes and internal-control weaknesses.",
+      "sources": [
+        "Yahoo Finance / Economic Times (2026-12-27)",
+        "Taipei Times (2026-12-26/27)"
+      ]
+    },
     {
       "date": "2026-12-25",
       "epistemic": "CONFIRMED_ACTION",

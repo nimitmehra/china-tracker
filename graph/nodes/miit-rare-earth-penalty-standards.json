@@ -1,0 +1,50 @@
+{
+  "id": "miit-rare-earth-penalty-standards",
+  "name": "MIIT Nationwide Rare-Earth Quota Penalty Standards",
+  "type": "policy_instrument",
+  "cluster": "markets_commodities",
+  "created": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "plain_english_explainer": "China's Ministry of Industry and Information Technology (MIIT) issued uniform nationwide penalty brackets under State Council Decree No. 785 to punish rare-earth miners and smelters that exceed state quotas. It matters because it eliminates local-government leniency and shuts down off-channel ('gray') rare-earth supply, ensuring every gram stays inside Beijing's export-licensing chokepoint ahead of 2027 US and global truce cliffs.",
+  "summary": "2026-12-27: MIIT published standardized nationwide rare-earth quota penalties—6–7x illegal proceeds for <=10% over quota, 7–8x for 10–30%, and 8–10x fines plus mandatory shutdowns and license revocation for >30% or repeat violations—closing off-channel loopholes ahead of Jan 27 / Jul 10, 2027 cliffs (CONFIRMED_ACTION).",
+  "current": {
+    "legal_basis": "State Council Decree No. 785",
+    "penalty_tiers": "<=10% over: 6-7x; 10-30% over: 7-8x; >30% or unauthorized/repeat: 8-10x + mandatory shutdown + license revocation (or RMB 1M-5M fixed if gains <RMB 500k)",
+    "smm_import_context": "Nov unlisted rare-earth oxide imports reached 56,900 mt YTD, surpassing 2025 full-year total"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "china-mofcom-rare-earth-controls",
+      "type": "upstream_enforcement",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-27",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Uniform nationwide rare-earth quota penalties tighten Beijing's magnet-licensing leverage over India and global OEMs."
+    },
+    {
+      "to": "mofcom-critical-mineral-controls",
+      "type": "upstream_enforcement",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-27",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): MIIT Decree No. 785 6-10x quota penalties & shutdowns seal gray-channel rare-earth leaks ahead of Jan 27 US cliff."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-27",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "MIIT standardized nationwide rare-earth quota penalties up to 10x illegal proceeds and mandatory shutdowns for >30% violations, sealing gray-channel leaks ahead of 2027 mineral cliffs.",
+      "sources": [
+        "Global Times (2026-12-26)",
+        "Tom's Hardware / MLQ.ai (2026-12-26)",
+        "Shanghai Metals Market (2026-12-27)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

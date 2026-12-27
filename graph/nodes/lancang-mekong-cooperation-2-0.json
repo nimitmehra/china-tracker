@@ -4,20 +4,21 @@
   "type": "regional_institution",
   "cluster": "sasia_influence",
   "created": "2026-12-25",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-27",
   "plain_english_explainer": "The Lancang-Mekong Cooperation (LMC) is Beijing's 10-year-old regional forum linking China with Myanmar, Thailand, Laos, Cambodia, and Vietnam around cross-border trade, hydropower, and connectivity. Hosting Myanmar's ASEAN-barred junta chief Min Aung Hlaing at the 5th LMC Leaders' Meeting in Guilin gives Naypyitaw rare multilateral legitimacy while preserving Beijing's leverage over northern Shan border trade and the CMEC corridor.",
-  "summary": "2026-12-25: Myanmar junta chief Min Aung Hlaing will visit Guilin, China (Dec 27-29) for the 5th LMC Leaders' Meeting co-chaired by Premier Li Qiang and Thai PM Anutin Charnvirakul under Beijing's 'LMC 2.0' connectivity agenda (CONFIRMED_ACTION).",
+  "summary": "2026-12-27: Myanmar junta chief Min Aung Hlaing opened his Dec 27–29 Guilin visit for the 5th LMC Leaders' Meeting co-chaired by Premier Li Qiang, holding bilateral talks with Chinese officials and Hong Kong's Chief Executive ahead of Myanmar's Feb 2027 Union Peace Conference (CONFIRMED_ACTION).",
   "current": {
     "summit": "5th LMC Leaders' Meeting, Guilin (Guangxi), Dec 27-29, 2026",
     "co_chairs": "Chinese Premier Li Qiang & Thai PM Anutin Charnvirakul",
-    "myanmar_angle": "Min Aung Hlaing attends despite ASEAN summit ban; northern Shan border-trade friction unresolved"
+    "myanmar_angle": "Min Aung Hlaing attends despite ASEAN summit ban; northern Shan border-trade friction unresolved",
+    "fifth_lmc_summit": "Guilin, Guangxi (Dec 27-29, 2026); co-chaired by Premier Li Qiang & Thai PM Anutin; Min Aung Hlaing attending"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "cmec-kyaukphyu",
       "type": "regional_legitimacy_leverage",
-      "weight": 2.46,
+      "weight": 2.42,
       "directness": 1,
       "last_activated": "2026-12-25",
       "activation_count": 1,
@@ -25,6 +26,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-27",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Myanmar junta chief Min Aung Hlaing began his Dec 27–29 Guilin visit for the 5th LMC Leaders' Meeting co-chaired by Premier Li Qiang ahead of Myanmar's Feb 2027 peace conference.",
+      "sources": [
+        "Reuters (2026-12-26)",
+        "Nation Thailand (2026-12-27)",
+        "The Irrawaddy (2026-12-26)"
+      ]
+    },
     {
       "date": "2026-12-25",
       "epistemic": "CONFIRMED_ACTION",
