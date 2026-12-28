@@ -4,9 +4,9 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-28",
   "plain_english_explainer": "SMIC is China's largest state-backed contract semiconductor foundry, responsible for fabricating advanced logic chips for domestic designers cut off from Taiwan's TSMC. It matters because SMIC's ability to squeeze 5nm-class output out of older Deep Ultraviolet (DUV) lithography machines sets the physical volume ceiling for China's domestic AI accelerators.",
-  "summary": "2026-12-25: SMIC (0981.HK) fell -0.99% 1D (-12.10% 1W) to HK$44.04 on Trump's chip-bill confirmation (CONFIRMED_ACTION); SemiAnalysis reported Dec 24 that component shortages stalled top domestic immersion DUV maker Yuliangsheng to ~5 units vs 12 target (REPORTED).",
+  "summary": "2026-12-28: SMIC (0981.HK) plunged -5.59% 1D (-17.01% 1W, -34.36% 3M) to HK$41.58 in an offshore HK tech rout (3033.HK -3.44%, Xiaomi -5.08%, Baidu -4.19%) as US S.6088 chip curbs become law Jan 1, 2027 (CONFIRMED_ACTION).",
   "current": {
     "status": "0981.HK surged +16.39% 1D (+18.77% 1M) to HK$53.40 on domestic-chip policy tailwinds and Dutch ASML servicing pushback.",
     "hk_price": "HK$50.85 (+0.49% 1D, +10.35% 1M, 2026-12-15)",
@@ -19,14 +19,15 @@
     "yield_assessment": "Counterpoint Research estimates ~40% SMIC 7nm large-die (~400mm2) yields",
     "domestic_duv_bottleneck": "SemiAnalysis (Dec 24, REPORTED): Yuliangsheng immersion DUV output stalled at ~5 units vs 12 target",
     "stock_0981_hk": "HK$44.04 (-0.99% 1D, -12.10% 1W, -30.97% 3M as of 2026-12-24)",
-    "s6088_servicing_risk": "US S.6088 / MATCH Act threatens ASML DUV Installed Base Management servicing for Chinese fabs"
+    "s6088_servicing_risk": "US S.6088 / MATCH Act threatens ASML DUV Installed Base Management servicing for Chinese fabs",
+    "hk_share_price": "HK$41.58 (-5.59% 1D, -17.01% 1W, -34.36% 3M on 2026-12-28)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "huawei-ascend-ecosystem",
       "type": "foundry_ceiling",
-      "weight": 7.46,
+      "weight": 7.33,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -34,6 +35,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "0981.HK fell -5.59% to HK$41.58 (-17.01% 1W) leading offshore HK tech selloff (3033.HK -3.44%) after Trump let S.6088 become law Jan 1.",
+      "sources": [
+        "market-data.json (2026-12-28)",
+        "SCMP (2026-12-28)",
+        "The Standard (2026-12-28)"
+      ]
+    },
     {
       "date": "2026-12-26",
       "epistemic": "REPORTED",
@@ -54,39 +66,9 @@
         "market-data.json (2026-12-24)",
         "SCMP / BigGo citing SemiAnalysis (2026-12-24)"
       ]
-    },
-    {
-      "date": "2026-12-23",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "SMIC fell -3.18% (-11.00% 1W) to HK$44.48 on S. 6088 overhang; Counterpoint flagged ~40% 7nm large-die yields.",
-      "sources": [
-        "market-data-summary.md (2026-12-23)",
-        "Counterpoint Research / Desk 03 (2026-12-23)"
-      ]
     }
   ],
   "historical_summaries": [
-    {
-      "period": "2026-12",
-      "summary": "SMIC co-founder Xie Zhifeng admitted China's leading-edge chipmaking slipped 5-6 years behind TSMC due to EUV, inspection, EDA, and chemical",
-      "signal_count": 2
-    },
-    {
-      "period": "2026-11",
-      "summary": "SMIC has pushed into pilot and early production on 5nm-class (N+3) processors for domestic clients like Huawei via DUV multi-patterning, trading high fabrication costs and lower yields for strategic self-reliance.",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-11",
-      "summary": "SMIC has pushed into pilot and early production on 5nm-class (N+3) processors for domestic clients like Huawei via DUV multi-patterning, trading high fabrication costs and lower yi",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
-      "summary": "CAS Shanghai researchers unveiled a domestic ±0.1nm CD-SAXS X-ray metrology tool for <=7nm 3D transistor stacks, tackling a key SMIC yield bottleneck dominated by KLA/Bruker/Rigaku.",
-      "signal_count": 1
-    },
     {
       "period": "2026-11",
       "summary": "SMIC (0981.HK) climbed +4.31% to HK$55.70 (+29.60% 1M), leading mainland/HK chip-localization rotation during Beijing's equity rescue.",
@@ -100,6 +82,11 @@
     {
       "period": "2026-11",
       "summary": "SMIC (0981.HK) surged +16.39% 1D (+18.77% 1M) to HK$53.40 on Guangdong's 2,500-EFlops domestic-chip plan, +100.9% electronics industrial profit surge, and Dutch resistance to US ASML servicing curbs.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "SMIC fell -3.18% (-11.00% 1W) to HK$44.48 on S. 6088 overhang; Counterpoint flagged ~40% 7nm large-die yields.",
       "signal_count": 1
     }
   ]

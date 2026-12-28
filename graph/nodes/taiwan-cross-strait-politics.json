@@ -4,30 +4,33 @@
   "type": "arena",
   "cluster": "wider_world",
   "created": "2026-11-29",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "plain_english_explainer": "Taiwan's domestic electoral balance between the independence-leaning Democratic Progressive Party (DPP) and the Beijing-friendly Kuomintang (KMT) directly shapes Beijing's cross-strait coercion versus United Front outreach. It matters because local mayoral races serve as a mid-term referendum ahead of the 2028 presidential election, while energy votes determine Taiwan's resilience against a potential PLA blockade.",
-  "summary": "2026-12-27: Honduras completed its formal review on restoring diplomatic ties with Taiwan (welcomed by MOFA Dec 26), Taipei rebuked São Tomé and Príncipe Dec 27 over its 'one-China' statement, and late-Dec polls show President Lai Ching-te leading 2028 matchups (CONFIRMED_ACTION).",
+  "summary": "2026-12-28: Taipei MOFA rebuked Trump's 'China (Taiwan!)' post ('Taiwan is Taiwan') amid DPP-KMT friction; US imports from Taiwan ($293.3B) surpassed China ($289.5B) through Oct 2026 (34-yr first); Taiwan NSB removed 47 GEODNET antennas and Cabinet advanced Anti-Infiltration Act amendments (CONFIRMED_ACTION).",
   "current": {
     "drone_ban_2028": "Executive Yuan PCC removed all exemptions; Chinese drone parts banned in govt procurement from 2028",
     "reservist_surge": "2027 call-ups nearly doubled from 113,000 to record 214,000 amid wage-loss backlash",
     "kmt_2028_race": "Taipei Mayor Chiang Wan-an exited 2028 polls and urged KMT to fast-track nomination rules",
     "diplomatic_allies": "Honduras completed review on restoring Taipei ties (Dec 26); Taipei rebuked São Tomé over 'one-China' statement (Dec 27)",
-    "polls_2028": "Late-Dec polls show President Lai Ching-te leading KMT rivals for 2028"
+    "polls_2028": "Late-Dec polls show President Lai Ching-te leading KMT rivals for 2028",
+    "us_taiwan_trade": "US imports from Taiwan $293.3B (+66.8% YoY) surpassed China $289.5B (-15.5% YoY) through Oct 2026 (34-year first)",
+    "counter_intel": "NSB removed all 47 unauthorized GEODNET antennas; Cabinet advanced Anti-Infiltration Act amendments (up to 10-yr terms)"
   },
   "active_triggers": [
     {
       "condition": "Beijing announces new cross-strait trade/ECFA tariff suspensions or large-scale Joint Sword encirclement drills explicitly tied to Taiwan's post-election political trajectory",
       "status": "watching",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "note_2026-12-26": "WATCHING (POLICY/POLITICAL DELTA): No ECFA suspensions or Joint Sword drills; Taipei banned Chinese drone parts by 2028, doubled 2027 reservists to 214k, and Chiang Wan-an exited 2028 KMT polls (CONFIRMED_ACTION).",
-      "note_2026-12-27": "WATCHING (DIPLOMATIC DELTA): No ECFA suspensions or Joint Sword drills; Honduras completed Taipei-ties review, Taipei rebuked São Tomé, and Lai leads 2028 polls (CONFIRMED_ACTION)."
+      "note_2026-12-27": "WATCHING (DIPLOMATIC DELTA): No ECFA suspensions or Joint Sword drills; Honduras completed Taipei-ties review, Taipei rebuked São Tomé, and Lai leads 2028 polls (CONFIRMED_ACTION).",
+      "note_2026-12-28": "WATCHING (ACTIVE DIPLOMATIC DELTA): No ECFA suspensions or Joint Sword drills; Trump 'China (Taiwan!)' post triggered MOFA rebuke, NSB removed 47 GEODNET antennas, and Cabinet advanced Anti-Infiltration bill (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "nvidia-china-corridor",
       "type": "enforces",
-      "weight": 3.58,
+      "weight": 3.52,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -36,7 +39,7 @@
     {
       "to": "luzon-strait-bashi-channel",
       "type": "blockade_resilience",
-      "weight": 1.88,
+      "weight": 1.85,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -45,7 +48,7 @@
     {
       "to": "china-maritime-militia",
       "type": "gray_zone_quarantine",
-      "weight": 1.59,
+      "weight": 1.57,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -53,6 +56,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Taipei MOFA rebuked Trump's 'China (Taiwan!)' post; NSB removed 47 GEODNET antennas over BeiDou targeting risks; Cabinet advanced 10-yr Anti-Infiltration Act amendments.",
+      "sources": [
+        "Focus Taiwan (2026-12-28)",
+        "Taipei Times (2026-12-28)",
+        "Reuters (2026-12-28)"
+      ]
+    },
     {
       "date": "2026-12-27",
       "epistemic": "CONFIRMED_ACTION",
@@ -74,18 +88,13 @@
         "SCMP (2026-12-26)",
         "Taiwan News / ICRT (2026-12-26)"
       ]
-    },
-    {
-      "date": "2026-12-25",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "medium",
-      "summary": "Taiwan local governments took office Dec 25 (KMT-TPP aligned in Taipei, DPP held Kaohsiung); MAC rejected 'one country, two systems' and rebutted TAO's WWII claim.",
-      "sources": [
-        "Taiwan News (2026-12-25)",
-        "Taipei Times (2026-12-24)",
-        "Radio Taiwan International (2026-12-24)"
-      ]
     }
   ],
-  "historical_summaries": []
+  "historical_summaries": [
+    {
+      "period": "2026-12",
+      "summary": "Taiwan local governments took office Dec 25 (KMT-TPP aligned in Taipei, DPP held Kaohsiung); MAC rejected 'one country, two systems' and rebutted TAO's WWII claim.",
+      "signal_count": 1
+    }
+  ]
 }

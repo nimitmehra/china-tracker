@@ -4,9 +4,9 @@
   "type": "institution",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-28",
   "plain_english_explainer": "The Special Representatives channel—led by Indian NSA Ajit Doval and Chinese Foreign Minister Wang Yi—is the highest political dialogue for managing the India–China boundary dispute, supported operationally by local military Corps Commander talks. In 2026, expanding Corps Commander negotiations into the Eastern Sector created a formal crisis-management valve to prevent accidental clashes ahead of winter.",
-  "summary": "2026-12-23: India formally handed the 2027 BRICS presidency gavel to China in Jaipur (Dec 20), while year-end reviews highlighted a widening split between diplomatic thaw and a $106B+ bilateral trade deficit plus sluggish Chinese visas for Indians (CONFIRMED_ACTION).",
+  "summary": "2026-12-28: India's MEA reiterated Dec 27 that normalization rests on the 'three mutuals' and LAC peace (CONFIRMED_ACTION), while reports revealed Bollywood's Galwan film Maatrubhumi was scrubbed of China/Galwan references to protect diplomatic bandwidth (REPORTED).",
   "current": {
     "status": "Following the 25th SR Talks eight-point consensus in Beijing (Aug 25, 2026), Indian and Chinese military teams completed a second, nearly 10-day round of Eastern Sector Corps Commander talks in early-to-mid November 2026 to establish winter patrol protocols in Arunachal Pradesh.",
     "brics_2027": "India handed 2027 BRICS Chairship gavel to China in Jaipur (Dec 20)",
@@ -15,6 +15,16 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2026-12-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "MEA reaffirmed 'three mutuals' and LAC peace Dec 27 while Beijing's MFA stayed silent; Straits Times reported Galwan film Maatrubhumi scrubbed of China references (REPORTED).",
+      "sources": [
+        "DD News (2026-12-27)",
+        "The Straits Times (2026-12-27)"
+      ]
+    },
     {
       "date": "2026-12-23",
       "epistemic": "CONFIRMED_ACTION",
@@ -35,34 +45,9 @@
         "SarkariTel (2026-12-20)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "India's MEA confirmed two sessions of India–China commander-level flag meetings along the LAC under the Special Representatives framework; China's MOD issued no parallel readout.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "News On AIR (2026-12-18)",
-        "ANI / The Tribune (2026-12-18)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "Indian Army deployed offline AI Mandarin translator DAO Bhasha Setu along the LAC; Indian Embassy in Beijing convened China consuls general Dec 14 ahead of BRICS handover as MEA reiterated 'three mutuals.'",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "The Defense Post / Economic Times (2026-12-13)",
-        "ANI News / DD News (2026-12-14)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
-    {
-      "period": "2026-11",
-      "summary": "Following the 25th SR Talks eight-point consensus in Beijing (Aug 25, 2026), Indian and Chinese military teams completed a second, nearly 10-day round of Eastern Sector Corps Commander talks in early-to-mid November 2026 to establish winter",
-      "signal_count": 1
-    },
     {
       "period": "2026-11",
       "summary": "Sikkim's Nathu La border trade closes for winter on Nov 30, completing its first uneventful season since Aug 1 reopening; China's MND called the LAC 'generally stable' post-Eastern",
@@ -71,6 +56,16 @@
     {
       "period": "2026-11",
       "summary": "Following the 25th SR Talks eight-point consensus in Beijing (Aug 25, 2026), Indian and Chinese military teams completed a second, nearly 10-day round of Eastern Sector Corps Comma",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "",
       "signal_count": 1
     }
   ]

@@ -4,15 +4,16 @@
   "type": "commodity_chokepoint",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "plain_english_explainer": "China's Ministry of Commerce (MOFCOM) administers dual-use export licensing and bans over critical minerals—including rare earths, gallium, germanium, antimony, and graphite—where China dominates global refining and processing. By alternating between tight restrictions and short tactical pauses, MOFCOM uses supply-chain chokepoints as bilateral bargaining leverage while destabilizing the financing economics of rival Western mining projects.",
-  "summary": "2026-12-27: MIIT issued standardized nationwide rare-earth quota penalties (up to 10x fines and mandatory shutdowns >30% over quota) under Decree No. 785, sealing off-channel supply ahead of the Jan 27, 2027 US-pause cliff (REMX $47.28, -0.59% 1D; CONFIRMED_ACTION).",
+  "summary": "2026-12-28: Jan 27, 2027 US-pause cliff intact as MOFCOM weighs retaliation against US S.6088; China Northern Rare Earth's parent announced RMB 600M-1.2B stake hike Dec 28 and GACC No. 167/168 enforce full-chain steel export compliance Jan 1 (CONFIRMED_ACTION).",
   "current": {
     "japan_gallium_fines": "Shin-Etsu Changting (RMB 445M) + Ganzhou Santoku (RMB 73.55M) fined ~$77.3M total for unlicensed gallium exports (Dec 24)",
     "magnet_exports_2026": "+14% YoY per SMM (Dec 22) despite targeted licensing friction",
     "us_pause_cliff": "2027-01-27 intact; elevated early snap-back risk after Trump confirmed US chip-bill signature",
     "miit_penalty_overhaul": "Nationwide 6-10x fines & mandatory shutdowns (>30% over quota) under Decree No. 785 (Dec 26)",
-    "remx_etf": "$47.28 (-0.59% 1D, +8.12% 1M on 2026-12-24)"
+    "remx_etf": "$47.28 (-0.59% 1D, +8.12% 1M on 2026-12-24)",
+    "dual_commodities_2026_12_28": "Iron Ore $88-89/t; Copper $5.4815/lb (+0.49% 1D); Lithium Carb CNY 88,600/t; TAN +11.72% 1M; BDRY +17.47% 1M"
   },
   "active_triggers": [
     {
@@ -25,9 +26,9 @@
         "china-mofcom-rare-earth-controls"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-27",
-      "note_2026-12-26": "WATCHING (UNCHANGED): No new MOFCOM circulars in 36h; Jan 27, 2027 US-pause cliff intact (REMX -0.59%, $47.28); Japan approved ¥370B Minamitori deep-sea rare-earth counter-program.",
-      "note_2026-12-27": "WATCHING (UPSTREAM TIGHTENING): Jan 27, 2027 US-pause cliff intact (REMX $47.28, -0.59% 1D); MIIT issued nationwide 6-10x rare-earth quota penalties & shutdowns Dec 26 (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-28",
+      "note_2026-12-27": "WATCHING (UPSTREAM TIGHTENING): Jan 27, 2027 US-pause cliff intact (REMX $47.28, -0.59% 1D); MIIT issued nationwide 6-10x rare-earth quota penalties & shutdowns Dec 26 (CONFIRMED_ACTION).",
+      "note_2026-12-28": "WATCHING (UNCHANGED ON CLIFF): Jan 27, 2027 US-pause cliff intact; MOFCOM weighing S.6088 retaliation but no new ban issued; GACC steel compliance starts Jan 1 (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -43,7 +44,7 @@
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "asymmetric_retaliation",
-      "weight": 7.46,
+      "weight": 7.33,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -52,7 +53,7 @@
     {
       "to": "japan-2026-defense-overhaul",
       "type": "mineral_coercion_retaliation",
-      "weight": 4.68,
+      "weight": 4.6,
       "directness": 1,
       "last_activated": "2026-12-23",
       "activation_count": 2,
@@ -61,7 +62,7 @@
     {
       "to": "thailand-myanmar-hree-chemical-ban",
       "type": "upstream_vulnerability",
-      "weight": 3.3,
+      "weight": 3.24,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,
@@ -70,7 +71,7 @@
     {
       "to": "china-robotics-export-controls-no63",
       "type": "dual_use_perimeter_expansion",
-      "weight": 3.24,
+      "weight": 3.19,
       "directness": 1,
       "last_activated": "2026-12-01",
       "activation_count": 2,
@@ -78,6 +79,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "China Northern Rare Earth parent announced RMB 600M-1.2B stake hike Dec 28; GACC No. 167/168 tighten ~300 steel export items Jan 1; TAN +11.72% 1M, BDRY +17.47% 1M.",
+      "sources": [
+        "market-data.json (2026-12-28)",
+        "SMM / SteelOrbis (2026-12-28)"
+      ]
+    },
     {
       "date": "2026-12-27",
       "epistemic": "CONFIRMED_ACTION",
@@ -88,28 +99,13 @@
         "Tom's Hardware (2026-12-26)",
         "SMM (2026-12-27)"
       ]
-    },
-    {
-      "date": "2026-12-25",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "MOFCOM fined two Japanese-funded units RMB 518.55M (~$77.3M) over unlicensed gallium exports; US chip-bill signature keeps Jan 27 cliff snap-back risk elevated.",
-      "sources": [
-        "SCMP (2026-12-24)",
-        "Caixin Global / Nippon.com (2026-12-24)",
-        "market-data.json (2026-12-24)"
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "epistemic": "REPORTED",
-      "significance": "medium",
-      "summary": "REMX jumped +2.08% to $47.56 on Dec 23 reports Beijing is weighing broader rare-earth/mineral curbs if Trump signs US chip legislation.",
-      "sources": [
-        "Mining.com (2026-12-23)",
-        "market-data.json (2026-12-23)"
-      ]
     }
   ],
-  "historical_summaries": []
+  "historical_summaries": [
+    {
+      "period": "2026-12",
+      "summary": "REMX jumped +2.08% to $47.56 on Dec 23 reports Beijing is weighing broader rare-earth/mineral curbs if Trump signs US chip legislation.",
+      "signal_count": 1
+    }
+  ]
 }

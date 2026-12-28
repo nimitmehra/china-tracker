@@ -4,9 +4,9 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
-  "summary": "2026-12-27: China's MOT concluded its Dec 23–26 east-of-Taiwan patrol (>1,075 nm) after SeaLight AIS showed ships skirting ~95 nm off Philippines' Mavulis Island Dec 24; Taiwan INDSR reported 881 PRC government-vessel detections in Jan–Nov 2026 (3.4x surge, ~4/day since June; CONFIRMED_ACTION).",
+  "summary": "2026-12-28: Taiwan's Coast Guard recovered a 5m, 1-ton suspected Chinese UUV (marked Xi'an Tianhe Defense Tech) in Penghu Dec 27, while Taiwan MOFA formally condemned the concluded Dec 26 MOT/CCG east-of-Taiwan patrol (CONFIRMED_ACTION).",
   "current": {
     "kinmen_intrusion": "4 CCG cutters entered Kinmen restricted waters ~3h Dec 24; 7 PLA sorties, 8 PLAN warships, 5 official ships (Dec 25 MND)",
     "scs_activity": "CCG Wanshan rescued 4 Malaysian sailors 110 nm NW of Scarborough Shoal (Dec 24); undated Sabina Shoal patrol video",
@@ -25,9 +25,10 @@
         "type-076-sichuan"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "note_2026-12-26": "WATCHING (GRAY-ZONE ESCALATION, NO KINETIC BREACH): No fatal collision, blockade, or cable cut; Taipei ordered merchant ships to defy Chinese MOT/CCG 2102 traffic orders east of Taiwan & CCG publicized Sabina Shoal patrols (CONFIRMED_ACTION).",
-      "note_2026-12-27": "WATCHING (GRAY-ZONE ESCALATION, NO KINETIC BREACH): No fatal collision, blockade, or cable cut; MOT/CCG east-of-Taiwan patrol concluded Dec 26 after skirting ~95 nm off Mavulis Island; INDSR logged 3.4x surge in PRC govt vessels around Taiwan (CONFIRMED_ACTION)."
+      "note_2026-12-27": "WATCHING (GRAY-ZONE ESCALATION, NO KINETIC BREACH): No fatal collision, blockade, or cable cut; MOT/CCG east-of-Taiwan patrol concluded Dec 26 after skirting ~95 nm off Mavulis Island; INDSR logged 3.4x surge in PRC govt vessels around Taiwan (CONFIRMED_ACTION).",
+      "note_2026-12-28": "WATCHING (UNCHANGED ON KINETIC BREACH): No fatal collision, blockade, or cable cut; Penghu UUV recovery & MOFA condemnation of Dec 26 MOT/CCG patrol logged (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -43,7 +44,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "east_taiwan_gray_zone",
-      "weight": 7.5,
+      "weight": 7.38,
       "directness": 1,
       "last_activated": "2026-12-27",
       "activation_count": 3,
@@ -52,7 +53,7 @@
     {
       "to": "japan-2026-defense-overhaul",
       "type": "maritime_counter_buildup",
-      "weight": 2.38,
+      "weight": 2.34,
       "directness": 1,
       "last_activated": "2026-12-24",
       "activation_count": 1,
@@ -60,6 +61,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Taiwan CGA recovered a 5m, 1-ton suspected PRC UUV (marked Xi'an Tianhe Defense Technology) in Penghu Dec 27; Taiwan MOFA condemned concluded Dec 26 MOT/CCG patrol.",
+      "sources": [
+        "Focus Taiwan (2026-12-27)",
+        "Taipei Times (2026-12-28)",
+        "The Defense Post (2026-12-27)"
+      ]
+    },
     {
       "date": "2026-12-27",
       "epistemic": "CONFIRMED_ACTION",
@@ -81,18 +93,13 @@
         "Taipei Times (2026-12-26)",
         "Lianhe Zaobao (2026-12-26)"
       ]
-    },
-    {
-      "date": "2026-12-25",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "Four CCG cutters intruded into Kinmen restricted waters (~3h) alongside 7 PLA sorties/8 PLAN warships; CCG rescued 4 Malaysian sailors near Scarborough Shoal.",
-      "sources": [
-        "Radio Taiwan International (2026-12-25)",
-        "Taiwan MND (2026-12-25)",
-        "Malay Mail / Xinhua (2026-12-25)"
-      ]
     }
   ],
-  "historical_summaries": []
+  "historical_summaries": [
+    {
+      "period": "2026-12",
+      "summary": "Four CCG cutters intruded into Kinmen restricted waters (~3h) alongside 7 PLA sorties/8 PLAN warships; CCG rescued 4 Malaysian sailors near Scarborough Shoal.",
+      "signal_count": 1
+    }
+  ]
 }

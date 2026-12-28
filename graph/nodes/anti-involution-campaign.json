@@ -4,9 +4,9 @@
   "type": "macro_pillar",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "plain_english_explainer": "Beijing's cross-ministerial policy campaign aimed at halting destructive, zero-sum price wars ('involution' or neijuan) driven by chronic overcapacity across Chinese manufacturing and internet platforms. Its success or failure determines whether Chinese firms restore domestic profitability and reduce the export dumping fueling U.S. and European tariff retaliation.",
-  "summary": "2026-12-27: NBS reported Jan–Nov auto profits plunged -28.5% YoY (worsening from -26.0%) amid EV price wars, aluminum (ALI=F -4.78% 1D to $2,624.50/t) hit 15-month lows on 2027 surplus, and Reuters reported China's 63% global lab-grown diamond capacity drove 90%-95% discounts vs natural stones (CONFIRMED_ACTION / REPORTED).",
+  "summary": "2026-12-28: China Customs (GACC No. 167 & 168) upgrades ~300-product steel export catalog to full-chain compliance eff. Jan 1, 2027 (CONFIRMED_ACTION), while Livemint reported China's ~63% global lab-grown diamond rough monopoly and 10% winter price hike are squeezing Surat MSMEs (REPORTED).",
   "current": {
     "copper_smelters_cspt": "Skipped Q1 2027 TC/RC guidance (8th quarter); mulling >=10% capacity cuts amid negative spot TC/RCs",
     "tan_solar_etf": "$38.52 (+0.78% 1D, +11.72% 1M, 2026-12-24)",
@@ -28,7 +28,7 @@
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "us_tariff_escalation",
-      "weight": 7.46,
+      "weight": 7.33,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -37,7 +37,7 @@
     {
       "to": "byd",
       "type": "margin_pressure",
-      "weight": 5.97,
+      "weight": 5.87,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -46,7 +46,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "dumping_countermeasure",
-      "weight": 5.97,
+      "weight": 5.87,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -55,7 +55,7 @@
     {
       "to": "catl",
       "type": "overcapacity_adjustment",
-      "weight": 4.47,
+      "weight": 4.4,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -63,6 +63,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "GACC Announcements No. 167 & 168 enforce full-chain compliance on ~300 steel export items eff. Jan 1, 2027; Livemint reported China's 63% LGD rough monopoly squeezing Surat (REPORTED).",
+      "sources": [
+        "SteelOrbis / SMM (2026-12-28)",
+        "Livemint (2026-12-27)"
+      ]
+    },
     {
       "date": "2026-12-27",
       "epistemic": "CONFIRMED_ACTION",
@@ -84,23 +94,17 @@
         "Mining.com / SMM (2026-12-25)",
         "market-data.json (2026-12-24)"
       ]
-    },
-    {
-      "date": "2026-12-23",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "JD.com rescued cash-strapped Dreame Technology after cross-sector over-expansion; Shanghai's ride-hailing cap sparked gig-worker backlash.",
-      "sources": [
-        "SCMP (2026-12-22)",
-        "Yicai Global (2026-12-22)",
-        "Pekingnology (2026-12-22)"
-      ]
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
       "summary": "Xi targets 3 platform abuses at CEWC; automakers bypass price-war rules with 18%-20%+ perks — Xi singled out excessive commissions, forced p",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "JD.com rescued cash-strapped Dreame Technology after cross-sector over-expansion; Shanghai's ride-hailing cap sparked gig-worker backlash.",
       "signal_count": 1
     }
   ]

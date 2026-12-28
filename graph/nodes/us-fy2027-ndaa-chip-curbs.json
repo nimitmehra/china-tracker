@@ -4,15 +4,16 @@
   "type": "policy_instrument",
   "cluster": "ai_semis",
   "created": "2026-12-09",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "plain_english_explainer": "The finalized Fiscal Year 2027 US National Defense Authorization Act (NDAA) embeds three bipartisan export-control laws—the AI Overwatch Act, MATCH Act, and Chip Security Act—into federal statute. It matters because it locks in an 18-month license denial for top AI chips, mandates chip location-tracking, and pressures Dutch and Japanese allies to halt advanced tool servicing at Chinese foundries like SMIC, limiting executive waivers.",
-  "summary": "2026-12-27: S&P Global Ratings downgraded Nvidia one notch to AA- (negative outlook) citing financial-control weaknesses and US SEC/DOJ China-export compliance probes, as China's MOFCOM and MFA warned Dec 25–26 of 'resolute countermeasures' and global supply-chain 'chaos' over S.6088 (CONFIRMED_ACTION).",
+  "summary": "2026-12-28: Trump refused to sign S.6088 (Export Controls Modernization Act) calling it 'misguided,' but declined to veto it—letting statutory AI-chip bans and location tracking become law Jan 1, 2027; MOFCOM/MFA vowed countermeasures (CONFIRMED_ACTION).",
   "current": {
     "beijing_response": "MOFCOM & MFA warned Dec 25–26 of 'resolute countermeasures' and global supply-chain 'chaos'",
     "asml_lobbying": "ASML lobbying for case-by-case licensing & grandfathering of installed China DUV tools (Dec 23)",
     "japan_meti_cloud": "METI proposed 2027 Diet FEFTA amendment regulating cloud compute & remote AI access (Dec 23)",
     "market_impact": "Mainland A-shares worst week in 2 months (000001.SS -0.73% 1D, CNXT -6.60% 1W, SMIC -12.10% 1W)",
-    "nvidia_sp_downgrade": "S&P cut Nvidia AA -> AA- (negative outlook) citing China-export compliance probes & governance (Dec 27)"
+    "nvidia_sp_downgrade": "S&P cut Nvidia AA -> AA- (negative outlook) citing China-export compliance probes & governance (Dec 27)",
+    "s6088_status": "Becomes federal law Jan 1, 2027 unsigned (Trump declined veto Dec 27-28)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -30,12 +31,23 @@
       "type": "tool_servicing_squeeze",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-12-25",
-      "activation_count": 5,
-      "context": "CONFIRMED_ACTION (+1.5): Trump confirmed signature on Export Controls Modernization Act of 2026; SMIC (0981.HK) fell -0.99% 1D (-12.10% 1W) to HK$44.04."
+      "last_activated": "2026-12-28",
+      "activation_count": 6,
+      "context": "CONFIRMED_ACTION (+1.5): Trump let S.6088 become law Jan 1, 2027 unsigned; SMIC (0981.HK) plunged -5.59% (-17.01% 1W)."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Trump refused to sign S.6088 but declined to veto, letting statutory US AI-chip bans and location tracking become law Jan 1, 2027; Beijing vowed countermeasures.",
+      "sources": [
+        "SCMP (2026-12-28)",
+        "Reuters (2026-12-28)",
+        "Axios (2026-12-28)"
+      ]
+    },
     {
       "date": "2026-12-27",
       "epistemic": "CONFIRMED_ACTION",
@@ -57,23 +69,17 @@
         "Reuters / Guardian (2026-12-24/25)",
         "China Daily (2026-12-25)"
       ]
-    },
-    {
-      "date": "2026-12-24",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "ASML lobbied Washington against MATCH Act DUV servicing ban; Japan METI proposed 2027 cloud-compute/remote-AI export controls.",
-      "sources": [
-        "CNBC (2026-12-23)",
-        "Reuters / SCMP (2026-12-24)",
-        "Caixin Global (2026-12-23)"
-      ]
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
       "summary": "Dutch PM Rob Jetten pivoted to damage control at Miami G20 on Washington's MATCH Act (150-day ally ultimatum on DUV servicing in China) as US lawmakers pushed a 1-millisecond chip ",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "ASML lobbied Washington against MATCH Act DUV servicing ban; Japan METI proposed 2027 cloud-compute/remote-AI export controls.",
       "signal_count": 1
     }
   ]

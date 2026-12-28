@@ -5,7 +5,7 @@
   "camp_b": "Balochistan insurgent attacks, circular power debt, and stalled Gwadar/ML-1 projects turn CPEC into an unviable financial sinkhole",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-28",
   "summary": "Weekly audit (Dec 26) maintains balanced: the 15th CPEC JCC's $1.12B Thar coal-to-fertilizer corporate JV, Moqpondas SEZ designation, and Pakistani astronaut Zeeshan Ali's Beijing SCIO briefing sustain strategic lock-in—offset by Barrick's Reko Diq force majeure, ML-1's 5-phase split without Chinese financing close, IMF power-distributor privatization/tax pressure, Khyber suicide bombings (20+ dead), and Dawn's disclosure that 596/778 PSDP projects are delayed >40 months with only 15% of Hangzhou MoUs in execution.",
   "evidence_for_a": [
     {
@@ -196,7 +196,12 @@
       ]
     },
     "2026-12-25 (CONFIRMED_ACTION): Pakistan set a May 2027 bid deadline to privatize 3 state power distributors under its $7B IMF program (affecting CPEC power arrears), while the Khyber Bara funeral suicide blast toll topped 20 killed.",
-    "2026-12-26: Pakistani parliamentary disclosures (Dawn) showed 596 of 778 PSDP 2026–27 projects delayed >40 months and only 15% ($1.2B of $7.96B) of Hangzhou China–Pakistan MoUs in execution (CONFIRMED_ACTION)."
+    "2026-12-26: Pakistani parliamentary disclosures (Dawn) showed 596 of 778 PSDP 2026–27 projects delayed >40 months and only 15% ($1.2B of $7.96B) of Hangzhou China–Pakistan MoUs in execution (CONFIRMED_ACTION).",
+    {
+      "date": "2026-12-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "Pakistan's apex trade chamber FPCCI urged PM Sharif (Dec 27-28) to renegotiate FTAs including China-Pakistan FTA (CPFTA) over domestic manufacturing erosion."
+    }
   ],
   "falsifiers": {
     "favors_a_if": [

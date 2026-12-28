@@ -4,16 +4,17 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-28",
   "plain_english_explainer": "Megaspeed International is a Singapore-based data-center operator and Nvidia hardware partner investigated by US authorities as a potential conduit for diverting restricted AI GPUs into China. It matters because its blacklisting—and CEO Jensen Huang's ties to former Megaspeed executive Alice Huang—became the flashpoint triggering bipartisan US congressional legislation to mandate chip location-verification and seal Southeast Asian smuggling routes.",
-  "summary": "2026-12-25: Singapore State Court (SC-910264-2026) filed two criminal CDSA 1992 charges against Megaspeed International (hearing Dec 28, fines up to S$1M or 2x proceeds), alongside a Dec 24 NYT/DOJ exposé detailing ~$2.5B in restricted Nvidia AI servers routed to China via Supermicro partners (CONFIRMED_ACTION).",
+  "summary": "2026-12-28: Singapore filed its first criminal charges (two CDSA anti-money laundering counts) against Megaspeed International over $161.84M diversion of 576 Nvidia H800 servers; case adjourned to Feb 22, 2027 (CONFIRMED_ACTION).",
   "current": {
     "status": "On 2026-11-23, US BIS placed Megaspeed International and six Southeast Asian affiliates on the Entity List over suspected illicit Nvidia GPU diversion to China, coinciding with Jensen Huang's reinstatement as Nvidia CEO.",
     "bis_entity_list": "PT Megaspeed International Indonesia added Dec 18 (part of 47-entity sweep across 12 countries)",
     "taiwan_smuggling_bust": "Taiwan police detained ~12 over ~100 stolen Nvidia chips from Foxconn's Ingrasys",
     "singapore_audit": "Statutory special inspector appointed (2026-12-20)",
     "singapore_charges": "2 criminal CDSA 1992 charges (SC-910264-2026), first hearing Dec 28, 2026",
-    "supermicro_conduit": "~$2.5B in restricted Nvidia AI servers routed to China over 2 years via Supermicro intermediaries (Dec 24)"
+    "supermicro_conduit": "~$2.5B in restricted Nvidia AI servers routed to China over 2 years via Supermicro intermediaries (Dec 24)",
+    "legal_status": "Criminally charged in Singapore (2 CDSA counts, Dec 28, 2026) over $161.84M / 576 Nvidia H800 servers; adjourned to Feb 22, 2027"
   },
   "active_triggers": [],
   "top_edges": [
@@ -25,9 +26,29 @@
       "last_activated": "2026-12-25",
       "activation_count": 15,
       "context": "CONFIRMED_ACTION (+1.5): Singapore State Court filed 2 criminal CDSA charges vs Megaspeed (hearing Dec 28) alongside $2.5B Supermicro smuggling exposé."
+    },
+    {
+      "to": "us-fy2027-ndaa-chip-curbs",
+      "type": "enforcement_escalation",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-28",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Singapore filed first criminal CDSA charges against Megaspeed over $161.84M Nvidia H800 diversion."
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Singapore criminally charged Megaspeed (2 CDSA counts) over $161.84M unlawful transfer of 576 Nvidia H800 servers; 7th firm charged in probe.",
+      "sources": [
+        "Al Jazeera (2026-12-28)",
+        "The Guardian (2026-12-28)",
+        "NPR (2026-12-28)"
+      ]
+    },
     {
       "date": "2026-12-25",
       "epistemic": "CONFIRMED_ACTION",
@@ -48,35 +69,9 @@
         "Chosun Ilbo / NST (2026-12-22)",
         "SCMP (2026-12-23)"
       ]
-    },
-    {
-      "date": "2026-12-21",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "detail": "On CBS 60 Minutes (Dec 20), Singapore Home Affairs Minister K. Shanmugam announced a statutory special inspector to audit Megaspeed International and pledged legal changes to close Nvidia smuggling hubs, though US-hosted cloud compute rental loopholes remain open.",
-      "sources": [
-        "CBS News 60 Minutes (2026-12-21)",
-        "Mothership.sg (2026-12-20)"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "headline": "US BIS blacklisted 47 entities including PT Megaspeed International Indonesia and 3 Chinese firms (Dec 18); Nvidia ordered neoclouds to police downstream users as Taiwan busted an Ingrasys chip-theft ring.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Federal Register / BIS (2026-12-18)",
-        "SCMP (2026-12-19)",
-        "CNBC (2026-12-18)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
-    {
-      "period": "2026-11",
-      "summary": "Open-text corroboration of Shanghai bank-loan filings confirmed banned Nvidia Blackwell GB300 NVL72 (Shanghai Shuoyao) and GB200 (Shanghai Kezhan) racks inside Shanghai's Yangtze R",
-      "signal_count": 1
-    },
     {
       "period": "2026-12",
       "summary": "US Cabinet feud: Lutnick privately blames Bessent for Nvidia smuggling ahead of Dec 17 hearing — Punchbowl/WSJ reported Commerce Sec. Lutnick urged GOP senators to blame Treasury S",
@@ -85,6 +80,16 @@
     {
       "period": "2026-12",
       "summary": "US DOJ unsealed a Dec 8 superseding indictment charging Chinese executive Shuwei 'Sam' Shao (Megaspeed) alongside Super Micro co-founder Yih-Shyan Liaw and Ruei-Tsang Chang in a $2",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "",
       "signal_count": 1
     }
   ]

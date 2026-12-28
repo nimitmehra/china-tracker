@@ -4,9 +4,9 @@
   "type": "company_champion",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-28",
   "plain_english_explainer": "BYD is China's largest electric-vehicle and plug-in hybrid automaker, vertically integrated from battery cells to finished cars. Its pricing behavior and overseas factory acquisitions serve as a real-time diagnostic of China's domestic auto price war and Beijing's strategy for routing industrial exports around Western tariff barriers.",
-  "summary": "2026-12-26: Rotterdam District Court rejected JLR's emergency copyright injunction against BYD's Fangchengbao Ti7 (Dec 22–23, ordering JLR to pay costs), but The Hague's separate EU-wide design-rights sales ban remains in force; 1211.HK closed HK$57.00 (+0.80% 1D, +3.07% 1W, -28.30% 3M) on Dec 24 (CONFIRMED_ACTION).",
+  "summary": "2026-12-28: BYD launched free-for-life mapless 'God's Eye C' city-navigation OTA for ~3M EVs Dec 27 and opened its 3,000th 1,500 kW highway flash-charging station in sub-zero Jilin; 1211.HK fell -3.51% to HK$55.00 in broader HK tech selloff (CONFIRMED_ACTION).",
   "current": {
     "status": "1211.HK HK$55.75 (-6.93% 1D, -22.94% 1M); Nov sales 500,170 (domestic ~-6% YoY, exports +31% YoY to 172,834); likely to miss 5.0M–5.5M 2026 target.",
     "hk_price": "HK$58.15 (-2.10% 1D, -10.68% 1M, 2026-12-15)",
@@ -17,14 +17,16 @@
     "change_1d": "+1.63%",
     "change_1m": "-16.88%",
     "share_price_hk": "HK$57.00 (+0.80% 1D, +3.07% 1W, -28.30% 3M, 2026-12-24)",
-    "eu_ip_litigation": "Rotterdam rejected JLR copyright bid vs Fangchengbao Ti7 (Dec 22–23), but The Hague EU-wide design-rights sales ban holds"
+    "eu_ip_litigation": "Rotterdam rejected JLR copyright bid vs Fangchengbao Ti7 (Dec 22–23), but The Hague EU-wide design-rights sales ban holds",
+    "hk_share_price": "HK$55.00 (-3.51% 1D, -29.58% 3M on 2026-12-28)",
+    "adas_and_charging": "Free lifetime God's Eye C city-navigation OTA (~3M cars); 3,000th 1,500 kW highway flash charger opened in Jilin"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "eu-hybrid-safeguard-2026-2614",
       "type": "export_surge_friction",
-      "weight": 9.83,
+      "weight": 9.67,
       "directness": 1,
       "last_activated": "2026-12-26",
       "activation_count": 4,
@@ -33,7 +35,7 @@
     {
       "to": "byd-global-factories",
       "type": "tariff_bypass_expansion",
-      "weight": 5.97,
+      "weight": 5.87,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -41,6 +43,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "BYD rolled out free lifetime 'God's Eye C' city navigation for ~3M cars and opened its 3,000th 1,500 kW highway flash-charging station; 1211.HK fell -3.51% to HK$55.00.",
+      "sources": [
+        "CnEVPost (2026-12-27)",
+        "Electrek (2026-12-27)",
+        "market-data.json (2026-12-28)"
+      ]
+    },
     {
       "date": "2026-12-26",
       "headline": "Rotterdam court rejected JLR's emergency copyright bid against BYD Fangchengbao Ti7 (Dec 22–23), but The Hague's EU-wide design-rights sales ban remains in force; 1211.HK at HK$57.00 (+3.07% 1W).",
@@ -61,49 +74,27 @@
         "GlobalChinaEV / CABIA (2026-12-15)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "BYD (1211.HK) falls -2.10% 1D (-10.68% 1M) to HK$58.15 after NBS Nov auto sales plunged 20.5% YoY; MIIT drafts mandatory 60-min post-crash EV battery 'no fire' rule for Jan 2028 (REPORTED).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "market-data.json (2026-12-15)",
-        "NBS (2026-12-15)",
-        "SCMP (2026-12, MIIT draft REPORTED)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "BYD (1211.HK) jumped +5.79% 1D to HK$59.4 (-8.62% 1M) leading offshore HK EV/tech bounce (Xiaomi +4.56%, Baidu +3.62%, 3033.HK +2.07%) amid stealth >20% auto-perk price wars (REPORTED).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "market-data.json (2026-12-14)",
-        "SCMP (2026-12-13)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "BYD joins national solid-state battery safety-standard drafting (+1.63% 1D) as EV perks war hits 20% — BYD (1211.HK +1.63% 1D to HK$56.15, -16.88% 1M) joined CATL in SSB safety-standard drafting (CONFIRMED_ACTION) while rivals deployed 18%-20%+ non-cash perks to dodge price-war scrutiny (REPORTED).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "BigGo Finance (2026-12-12)",
-        "SCMP (2026-12-13)",
-        "market-data.json (2026-12-11)"
-      ],
-      "significance": "medium"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
-      "summary": "BYD (1211.HK) fell -6.93% to HK$55.75 (-22.94% 1M) after Nov deliveries (500,170; 4.12M YTD) signaled an annual target miss and ~6% YoY domestic China retail decline masked by +31% YoY exports.",
+      "summary": "BYD (1211.HK) fell -2.82% 1D (-25.71% 1M, -34.66% 3M) to HK$53.45 amid domestic EV slump, gasoline car sales plunging 48%–55% YoY, and Brussels' Dec 9 DiversifyEU/ReadyEU trade kill-switch.",
       "signal_count": 1
     },
     {
       "period": "2026-12",
-      "summary": "BYD (1211.HK) fell -2.82% 1D (-25.71% 1M, -34.66% 3M) to HK$53.45 amid domestic EV slump, gasoline car sales plunging 48%–55% YoY, and Brussels' Dec 9 DiversifyEU/ReadyEU trade kill-switch.",
+      "summary": "",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "",
       "signal_count": 1
     }
   ]

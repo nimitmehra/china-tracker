@@ -4,12 +4,13 @@
   "type": "institution",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-28",
   "plain_english_explainer": "The Chinese Communist Party's powerful internal anti-corruption and political-loyalty watchdog, operating outside the regular court system to detain and investigate Party officials. Its standard phrase—\"suspected serious violations of discipline and law\"—serves as the definitive public signal that a senior official's political career is over.",
-  "summary": "2026-12-24: CCDI expelled ex-Chongqing Mayor Hu Henghua for bribery, abuse of power, and reading banned political books (Dec 23–24), while Shanghai's watchdog probed Shanghai Land Group Chair Huang Yongping (CONFIRMED_ACTION).",
+  "summary": "2026-12-28: Triple anti-graft wave hit provincial and R&D elites: former Inner Mongolia Party Chief Sun Shaocheng indicted for bribery, former Jiangxi Exec Vice Gov Ren Zhufeng probed by CCDI, and NSFC science-grant official Yan Jinding dismissed (CONFIRMED_ACTION).",
   "current": {
     "status": "Post-Fifth Plenum anti-graft and counter-espionage deterrence actively targeting Politburo technocrats (Chen Jining), central-ministry officials, and Tier-1 central SOE executives (CR Land).",
-    "latest_high_profile_expulsion": "Yi Lianhong (former Zhejiang/Jiangxi Party Secretary, 20th CC) double-expelled Dec 21-22"
+    "latest_high_profile_expulsion": "Yi Lianhong (former Zhejiang/Jiangxi Party Secretary, 20th CC) double-expelled Dec 21-22",
+    "latest_cases": "Sun Shaocheng indicted (Dec 28); Ren Zhufeng probed (Dec 27); NSFC's Yan Jinding dismissed (Dec 28)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -24,6 +25,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Sun Shaocheng indicted for bribery, Ren Zhufeng placed under CCDI probe, and NSFC High-Tech R&D Deputy Director Yan Jinding dismissed for grant-review interference.",
+      "sources": [
+        "Xinhua (2026-12-27)",
+        "Caixin Global (2026-12-28)",
+        "Lianhe Zaobao (2026-12-28)"
+      ]
+    },
     {
       "date": "2026-12-24",
       "epistemic": "CONFIRMED_ACTION",
@@ -44,60 +56,27 @@
         "China Daily (2026-12-22)",
         "Economic Times (2026-12-22)"
       ]
-    },
-    {
-      "date": "2026-12-21",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "MEDIUM",
-      "detail": "CCDI placed retired National Cultural Heritage Administration (NCHA) deputy head Hu Bing (64, retired May 2022) under investigation (Dec 20), while Heilongjiang discipline commission placed Harbin officials under liuzhi detention in the diseased-pork crackdown.",
-      "sources": [
-        "Caixin Global (2026-12-21)",
-        "China Daily (2026-12-20)",
-        "BBC (2026-12-21)"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "headline": "CCDI probes three MOST/NSFC civilian science funding gatekeepers (Liu Min, Liu Zhichun, Ma Jin) within 3 weeks",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "SCMP (2026-12-20)",
-        "CCDI/MOST inspection notices (2026-12)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "Chinese Academy of Sciences (CAS) quietly scrubs two prominent academicians—optical physicist Xu Hongxing and polymer chemist Chen Xuesi—from its active roster, signaling Party discipline probes into civilian science networks.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Caixin Global (2026-12-14)",
-        "SCMP (2026-12-14)",
-        "Lianhe Zaobao (2026-12-14)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-14",
-      "headline": "CCDI expels pandemic-era Hubei Gov. Wang Xiaodong and ex-Xinjiang police chief Zhu Changjie; places recently retired Jiangxi publicity chief Lu Xiaoqing under formal graft probe.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "Caixin Global (2026-12-14)",
-        "Lianhe Zaobao (2026-12-13/14)",
-        "China Daily (2026-12-14)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
-      "period": "2026-11",
-      "summary": "Spearheading the November 2026 probe into Chen Jining after driving the expulsion of 33 senior officials ratified at October's Fifth Plenum.",
+      "period": "2026-12",
+      "summary": "",
       "signal_count": 1
     },
     {
       "period": "2026-12",
-      "summary": "CCDI/NSC placed retired Public Security Vice Minister Meng Qingfeng (69, former Operation Fox Hunt chief) under formal corruption probe six years after retirement.",
+      "summary": "",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "",
       "signal_count": 1
     }
   ],

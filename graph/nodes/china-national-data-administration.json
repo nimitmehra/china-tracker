@@ -1,0 +1,49 @@
+{
+  "id": "china-national-data-administration",
+  "name": "National Data Administration (NDA)",
+  "type": "regulatory_agency",
+  "cluster": "ai_semis",
+  "created": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "plain_english_explainer": "China's central government agency—established under the NDRC in 2023—responsible for coordinating national data markets, computing infrastructure, and digital-economy standards. Its metrics on AI token consumption and compute buildout serve as Beijing's primary official gauge of domestic AI adoption and power/chip demand.",
+  "summary": "2026-12-28: NDA announced China's average daily AI token usage topped 1.2 quadrillion by end-November 2026 (2.4x since June's 500T), driven by AI agents and video models—confirming massive domestic inference demand (CONFIRMED_ACTION).",
+  "current": {
+    "daily_ai_tokens": ">1.2 quadrillion/day as of end-Nov 2026 (up from 500T in June 2026)",
+    "director": "Liu Liehong"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "china-ai-law-2026",
+      "type": "governance_coordination",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-28",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): NDA token-economy expansion parallels NPC first reading of 81-article Draft AI Law."
+    },
+    {
+      "to": "deepseek",
+      "type": "inference_demand_surge",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-28",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): NDA reported daily AI token usage topped 1.2 quadrillion (2.4x since June), driven by ultra-cheap domestic inference."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "NDA reported China's daily AI token usage exceeded 1.2 quadrillion by end-Nov 2026 (2.4x since June), led by AI agents and video models.",
+      "sources": [
+        "Xinhua (2026-12-28)",
+        "CGTN (2026-12-28)",
+        "MLQ.ai (2026-12-28)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

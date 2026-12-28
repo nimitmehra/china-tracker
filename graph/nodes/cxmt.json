@@ -17,7 +17,7 @@
     {
       "to": "huawei-ascend-ecosystem",
       "type": "hbm_bottleneck",
-      "weight": 5.97,
+      "weight": 5.87,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -26,7 +26,7 @@
     {
       "to": "alibaba-qwen-cloud",
       "type": "domestic_memory_supply",
-      "weight": 1.31,
+      "weight": 1.29,
       "directness": 2,
       "last_activated": "2026-12-19",
       "activation_count": 1,

@@ -4,20 +4,21 @@
   "type": "policy_legislation",
   "cluster": "ai_semis",
   "created": "2026-12-22",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-28",
   "plain_english_explainer": "China's first comprehensive national Artificial Intelligence Law, submitted by the State Council (cabinet) to the National People's Congress Standing Committee (top legislature) for first reading Dec 28-31, 2026. It replaces a patchwork of ministry-level rules (2023 generative-AI measures, 2025 labeling rules) with a unified statute governing compute, training data, algorithms, intellectual property, and AI supply-chain security. Its binding compliance baseline will shape both domestic Chinese AI champions and foreign firms operating in China ahead of expected 2027 passage.",
-  "summary": "China's NPC Standing Committee scheduled its 26th session (Dec 28-31, 2026) under Chairman Zhao Leji for the first reading of the State Council's Draft Artificial Intelligence Law, elevating AI governance from agency rules to national statute.",
+  "summary": "2026-12-28: NPC Standing Committee opened first reading of China's 81-article Draft Artificial Intelligence Law (6 chapters, tiered governance, national coordination, lifecycle safety) alongside third reading of revised Banking Supervision Law (CONFIRMED_ACTION).",
   "current": {
     "legislative_stage": "First reading scheduled Dec 28-31, 2026 (NPC Standing Committee 26th session)",
     "scope": "Data, compute, algorithms, IP, supply-chain security, high-risk AI uses",
-    "expected_passage": "2027"
+    "expected_passage": "2027",
+    "legislative_status": "First reading opened at 26th NPCSC session (Dec 28-31, 2026); 6 chapters, 81 articles"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "deepseek",
       "type": "regulatory_framework",
-      "weight": 2.3,
+      "weight": 2.26,
       "directness": 1,
       "last_activated": "2026-12-22",
       "activation_count": 1,
@@ -26,7 +27,7 @@
     {
       "to": "xi-jinping",
       "type": "top_level_governance",
-      "weight": 2.3,
+      "weight": 2.26,
       "directness": 1,
       "last_activated": "2026-12-22",
       "activation_count": 1,
@@ -34,6 +35,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "NPCSC opened first reading of 81-article Draft AI Law establishing tiered governance, national coordination, and lifecycle safety liabilities.",
+      "sources": [
+        "China Daily Asia (2026-12-28)",
+        "People's Daily (2026-12-28)",
+        "Lianhe Zaobao (2026-12-28)"
+      ]
+    },
     {
       "date": "2026-12-22",
       "epistemic": "CONFIRMED_ACTION",

@@ -4,12 +4,13 @@
   "type": "policy_regime",
   "cluster": "hardtech_space",
   "created": "2026-12-01",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-28",
   "plain_english_explainer": "A joint Ministry of Commerce (MOFCOM) and Customs export-control circular placing high-performance legged/wheel-legged robots, high-torque integrated joints, dexterous hands, and embodied-AI training/OS software under dual-use export licensing effective December 29, 2026. It matters because Beijing is extending its export-control weaponization from critical minerals into physical AI hardware where Chinese firms dominate global supply.",
-  "summary": "Issued Nov 30, 2026 (effective Dec 29, 2026), Announcement No. 63 requires individual MOFCOM licenses for heavy legged/wheel-legged robots (>=80 kg, >=20-25 km/h, extreme-temp/comms specs), core actuator joints, dexterous hands, and embodied-AI software—knocking export-exposed Unitree Robotics down 8%-9% intraday.",
+  "summary": "2026-12-28: One day before MOFCOM Announcement No. 63 takes effect Dec 29, CCID projected China's 2026 humanoid robot output will top 100,000 units (~90% global share, though <20% in productive factory use) amid a reported US-China battlefield robotics race (CONFIRMED_ACTION).",
   "current": {
     "status": "Announced Nov 30, 2026; takes effect Dec 29, 2026 (individual dual-use export licensing).",
-    "market_impact": "Unitree Robotics -8% to -9% intraday; UBTECH -3% to -3.8%."
+    "market_impact": "Unitree Robotics -8% to -9% intraday; UBTECH -3% to -3.8%.",
+    "ccid_2026_projection": ">100,000 humanoid units (~90% global share; <20% productive factory use)"
   },
   "active_triggers": [
     {
@@ -22,18 +23,17 @@
         "mofcom-critical-mineral-controls"
       ],
       "added": "2026-12-01",
-      "last_checked": "2026-12-27",
-      "note_2026-12-24": "WATCHING (UNCHANGED): 5 days ahead of 2026-12-29 effective date; no new MOFCOM circulars, exemptions, or OEM shipment blocks in 36h.",
-      "note_2026-12-25": "WATCHING (UNCHANGED): 4 days ahead of 2026-12-29 effective date; no new MOFCOM circulars, exemptions, or OEM shipment blocks in 36h.",
+      "last_checked": "2026-12-28",
       "note_2026-12-26": "WATCHING (UNCHANGED): 3 days ahead of 2026-12-29 effective date; no new MOFCOM circulars, exemptions, or OEM shipment blocks in 36h.",
-      "note_2026-12-27": "WATCHING (UNCHANGED): 2 days ahead of 2026-12-29 effective date; no postponement or new MOFCOM exemptions issued in 36h."
+      "note_2026-12-27": "WATCHING (UNCHANGED): 2 days ahead of 2026-12-29 effective date; no postponement or new MOFCOM exemptions issued in 36h.",
+      "note_2026-12-28": "WATCHING (UNCHANGED): 1 day ahead of 2026-12-29 effective date; no postponement or new MOFCOM exemptions issued in 36h."
     }
   ],
   "top_edges": [
     {
       "to": "unitree-robotics",
       "type": "export_licensing_drag",
-      "weight": 3.24,
+      "weight": 3.19,
       "directness": 1,
       "last_activated": "2026-12-01",
       "activation_count": 2,
@@ -41,6 +41,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "CCID projected >100,000 Chinese humanoid robots in 2026 (~90% global share) 1 day before MOFCOM No. 63 export controls take effect Dec 29.",
+      "sources": [
+        "CCID / MIIT (2026-12-27)",
+        "SCMP (2026-12-28)"
+      ]
+    },
     {
       "date": "2026-12-10",
       "headline": "US House Foreign Affairs hearing Dec 9 warned China leads in 'physical AI' robotics as Norinco debuted an armored humanoid soldier and 116-unit autonomous platoon at Zhuhai (teleoperated, 5-10 yrs from combat).",

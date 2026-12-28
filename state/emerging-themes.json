@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,24 +13,24 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-27",
-      "brief_appearances_14d": 30,
+      "last_seen": "2026-12-28",
+      "brief_appearances_14d": 31,
       "urgency": "high",
       "summary": "MAC barred Shanghai TAO leaders ahead of Dec 16 Twin-City Forum; Taiwan Democracy Foundation tightened >NT$1M grant vetting over KMT Chair Cheng Li-wun's China-trip bid amid KMT 'red, not blue' revolt (CONFIRMED_ACTION).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race.",
-      "latest_development": "Honduras completed formal review on restoring Taiwan ties (welcomed by MOFA Dec 26), Taipei rebuked São Tomé Dec 27, and late-Dec polls show President Lai leading 2028 matchups (CONFIRMED_ACTION)."
+      "latest_development": "Taipei MOFA rebuked Trump's 'China (Taiwan!)' post ('Taiwan is Taiwan') amid DPP-KMT friction; NSB removed all 47 unauthorized GEODNET antennas and Cabinet advanced 10-yr Anti-Infiltration Act amendments (CONFIRMED_ACTION)."
     },
     {
       "id": "iran-us-conflict-china-oil-sanctions",
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-27",
-      "brief_appearances_14d": 28,
+      "last_seen": "2026-12-28",
+      "brief_appearances_14d": 29,
       "urgency": "high",
       "summary": "US Treasury Sec. Bessent declared Dec 12 the naval blockade halted Iranian crude exports to China (corroborated by Iran International: loadings stopped post-Oct, non-oil trade -70% YoY); Brent plunged -7.92% 1D to $83.04/bbl as Iran's president signaled readiness to end the war (CONFIRMED_ACTION).",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions.",
-      "latest_development": "Strait of Hormuz LNG shipping recovered to ~50% of pre-crisis levels via an aging ~50-ship pool, easing winter fuel pressure on China/Asia while leaving Gulf gas exposed (CONFIRMED_ACTION)."
+      "latest_development": "US-Iran talk signals drove Brent -2.68% ($88.37) and NG=F -15.42% ($2.913) (CONFIRMED_ACTION), while a leaked USAF/RAND study warned Iran munitions burn leaves a 5-10 yr China-readiness gap (REPORTED)."
     },
     {
       "id": "china-antitrust-foreign-mncs",
@@ -48,12 +48,12 @@
       "title": "Kim Jong-un First Formal State Visit to China (Nov 30–Dec 3)",
       "status": "event_section",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-27",
-      "brief_appearances_14d": 18,
+      "last_seen": "2026-12-28",
+      "brief_appearances_14d": 19,
       "urgency": "high",
       "summary": "Daily NK (Dec 12) reported a Dandong rush for border-resident IDs (RMB 8,000/day duty-free trade) post-Kim visit while NK News (Dec 11) spotted two KPA attachés inspecting aero-engine hardware at Zhuhai Airshow (REPORTED).",
       "china_angle": "Tests Beijing's effort to reassert diplomatic leverage over Pyongyang amid deepening DPRK-Russia alignment ahead of 2027 US-China talks.",
-      "latest_development": "Kim Jong Un opened the Samjiyon border ski resort near Mount Paektu targeting hard-currency Chinese tour groups despite UN sanctions (CONFIRMED_ACTION)."
+      "latest_development": "Kim Jong Un opened Bukpo Taesan border ski resort in Samjiyon targeting Chinese and Russian tourists for hard currency despite UN sanctions (CONFIRMED_ACTION)."
     },
     {
       "id": "mv-star-line-bay-of-bengal-proliferation",
@@ -643,14 +643,14 @@
     {
       "id": "dune-3-censorship-dalai-lama",
       "title": "China Film Bureau Cancels Dune: Part Three Previews Over Dalai Lama Remark",
-      "status": "watching",
+      "status": "event_section",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
-      "brief_appearances_14d": 3,
+      "last_seen": "2026-12-28",
+      "brief_appearances_14d": 4,
       "urgency": "medium",
       "summary": "China's Film Bureau ordered theaters to cancel Dune: Part Three advance screenings and Beijing premiere events after the costume designer cited the Dalai Lama as inspiration (CONFIRMED_ACTION).",
       "china_angle": "Demonstrates Tibet ideological red lines instantly overriding commercial box-office incentives for Hollywood studios.",
-      "latest_development": "BBC retracted its Dec 20 report claiming Dune: Part Three's Chinese distributor apologized over the Dalai Lama robe row (SCMP, Dec 20), leaving its Dec 31 release uncertain."
+      "latest_development": "China Digital Times reported Dec 28 that China's Foreign Ministry scrubbed its press-briefing transcript on Dune: Part Three preview cancellations over a Dalai Lama costume reference (REPORTED)."
     },
     {
       "id": "us-rok-dprk-2027-realignment",
@@ -669,12 +669,12 @@
       "title": "US House Stalls $1.15T FY2027 NDAA Over Iran War, Jeopardizing China Chip Curbs",
       "status": "event_section",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-27",
-      "brief_appearances_14d": 7,
+      "last_seen": "2026-12-28",
+      "brief_appearances_14d": 8,
       "urgency": "high",
       "summary": "US House voted 205–216 against the $1.15T FY2027 NDAA over Iran war funding, stalling embedded bipartisan China chip bills (AI Overwatch, Chip Security, MATCH Acts) (CONFIRMED_ACTION).",
       "china_angle": "Leaves US chip-tracking and allied-equipment curbs as reversible executive rules rather than permanent statutes.",
-      "latest_development": "S&P downgraded Nvidia to AA- (negative outlook) on China-export compliance probes as MOFCOM/MFA warned Dec 25-26 of 'resolute countermeasures' and supply-chain 'chaos' over S.6088 (CONFIRMED_ACTION)."
+      "latest_development": "Trump refused to sign S.6088 calling it 'misguided' but declined to veto, letting statutory AI-chip bans and location tracking become law Jan 1, 2027; SMIC fell -5.59% and Hang Seng Tech -3.44% (CONFIRMED_ACTION)."
     },
     {
       "id": "waico-shanghai-ai-org",
@@ -987,6 +987,42 @@
       "summary": "Ant Group's InclusionAI (RefineICL-2), StartLux (StartLux-Prism), and WavPub adopted 'MIT + No Claude' licenses or crawler blocks to lock Anthropic out of their models and data (CONFIRMED_ACTION).",
       "china_angle": "Escalates US–China AI decoupling into reciprocal open-source software licensing.",
       "latest_development": "InclusionAI, StartLux, and WavPub enacted MITNC-1.0 / crawler blocks (Dec 26-27, CONFIRMED_ACTION)."
+    },
+    {
+      "id": "china-ai-payment-cyber-breach",
+      "title": "AI-Assisted Cyberattacks Breach 50+ Chinese Payment Providers",
+      "status": "event_section",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "brief_appearances_14d": 1,
+      "urgency": "high",
+      "summary": "AI-assisted hackers breached settlement accounts at 50+ mainland payment providers and corporates via Kingdee/Yonyou ERP-to-bank links on Dec 24, triggering PBOC alerts and 2027 bank cybersecurity budget hikes (CONFIRMED_ACTION).",
+      "china_angle": "Mainland China's first major disclosed AI-driven attack on corporate banking rails exposes systemic fintech middleware vulnerabilities.",
+      "latest_development": "PBOC issued urgent warnings, Kingdee advised pausing direct bank links, and Reuters reported Dec 28 that Chinese banks are hiking 2027 cyber budgets (CONFIRMED_ACTION)."
+    },
+    {
+      "id": "us-havana-strike-china-cuba",
+      "title": "US Precision Strike on Havana Military Shipyard Tests Beijing's Cuba Shield",
+      "status": "event_section",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "brief_appearances_14d": 1,
+      "urgency": "high",
+      "summary": "Trump announced a Dec 28 US precision strike destroying a Havana military facility/naval shipyard tied to offensive drones and missiles, following US sanctions on Chinese firms cooperating with Cuba (CONFIRMED_ACTION).",
+      "china_angle": "Directly tests Beijing's diplomatic and economic backing for Havana after US pressure in Venezuela.",
+      "latest_development": "US struck Havana naval shipyard Dec 28; Beijing's MFA condemned US threats, blockades, and sanctions on Chinese firms (CONFIRMED_ACTION)."
+    },
+    {
+      "id": "china-ndrc-crypto-supply-chain-ban",
+      "title": "NDRC Moves to Expand Crypto Mining Ban to Entire Hardware Supply Chain",
+      "status": "watching",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "NDRC opened consultation (Dec 22-Jan 21, 2027) expanding China's 2021 crypto-mining ban to 8 supply-chain categories (manufacturing, import, sale, storage, repair, modification, pools/software) while omitting direct exports (CONFIRMED_ACTION).",
+      "china_angle": "Targets domestic power/capital leakage while preserving China's >90% global mining-rig export share.",
+      "latest_development": "Highlighted in Caixin Dec 28 briefing ahead of Jan 21, 2027 consultation close (CONFIRMED_ACTION)."
     }
   ]
 }

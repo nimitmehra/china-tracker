@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -281,6 +281,14 @@
           "weight": 0.0,
           "detail": "Reddit security threads (r/Wing_Kong_Exchange) circulated unverified chatter alleging PRC-linked cyber reconnaissance against Taiwanese political entities and regional coast guards.",
           "source": "Reddit / Desk 05 (2026-12-27)"
+        },
+        {
+          "date": "2026-12-28",
+          "channel": "Taiwan Counter-Intelligence / Crowdsourced GNSS Recruitment",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "GEODNET's $500/year social-media recruitment of Taiwanese rooftop hosts near 70 military bases flagged for potential PLA BeiDou targeting tasking (direct PLA tasking unverified at 0.0 weight; NSB removal of 47 antennas is CONFIRMED_ACTION).",
+          "source": "Focus Taiwan / Taipei Times / Desk 06 (2026-12-27)"
         }
       ],
       "falsifier": "No official MFA/CCG echo and absence of CMM/CCG patrol expansion north of Luzon over next 90 days."
@@ -605,6 +613,14 @@
           "weight": 0.0,
           "detail": "The Defiant (Dec 27, citing NYT) flagged PRC front-company/talent-poaching networks targeting TSMC (REPORTED); unverified shattered.io Jensen Huang resignation rumor ([HEADLINE ONLY — DO NOT PROMOTE]); Latin Times (Dec 26) flagged deepening China-Russia-Iran ties in Nicaragua (REPORTED) (all 0.0 weight).",
           "source": "The Defiant / Latin Times / Desks 03 & 06 (2026-12-26/27)"
+        },
+        {
+          "date": "2026-12-28",
+          "channel": "Unverified Political Rumor / State-Media Counter-Framing / Regional Press",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "VOCO News (Dec 28) alleged a sweeping pre-21st Party Congress 'loyalty campaign' without primary state-media evidence; China Daily (Dec 28) ran USAID disinformation counter-framing; Modern Diplomacy (Dec 27) alleged unverified PRC outreach to Israeli rabbinical networks; Thai PBS (Dec 27) debunked a recycled clip reviving China-pork Covid-19 fears (all 0.0 weight).",
+          "source": "VOCO News / China Daily / Modern Diplomacy / Thai PBS / Desks 01 & 08 (2026-12-27/28)"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

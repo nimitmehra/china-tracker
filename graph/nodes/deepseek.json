@@ -4,7 +4,7 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-28",
   "plain_english_explainer": "DeepSeek is a Hangzhou frontier AI laboratory spun out of a quantitative hedge fund that specializes in ultra-low-cost, open-weight Mixture-of-Experts and reasoning models. It matters because its aggressive open releases and low API pricing repeatedly compress global AI monetization margins while demonstrating China's ability to train near-frontier models despite US GPU export controls.",
   "summary": "2026-12-17/18: US Commerce Sec. Lutnick testified Trump's trade team blocked adding DeepSeek to the Entity List to protect Beijing talks, while France's Mistral 5 Flash (co-trained with Nvidia, score 40.4) matched DeepSeek V4.1 Flash (40.6) on Artificial Analysis (CONFIRMED_ACTION).",
   "current": {
@@ -24,17 +24,17 @@
         "alibaba-qwen-cloud"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-27",
-      "note_2026-12-25": "WATCHING (UNCHANGED): No flagship V4 open-weight drop or independent Ascend-only inference audit in 36h.",
+      "last_checked": "2026-12-28",
       "note_2026-12-26": "WATCHING (UNCHANGED): No flagship V4 open-weight drop or independent Ascend-only inference audit in 36h; Palo Alto Networks linked DeepSeek/GLM open weights to automated 19-target cyber campaign (REPORTED).",
-      "note_2026-12-27": "WATCHING (UNCHANGED): No flagship V4 open-weight drop or independent Huawei Ascend-only inference audit in 36h; Ant Group InclusionAI/StartLux/WavPub adopted 'No Claude' MITNC-1.0 licenses escalating US-China open-source decoupling."
+      "note_2026-12-27": "WATCHING (UNCHANGED): No flagship V4 open-weight drop or independent Huawei Ascend-only inference audit in 36h; Ant Group InclusionAI/StartLux/WavPub adopted 'No Claude' MITNC-1.0 licenses escalating US-China open-source decoupling.",
+      "note_2026-12-28": "WATCHING (UNCHANGED): No flagship V4 full open-weight drop or independent Huawei Ascend-only inference audit in 36h."
     }
   ],
   "top_edges": [
     {
       "to": "huawei-ascend-ecosystem",
       "type": "native_inference_stack",
-      "weight": 9.05,
+      "weight": 8.9,
       "directness": 1,
       "last_activated": "2026-12-21",
       "activation_count": 4,
@@ -43,7 +43,7 @@
     {
       "to": "nvidia-china-corridor",
       "type": "efficiency_shock",
-      "weight": 7.84,
+      "weight": 7.71,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 5,
@@ -52,7 +52,7 @@
     {
       "to": "alibaba-qwen-cloud",
       "type": "open_weight_competition",
-      "weight": 5.97,
+      "weight": 5.87,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,

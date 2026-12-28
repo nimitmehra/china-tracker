@@ -16,7 +16,7 @@
     {
       "to": "tianwan-nuclear-unit-8",
       "type": "sanctions_insulated_energy",
-      "weight": 3.14,
+      "weight": 3.08,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -25,7 +25,7 @@
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "sanctions_friction",
-      "weight": 2.68,
+      "weight": 2.64,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -34,7 +34,7 @@
     {
       "to": "china-peak-oil-iran-shock",
       "type": "energy_trade_realignment",
-      "weight": 2.46,
+      "weight": 2.42,
       "directness": 1,
       "last_activated": "2026-12-26",
       "activation_count": 1,

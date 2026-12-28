@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-28",
+  "edition": "daily",
+  "status": "PASS",
+  "claims_checked": 42,
+  "critical_issues": [],
+  "minor_issues": [
+    "Markets table header read 'Move (1D / 1M)' while four rows displayed 3M or 1W moves inside parentheses; updated header inline to 'Move (1D / Recent)' for consistency.",
+    "Three story cards slightly exceeded the soft 185-word target (192, 201, and 205 words) per Python's warning report, though all remain concise and well-structured."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9.5,
+  "word_count": 3160,
+  "render_stats": {
+    "total_words": 3161,
+    "total_points": 12,
+    "max_point_words": 205,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 3
+  },
+  "elapsed_s": 278.4
+}

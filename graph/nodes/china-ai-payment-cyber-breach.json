@@ -1,0 +1,50 @@
+{
+  "id": "china-ai-payment-cyber-breach",
+  "name": "China AI-Assisted Payment & ERP-Bank Cyber Breach (Dec 2026)",
+  "type": "cyber_security_event",
+  "cluster": "economy",
+  "created": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "plain_english_explainer": "In late December 2026, AI-assisted hackers breached corporate settlement accounts at more than 50 mainland Chinese payment providers and companies by exploiting direct ERP-to-bank software links (such as Kingdee and Yonyou). As mainland China's first major disclosed AI-driven attack on corporate banking rails, it triggered urgent People's Bank of China (PBOC) alerts and forced Chinese banks to raise 2027 cybersecurity budgets.",
+  "summary": "2026-12-28: AI-assisted hackers breached 50+ Chinese payment providers and corporates via Kingdee/Yonyou ERP-to-bank links on Dec 24, causing millions of yuan in losses, prompting PBOC manual-verification warnings and 2027 bank cybersecurity budget hikes (CONFIRMED_ACTION).",
+  "current": {
+    "affected_entities": "50+ mainland third-party payment providers and corporates",
+    "attack_vector": "AI-assisted exploitation of direct ERP/OA-to-bank links (Kingdee, Yonyou)",
+    "regulatory_response": "PBOC urgent alerts & manual-verification directives; Chinese banks hiking 2027 cyber budgets"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "china-ai-law-2026",
+      "type": "regulatory_catalyst",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-28",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Major AI-assisted banking breach coincides with NPC first reading of 81-article Draft AI Law."
+    },
+    {
+      "to": "china-cgb-lgfv-debt-complex",
+      "type": "fintech_cyber_risk",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-28",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): AI hackers breached 50+ payment providers via Kingdee/Yonyou links, triggering PBOC alerts and 2027 bank cyber budget hikes."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "AI hackers breached 50+ Chinese payment providers via Kingdee/Yonyou ERP-bank links (Dec 24), prompting PBOC warnings and 2027 bank cyber budget hikes.",
+      "sources": [
+        "Caixin Global (2026-12-27)",
+        "Reuters (2026-12-28)",
+        "SCMP (2026-12-28)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

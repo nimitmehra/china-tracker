@@ -5,7 +5,7 @@
   "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "summary": "Weekly audit (Dec 26) maintains leaning_a: DeepSeek V4.1-Flash hybrid Nvidia+Ascend training (3.57x AI-written kernels), Kimi K3.2 Flash (-85–88% API cut), MiniMax M4 + 4 EDA partners, and the 38-nation WAICO launch preserve domestic momentum—though US S.6088 (Export Controls Modernization Act, Trump signature confirmed), Singapore CDSA charges on Megaspeed, US AI training-data vendor exits (SourceX/Mercor/Surge AI), ByteDance Seed chief Wu Yonghui's resignation, and the EU's €1.91B TikTok DSA fine sharply tighten external walls.",
   "evidence_for_a": [
     {
@@ -159,6 +159,11 @@
         "SCMP (2026-12-23/24)",
         "CAS / China Daily (2026-12-23)"
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "NDA reported daily AI token usage topped 1.2 quadrillion (2.4x since June); NPCSC opened first reading of 81-article Draft AI Law; Geespace completed 72-sat IoT constellation; BYD launched free God's Eye C OTA."
     }
   ],
   "evidence_for_b": [
@@ -318,7 +323,12 @@
     "2026-12-25 (CONFIRMED_ACTION): Trump confirmed signature on the Export Controls Modernization Act of 2026; Singapore filed 2 criminal CDSA charges against Megaspeed alongside a $2.5B Supermicro smuggling exposé; ByteDance Seed AI chief Wu Yonghui resigned.",
     "2026-12-26: US AI training-data vendors SourceX, Mercor, and Surge AI exited China under bipartisan congressional pressure over ~$500M/yr in Chinese lab spending, extending decoupling from chips to RLHF/coding data (CONFIRMED_ACTION).",
     "2026-12-26 (Weekly Audit, CONFIRMED_ACTION): European Commission fined ByteDance-owned TikTok a record €1.91B ($2B) under the DSA over addictive design (Dec 17), reinforcing Beijing's fears of Western forced-divestment convergence (REPORTED).",
-    "2026-12-27 [CONFIRMED_ACTION]: S&P downgraded Nvidia to AA- on China-export compliance probes amid S.6088 'chaos' warnings; Chinese labs adopted 'No Claude' MITNC-1.0 licenses escalating open-source decoupling; Douyin imposed monthly upload caps on AI microdramas."
+    "2026-12-27 [CONFIRMED_ACTION]: S&P downgraded Nvidia to AA- on China-export compliance probes amid S.6088 'chaos' warnings; Chinese labs adopted 'No Claude' MITNC-1.0 licenses escalating open-source decoupling; Douyin imposed monthly upload caps on AI microdramas.",
+    {
+      "date": "2026-12-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "Trump let S.6088 become law Jan 1, 2027 unsigned, routing HK tech/SMIC (-5.59%, -17.01% 1W); Singapore filed criminal CDSA charges against Megaspeed over $161.84M Nvidia H800 diversion."
+    }
   ],
   "falsifiers": {
     "favors_a_if": [

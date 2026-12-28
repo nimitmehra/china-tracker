@@ -4,9 +4,9 @@
   "type": "defense_export_deal",
   "cluster": "sasia_influence",
   "created": "2026-12-24",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-28",
   "plain_english_explainer": "A government-to-government defense contract signed in Dhaka on Dec 24, 2026 between the Bangladesh Air Force and China's state military aviation exporter CATIC for 20 J-10CE 4.5-generation fighters and PL-15E long-range missiles. Structured on a 10-year deferred payment schedule to protect Bangladesh's IMF-monitored forex reserves, it makes Bangladesh the third foreign J-10CE operator after Pakistan and Uzbekistan and places advanced Chinese airpower on India's eastern flank.",
-  "summary": "2026-12-26: Bangladesh PM's Defence Adviser and BNP publicly defended the Dec 24 $2.2–2.3B J-10CE fighter contract as a 'sovereignty' shield, while Indian press flagged Beijing's 'Operation Sindoor' sales pitch and Siliguri Corridor risks (CONFIRMED_ACTION).",
+  "summary": "2026-12-28: Ousted PM Sheikh Hasina was denied entry at Petrapole-Benapole Dec 28 amid deadly clashes and a Padma Bridge rail halt; Beijing stayed silent to insulate its Dec 24 $2.3B J-10CE fighter deal with Dhaka (CONFIRMED_ACTION).",
   "current": {
     "contract_value": "~$2.3B G2G package (10-year deferred payment)",
     "platforms": "20 J-10CE 4.5-gen fighters + PL-15E long-range AAMs",
@@ -24,18 +24,17 @@
         "teesta-mongla-corridor"
       ],
       "added": "2026-12-24",
-      "last_checked": "2026-12-27",
-      "note_2026-12-24": "WATCHING: Contract signed Dec 24 in Dhaka; first deliveries slated for 2027 (CONFIRMED_ACTION).",
-      "note_2026-12-25": "WATCHING (UNCHANGED ON CONTRACT): Dec 24 $2.3B/20-jet deal drew Dec 25 Indian scrutiny on Siliguri Corridor readiness; no delivery or IMF-arrears delta.",
+      "last_checked": "2026-12-28",
       "note_2026-12-26": "WATCHING (UNCHANGED ON DELIVERY/IMF): No delivery or IMF-arrears delta; Dhaka defence adviser & BNP defended J-10CE deal Dec 26 while Indian press flagged 'Ops Sindoor' pitch (CONFIRMED_ACTION).",
-      "note_2026-12-27": "WATCHING (UNCHANGED ON DELIVERY/IMF): No airframe delivery or IMF-arrears delta; Bangladesh locked down Benapole border & Dhaka airport ahead of Hasina's Dec 28 return while Beijing stayed silent to protect J-10CE deal (CONFIRMED_ACTION)."
+      "note_2026-12-27": "WATCHING (UNCHANGED ON DELIVERY/IMF): No airframe delivery or IMF-arrears delta; Bangladesh locked down Benapole border & Dhaka airport ahead of Hasina's Dec 28 return while Beijing stayed silent to protect J-10CE deal (CONFIRMED_ACTION).",
+      "note_2026-12-28": "WATCHING (UNCHANGED ON DELIVERY/IMF): No airframe delivery or IMF-arrears delta; Hasina's blocked Dec 28 return deepened Dhaka-Delhi strain while Beijing stayed silent (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "china-defense-industrial-base-sipri",
       "type": "defense_export_contract",
-      "weight": 4.76,
+      "weight": 4.68,
       "directness": 1,
       "last_activated": "2026-12-24",
       "activation_count": 2,
@@ -44,7 +43,7 @@
     {
       "to": "teesta-mongla-corridor",
       "type": "bay_of_bengal_alignment",
-      "weight": 1.43,
+      "weight": 1.4,
       "directness": 2,
       "last_activated": "2026-12-24",
       "activation_count": 1,
@@ -52,6 +51,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Hasina denied entry at Benapole Dec 28 amid 2 shooting deaths and Padma Bridge rail halt; Beijing stayed silent to protect $2.3B J-10CE deal.",
+      "sources": [
+        "The Daily Star (2026-12-28)",
+        "The Guardian (2026-12-28)",
+        "The Hindu (2026-12-28)"
+      ]
+    },
     {
       "date": "2026-12-26",
       "epistemic": "CONFIRMED_ACTION",

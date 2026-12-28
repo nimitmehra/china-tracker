@@ -4,9 +4,9 @@
   "type": "geopolitical_flashpoint",
   "cluster": "wider_world",
   "created": "2026-12-18",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "plain_english_explainer": "On December 18, 2026, Japanese Prime Minister Sanae Takaichi's Cabinet formally approved revised national security documents committing ¥66.3 trillion (~$411 billion, a 54% jump) over five years starting FY2027. Drawing on Ukraine war lessons, Tokyo is funding civilian-factory munitions conversion, mass autonomous drones, coastal standoff missiles, vertical-launch missile submarines, and a 2027 decision track on nuclear-powered submarines. It is Japan's largest military buildup since WWII and directly complicates PLA Navy breakout through the First Island Chain around Taiwan.",
-  "summary": "2026-12-27: Japan designated 35 additional civilian airports and seaports (92 total: 42 airports, 50 seaports, incl. Amami & southwestern islands) for SDF/JCG emergency use (CONFIRMED_ACTION), while NATO sounded out Tokyo on a first joint defense-equipment procurement treaty (REPORTED).",
+  "summary": "2026-12-28: South Korea overtook Japan in Chinese tourists (6.57M Jan-Nov, 10-yr high) amid the Beijing-Tokyo rift (CONFIRMED_ACTION), while a Nikkei Asia panel warned a Taiwan crisis or prolonged PRC curbs could force Japanese rare-earth rationing (REPORTED).",
   "current": {
     "us_host_nation_support": "¥1.66T ($10.25B) for FY2027-2031 (+>50% vs ~¥1.05-1.1T), funding base resilience & USFJ joint HQ (Dec 25)",
     "fy2027_draft_budget": "Record ¥151.7T ($937B, +24% YoY), including ¥13.4T ($82.7B, +~50%) defense budget approved Dec 25",
@@ -18,16 +18,16 @@
     {
       "condition": "Japan formally approves nuclear-powered submarine acquisition in FY2027 or deploys long-range counterstrike missiles to southwestern islands facing Taiwan",
       "status": "watching",
-      "last_checked": "2026-12-27",
-      "note_2026-12-26": "WATCHING (BUDGET DELTA): No nuclear-sub approval or southwestern missile deployment; Cabinet approved record ¥151.7T FY2027 budget (¥13.4T defense, +~50%) + ¥370B Minamitori rare-earth push Dec 25 (CONFIRMED_ACTION).",
-      "note_2026-12-27": "WATCHING (INFRASTRUCTURE & NATO DELTA): No nuclear-sub approval or southwestern missile deployment; Tokyo designated 35 more civilian airports/seaports for SDF/JCG (92 total, CONFIRMED_ACTION) and NATO proposed joint procurement treaty (REPORTED)."
+      "last_checked": "2026-12-28",
+      "note_2026-12-27": "WATCHING (INFRASTRUCTURE & NATO DELTA): No nuclear-sub approval or southwestern missile deployment; Tokyo designated 35 more civilian airports/seaports for SDF/JCG (92 total, CONFIRMED_ACTION) and NATO proposed joint procurement treaty (REPORTED).",
+      "note_2026-12-28": "WATCHING (UNCHANGED): No nuclear-sub approval or southwestern missile deployment in 36h; tourism diversion to ROK & rare-earth rationing warning logged."
     }
   ],
   "top_edges": [
     {
       "to": "taiwan-cross-strait-politics",
       "type": "first_island_chain_deterrence",
-      "weight": 5.0,
+      "weight": 4.92,
       "directness": 1,
       "last_activated": "2026-12-27",
       "activation_count": 2,
@@ -36,7 +36,7 @@
     {
       "to": "mofcom-critical-mineral-controls",
       "type": "bilateral_economic_coercion",
-      "weight": 2.42,
+      "weight": 2.38,
       "directness": 1,
       "last_activated": "2026-12-25",
       "activation_count": 1,
@@ -45,7 +45,7 @@
     {
       "to": "sanae-takaichi",
       "type": "flagship_defense_policy",
-      "weight": 2.15,
+      "weight": 2.12,
       "directness": 1,
       "last_activated": "2026-12-18",
       "activation_count": 1,
@@ -54,7 +54,7 @@
     {
       "to": "type-003-fujian",
       "type": "counter_carrier_deterrence",
-      "weight": 1.29,
+      "weight": 1.27,
       "directness": 2,
       "last_activated": "2026-12-18",
       "activation_count": 1,
@@ -62,6 +62,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2026-12-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "KTO data showed South Korea welcomed 6.57M Chinese tourists Jan-Nov (overtaking Japan amid Beijing-Tokyo rift); Nikkei panel warned of Japanese rare-earth rationing risk (REPORTED).",
+      "sources": [
+        "KED Global (2026-12-28)",
+        "Korea Herald (2026-12-27)",
+        "Nikkei Asia (2026-12-28)"
+      ]
+    },
     {
       "date": "2026-12-27",
       "epistemic": "CONFIRMED_ACTION",
@@ -72,28 +83,13 @@
         "Nippon.com (2026-12-27)",
         "Nikkei Asia (2026-12-26)"
       ]
-    },
+    }
+  ],
+  "historical_summaries": [
     {
-      "date": "2026-12-26",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "Japan Cabinet approved record ¥151.7T FY2027 budget (¥13.4T defense, +~50%) and ¥370B ($2.3B) Minamitori deep-sea rare-earth program.",
-      "sources": [
-        "Nikkei Asia (2026-12-25/26)",
-        "Taipei Times (2026-12-25)",
-        "WAM / Anadolu Agency (2026-12-25)"
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
+      "period": "2026-12",
       "summary": "Japan hiked 5-year US troop host-nation support >50% to record ¥1.66T ($10.25B) for FY2027-2031; Beijing protested Tokyo embassy-intruder verdict.",
-      "sources": [
-        "Al Jazeera (2026-12-25)",
-        "The Straits Times (2026-12-25)",
-        "The Japan Times (2026-12-24)"
-      ]
+      "signal_count": 1
     }
   ]
 }

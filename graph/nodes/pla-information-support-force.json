@@ -1,0 +1,39 @@
+{
+  "id": "pla-information-support-force",
+  "name": "PLA Information Support Force (ISF)",
+  "type": "military_branch",
+  "cluster": "pla_maritime",
+  "created": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "plain_english_explainer": "A dedicated People's Liberation Army branch created in April 2024 under the Central Military Commission (CMC) to build and manage unified network information systems across all military services. Its core mission is to break down inter-service data silos so army, navy, air, and rocket forces can share a single real-time battlefield picture in joint operations such as a Taiwan contingency.",
+  "summary": "2026-12-28: PLA Daily (Dec 27) announced the Information Support Force rolled out a force-wide unified combat-training data-sharing platform using AI-assisted governance to bridge inter-service silos ahead of the PLA's 2027 centenary benchmark (CONFIRMED_ACTION).",
+  "current": {
+    "latest_milestone": "Force-wide unified combat-training data-sharing platform deployed (PLA Daily, Dec 27, 2026)",
+    "operational_goal": "Compress high-frequency training-data updates from weeks to hours/minutes across all services"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "central-military-commission",
+      "type": "joint_c2_modernization",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-28",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): ISF rolled out CMC-guided unified combat-training data network despite 5/7 CMC vacancies."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-28",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "PLA Daily (Dec 27) announced ISF rollout of a unified, AI-assisted combat-training data-sharing system bridging inter-service silos.",
+      "sources": [
+        "PLA Daily (2026-12-27)",
+        "SCMP (2026-12-27)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}
