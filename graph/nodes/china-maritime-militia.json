@@ -4,7 +4,7 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
   "summary": "2026-12-28: Taiwan's Coast Guard recovered a 5m, 1-ton suspected Chinese UUV (marked Xi'an Tianhe Defense Tech) in Penghu Dec 27, while Taiwan MOFA formally condemned the concluded Dec 26 MOT/CCG east-of-Taiwan patrol (CONFIRMED_ACTION).",
   "current": {
@@ -25,10 +25,8 @@
         "type-076-sichuan"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-28",
-      "note_2026-12-26": "WATCHING (GRAY-ZONE ESCALATION, NO KINETIC BREACH): No fatal collision, blockade, or cable cut; Taipei ordered merchant ships to defy Chinese MOT/CCG 2102 traffic orders east of Taiwan & CCG publicized Sabina Shoal patrols (CONFIRMED_ACTION).",
-      "note_2026-12-27": "WATCHING (GRAY-ZONE ESCALATION, NO KINETIC BREACH): No fatal collision, blockade, or cable cut; MOT/CCG east-of-Taiwan patrol concluded Dec 26 after skirting ~95 nm off Mavulis Island; INDSR logged 3.4x surge in PRC govt vessels around Taiwan (CONFIRMED_ACTION).",
-      "note_2026-12-28": "WATCHING (UNCHANGED ON KINETIC BREACH): No fatal collision, blockade, or cable cut; Penghu UUV recovery & MOFA condemnation of Dec 26 MOT/CCG patrol logged (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-29",
+      "note_2026-12-29": "WATCHING (UNCHANGED ON KINETIC BREACH): No fatal collision, blockade, or cable cut; Taiwan CGA/NCSIST fielding less-lethal arsenal (laser dazzlers, sonic rounds, malodorant) and Japan tracked 4-ship PLAN/CCG Miyako Strait transit Dec 28 (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -44,7 +42,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "east_taiwan_gray_zone",
-      "weight": 7.38,
+      "weight": 7.25,
       "directness": 1,
       "last_activated": "2026-12-27",
       "activation_count": 3,
@@ -53,7 +51,7 @@
     {
       "to": "japan-2026-defense-overhaul",
       "type": "maritime_counter_buildup",
-      "weight": 2.34,
+      "weight": 2.3,
       "directness": 1,
       "last_activated": "2026-12-24",
       "activation_count": 1,
@@ -61,17 +59,6 @@
     }
   ],
   "recent_signals": [
-    {
-      "date": "2026-12-28",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "Taiwan CGA recovered a 5m, 1-ton suspected PRC UUV (marked Xi'an Tianhe Defense Technology) in Penghu Dec 27; Taiwan MOFA condemned concluded Dec 26 MOT/CCG patrol.",
-      "sources": [
-        "Focus Taiwan (2026-12-27)",
-        "Taipei Times (2026-12-28)",
-        "The Defense Post (2026-12-27)"
-      ]
-    },
     {
       "date": "2026-12-27",
       "epistemic": "CONFIRMED_ACTION",
@@ -92,6 +79,17 @@
         "Focus Taiwan (2026-12-25)",
         "Taipei Times (2026-12-26)",
         "Lianhe Zaobao (2026-12-26)"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Taiwan CGA/NCSIST fielding laser dazzlers, sonic blast rounds, and malodorant launchers against CMM; Japan Joint Staff tracked 4-ship PLAN/CCG group in Miyako Strait Dec 28 and scrambled jets for suspected Chinese UAV near Yonaguni.",
+      "sources": [
+        "SCMP (2026-12-28)",
+        "Taiwan News (2026-12-28)",
+        "Japan MoD via Kyiv Post (2026-12-28)"
       ]
     }
   ],

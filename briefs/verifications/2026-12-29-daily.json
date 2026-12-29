@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-29",
+  "edition": "daily",
+  "status": "FLAG",
+  "claims_checked": 48,
+  "critical_issues": [],
+  "minor_issues": [
+    "Markets table (SMIC row) used the unexplained acronym 'CXMT' without prior definition (Card 5 spelled out 'ChangXin Memory Technologies' without introducing the acronym); replaced with 'ChangXin Memory Technologies' inline.",
+    "Markets table column header read 'Move (1D / 1M)' while four rows reported '1D / 1W' moves (correctly labeled '1W' in the cells); updated column header to 'Move (1D / 1W or 1M)'.",
+    "Added a brief plain-English gloss for 'embodied-AI software (AI that controls physical machines)' on first use in the robotics card for cold-reader clarity.",
+    "Non-critical Python length warnings: 3 cards slightly exceeded the 185-word target (196\u2013212 words) and total rendered length was 3,400 words vs. 3,200 soft cap."
+  ],
+  "unexplained_china_jargon": [
+    "CXMT (used in Section III Markets table SMIC row without prior definition; replaced with ChangXin Memory Technologies in corrected_brief_markdown)"
+  ],
+  "tone_score": 9,
+  "word_count": 3408,
+  "render_stats": {
+    "total_words": 3400,
+    "total_points": 12,
+    "max_point_words": 212,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 4
+  },
+  "elapsed_s": 260.0
+}

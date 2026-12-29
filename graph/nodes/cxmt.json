@@ -4,20 +4,21 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-29",
   "plain_english_explainer": "CXMT is China's national champion in DRAM memory manufacturing, now holding roughly 8% of global DRAM market share and spearheading China's domestic High-Bandwidth Memory (HBM) program. It matters because HBM is the single most critical memory bottleneck preventing domestic AI accelerators like Huawei's Ascend from matching Nvidia's cluster performance at scale.",
-  "summary": "2026-12-20: Morgan Stanley estimates CXMT's ~40% HBM3E yields cap China's 2027 domestic AI accelerator output near ~800k units despite Huawei's >2M chip target (REPORTED).",
+  "summary": "Pentagon removed CXMT from its Section 1260H military-company blacklist 'without prejudice' in a Dec 29 Federal Register notice citing an Aug 2026 DC Circuit due-process ruling—easing near-term commercial friction while leaving chipmaking-tool export controls and late-2027 Section 5949 federal procurement bans intact.",
   "current": {
     "status": "Fresh off a blockbuster Shanghai STAR Market IPO, CXMT is sampling HBM3/HBM3E memory to Huawei at an estimated 20–30% yield—well below SK Hynix's ~70%—prioritizing strategic supply over unit economics.",
     "us_entity_list_status": "Spared by US trade team (Lutnick Senate testimony, 2026-12-17)",
-    "hbm3e_yield": "~20%–40% (Reuters / TrendForce, 2026-12-18)"
+    "hbm3e_yield": "~20%–40% (Reuters / TrendForce, 2026-12-18)",
+    "section_1260h_status": "Removed without prejudice (2026-12-29 Federal Register)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "huawei-ascend-ecosystem",
       "type": "hbm_bottleneck",
-      "weight": 5.87,
+      "weight": 5.77,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -26,7 +27,7 @@
     {
       "to": "alibaba-qwen-cloud",
       "type": "domestic_memory_supply",
-      "weight": 1.29,
+      "weight": 1.27,
       "directness": 2,
       "last_activated": "2026-12-19",
       "activation_count": 1,
@@ -72,6 +73,17 @@
       "headline": "NDRC and MOFCOM reportedly summon CXMT and YMTC to audit DUV machine and spare-parts inventories",
       "detail": "Financial Times reported (Dec 22) that China's NDRC and MOFCOM summoned memory leaders CXMT and YMTC to audit DUV lithography and spare-parts exposure after the US House passed S.6088/MATCH Act.",
       "source": "Financial Times (2026-12-22)"
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Pentagon removed CXMT from Section 1260H military blacklist 'without prejudice' via Dec 29 Federal Register notice citing Aug 18 Hesai due-process ruling; late-2027 Section 5949 procurement bans remain intact.",
+      "sources": [
+        "US Federal Register (2026-12-29)",
+        "Reuters / SCMP (2026-12-29)",
+        "Caixin Global (2026-12-29)"
+      ]
     }
   ],
   "historical_summaries": [

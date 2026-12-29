@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "plain_english_explainer": "CMEC is China's strategic corridor linking landlocked Yunnan province to the Bay of Bengal via oil-gas pipelines, planned railways, and the Kyaukphyu deep-sea port and Special Economic Zone in Myanmar's Rakhine State. It gives Beijing vital Indian Ocean access bypassing the Malacca Strait, making Myanmar's civil war a direct threat to Chinese energy security.",
   "summary": "2026-12-28: Myanmar junta chief Min Aung Hlaing signed nine 'MLC 2.0' pacts with Premier Li Qiang in Guilin Dec 28, reinforcing Beijing's security and infrastructure leverage over Myanmar's Bay of Bengal corridor; no Arakan Army breach at Kyaukphyu (CONFIRMED_ACTION).",
   "current": {
@@ -24,17 +24,17 @@
         "chinese-ior-dual-use-survey-fleet"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-28",
-      "note_2026-12-26": "WATCHING (UNCHANGED ON KYAUKPHYU): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines; 478 Myawaddy scam suspects repatriated ahead of Dec 27–29 Guilin LMC summit amid border-trade friction (CONFIRMED_ACTION).",
+      "last_checked": "2026-12-29",
       "note_2026-12-27": "WATCHING (UNCHANGED ON KYAUKPHYU): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines; Min Aung Hlaing opened Dec 27-29 Guilin LMC summit talks with Chinese officials (CONFIRMED_ACTION).",
-      "note_2026-12-28": "WATCHING (UNCHANGED ON KYAUKPHYU): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines; Min Aung Hlaing signed 9 MLC 2.0 pacts in Guilin (CONFIRMED_ACTION)."
+      "note_2026-12-28": "WATCHING (UNCHANGED ON KYAUKPHYU): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines; Min Aung Hlaing signed 9 MLC 2.0 pacts in Guilin (CONFIRMED_ACTION).",
+      "note_2026-12-29": "WATCHING (UNCHANGED ON KYAUKPHYU): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines; Premier Li Qiang pledged 'mutual trust' with Min Aung Hlaing after Guilin LMC summit (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "cpec-2-0",
       "type": "malacca_bypass_pair",
-      "weight": 5.87,
+      "weight": 5.77,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -71,6 +71,16 @@
       "sources": [
         "The Irrawaddy (2026-12-24)",
         "PRC MFA / gov.cn (2026-12-24)"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Premier Li Qiang told Myanmar junta chief Min Aung Hlaing China is ready to 'strengthen mutual trust' after the Guilin LMC summit, even as The Irrawaddy reported tighter junta remittance rules.",
+      "sources": [
+        "Xinhua (2026-12-29)",
+        "The Irrawaddy (2026-12-28)"
       ]
     }
   ],

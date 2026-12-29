@@ -4,9 +4,9 @@
   "type": "policy_regime",
   "cluster": "hardtech_space",
   "created": "2026-12-01",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "plain_english_explainer": "A joint Ministry of Commerce (MOFCOM) and Customs export-control circular placing high-performance legged/wheel-legged robots, high-torque integrated joints, dexterous hands, and embodied-AI training/OS software under dual-use export licensing effective December 29, 2026. It matters because Beijing is extending its export-control weaponization from critical minerals into physical AI hardware where Chinese firms dominate global supply.",
-  "summary": "2026-12-28: One day before MOFCOM Announcement No. 63 takes effect Dec 29, CCID projected China's 2026 humanoid robot output will top 100,000 units (~90% global share, though <20% in productive factory use) amid a reported US-China battlefield robotics race (CONFIRMED_ACTION).",
+  "summary": "MOFCOM/GACC Announcement No. 63 entered force Dec 29, 2026 without postponement, requiring export licenses for heavy legged robots (>=80kg), high-torque joints (>200Nm), dexterous hands, and embodied-AI software—coinciding with a Georgetown CSET audit showing PLA procurement of commercial Unitree and Deep Robotics quadrupeds.",
   "current": {
     "status": "Announced Nov 30, 2026; takes effect Dec 29, 2026 (individual dual-use export licensing).",
     "market_impact": "Unitree Robotics -8% to -9% intraday; UBTECH -3% to -3.8%.",
@@ -16,27 +16,27 @@
     {
       "id": "robotics-no63-dec29-enforcement",
       "condition": "MOFCOM Announcement No. 63 takes effect 2026-12-29 and blocks or delays overseas shipments of Chinese industrial quadrupeds, dexterous hands, or embodied-AI software",
-      "status": "watching",
+      "status": "active",
       "cascade": [
         "china-robotics-export-controls-no63",
         "unitree-robotics",
         "mofcom-critical-mineral-controls"
       ],
       "added": "2026-12-01",
-      "last_checked": "2026-12-28",
-      "note_2026-12-26": "WATCHING (UNCHANGED): 3 days ahead of 2026-12-29 effective date; no new MOFCOM circulars, exemptions, or OEM shipment blocks in 36h.",
+      "last_checked": "2026-12-29",
       "note_2026-12-27": "WATCHING (UNCHANGED): 2 days ahead of 2026-12-29 effective date; no postponement or new MOFCOM exemptions issued in 36h.",
-      "note_2026-12-28": "WATCHING (UNCHANGED): 1 day ahead of 2026-12-29 effective date; no postponement or new MOFCOM exemptions issued in 36h."
+      "note_2026-12-28": "WATCHING (UNCHANGED): 1 day ahead of 2026-12-29 effective date; no postponement or new MOFCOM exemptions issued in 36h.",
+      "note_2026-12-29": "ACTIVE (ENFORCEMENT STARTED 2026-12-29): MOFCOM Announcement No. 63 entered force today without postponement; no Day-1 overseas shipment blocks confirmed yet; CSET audit documented PLA quadruped buying (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "unitree-robotics",
       "type": "export_licensing_drag",
-      "weight": 3.19,
+      "weight": 7.5,
       "directness": 1,
-      "last_activated": "2026-12-01",
-      "activation_count": 2,
+      "last_activated": "2026-12-29",
+      "activation_count": 3,
       "context": "MOFCOM Announcement No. 63 (eff. Dec 29) targets heavy legged robots & embodied-AI software, knocking Unitree down 8%-9% intraday."
     }
   ],
@@ -70,6 +70,16 @@
         "CnEVPost (2026-12-02)"
       ],
       "significance": "medium"
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "MOFCOM/GACC Announcement No. 63 took effect Dec 29 licensing heavy legged robots, high-torque joints, dexterous hands, and ROS/swarm software; no Day-1 customs blocks confirmed yet.",
+      "sources": [
+        "MOFCOM / GACC (2026-12-29)",
+        "AI Weekly / CSET (2026-12-28)"
+      ]
     }
   ],
   "historical_summaries": []

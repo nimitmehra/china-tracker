@@ -4,16 +4,20 @@
   "type": "company_champion",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "plain_english_explainer": "One of China's largest and historically most financially conservative property developers, backed by state-owned Shenzhen Metro Group. Because markets long viewed Vanke as a bellwether for surviving state-affiliated developers, its recurring debt extensions signal how deeply the property slump continues to drain sector liquidity.",
-  "summary": "2026-12-28: China Vanke (2202.HK) plunged -13.07% 1D (-20.73% 1W, -37.42% 3M) to HK$1.53 after creditors rejected (95.69% against) its 3-year deferral on RMB 2.218B '22 Vanke MTN005', approving a 30-working-day grace period to Feb 15, 2027 (CONFIRMED_ACTION).",
+  "summary": "China Vanke pivoted late Dec 28 from piecemeal bond extensions to a holistic restructuring of ~RMB 13.034B ($1.9B) across 13 onshore public debt instruments after creditors rejected 3-yr deferrals and Fitch cut it to Restricted Default; 2202.HK fell to HK$1.51 (-20.73% 1W) and A-shares hit a 20-year low (RMB 2.31).",
   "current": {
     "new_property_model": "Framework completed Dec 15 (shift from presales to completed-home sales); Nov Tier-1 new home prices +0.4% YoY (Shanghai +3.1%, Beijing -2.3%)",
     "rating_report": "Fitch reportedly downgraded to 'RD' (REPORTED, 2026-12-17)",
     "hk_share_price": "HK$1.53 (-13.07% 1D, -20.73% 1W, -37.42% 3M on 2026-12-28)",
     "sector_readthrough": "Jinke Property triggered mandatory SZSE par-value delisting (<RMB 1 for 20 days) 1 year after RMB 147B restructuring (9M26 rev -93.9% YoY)",
     "mohurd_2027_rules": "Orderly shift from presales to completed-home sales + strict project-level escrow (Dec 23-24)",
-    "bond_vote_outcome": "22 Vanke MTN005 (RMB 2.218B): 3-yr deferral rejected (95.69% against); 30-working-day grace period approved (93.80%) to Feb 15, 2027"
+    "bond_vote_outcome": "22 Vanke MTN005 (RMB 2.218B): 3-yr deferral rejected (95.69% against); 30-working-day grace period approved (93.80%) to Feb 15, 2027",
+    "hk_price_2202": "HK$1.51 (-1.31% 1D, -20.73% 1W, -16.57% 1M)",
+    "a_share_price": "RMB 2.31 (20-year low)",
+    "restructuring_scope": "RMB 13.034B ($1.9B) across 13 onshore bonds (7 corporate, 6 MTNs)",
+    "rating": "Fitch Restricted Default (RD)"
   },
   "active_triggers": [
     {
@@ -26,10 +30,9 @@
         "peoples-bank-of-china"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-28",
-      "note_2026-12-26": "ACTIVE (UNCHANGED AHEAD OF DEC 28 VOTE): 2202.HK closed HK$1.76 (-2.22% 1D) Dec 24; no new bondholder vote tally or Shenzhen Metro bailout in 36h (CONFIRMED_ACTION).",
-      "note_2026-12-27": "ACTIVE (UNCHANGED AHEAD OF DEC 28 MATURITY): Weekend closure; 2202.HK at HK$1.76 (-2.22% 1D, -5.38% 1W); no new bondholder tally or Shenzhen Metro bailout in 36h (CONFIRMED_ACTION).",
-      "note_2026-12-28": "ACTIVE (MATERIAL UPDATE — GRACE PERIOD TO FEB 15): Creditors rejected 3-yr deferral (95.69% against) on RMB 2.218B '22 Vanke MTN005', approving 30-working-day grace period to Feb 15, 2027; 2202.HK plunged -13.07% to HK$1.53 (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-29",
+      "note_2026-12-28": "ACTIVE (MATERIAL UPDATE — GRACE PERIOD TO FEB 15): Creditors rejected 3-yr deferral (95.69% against) on RMB 2.218B '22 Vanke MTN005', approving 30-working-day grace period to Feb 15, 2027; 2202.HK plunged -13.07% to HK$1.53 (CONFIRMED_ACTION).",
+      "note_2026-12-29": "ACTIVE (MATERIAL ESCALATION): Vanke pivoted late Dec 28 from single-bond Feb 15 grace period to holistic restructuring of RMB 13.034B ($1.9B) across 13 onshore bonds after Fitch RD cut; 2202.HK fell to HK$1.51 (-20.73% 1W) and A-shares hit 20-yr low RMB 2.31 (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -38,8 +41,8 @@
       "type": "property_credit_stress",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-12-28",
-      "activation_count": 15,
+      "last_activated": "2026-12-29",
+      "activation_count": 16,
       "context": "CONFIRMED_ACTION (+1.5, cap 10.0): Vanke creditors rejected 3-yr deferral (95.69% against); 2202.HK plunged -13.07% to HK$1.53."
     }
   ],
@@ -74,6 +77,17 @@
       "sources": [
         "market-data.json (2026-12-24)",
         "The Edge Malaysia (2026-12-23)"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Vanke announced holistic restructuring of RMB 13.034B ($1.9B) across 13 onshore bonds after Fitch RD downgrade; 2202.HK hit HK$1.51 (-20.73% 1W) and A-shares hit 20-yr low RMB 2.31, contrasting with SOE Poly Development raising >RMB 50B.",
+      "sources": [
+        "Yicai Global (2026-12-29)",
+        "The Edge Malaysia (2026-12-29)",
+        "Investing.com (2026-12-29)"
       ]
     }
   ],

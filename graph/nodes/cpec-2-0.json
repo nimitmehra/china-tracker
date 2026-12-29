@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "plain_english_explainer": "CPEC is China's flagship Belt and Road overland corridor connecting Xinjiang to Pakistan's Arabian Sea port of Gwadar via highways, energy grids, and planned railways. Its \"CPEC 2.0\" rebrand shifts focus from debt-heavy infrastructure toward agriculture, IT, and Balochistan minerals, but it remains critical as a strategic bypass of the Malacca Strait and a barometer of Beijing's debt exposure in Islamabad.",
   "summary": "2026-12-28: Pakistan's apex trade chamber FPCCI urged Islamabad Dec 27-28 to renegotiate FTAs—including the China-Pakistan FTA (CPFTA)—over domestic manufacturing erosion, adding to recent $300M loan-rollover friction (CONFIRMED_ACTION).",
   "current": {
@@ -25,17 +25,16 @@
         "shenzhou-24-suparco"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-28",
-      "note_2026-12-26": "WATCHING (UNCHANGED): No insurgent halt of Chinese CPEC workforces or ML-1 financing close; Dawn disclosed 596/778 PSDP projects delayed >40 months & only 15% of Hangzhou MoUs in execution (CONFIRMED_ACTION).",
-      "note_2026-12-27": "WATCHING (UNCHANGED): No insurgent halt of Chinese CPEC workforces or ML-1 financing close; SBP showed 5M FY27 China deficit hit $8.27B as Islamabad declined $300M of a $1.3B Chinese commercial loan rollover over high rates (REPORTED).",
-      "note_2026-12-28": "WATCHING (UNCHANGED ON KINETIC/ML-1): No insurgent halt of CPEC workforces or ML-1 financing close; FPCCI demanded CPFTA renegotiation (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-29",
+      "note_2026-12-28": "WATCHING (UNCHANGED ON KINETIC/ML-1): No insurgent halt of CPEC workforces or ML-1 financing close; FPCCI demanded CPFTA renegotiation (CONFIRMED_ACTION).",
+      "note_2026-12-29": "WATCHING (UNCHANGED ON KINETIC/ML-1): No insurgent halt of Chinese CPEC workforces or ML-1 financing close; CRSS 2026 report logged 3,801 fatalities (+11% YoY, deadliest since 2015) concentrated in Balochistan/KP CPEC corridors (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "hangor-class-submarines",
       "type": "iron_brother_security",
-      "weight": 5.87,
+      "weight": 5.77,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -44,7 +43,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "space_diplomacy",
-      "weight": 5.87,
+      "weight": 5.77,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -53,7 +52,7 @@
     {
       "to": "reko-diq-balochistan-security",
       "type": "corridor_security_spillover",
-      "weight": 3.58,
+      "weight": 3.52,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 2,
@@ -89,6 +88,16 @@
       "summary": "Pakistani parliamentary disclosures (Dawn, Dec 26) showed 596 of 778 PSDP 2026–27 projects delayed >40 months and only 15% ($1.2B of $7.96B) of Hangzhou China–Pakistan MoUs in execution.",
       "sources": [
         "Dawn (2026-12-26)"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "CRSS 2026 Annual Security Report recorded 3,801 violence-linked fatalities (+11% YoY, deadliest since 2015) concentrated in Balochistan and KP along core CPEC corridors.",
+      "sources": [
+        "Dawn (2026-12-29)",
+        "Arab News Pakistan (2026-12-29)"
       ]
     }
   ],

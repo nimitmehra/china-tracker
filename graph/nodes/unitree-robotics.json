@@ -4,7 +4,7 @@
   "type": "company_champion",
   "cluster": "hardtech_space",
   "created": "2026-11-26",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-29",
   "plain_english_explainer": "Unitree Robotics is a Hangzhou-based robotics firm that popularized low-cost quadruped and bipedal humanoid robots for research, education, and commercial markets. Its 2026 IPO on Shanghai's STAR Market made it a bellwether public benchmark for China's domestic robotics hardware dominance.",
   "summary": "2026-12-20: Chinese robotics experts warned on Dec 19 that OpenAI's GPT-6.3 Astra (96/100 on Artificial Analysis robotics benchmark) threatens China's >95% humanoid hardware shipment lead via a frontier software-brain gap (REPORTED).",
   "current": {
@@ -44,6 +44,16 @@
         "Global Times (2026-12-11)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Georgetown CSET audit of 2,000+ PLA tenders (2022-2025) confirmed rising military purchases of commercial Unitree Go2 Edu-U4 and Deep Robotics Jueying X30-1226 quadrupeds for patrol, recon, and minesweeping under human remote control.",
+      "sources": [
+        "Georgetown CSET / AI Weekly (2026-12-28)",
+        "MilitaryAI (2026-12-28)"
+      ]
     }
   ],
   "historical_summaries": [

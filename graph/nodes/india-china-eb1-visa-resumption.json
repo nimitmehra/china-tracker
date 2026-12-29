@@ -1,0 +1,50 @@
+{
+  "id": "india-china-eb1-visa-resumption",
+  "name": "India-China e-B1 Business Visa Resumption & Trade Deficit Friction",
+  "type": "bilateral_economic",
+  "cluster": "india_direct",
+  "created": "2026-12-29",
+  "last_updated": "2026-12-29",
+  "plain_english_explainer": "In late December 2026, India resumed standard electronic business visas (e-B1) for Chinese nationals for the first time since February 2020, coinciding with 300+ Chinese suppliers attending the 9th China Machinex Expo in Mumbai. The move eases post-Galwan travel bottlenecks for Indian factories and MSMEs, even as opposition lawmakers attacked the government in Parliament over India's $112.16B FY26 merchandise trade deficit with China.",
+  "summary": "India resumed standard e-B1 business visas for Chinese nationals (first since Feb 2020) as 300+ Chinese suppliers opened Mumbai's 9th China Machinex Expo, while Parliament clashed over India's $112.16B FY26 China trade deficit.",
+  "current": {
+    "visa_status": "Standard e-B1 resumed (late Dec 2026)",
+    "fy26_bilateral_deficit_usd_b": 112.16,
+    "five_year_deficit_usd_b": 452.66
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "india-china-sr-eastern-corps-mechanism",
+      "type": "commercial_thaw_channel",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-29",
+      "activation_count": 1,
+      "context": "India's e-B1 business visa resumption and 300-supplier Mumbai Machinex Expo operationalize pragmatic commercial easing alongside BRICS diplomatic outreach."
+    },
+    {
+      "to": "india-dgtr-igcr-trade-remedies",
+      "type": "trade_deficit_tension",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-29",
+      "activation_count": 1,
+      "context": "Standard e-B1 visa resumption contrasts with Parliament clash over India's $112.16B FY26 China trade deficit and targeted ADD/ALMM walls."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "India resumed standard e-B1 business visas for Chinese nationals as 9th China Machinex Expo opened in Mumbai (300+ suppliers), while Parliament clashed over India's $112.16B FY26 China trade deficit.",
+      "sources": [
+        "Fragomen (2026-12-28)",
+        "ANI News (2026-12-29)",
+        "ThePrint (2026-12-29)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

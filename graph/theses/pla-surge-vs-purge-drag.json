@@ -5,7 +5,7 @@
   "camp_b": "Hollowing the 7-seat CMC down to just Xi and anti-graft commissar Zhang Shengmin paralyzes joint-command trust and raises caution against high-risk kinetic war",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "summary": "Weekly audit (Dec 26) maintains balanced: PLAN carrier Liaoning's record 2-month+ patrol, Tiangong's orbital laser-cutting test, NUDT's 10,621-beam laser sync, the Yaogan-51 ELINT/SIGINT trio launch, east-of-Taiwan MOT/CCG jurisdiction patrols, and reported PLAAF orders for Russian Il-78MK-90A tankers (REPORTED) show sustained hardware/operational momentum—while 5 of 7 CMC seats remain vacant at Xi's Dec 24–25 Politburo democratic life meeting, Chen Jining stays absent, and Japan's ¥13.4T defense surge raises deterrence costs.",
   "evidence_for_a": [
     {
@@ -157,6 +157,11 @@
       "date": "2026-12-28",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "PLA Information Support Force deployed unified combat-training data-sharing network; Taiwan recovered 1-ton PRC defense-contractor UUV in Penghu; Dalian MSA extended Bohai/Yellow Sea closures through Jan 10."
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "Georgetown CSET audit of 2,000+ PLA tenders confirmed military purchases of Unitree and Deep Robotics quadrupeds; Japan tracked 4-ship PLAN/CCG group in Miyako Strait Dec 28."
     }
   ],
   "evidence_for_b": [
@@ -212,7 +217,12 @@
       "epistemic": "CONFIRMED_ACTION",
       "detail": "US Congress passed the bipartisan PORCUPINE Act (S. 1744) granting Taiwan 'NATO-Plus' 15-day arms-sale reviews."
     },
-    "2026-12-26: Xi's Dec 24–25 Politburo democratic life meeting stressed 'ironclad' anti-graft rules ahead of 2027's 21st Party Congress with purged Shanghai chief Chen Jining absent and 5 of 7 CMC seats still vacant (CONFIRMED_ACTION)."
+    "2026-12-26: Xi's Dec 24–25 Politburo democratic life meeting stressed 'ironclad' anti-graft rules ahead of 2027's 21st Party Congress with purged Shanghai chief Chen Jining absent and 5 of 7 CMC seats still vacant (CONFIRMED_ACTION).",
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "CMC issued strict Dec 28 vetting rules for 2027 Party Congress PLA delegates while 5 of 7 CMC seats stay vacant; Taiwan CGA/NCSIST expanded less-lethal arsenal against maritime militia."
+    }
   ],
   "falsifiers": {
     "favors_a_if": [

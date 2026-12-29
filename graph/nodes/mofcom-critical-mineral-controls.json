@@ -4,7 +4,7 @@
   "type": "commodity_chokepoint",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "plain_english_explainer": "China's Ministry of Commerce (MOFCOM) administers dual-use export licensing and bans over critical minerals—including rare earths, gallium, germanium, antimony, and graphite—where China dominates global refining and processing. By alternating between tight restrictions and short tactical pauses, MOFCOM uses supply-chain chokepoints as bilateral bargaining leverage while destabilizing the financing economics of rival Western mining projects.",
   "summary": "2026-12-28: Jan 27, 2027 US-pause cliff intact as MOFCOM weighs retaliation against US S.6088; China Northern Rare Earth's parent announced RMB 600M-1.2B stake hike Dec 28 and GACC No. 167/168 enforce full-chain steel export compliance Jan 1 (CONFIRMED_ACTION).",
   "current": {
@@ -12,8 +12,12 @@
     "magnet_exports_2026": "+14% YoY per SMM (Dec 22) despite targeted licensing friction",
     "us_pause_cliff": "2027-01-27 intact; elevated early snap-back risk after Trump confirmed US chip-bill signature",
     "miit_penalty_overhaul": "Nationwide 6-10x fines & mandatory shutdowns (>30% over quota) under Decree No. 785 (Dec 26)",
-    "remx_etf": "$47.28 (-0.59% 1D, +8.12% 1M on 2026-12-24)",
-    "dual_commodities_2026_12_28": "Iron Ore $88-89/t; Copper $5.4815/lb (+0.49% 1D); Lithium Carb CNY 88,600/t; TAN +11.72% 1M; BDRY +17.47% 1M"
+    "remx_etf": "$47.46 (+0.38% 1D, +3.11% 1W)",
+    "dual_commodities_2026_12_28": "Iron Ore $88-89/t; Copper $5.4815/lb (+0.49% 1D); Lithium Carb CNY 88,600/t; TAN +11.72% 1M; BDRY +17.47% 1M",
+    "aluminum_futures": "$2,655.75 (-2.92% 1D, -9.33% 1W)",
+    "us_natgas": "$2.754 (-7.80% 1D, -21.29% 1W)",
+    "copper_futures": "$5.5005 (+1.96% 1D)",
+    "bdry_etf": "$14.41 (-3.03% 1D, +15.10% 1M)"
   },
   "active_triggers": [
     {
@@ -26,9 +30,8 @@
         "china-mofcom-rare-earth-controls"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-28",
-      "note_2026-12-27": "WATCHING (UPSTREAM TIGHTENING): Jan 27, 2027 US-pause cliff intact (REMX $47.28, -0.59% 1D); MIIT issued nationwide 6-10x rare-earth quota penalties & shutdowns Dec 26 (CONFIRMED_ACTION).",
-      "note_2026-12-28": "WATCHING (UNCHANGED ON CLIFF): Jan 27, 2027 US-pause cliff intact; MOFCOM weighing S.6088 retaliation but no new ban issued; GACC steel compliance starts Jan 1 (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-29",
+      "note_2026-12-29": "WATCHING (UNCHANGED ON CLIFF): Jan 27, 2027 US-pause cliff intact; 2027 Tariff Plan cuts duties on 936 items Jan 1 (CONFIRMED_ACTION); Nikkei Asia reported 45% drop in China rare-earth exports to Japan (REPORTED); ALI=F -2.92% 1D & NG=F -7.80% 1D."
     }
   ],
   "top_edges": [
@@ -44,7 +47,7 @@
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "asymmetric_retaliation",
-      "weight": 7.33,
+      "weight": 7.21,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -53,7 +56,7 @@
     {
       "to": "japan-2026-defense-overhaul",
       "type": "mineral_coercion_retaliation",
-      "weight": 4.6,
+      "weight": 4.52,
       "directness": 1,
       "last_activated": "2026-12-23",
       "activation_count": 2,
@@ -62,7 +65,7 @@
     {
       "to": "thailand-myanmar-hree-chemical-ban",
       "type": "upstream_vulnerability",
-      "weight": 3.24,
+      "weight": 3.19,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,
@@ -71,7 +74,7 @@
     {
       "to": "china-robotics-export-controls-no63",
       "type": "dual_use_perimeter_expansion",
-      "weight": 3.19,
+      "weight": 3.14,
       "directness": 1,
       "last_activated": "2026-12-01",
       "activation_count": 2,
@@ -79,16 +82,6 @@
     }
   ],
   "recent_signals": [
-    {
-      "date": "2026-12-28",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "medium",
-      "summary": "China Northern Rare Earth parent announced RMB 600M-1.2B stake hike Dec 28; GACC No. 167/168 tighten ~300 steel export items Jan 1; TAN +11.72% 1M, BDRY +17.47% 1M.",
-      "sources": [
-        "market-data.json (2026-12-28)",
-        "SMM / SteelOrbis (2026-12-28)"
-      ]
-    },
     {
       "date": "2026-12-27",
       "epistemic": "CONFIRMED_ACTION",
@@ -98,6 +91,26 @@
         "Global Times (2026-12-26)",
         "Tom's Hardware (2026-12-26)",
         "SMM (2026-12-27)"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "China's 2027 Tariff Adjustment Plan (eff. Jan 1) cut provisional duties on 936 items (celestite 0%, niobium ferroalloys, fuel-cell GDLs 5%); ALI=F fell -2.92% 1D (-9.33% 1W) on Indonesian/Chinese glut and NG=F -7.80% 1D, while copper rose +1.96% and US rare-earth stocks rallied on S.6088 retaliation fears.",
+      "sources": [
+        "State Council / Yicai Global (2026-12-29)",
+        "market-data.json (2026-12-29)",
+        "SMM (2026-12-29)"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "REPORTED",
+      "significance": "medium",
+      "summary": "Nikkei Asia reported China's rare-earth exports to Japan fell 45% nearly a year after MOFCOM licensing curbs.",
+      "sources": [
+        "Nikkei Asia via The Standard (2026-12-28)"
       ]
     }
   ],

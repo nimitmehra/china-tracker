@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "plain_english_explainer": "The Central Military Commission is the Chinese Communist Party's supreme command organ that directly controls the People's Liberation Army, meaning the armed forces answer to the Party rather than the state. Watching CMC vacancies and PLA Daily loyalty editorials is the primary barometer of Xi Jinping's trust in his senior generals and Beijing's appetite for high-risk military operations.",
   "summary": "2026-12-28: 5 of 7 CMC seats remain vacant with no new uniformed appointments, yet Dalian MSA extended Bohai/Yellow Sea military closures through Jan 10, 2027 (~1 month continuous) and ISF deployed a unified combat-data network (CONFIRMED_ACTION).",
   "current": {
@@ -26,17 +26,15 @@
         "type-003-fujian"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-28",
-      "note_2026-12-26": "WATCHING (UNCHANGED): 5 of 7 CMC seats remain vacant; no new uniformed appointments or PLA Daily promotion orders in 36h.",
-      "note_2026-12-27": "WATCHING (UNCHANGED): 5 of 7 CMC seats remain vacant; no new uniformed appointments or PLA Daily promotion orders in 36h.",
-      "note_2026-12-28": "WATCHING (UNCHANGED): 5 of 7 CMC seats remain vacant; no new uniformed appointments in 36h despite extended Bohai/Yellow Sea closures through Jan 10."
+      "last_checked": "2026-12-29",
+      "note_2026-12-29": "WATCHING (UNCHANGED ON VACANCIES): 5 of 7 CMC seats remain vacant; CMC issued Dec 28 circular setting strict political-integrity and combat-readiness vetting rules for 2027 21st Party Congress PLA delegates (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "pla-rocket-force",
       "type": "purge_vs_expansion",
-      "weight": 5.87,
+      "weight": 5.77,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -45,7 +43,7 @@
     {
       "to": "pla-tibetan-xinjiang-lac-infrastructure",
       "type": "frontier_modernization",
-      "weight": 5.87,
+      "weight": 5.77,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -54,7 +52,7 @@
     {
       "to": "type-003-fujian",
       "type": "modernization_continuity",
-      "weight": 5.87,
+      "weight": 5.77,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -63,7 +61,7 @@
     {
       "to": "china-maritime-militia",
       "type": "low_risk_coercion",
-      "weight": 3.52,
+      "weight": 3.46,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -71,17 +69,6 @@
     }
   ],
   "recent_signals": [
-    {
-      "date": "2026-12-28",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "medium",
-      "summary": "Dalian MSA extended Bohai/Yellow Sea military closures through Jan 10, 2027; CMC issued only routine equipment-support commendation while 5/7 seats stay vacant.",
-      "sources": [
-        "SBS Korea (2026-12-27)",
-        "Lianhe Zaobao (2026-12-27)",
-        "MOD.gov.cn (2026-12-27)"
-      ]
-    },
     {
       "date": "2026-12-26",
       "headline": "PLAAF reportedly ordered modernized Russian Il-78MK-90A aerial refueling tankers (2027 initial deliveries) alongside domestic YY-20 production to close long-range endurance gaps ahead of 2027.",
@@ -101,6 +88,16 @@
         "People's Daily (2026-12-18)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "CMC issued Dec 28 circular enforcing strict political-integrity, combat-readiness, and electoral discipline rules for 2027 21st Party Congress PLA delegates while 5 of 7 CMC seats remain unfilled.",
+      "sources": [
+        "Xinhua (2026-12-28)",
+        "PRC MoD (2026-12-27)"
+      ]
     }
   ],
   "historical_summaries": [

@@ -4,7 +4,7 @@
   "type": "defense_export_deal",
   "cluster": "sasia_influence",
   "created": "2026-12-24",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "plain_english_explainer": "A government-to-government defense contract signed in Dhaka on Dec 24, 2026 between the Bangladesh Air Force and China's state military aviation exporter CATIC for 20 J-10CE 4.5-generation fighters and PL-15E long-range missiles. Structured on a 10-year deferred payment schedule to protect Bangladesh's IMF-monitored forex reserves, it makes Bangladesh the third foreign J-10CE operator after Pakistan and Uzbekistan and places advanced Chinese airpower on India's eastern flank.",
   "summary": "2026-12-28: Ousted PM Sheikh Hasina was denied entry at Petrapole-Benapole Dec 28 amid deadly clashes and a Padma Bridge rail halt; Beijing stayed silent to insulate its Dec 24 $2.3B J-10CE fighter deal with Dhaka (CONFIRMED_ACTION).",
   "current": {
@@ -24,17 +24,17 @@
         "teesta-mongla-corridor"
       ],
       "added": "2026-12-24",
-      "last_checked": "2026-12-28",
-      "note_2026-12-26": "WATCHING (UNCHANGED ON DELIVERY/IMF): No delivery or IMF-arrears delta; Dhaka defence adviser & BNP defended J-10CE deal Dec 26 while Indian press flagged 'Ops Sindoor' pitch (CONFIRMED_ACTION).",
+      "last_checked": "2026-12-29",
       "note_2026-12-27": "WATCHING (UNCHANGED ON DELIVERY/IMF): No airframe delivery or IMF-arrears delta; Bangladesh locked down Benapole border & Dhaka airport ahead of Hasina's Dec 28 return while Beijing stayed silent to protect J-10CE deal (CONFIRMED_ACTION).",
-      "note_2026-12-28": "WATCHING (UNCHANGED ON DELIVERY/IMF): No airframe delivery or IMF-arrears delta; Hasina's blocked Dec 28 return deepened Dhaka-Delhi strain while Beijing stayed silent (CONFIRMED_ACTION)."
+      "note_2026-12-28": "WATCHING (UNCHANGED ON DELIVERY/IMF): No airframe delivery or IMF-arrears delta; Hasina's blocked Dec 28 return deepened Dhaka-Delhi strain while Beijing stayed silent (CONFIRMED_ACTION).",
+      "note_2026-12-29": "WATCHING (UNCHANGED ON DELIVERY/IMF): No airframe delivery or IMF-arrears delta; Dhaka accused India of 'staged' Hasina return while China MOFA urged stability under 'non-interference' and Pakistan-assembled SAIC/MG cars shipped to Bangladesh (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "china-defense-industrial-base-sipri",
       "type": "defense_export_contract",
-      "weight": 4.68,
+      "weight": 4.6,
       "directness": 1,
       "last_activated": "2026-12-24",
       "activation_count": 2,
@@ -43,7 +43,7 @@
     {
       "to": "teesta-mongla-corridor",
       "type": "bay_of_bengal_alignment",
-      "weight": 1.4,
+      "weight": 1.38,
       "directness": 2,
       "last_activated": "2026-12-24",
       "activation_count": 1,
@@ -82,6 +82,17 @@
         "The Daily Star (2026-12-24)",
         "SCMP (2026-12-24)",
         "ANI (2026-12-24)"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Dhaka accused India of facilitating a 'carefully staged' Dec 28 Hasina border return; China MOFA Mao Ning urged stability under 'non-interference' while Karachi-based MG JW (SAIC) shipped first vehicles to Bangladesh.",
+      "sources": [
+        "PTI / Daily Excelsior (2026-12-28)",
+        "Dawn (2026-12-29)",
+        "Global Times (2026-12-29)"
       ]
     }
   ],

@@ -4,7 +4,7 @@
   "type": "policy_instrument",
   "cluster": "economy",
   "created": "2026-12-25",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-29",
   "plain_english_explainer": "A joint directive issued by seven central Chinese agencies—led by the NDRC (top economic planner) and Supreme People's Court—to implement China's Private Economy Promotion Law. It matters because it explicitly bans cash-strapped local governments from using arbitrary fines and cross-regional police asset seizures ('deep-sea fishing') as fiscal revenue, while opening 46 national infrastructure projects and frontier quantum, fusion, and biotech megaprojects to private firms.",
   "summary": "2026-12-25: Seven central agencies (NDRC, SPC, SPP, MoJ, PBOC, SAMR, NFRA) issued 30 measures banning revenue-driven local fines and 'deep-sea fishing' asset seizures, paired with 46 national projects (RMB 90.1B; RMB 8.8B open to private capital) and clearance for private firms to lead quantum, fusion, and biomanufacturing megaprojects (CONFIRMED_ACTION).",
   "current": {
@@ -17,7 +17,7 @@
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "fiscal_enforcement_tension",
-      "weight": 2.38,
+      "weight": 2.34,
       "directness": 1,
       "last_activated": "2026-12-25",
       "activation_count": 1,
@@ -26,7 +26,7 @@
     {
       "to": "spc-data-sovereignty-ruling",
       "type": "judicial_framework_alignment",
-      "weight": 2.38,
+      "weight": 2.34,
       "directness": 1,
       "last_activated": "2026-12-25",
       "activation_count": 1,
@@ -43,6 +43,26 @@
         "Caixin Global (2026-12-24)",
         "Lianhe Zaobao (2026-12-24)",
         "Yicai Global (2026-12-24)"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Shaanxi prosecutors paid RMB 760,347 ($113.9k) state compensation and apologized to villager Zhang Heng after self-defense acquittal in fatal illegal-demolition clash; NIA expanded HK/Macau multi-year talent-endorsement visas nationwide Dec 28.",
+      "sources": [
+        "Caixin Global (2026-12-29)",
+        "Global Times (2026-12-29)",
+        "SCMP (2026-12-28)"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "REPORTED",
+      "significance": "medium",
+      "summary": "Overseas outlet reported viral videos of police beating construction workers demanding unpaid wages on Christmas Day in Beijing's Daxing District; censored on mainland media.",
+      "sources": [
+        "The Online Citizen (2026-12-28)"
       ]
     }
   ],

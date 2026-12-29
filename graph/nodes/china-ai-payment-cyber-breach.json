@@ -17,7 +17,7 @@
     {
       "to": "china-ai-law-2026",
       "type": "regulatory_catalyst",
-      "weight": 2.5,
+      "weight": 2.46,
       "directness": 1,
       "last_activated": "2026-12-28",
       "activation_count": 1,
@@ -26,7 +26,7 @@
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "fintech_cyber_risk",
-      "weight": 2.5,
+      "weight": 2.46,
       "directness": 1,
       "last_activated": "2026-12-28",
       "activation_count": 1,

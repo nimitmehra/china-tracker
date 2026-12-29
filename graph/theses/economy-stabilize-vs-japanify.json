@@ -5,7 +5,7 @@
   "camp_b": "Fourth-year property collapse (-21.6%), stalled retail (+0.4%), and 1.62% 10Y CGB yields lock China into a prolonged balance-sheet deflation trap",
   "current_lean": "leaning_b",
   "confidence": "high",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "summary": "Weekly audit (Dec 26) maintains leaning_b: PBOC holding LPRs flat for a 19th month and issuing its first warning against 'irrational trading' in CGBs (10Y pinned at 1.54%–1.56%, -348 bps vs US 10Y), Jinke's SZSE delisting, Vanke sliding to HK$1.76 (-5.38% 1W) ahead of its Dec 28 vote, STA's RMB 160B+ offshore-trust tax hunt, and Qiushi Issue 24 codifying no return to property stimulus outweigh the 6-month Busan truce extension, Q1 RMB 1.30T local bond front-loading, MIIT's 2027 solar/battery capacity curbs (TAN +11.72% 1M), and coal dropping below 50% of China's power mix.",
   "evidence_for_a": [
     {
@@ -149,6 +149,11 @@
       "date": "2026-12-28",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "Jan-Nov high-tech FDI surged +26.5% YoY and MoF signaled proactive 2027 fiscal pivot toward 'Six Networks' (power grids, compute, water, pipelines)."
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "Five futures exchanges cut CGB margin fees to 0% and raised CGB collateral ratio to 90% (Dec 29); NEA 11M26 market-based power trading topped 7.16T kWh (+18.7% YoY); China on track for first-ever machinery trade surplus with Germany."
     }
   ],
   "evidence_for_b": [
@@ -310,6 +315,11 @@
       "date": "2026-12-28",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "Vanke creditors rejected 3-yr deferral (95.69% against) sending 2202.HK -13.07% to HK$1.53; Jan-Nov infra fell -6% YoY (FAI -8.9%) and inbound FDI deepened to -4.6% YoY; 10Y CGB held ~1.56% (-347 bps vs US 10Y)."
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "China Vanke pivoted to holistic RMB 13.034B ($1.9B) onshore restructuring across 13 bonds after Fitch RD cut (2202.HK HK$1.51, -20.73% 1W; A-shares 20-yr low RMB 2.31); Zhang Xin offshore-trust tax bill quantified at ~RMB 2.6B."
     }
   ],
   "falsifiers": {

@@ -4,7 +4,7 @@
   "type": "policy_initiative",
   "cluster": "economy",
   "created": "2026-12-23",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-29",
   "plain_english_explainer": "China's first comprehensive rewrite of its 1995 Electric Power Law in three decades, drafted by the National Energy Administration (NEA) and expanding from 75 to 125 articles. It builds the legal backbone for a unified national electricity market, dynamic spot pricing, and mass wind/solar integration—keeping power cheap for factories and AI data centers while forcing state utilities to absorb renewable volatility.",
   "summary": "2026-12-23: NEA unveiled a 125-article draft amendment (up from 75) to China's 1995 Electric Power Law for public comment through Jan 20, 2027, codifying unified national power trading and dynamic spot pricing (CONFIRMED_ACTION).",
   "current": {
@@ -17,7 +17,7 @@
     {
       "to": "china-unified-green-power-market",
       "type": "legal_market_backbone",
-      "weight": 4.6,
+      "weight": 4.52,
       "directness": 1,
       "last_activated": "2026-12-23",
       "activation_count": 2,
@@ -33,6 +33,16 @@
       "sources": [
         "NEA official draft notice (2026-12-22)",
         "Caixin Global (2026-12-23)"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "NEA data showed 11M26 market-based electricity trading crossed 7.1564T kWh (+18.7% YoY), with green-power trading at 318.7B kWh, validating operational momentum behind the Electric Power Law overhaul.",
+      "sources": [
+        "IBT / NEA (2026-12-29)",
+        "ESG News (2026-12-29)"
       ]
     }
   ]

@@ -4,7 +4,7 @@
   "type": "regulatory_campaign",
   "cluster": "economy",
   "created": "2026-12-24",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-29",
   "plain_english_explainer": "China's State Taxation Administration (STA) campaign enforcing July 2026 Ministry of Finance rules that tax Chinese tax residents at 20% on worldwide income and offshore family-trust distributions. Going public with enforcement notices against prominent entrepreneurs signals Beijing's urgency to offset collapsing land-sale revenues while raising audit and capital-flight anxieties among China's private-sector elite.",
   "summary": "2026-12-26: China is on track for a record ~RMB 2T ($300B) 2026 personal income tax haul after ultra-wealthy citizens declared RMB 160B+ ($24B+) in back taxes on offshore trusts following the Oct 22 deadline (+90% YoY Oct surge), rattling Hong Kong's wealth-hub appeal (CONFIRMED_ACTION).",
   "current": {
@@ -12,14 +12,15 @@
     "flagship_case": "Public Notice of Tax Matters issued Dec 23 against SOHO China co-founder Zhang Xin & 4 others",
     "fiscal_driver": "Offsetting collapsing land-sale revenues (-22.5% 11M) and falling budget spending (-4.2% YoY Nov)",
     "2026_iit_projection": "~RMB 2 trillion ($300B) record personal income tax haul",
-    "offshore_declarations": "RMB 160B+ ($24B+) declared in back taxes; Oct IIT receipts +90% YoY"
+    "offshore_declarations": "RMB 160B+ ($24B+) declared in back taxes; Oct IIT receipts +90% YoY",
+    "zhang_xin_tax_bill": "~RMB 2.6B (~$390M), ~4x remaining SOHO China stake"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "fiscal_revenue_offset",
-      "weight": 2.34,
+      "weight": 2.3,
       "directness": 1,
       "last_activated": "2026-12-24",
       "activation_count": 1,
@@ -28,7 +29,7 @@
     {
       "to": "china-consumption-tax-reform-2027",
       "type": "tax_base_expansion",
-      "weight": 1.4,
+      "weight": 1.38,
       "directness": 2,
       "last_activated": "2026-12-24",
       "activation_count": 1,
@@ -55,6 +56,16 @@
         "China Daily (2026-12-23)",
         "SCMP (2026-12-23)",
         "Yicai Global (2026-12-24)"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Beijing's Dec 23 offshore-trust tax notice against SOHO China co-founders Zhang Xin and Pan Shiyi was quantified at ~RMB 2.6B (~$390M), roughly 4x their remaining SOHO China equity stake.",
+      "sources": [
+        "Business Times Singapore (2026-12-29)",
+        "The Edge Malaysia (2026-12-29)"
       ]
     }
   ],

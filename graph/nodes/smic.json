@@ -4,7 +4,7 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "plain_english_explainer": "SMIC is China's largest state-backed contract semiconductor foundry, responsible for fabricating advanced logic chips for domestic designers cut off from Taiwan's TSMC. It matters because SMIC's ability to squeeze 5nm-class output out of older Deep Ultraviolet (DUV) lithography machines sets the physical volume ceiling for China's domestic AI accelerators.",
   "summary": "2026-12-28: SMIC (0981.HK) plunged -5.59% 1D (-17.01% 1W, -34.36% 3M) to HK$41.58 in an offshore HK tech rout (3033.HK -3.44%, Xiaomi -5.08%, Baidu -4.19%) as US S.6088 chip curbs become law Jan 1, 2027 (CONFIRMED_ACTION).",
   "current": {
@@ -20,14 +20,15 @@
     "domestic_duv_bottleneck": "SemiAnalysis (Dec 24, REPORTED): Yuliangsheng immersion DUV output stalled at ~5 units vs 12 target",
     "stock_0981_hk": "HK$44.04 (-0.99% 1D, -12.10% 1W, -30.97% 3M as of 2026-12-24)",
     "s6088_servicing_risk": "US S.6088 / MATCH Act threatens ASML DUV Installed Base Management servicing for Chinese fabs",
-    "hk_share_price": "HK$41.58 (-5.59% 1D, -17.01% 1W, -34.36% 3M on 2026-12-28)"
+    "hk_share_price": "HK$41.58 (-5.59% 1D, -17.01% 1W, -34.36% 3M on 2026-12-28)",
+    "hk_price_0981": "HK$42.12 (+1.30% 1D, -14.36% 1W, -21.12% 1M)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "huawei-ascend-ecosystem",
       "type": "foundry_ceiling",
-      "weight": 7.33,
+      "weight": 7.21,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -65,6 +66,17 @@
       "sources": [
         "market-data.json (2026-12-24)",
         "SCMP / BigGo citing SemiAnalysis (2026-12-24)"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "US Export Controls Modernization Act's MATCH Act maintenance ban on installed immersion DUV tools (<=28nm) at SMIC/Hua Hong and remote-access TPP caps hit Jan 1; 0981.HK bounced +1.30% 1D on CXMT delisting while Tencent disclosed RMB 2.16B ($322M) Enflame AI-chip purchases (86.17% of Enflame sales) and Alkaidsemi jumped +94.3% on HK IPO.",
+      "sources": [
+        "SCMP (2026-12-28/29)",
+        "Caixin Global (2026-12-29)",
+        "market-data.json (2026-12-29)"
       ]
     }
   ],

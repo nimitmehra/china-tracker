@@ -5,7 +5,7 @@
   "camp_b": "17.2% youth unemployment across 12.7M graduates, sub-8M births, wage compression, and cascading elite purges erode quiet legitimacy and cadre initiative",
   "current_lean": "leaning_b",
   "confidence": "medium",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "summary": "Weekly audit (Dec 26) maintains leaning_b: the Harbin diseased-pork scandal (60 detentions, 5 officials under liuzhi, censorship backlash), STA's RMB 160B+ offshore-trust tax hunt, CCDI expulsions (Yi Lianhong, Hu Henghua), the fatal Yuncheng chemical blast, Shanghai ride-hailing cap backlash, and pre-LNY labor-advocate sentencing outweigh 30 central rule-of-law measures banning 'deep-sea fishing' fines, Xi's Gansu quake winter-resettlement PSC order, WHO-confirmed Urumqi MERS containment (367 contacts negative), and 478 Myawaddy scam-suspect repatriations.",
   "evidence_for_a": [
     {
@@ -84,6 +84,11 @@
       "date": "2026-12-28",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "NPCSC opened first reading of 81-article Draft AI Law and third reading of revised Banking Supervision Law."
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "Shaanxi prosecutors paid RMB 760,347 state compensation and apologized after villager Zhang Heng's self-defense acquittal in illegal-demolition clash; NIA expanded HK/Macau talent-endorsement visas nationwide."
     }
   ],
   "evidence_for_b": [
@@ -226,6 +231,11 @@
       "date": "2026-12-28",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "Triple anti-graft wave hit provincial/R&D elites (Sun Shaocheng indicted, Ren Zhufeng probed, NSFC's Yan Jinding dismissed)."
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "SPP announced bribery indictment of former NDRC Secretary-General Wu Hao, extending year-end anti-graft sweeps into China's core economic planner."
     }
   ],
   "falsifiers": {

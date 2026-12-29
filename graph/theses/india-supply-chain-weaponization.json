@@ -5,7 +5,7 @@
   "camp_b": "Commercial interdependence keeps trade flowing ($105.93B 9M-2026 deficit) while tactical border/flight normalization stabilizes bilateral business",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-29",
   "summary": "Weekly audit (Dec 26) maintains leaning_a: Nov rare-earth magnet exports to Japan plunged -34.5% MoM as He Lifeng tied permits to Tokyo's politics, India's China trade deficit topped $106B, and MNRE held firm on its Dec 31 ALMM List-II solar-cell cutoff—even as the Busan truce pushed the Jan 10 rare-earth cliff to July 10, 2027, DPIIT eased land-border FDI rules (<=49% in electronics/batteries/solar/rare-earths), and India levied 5-year ADD on Chinese PCB drills and mobile covers.",
   "evidence_for_a": [
     {
@@ -92,7 +92,12 @@
         "Economic Times (2026-12)"
       ]
     },
-    "2026-12-27 [CONFIRMED_ACTION]: MIIT published nationwide rare-earth quota penalties (up to 10x fines & mandatory shutdowns >30% over quota) under Decree No. 785, sealing gray-channel leaks ahead of 2027 cliffs."
+    "2026-12-27 [CONFIRMED_ACTION]: MIIT published nationwide rare-earth quota penalties (up to 10x fines & mandatory shutdowns >30% over quota) under Decree No. 785, sealing gray-channel leaks ahead of 2027 cliffs.",
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "Official figures cited in Indian Parliament Dec 29 put FY26 bilateral merchandise trade deficit with China at $112.16B ($452.66B over 5 years) amid upstream machinery export-control warnings."
+    }
   ],
   "evidence_for_b": [
     {
@@ -175,7 +180,12 @@
         "The Hindu (2026-12-24)"
       ]
     },
-    "2026-12-25 (CONFIRMED_ACTION): India's MoF notified 5-year anti-dumping duties on Chinese 3.175 mm PCB drills (17% CIF) and mobile covers ($72/1,000 pcs) with third-country anti-circumvention clauses."
+    "2026-12-25 (CONFIRMED_ACTION): India's MoF notified 5-year anti-dumping duties on Chinese 3.175 mm PCB drills (17% CIF) and mobile covers ($72/1,000 pcs) with third-country anti-circumvention clauses.",
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "India resumed standard e-B1 business visas for Chinese nationals (first since Feb 2020) as 300+ Chinese suppliers opened Mumbai's 9th China Machinex Expo."
+    }
   ],
   "falsifiers": {
     "favors_a_if": [

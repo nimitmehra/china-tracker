@@ -1,0 +1,50 @@
+{
+  "id": "pak-sbas-beidou-augmentation",
+  "name": "Pakistan Space-Based Augmentation System (Pak-SBAS / BeiDou)",
+  "type": "infrastructure_tech",
+  "cluster": "sasia_influence",
+  "created": "2026-12-29",
+  "last_updated": "2026-12-29",
+  "plain_english_explainer": "Pak-SBAS is a Chinese-built satellite-navigation correction network hosted on Pakistan's PakSat-MM1 satellite that fuses China's BeiDou with US GPS to refine positioning from several metres down to 39 centimetres. Built by state-owned Space Star Technology (a CASC unit), it upgrades Pakistan's civil aviation while providing dual-use precision navigation that deepens Islamabad's reliance on Beijing's space stack.",
+  "summary": "Space Star Technology confirmed Dec 29 that China-built Pak-SBAS achieved 0.39m horizontal and 0.85m vertical accuracy (and <0.15m authorized BeiDou PPP) over a 90-day evaluation, drawing Indian air-dominance concern.",
+  "current": {
+    "horizontal_accuracy_m": 0.39,
+    "vertical_accuracy_m": 0.85,
+    "beidou_ppp_m": "<0.15",
+    "host_satellite": "PakSat-MM1"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "cpec-2-0",
+      "type": "strategic_tech_lockin",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-29",
+      "activation_count": 1,
+      "context": "Space Star Technology's 0.39m Pak-SBAS (BeiDou+GPS) locks Pakistan deeper into China's dual-use space/navigation stack alongside CPEC 2.0."
+    },
+    {
+      "to": "shenzhou-24-suparco",
+      "type": "aerospace_cooperation",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-29",
+      "activation_count": 1,
+      "context": "Extends China-Pakistan orbital cooperation from human spaceflight/PakSat-MM1 into sub-metre navigation augmentation."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Chinese SOE Space Star Technology 90-day evaluation confirmed Pak-SBAS reached 0.39m horizontal and 0.85m vertical positioning accuracy fusing BeiDou+GPS; Indian press flagged air-dominance risks.",
+      "sources": [
+        "SCMP (2026-12-29)",
+        "The Tribune (2026-12-29)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

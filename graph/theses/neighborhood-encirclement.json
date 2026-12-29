@@ -5,7 +5,7 @@
   "camp_b": "Local sovereignty politics, IMF debt guardrails, active civil war in Myanmar, and Indian counter-diplomacy sharply cap Beijing's durable control",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "summary": "Weekly audit (Dec 26) maintains balanced: Bangladesh's $2.3B G2G J-10CE fighter contract, record $271.8B (+33.4%) 11M26 Russia–China trade, the 6-month Busan truce extension, Geely's 75% Ghent hub, and Deep Sea No. 1's central IOR survey are counterbalanced by Japan's record ¥151.7T FY2027 budget (¥13.4T defense + ¥370B Minamitori rare-earth push), Taiwan's 2028 Chinese drone-part ban and 214k reservist overhaul, the EU's €1.91B TikTok fine and WTO dairy dispute, and ROK alarm over Goguryeo–Balhae institutes.",
   "evidence_for_a": [
     {
@@ -136,6 +136,11 @@
       "date": "2026-12-28",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "Guilin 5th LMC summit adopted Guilin Declaration & 9 MLC 2.0 pacts with Myanmar's Min Aung Hlaing; Hasina's blocked Dec 28 return deepened Dhaka-Delhi rift while Beijing stayed silent; ROK overtook Japan in Chinese tourists (6.57M)."
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "Pak-SBAS achieved 0.39m accuracy; China MOFA's 'non-interference' posture insulated J-10CE ties amid Dhaka-Delhi Hasina friction as SAIC/MG shipped Pakistan-assembled cars to Bangladesh; Li Qiang pledged 'mutual trust' with Myanmar's junta."
     }
   ],
   "evidence_for_b": [
@@ -290,6 +295,11 @@
       "date": "2026-12-28",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "Taiwan NSB dismantled all 47 unauthorized GEODNET antennas over BeiDou risks and Cabinet advanced 10-yr Anti-Infiltration Act amendments; US imports from Taiwan ($293.3B) surpassed China ($289.5B) through Oct 2026."
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "Japan set Feb 27, 2027 H3 launch for its first military Space Domain Awareness satellite tracking Chinese/Russian orbital threats; Indian Amb. Doraiswami pitched BRICS cooperation alongside e-B1 visa resumption."
     }
   ],
   "falsifiers": {

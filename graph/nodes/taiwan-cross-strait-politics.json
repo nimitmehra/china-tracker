@@ -4,7 +4,7 @@
   "type": "arena",
   "cluster": "wider_world",
   "created": "2026-11-29",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "plain_english_explainer": "Taiwan's domestic electoral balance between the independence-leaning Democratic Progressive Party (DPP) and the Beijing-friendly Kuomintang (KMT) directly shapes Beijing's cross-strait coercion versus United Front outreach. It matters because local mayoral races serve as a mid-term referendum ahead of the 2028 presidential election, while energy votes determine Taiwan's resilience against a potential PLA blockade.",
   "summary": "2026-12-28: Taipei MOFA rebuked Trump's 'China (Taiwan!)' post ('Taiwan is Taiwan') amid DPP-KMT friction; US imports from Taiwan ($293.3B) surpassed China ($289.5B) through Oct 2026 (34-yr first); Taiwan NSB removed 47 GEODNET antennas and Cabinet advanced Anti-Infiltration Act amendments (CONFIRMED_ACTION).",
   "current": {
@@ -20,17 +20,15 @@
     {
       "condition": "Beijing announces new cross-strait trade/ECFA tariff suspensions or large-scale Joint Sword encirclement drills explicitly tied to Taiwan's post-election political trajectory",
       "status": "watching",
-      "last_checked": "2026-12-28",
-      "note_2026-12-26": "WATCHING (POLICY/POLITICAL DELTA): No ECFA suspensions or Joint Sword drills; Taipei banned Chinese drone parts by 2028, doubled 2027 reservists to 214k, and Chiang Wan-an exited 2028 KMT polls (CONFIRMED_ACTION).",
-      "note_2026-12-27": "WATCHING (DIPLOMATIC DELTA): No ECFA suspensions or Joint Sword drills; Honduras completed Taipei-ties review, Taipei rebuked São Tomé, and Lai leads 2028 polls (CONFIRMED_ACTION).",
-      "note_2026-12-28": "WATCHING (ACTIVE DIPLOMATIC DELTA): No ECFA suspensions or Joint Sword drills; Trump 'China (Taiwan!)' post triggered MOFA rebuke, NSB removed 47 GEODNET antennas, and Cabinet advanced Anti-Infiltration bill (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-29",
+      "note_2026-12-29": "WATCHING (INTERNAL DELTA): No ECFA suspensions or Joint Sword drills; New Taipei prosecutors raided KMT Legislator Cheng Cheng-chien in defense-bribery probe and DPP sued KMT Taipei Mayor Chiang Wan-an's city gov (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "nvidia-china-corridor",
       "type": "enforces",
-      "weight": 3.52,
+      "weight": 3.47,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -39,7 +37,7 @@
     {
       "to": "luzon-strait-bashi-channel",
       "type": "blockade_resilience",
-      "weight": 1.85,
+      "weight": 1.82,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -48,7 +46,7 @@
     {
       "to": "china-maritime-militia",
       "type": "gray_zone_quarantine",
-      "weight": 1.57,
+      "weight": 1.54,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -56,17 +54,6 @@
     }
   ],
   "recent_signals": [
-    {
-      "date": "2026-12-28",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "Taipei MOFA rebuked Trump's 'China (Taiwan!)' post; NSB removed 47 GEODNET antennas over BeiDou targeting risks; Cabinet advanced 10-yr Anti-Infiltration Act amendments.",
-      "sources": [
-        "Focus Taiwan (2026-12-28)",
-        "Taipei Times (2026-12-28)",
-        "Reuters (2026-12-28)"
-      ]
-    },
     {
       "date": "2026-12-27",
       "epistemic": "CONFIRMED_ACTION",
@@ -87,6 +74,16 @@
         "Taipei Times (2026-12-25)",
         "SCMP (2026-12-26)",
         "Taiwan News / ICRT (2026-12-26)"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "New Taipei prosecutors raided KMT Legislator Cheng Cheng-chien in defense-procurement bribery probe (NT$280k bail, travel ban); DPP sued KMT Taipei Mayor Chiang Wan-an's city government over campaign song.",
+      "sources": [
+        "Taipei Times (2026-12-28)",
+        "Taiwan News (2026-12-28)"
       ]
     }
   ],

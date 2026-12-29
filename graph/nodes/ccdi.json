@@ -4,7 +4,7 @@
   "type": "institution",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "plain_english_explainer": "The Chinese Communist Party's powerful internal anti-corruption and political-loyalty watchdog, operating outside the regular court system to detain and investigate Party officials. Its standard phrase—\"suspected serious violations of discipline and law\"—serves as the definitive public signal that a senior official's political career is over.",
   "summary": "2026-12-28: Triple anti-graft wave hit provincial and R&D elites: former Inner Mongolia Party Chief Sun Shaocheng indicted for bribery, former Jiangxi Exec Vice Gov Ren Zhufeng probed by CCDI, and NSFC science-grant official Yan Jinding dismissed (CONFIRMED_ACTION).",
   "current": {
@@ -55,6 +55,16 @@
       "sources": [
         "China Daily (2026-12-22)",
         "Economic Times (2026-12-22)"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "SPP announced Henan prosecutors indicted former NDRC Secretary-General Wu Hao on bribery charges tied to project approvals and stock-listing reviews, extending year-end anti-graft sweeps into China's top economic planner.",
+      "sources": [
+        "Lianhe Zaobao (2026-12-29)",
+        "Caixin Global (2026-12-29)"
       ]
     }
   ],

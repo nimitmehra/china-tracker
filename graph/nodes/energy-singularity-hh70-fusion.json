@@ -4,7 +4,7 @@
   "type": "company",
   "cluster": "hardtech_space",
   "importance": "high",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-29",
   "plain_english_explainer": "Energy Singularity is a Shanghai-based private commercial nuclear-fusion startup building compact donut-shaped reactors (tokamaks) using all-high-temperature superconducting (all-HTS) magnets. Unlike legacy state-run fusion labs, it leverages China's private superconducting-magnet supply chain to rapidly iterate toward net-energy reactors (HH170).",
   "summary": "On Dec 11, 2026, Energy Singularity sustained steady-state plasma in its HH70 all-HTS tokamak for 19,835 seconds (~5.5 hours), breaking Japan's 23-year-old TRIAM-1M world record (18,974s) — the first private firm to hold the record. While run at ~10M C (below ignition), it validates China's private HTS magnet endurance ahead of HH170.",
   "current": {
@@ -16,7 +16,7 @@
     {
       "to": "china-unified-green-power-market",
       "type": "supports",
-      "weight": 2.34,
+      "weight": 2.3,
       "directness": 2,
       "last_activated": "2026-12-13",
       "activation_count": 2,
@@ -34,6 +34,17 @@
         "Pandaily (2026-12-12)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Disclosures showed 48 Chinese fusion startups closed 77 financing rounds in 11M26, Lanshi Heavy Equipment hit 2nd straight limit-up Dec 29, and Lianyungang broke ground Dec 27 on a hybrid nuclear-chemical heating project; separately NMPA approved Kelun-Biotech's lunbotinib (first domestic selective RET lung-cancer drug).",
+      "sources": [
+        "BigGo Finance (2026-12-29)",
+        "Interesting Engineering (2026-12-27)",
+        "BioPharma APAC (2026-12-28)"
+      ]
     }
   ],
   "active_triggers": []
