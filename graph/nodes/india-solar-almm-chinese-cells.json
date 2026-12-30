@@ -4,22 +4,24 @@
   "type": "supply_chain_chokepoint",
   "cluster": "india_direct",
   "created": "2026-12-14",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-30",
   "plain_english_explainer": "India's Approved List of Models and Manufacturers (ALMM List-II) is a domestic-sourcing mandate enforced by the Ministry of New and Renewable Energy (MNRE) whose exemption for imported (mostly Chinese) solar cells expires December 31, 2026. Because India has ~135–235 GW of module assembly capacity but only ~23.7–49 GW of domestic cell capacity (~3.7 GW open-market), the cliff exposes the upstream 'missing middle' in India's solar decoupling from China.",
-  "summary": "2026-12-24: India's MNRE ruled out a blanket extension past the Dec 31, 2026 ALMM List-II domestic solar-cell cutoff (case-by-case relief only), while DPIIT eased indirect China-linked FDI disclosures (25 to 17 fields, 60-day cap for <=49% stakes) (CONFIRMED_ACTION).",
+  "summary": "MNRE held firm on its Jan 1, 2027 ALMM List-II domestic solar-cell mandate while the Finance Ministry left DGTR's 23%-30% ADD unnotified; Lok Sabha flagged Chinese NTBs at WTO and a $112.16B FY26 deficit despite drops in steel (-34%) and bulk-drug (-4.5%) imports (CONFIRMED_ACTION).",
   "current": {
     "status": "Dec 31, 2026 imported-cell exemption cliff pending; REMAI seeking 1-year extension to Dec 31, 2027; MNRE resisting",
     "module_capacity_gw": "135-235 GW",
     "domestic_cell_capacity_gw": "23.7-49 GW (~3.7 GW open-market)",
     "almm_cutoff": "MNRE ruled out blanket extension past 2026-12-31 (case-by-case relief only)",
-    "dpiit_fdi_sop": "Disclosures cut 25->17; 60-day cap for <=49% stakes in solar/batteries/electronics/rare-earths"
+    "dpiit_fdi_sop": "Disclosures cut 25->17; 60-day cap for <=49% stakes in solar/batteries/electronics/rare-earths",
+    "almm_list2_jan1": "Holding firm Jan 1, 2027; DGTR 23%-30% ADD still unnotified by MoF",
+    "fy26_trade_deficit": "$112.16B (exports +36% YoY; Chinese steel -34%, bulk drugs -4.5%)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "upstream_dependency_pinch",
-      "weight": 1.95,
+      "weight": 1.91,
       "directness": 1,
       "last_activated": "2026-12-14",
       "activation_count": 1,
@@ -57,6 +59,17 @@
         "Livemint / Business Standard (2026-12-14)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "MNRE held Jan 1 ALMM List-II solar-cell mandate without MoF ADD notification; Lok Sabha flagged Chinese NTBs at WTO and $112.16B FY26 deficit alongside steel (-34%) and API (-4.5%) import drops.",
+      "sources": [
+        "Times of India (2026-12-29)",
+        "Economic Times (2026-12-30)",
+        "CNBC TV18 (2026-12-29)"
+      ]
     }
   ]
 }

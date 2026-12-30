@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,24 +13,24 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-29",
-      "brief_appearances_14d": 32,
+      "last_seen": "2026-12-30",
+      "brief_appearances_14d": 33,
       "urgency": "high",
       "summary": "MAC barred Shanghai TAO leaders ahead of Dec 16 Twin-City Forum; Taiwan Democracy Foundation tightened >NT$1M grant vetting over KMT Chair Cheng Li-wun's China-trip bid amid KMT 'red, not blue' revolt (CONFIRMED_ACTION).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race.",
-      "latest_development": "New Taipei prosecutors raided KMT Legislator Cheng Cheng-chien in defense-procurement bribery probe; DPP sued KMT Taipei Mayor Chiang Wan-an's city gov over campaign song (CONFIRMED_ACTION)."
+      "latest_development": "Lai Ching-te ('Taiwan is Taiwan') rebuked Trump's 'made in China (Taiwan!)' remark (Dec 29) as China's TAO accused DPP of 'betraying' chipmakers over US chip curbs (Dec 30)."
     },
     {
       "id": "iran-us-conflict-china-oil-sanctions",
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-29",
-      "brief_appearances_14d": 30,
+      "last_seen": "2026-12-30",
+      "brief_appearances_14d": 31,
       "urgency": "high",
       "summary": "US Treasury Sec. Bessent declared Dec 12 the naval blockade halted Iranian crude exports to China (corroborated by Iran International: loadings stopped post-Oct, non-oil trade -70% YoY); Brent plunged -7.92% 1D to $83.04/bbl as Iran's president signaled readiness to end the war (CONFIRMED_ACTION).",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions.",
-      "latest_development": "Iran dismissed Vance/Bessent direct-talks overture as 'psychological warfare' demanding blockade/sanctions lift, while ROK parliament voted 215-19 to expand Cheonghae naval unit near Hormuz (CONFIRMED_ACTION)."
+      "latest_development": "US naval blockade & shadow-banking sanctions around Hormuz continue depressing China's Iranian crude imports as Brent (-3.58%) retreated from Dec 28 tanker-attack spikes."
     },
     {
       "id": "china-antitrust-foreign-mncs",
@@ -48,12 +48,12 @@
       "title": "Kim Jong-un First Formal State Visit to China (Nov 30–Dec 3)",
       "status": "event_section",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-28",
-      "brief_appearances_14d": 19,
+      "last_seen": "2026-12-30",
+      "brief_appearances_14d": 20,
       "urgency": "high",
       "summary": "Daily NK (Dec 12) reported a Dandong rush for border-resident IDs (RMB 8,000/day duty-free trade) post-Kim visit while NK News (Dec 11) spotted two KPA attachés inspecting aero-engine hardware at Zhuhai Airshow (REPORTED).",
       "china_angle": "Tests Beijing's effort to reassert diplomatic leverage over Pyongyang amid deepening DPRK-Russia alignment ahead of 2027 US-China talks.",
-      "latest_development": "Kim Jong Un opened Bukpo Taesan border ski resort in Samjiyon targeting Chinese and Russian tourists for hard currency despite UN sanctions (CONFIRMED_ACTION)."
+      "latest_development": "Kim Jong Un's Dec 30 SPA speech slammed US Cuba strikes, put 2 new ICBM units on Jan 2027 combat alert, backed Russia's war, and called China ties DPRK's 'foremost strategic task.'"
     },
     {
       "id": "mv-star-line-bay-of-bengal-proliferation",
@@ -945,12 +945,12 @@
       "title": "Bangladesh Benapole Border Lockdown Ahead of Hasina's Dec 28 Return",
       "status": "event_section",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-29",
-      "brief_appearances_14d": 2,
+      "last_seen": "2026-12-30",
+      "brief_appearances_14d": 3,
       "urgency": "high",
       "summary": "Bangladesh's chief prosecutor vowed immediate arrest if ousted PM Sheikh Hasina attempts her Dec 28 return via Benapole; BGB/BSF locked down the border and Dhaka restricted airport entry while Beijing stayed silent to protect its $2.3B J-10CE deal (CONFIRMED_ACTION).",
       "china_angle": "India–Bangladesh border friction strengthens Beijing's defense and BRI leverage in Dhaka.",
-      "latest_development": "Dhaka accused India of facilitating a 'carefully staged' Dec 28 Hasina border return; China MOFA Mao Ning urged stability under 'non-interference' while Pakistan-assembled SAIC/MG cars shipped to Bangladesh (CONFIRMED_ACTION)."
+      "latest_development": "Dhaka launched nationwide crackdown after Hasina's failed return (10 dead) while RANCON planned a 10-car MG (SAIC) assembly trial with China/Pakistan kits."
     },
     {
       "id": "hamilton-china-tour-block",
@@ -993,24 +993,24 @@
       "title": "AI-Assisted Cyberattacks Breach 50+ Chinese Payment Providers",
       "status": "event_section",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-30",
+      "brief_appearances_14d": 2,
       "urgency": "high",
       "summary": "AI-assisted hackers breached settlement accounts at 50+ mainland payment providers and corporates via Kingdee/Yonyou ERP-to-bank links on Dec 24, triggering PBOC alerts and 2027 bank cybersecurity budget hikes (CONFIRMED_ACTION).",
       "china_angle": "Mainland China's first major disclosed AI-driven attack on corporate banking rails exposes systemic fintech middleware vulnerabilities.",
-      "latest_development": "PBOC issued urgent warnings, Kingdee advised pausing direct bank links, and Reuters reported Dec 28 that Chinese banks are hiking 2027 cyber budgets (CONFIRMED_ACTION)."
+      "latest_development": "AI attacks hit ERP systems at 50+ Chinese payment firms; MiniMax disclosed red-team breaches and HKMA launched a 2027 'AI vs AI' sandbox track."
     },
     {
       "id": "us-havana-strike-china-cuba",
       "title": "US Precision Strike on Havana Military Shipyard Tests Beijing's Cuba Shield",
       "status": "event_section",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-29",
-      "brief_appearances_14d": 2,
+      "last_seen": "2026-12-30",
+      "brief_appearances_14d": 3,
       "urgency": "high",
       "summary": "Trump announced a Dec 28 US precision strike destroying a Havana military facility/naval shipyard tied to offensive drones and missiles, following US sanctions on Chinese firms cooperating with Cuba (CONFIRMED_ACTION).",
       "china_angle": "Directly tests Beijing's diplomatic and economic backing for Havana after US pressure in Venezuela.",
-      "latest_development": "FM Wang Yi condemned Dec 28 US Havana strike and joined Russia in forcing UNSC emergency briefing while hailing 'historic' 2026 US-China ties; analysts ID'd $200 Chinese Skywalker X8 foam drone kit in Pentagon imagery (CONFIRMED_ACTION)."
+      "latest_development": "Air China cancelled sole Beijing-Madrid-Havana flight CA865 on Dec 29-30 citing airspace risks."
     },
     {
       "id": "china-ndrc-crypto-supply-chain-ban",
@@ -1035,6 +1035,28 @@
       "summary": "Chinese SOE Space Star Technology confirmed 0.39m horizontal and 0.85m vertical accuracy for Pakistan's Pak-SBAS satellite augmentation system (fusing BeiDou+GPS on PakSat-MM1), drawing Indian air-dominance concern (CONFIRMED_ACTION).",
       "china_angle": "Deepens Islamabad's dual-use aerospace lock-in to China's BeiDou stack amid India-Pakistan rivalry.",
       "latest_development": "90-day evaluation published Dec 29 showing 0.39m horizontal accuracy and <0.15m authorized BeiDou PPP (CONFIRMED_ACTION)."
+    },
+    {
+      "id": "mongolia-10th-bogd-china",
+      "title": "Mongolia 10th Bogd Enthronement & Beijing Warning",
+      "status": "watching",
+      "urgency": "medium",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "brief_appearances_14d": 1,
+      "china_angle": "Gandantegchinlen Monastery enthroned the Dalai Lama-recognized 10th Bogd on Dec 29 Independence Day without officials present; China's MOFA warned Ulaanbaatar to oppose 'the Dalai Lama clique.'",
+      "latest_development": "Dec 29 enthronement triggered immediate Beijing MOFA warning; watch for quiet Chinese coal-border slowdowns in early 2027."
+    },
+    {
+      "id": "maldives-china-india-friction",
+      "title": "India-Maldives Chennai Airport Detention Row Over China",
+      "status": "watching",
+      "urgency": "medium",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "brief_appearances_14d": 1,
+      "china_angle": "Maldivian President Muizzu's aide alleged 6-hour Chennai detention and questioning over 'promoting China,' risking renewed Malé-New Delhi friction.",
+      "latest_development": "Indian MEA is reviewing the Dec 27 Chennai entry denial while Indian sources cited visa irregularities."
     }
   ]
 }

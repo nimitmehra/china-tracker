@@ -4,22 +4,16 @@
   "type": "macro_pillar",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "plain_english_explainer": "Chinese Government Bonds are Beijing's sovereign debt benchmarks and serve as the cleanest real-time gauge of domestic deflation expectations, while Local Government Financing Vehicles (LGFVs) are off-balance-sheet municipal borrowing arms used to fund infrastructure. Beijing's multi-year program swapping opaque LGFV debt into official municipal bonds lowers systemic default risk but channels cautious banks and insurers heavily into long-dated sovereign bonds.",
-  "summary": "2026-12-28: 10Y CGB held ~1.56% (-347 bps vs US 10Y 5.028%) and 30Y CGB 1.97%-1.99% post-PBOC warning; Jan-Nov infrastructure fell -6% YoY (FAI -8.9%) on LGFV curbs and inbound FDI fell -4.6% YoY (high-tech +26.5%) as MoF pivoted 2027 fiscal policy to 'Six Networks' (CONFIRMED_ACTION).",
+  "summary": "10Y CGB held 1.55% (+1 bp; 30Y 1.91%) on Dec 30 (-351 bps vs US 10Y 5.064%), while buyer commodities split (Copper +2.45%, BDRY +6.87%; Brent -3.58%, NatGas -11.56%, Aluminum -3.54%) and Fitch/Nikkei flagged 4.4% 2027 GDP consensus ahead of Dec 31 NBS PMI (CONFIRMED_ACTION).",
   "current": {
-    "lpr_1y_5y": "3.00% / 3.50% (19th hold)",
-    "iron_ore_dalian": "619–628.5 CNY/t (SGX $84.90–$88.81/t; 3rd weekly loss)",
-    "bdry_etf": "$14.86 (+0.20% 1D, +17.47% 1M; SCFI 3,812.91 on 2026-12-24/25)",
-    "cgb_10y_yield": "1.53%-1.56% (-348 to -351 bps vs US 10Y 5.036%)",
-    "mof_2027_pledge": "Faster, household-focused 2027 fiscal expansion (pensions, childcare, local transfers, hidden-debt swaps)",
-    "central_soe_assets": "Topped RMB 100 trillion ($14.9T) for the first time (SASAC, Dec 24)",
-    "pboc_q4_mpc": "Explicit equity stabilization backstop + first warning against 'irrational' bond trading (Dec 25)",
-    "q1_2027_local_bonds": "~RMB 1.30T planned Q1 front-loading (led by Qingdao RMB 11.26B Jan 4)",
-    "cgb_10y": "~1.56% (-347 bps vs US 10Y 5.028% on 2026-12-28)",
-    "cgb_30y": "1.97%-1.99% (2026-12-28)",
-    "macro_drag": "Jan-Nov infra -6% YoY (FAI -8.9%); Jan-Nov FDI -4.6% YoY (RMB 661.63B, high-tech +26.5%)",
-    "futures_cgb_collateral": "0% margin fee, 90% haircut (up from 80%) eff. 2026-12-29"
+    "cgb_30y_yield": "1.91% (-2 bps on 2026-12-30)",
+    "copper_hg_f": "$5.5095 (+2.45% 1D on Shanghai tightness)",
+    "brent_bz_f": "$86.17 (-3.58% 1D, -8.23% 1W)",
+    "aluminum_ali_f": "$2,575.50 (-3.54% 1D, -9.72% 1W)",
+    "bdry_dry_bulk": "$15.40 (+6.87% 1D, +19.94% 1M)",
+    "gdp_2027_consensus": "4.4% (Fitch/Nikkei, REPORTED)"
   },
   "active_triggers": [
     {
@@ -32,15 +26,15 @@
         "anti-involution-campaign"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-29",
-      "note_2026-12-29": "ACTIVE (UNCHANGED ON <1.50% BREACH): 10Y CGB held 1.53%-1.56% (-348 to -351 bps vs US 10Y 5.036%); 5 futures exchanges cut CGB margin fees to 0% and raised collateral ratio to 90% eff. Dec 29; CSRC proposed 11 rating-agency deregistration triggers (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-30",
+      "note_2026-12-30": "ACTIVE (UNCHANGED ON <1.50% BREACH): 10Y CGB held 1.55% (+1 bp; 30Y 1.91%, -351 bps vs US 10Y 5.064%); Copper +2.45%, BDRY +6.87%, Brent -3.58%, NatGas -11.56%, Aluminum -3.54% (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "peoples-bank-of-china",
       "type": "yield_gap_easing_constraint",
-      "weight": 4.76,
+      "weight": 4.68,
       "directness": 1,
       "last_activated": "2026-12-26",
       "activation_count": 2,
@@ -49,7 +43,7 @@
     {
       "to": "zhuhai-huafa-group",
       "type": "credit_contagion",
-      "weight": 4.03,
+      "weight": 3.96,
       "directness": 1,
       "last_activated": "2026-12-16",
       "activation_count": 2,
@@ -58,7 +52,7 @@
     {
       "to": "cmrg-iron-ore-leverage",
       "type": "deflation_liquidity_divergence",
-      "weight": 3.33,
+      "weight": 3.28,
       "directness": 2,
       "last_activated": "2026-12-11",
       "activation_count": 3,
@@ -66,17 +60,6 @@
     }
   ],
   "recent_signals": [
-    {
-      "date": "2026-12-26",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "PBOC Q4 MPC warned against 'irrational' bond buying and upgraded equity backstop; 10Y CGB held 1.54%–1.56% as provinces unveiled ~RMB 1.30T Q1 local bond plans.",
-      "sources": [
-        "PBOC / CFETS / ChinaMoney (2026-12-25)",
-        "Caixin Global (2026-12-25)",
-        "Lianhe Zaobao (2026-12-25)"
-      ]
-    },
     {
       "date": "2026-12-29",
       "epistemic": "CONFIRMED_ACTION",
@@ -95,6 +78,17 @@
       "summary": "Rhodium Group estimated China's actual 2026 real GDP growth at ~0.5% (vs. official ~4.6%) and forecast -0.5% to +0.5% in 2027 without early household demand stimulus.",
       "sources": [
         "Rhodium Group (2026-12-28)"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "10Y CGB held 1.55% (-351 bps vs US 10Y 5.064%); Copper (+2.45%) and BDRY (+6.87%) rallied while Brent (-3.58%), NatGas (-11.56%), and Aluminum (-3.54%) slid; Fitch/Nikkei flagged 4.4% 2027 GDP consensus (REPORTED).",
+      "sources": [
+        "market-data.json (2026-12-30)",
+        "Trading Economics (2026-12-30)",
+        "SHMET / SunSirs (2026-12-30)"
       ]
     }
   ],

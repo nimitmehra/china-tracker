@@ -5,7 +5,7 @@
   "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "summary": "Weekly audit (Dec 26) maintains leaning_a: DeepSeek V4.1-Flash hybrid Nvidia+Ascend training (3.57x AI-written kernels), Kimi K3.2 Flash (-85–88% API cut), MiniMax M4 + 4 EDA partners, and the 38-nation WAICO launch preserve domestic momentum—though US S.6088 (Export Controls Modernization Act, Trump signature confirmed), Singapore CDSA charges on Megaspeed, US AI training-data vendor exits (SourceX/Mercor/Surge AI), ByteDance Seed chief Wu Yonghui's resignation, and the EU's €1.91B TikTok DSA fine sharply tighten external walls.",
   "evidence_for_a": [
     {
@@ -169,7 +169,8 @@
       "date": "2026-12-29",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "Pentagon removed CXMT from Section 1260H blacklist 'without prejudice'; Tencent bought RMB 2.16B ($322M) of Enflame AI chips (86.17% of sales); Moore Threads unveiled MTT S6000/100k-GPU blueprint; Alkaidsemi jumped +94.3% on HK IPO; CNSA logged record 99 space launches (66 commercial)."
-    }
+    },
+    "2026-12-30: Huawei topped RMB 1T 2026 revenue with Ascend 950/Atlas 950 at scale; Horizon Robotics overtook Nvidia (29.6% vs 18.8%) in China NEV ADAS chips; HKEX chip IPOs CVA (+107%) & XTX (+60-103%) surged (CONFIRMED_ACTION)."
   ],
   "evidence_for_b": [
     {

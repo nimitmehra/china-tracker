@@ -4,20 +4,16 @@
   "type": "commodity_chokepoint",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "plain_english_explainer": "China's Ministry of Commerce (MOFCOM) administers dual-use export licensing and bans over critical minerals—including rare earths, gallium, germanium, antimony, and graphite—where China dominates global refining and processing. By alternating between tight restrictions and short tactical pauses, MOFCOM uses supply-chain chokepoints as bilateral bargaining leverage while destabilizing the financing economics of rival Western mining projects.",
-  "summary": "2026-12-28: Jan 27, 2027 US-pause cliff intact as MOFCOM weighs retaliation against US S.6088; China Northern Rare Earth's parent announced RMB 600M-1.2B stake hike Dec 28 and GACC No. 167/168 enforce full-chain steel export compliance Jan 1 (CONFIRMED_ACTION).",
+  "summary": "SMM echoed a 45% YoY drop in China's rare-earth exports to Japan (REPORTED) amid tight MOFCOM dual-use licensing ahead of the Jan 27, 2027 US pause cliff, while lithium carbonate (RMB 87k-89k/t) and polysilicon (RMB 31k-38k/t) closed 2026 at cycle lows (CONFIRMED_ACTION).",
   "current": {
-    "japan_gallium_fines": "Shin-Etsu Changting (RMB 445M) + Ganzhou Santoku (RMB 73.55M) fined ~$77.3M total for unlicensed gallium exports (Dec 24)",
-    "magnet_exports_2026": "+14% YoY per SMM (Dec 22) despite targeted licensing friction",
-    "us_pause_cliff": "2027-01-27 intact; elevated early snap-back risk after Trump confirmed US chip-bill signature",
-    "miit_penalty_overhaul": "Nationwide 6-10x fines & mandatory shutdowns (>30% over quota) under Decree No. 785 (Dec 26)",
-    "remx_etf": "$47.46 (+0.38% 1D, +3.11% 1W)",
-    "dual_commodities_2026_12_28": "Iron Ore $88-89/t; Copper $5.4815/lb (+0.49% 1D); Lithium Carb CNY 88,600/t; TAN +11.72% 1M; BDRY +17.47% 1M",
-    "aluminum_futures": "$2,655.75 (-2.92% 1D, -9.33% 1W)",
-    "us_natgas": "$2.754 (-7.80% 1D, -21.29% 1W)",
     "copper_futures": "$5.5005 (+1.96% 1D)",
-    "bdry_etf": "$14.41 (-3.03% 1D, +15.10% 1M)"
+    "bdry_etf": "$14.41 (-3.03% 1D, +15.10% 1M)",
+    "japan_re_exports": "-45% YoY (SMM/Nikkei Asia, REPORTED)",
+    "lithium_carbonate_spot": "RMB 87,000-89,000/t (13-month low)",
+    "polysilicon_n_type": "RMB 31,000-38,000/t (cycle low, >540kt inventory)",
+    "steel_exports_11m26": "106.2 Mt (-1.4% YoY under licensing)"
   },
   "active_triggers": [
     {
@@ -30,15 +26,15 @@
         "china-mofcom-rare-earth-controls"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-29",
-      "note_2026-12-29": "WATCHING (UNCHANGED ON CLIFF): Jan 27, 2027 US-pause cliff intact; 2027 Tariff Plan cuts duties on 936 items Jan 1 (CONFIRMED_ACTION); Nikkei Asia reported 45% drop in China rare-earth exports to Japan (REPORTED); ALI=F -2.92% 1D & NG=F -7.80% 1D."
+      "last_checked": "2026-12-30",
+      "note_2026-12-30": "WATCHING (UNCHANGED ON CLIFF): Jan 27, 2027 US-pause cliff intact; SMM echoed 45% YoY Japan rare-earth drop (REPORTED); lithium carbonate (RMB 87k-89k/t) & polysilicon (RMB 31k-38k/t) at cycle lows (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "china-mofcom-rare-earth-controls",
       "type": "shared_export_regime",
-      "weight": 10.0,
+      "weight": 9.89,
       "directness": 1,
       "last_activated": "2026-12-05",
       "activation_count": 6,
@@ -47,7 +43,7 @@
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "asymmetric_retaliation",
-      "weight": 7.21,
+      "weight": 7.09,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -56,7 +52,7 @@
     {
       "to": "japan-2026-defense-overhaul",
       "type": "mineral_coercion_retaliation",
-      "weight": 4.52,
+      "weight": 4.45,
       "directness": 1,
       "last_activated": "2026-12-23",
       "activation_count": 2,
@@ -65,7 +61,7 @@
     {
       "to": "thailand-myanmar-hree-chemical-ban",
       "type": "upstream_vulnerability",
-      "weight": 3.19,
+      "weight": 3.14,
       "directness": 1,
       "last_activated": "2026-12-02",
       "activation_count": 2,
@@ -74,36 +70,23 @@
     {
       "to": "china-robotics-export-controls-no63",
       "type": "dual_use_perimeter_expansion",
-      "weight": 3.14,
+      "weight": 3.08,
       "directness": 1,
       "last_activated": "2026-12-01",
       "activation_count": 2,
       "context": "Beijing extended dual-use export licensing from critical minerals into physical AI/robotics hardware ahead of mid-Dec US-China talks."
+    },
+    {
+      "to": "india-repm-magnet-scheme",
+      "type": "supply_chain_cost_gap",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-30",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Midwest Energy's Hyderabad rare-earth magnets will launch Jan 2027 20%-25% pricier than Chinese rivals."
     }
   ],
   "recent_signals": [
-    {
-      "date": "2026-12-27",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "MIIT published uniform nationwide rare-earth quota penalty brackets (up to 10x fines & mandatory shutdowns) under Decree No. 785, locking off-channel supply into Beijing's licensing perimeter.",
-      "sources": [
-        "Global Times (2026-12-26)",
-        "Tom's Hardware (2026-12-26)",
-        "SMM (2026-12-27)"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "China's 2027 Tariff Adjustment Plan (eff. Jan 1) cut provisional duties on 936 items (celestite 0%, niobium ferroalloys, fuel-cell GDLs 5%); ALI=F fell -2.92% 1D (-9.33% 1W) on Indonesian/Chinese glut and NG=F -7.80% 1D, while copper rose +1.96% and US rare-earth stocks rallied on S.6088 retaliation fears.",
-      "sources": [
-        "State Council / Yicai Global (2026-12-29)",
-        "market-data.json (2026-12-29)",
-        "SMM (2026-12-29)"
-      ]
-    },
     {
       "date": "2026-12-29",
       "epistemic": "REPORTED",
@@ -111,6 +94,16 @@
       "summary": "Nikkei Asia reported China's rare-earth exports to Japan fell 45% nearly a year after MOFCOM licensing curbs.",
       "sources": [
         "Nikkei Asia via The Standard (2026-12-28)"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Lithium carbonate (RMB 87k-89k/t) and n-type polysilicon (RMB 31k-38k/t) held cycle lows while SMM echoed a 45% YoY drop in rare-earth exports to Japan (REPORTED); Jan 27 US pause cliff intact.",
+      "sources": [
+        "Shanghai Metals Market (2026-12-30)",
+        "Trading Economics / SunSirs / SteelOrbis (2026-12-30)"
       ]
     }
   ],

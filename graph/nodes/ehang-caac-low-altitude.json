@@ -4,11 +4,12 @@
   "type": "macro_pillar",
   "cluster": "hardtech_space",
   "created": "2026-11-26",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-30",
   "plain_english_explainer": "EHang is a Guangzhou-based pioneer of pilotless passenger air taxis (eVTOLs) and the only firm globally holding a full triad of type, production, and commercial operator approvals from the Civil Aviation Administration of China (CAAC). Together with China's 2026 Civil Aviation Law, it anchors Beijing's push to turn airspace below 300 meters into a regulated national pillar industry.",
-  "summary": "Nov 2026 baseline (04-hardtech-robotics-space): Operating under China's revised Civil Aviation Law enacted 2026-07-01, EHang runs ticketed EH216-S tourist flights in Guangzhou and Hefei while inner-city urban commuting remains tightly gated by CAAC safety sequencing.",
+  "summary": "CATL-backed AutoFlight completed Hong Kong's first public 2-ton cargo eVTOL flight (V2000CG CarryAll, 400 kg payload) on Lantau Island under Hong Kong's Sandbox X pilot on Dec 29 (CONFIRMED_ACTION).",
   "current": {
-    "status": "Operating under China's revised Civil Aviation Law enacted 2026-07-01, EHang runs ticketed EH216-S tourist flights in Guangzhou and Hefei while inner-city urban commuting remains tightly gated by CAAC safety sequencing."
+    "status": "Operating under China's revised Civil Aviation Law enacted 2026-07-01, EHang runs ticketed EH216-S tourist flights in Guangzhou and Hefei while inner-city urban commuting remains tightly gated by CAAC safety sequencing.",
+    "hk_sandbox_x": "AutoFlight V2000CG CarryAll completed Hong Kong's first public 2-ton cargo eVTOL flight (Dec 29)"
   },
   "active_triggers": [],
   "top_edges": [],
@@ -50,6 +51,16 @@
         "Baseline Backfill Desk 04-hardtech-robotics-space (2026-11-26)"
       ],
       "significance": "medium"
+    },
+    {
+      "date": "2026-12-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "CATL-backed AutoFlight completed Hong Kong's first public 2-ton cargo eVTOL flight (V2000CG CarryAll) under HK's Regulatory Sandbox X.",
+      "sources": [
+        "CnEVPost (2026-12-29)",
+        "DroneLife (2026-12-29)"
+      ]
     }
   ],
   "historical_summaries": [

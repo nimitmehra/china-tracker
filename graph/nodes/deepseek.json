@@ -4,7 +4,7 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "plain_english_explainer": "DeepSeek is a Hangzhou frontier AI laboratory spun out of a quantitative hedge fund that specializes in ultra-low-cost, open-weight Mixture-of-Experts and reasoning models. It matters because its aggressive open releases and low API pricing repeatedly compress global AI monetization margins while demonstrating China's ability to train near-frontier models despite US GPU export controls.",
   "summary": "2026-12-17/18: US Commerce Sec. Lutnick testified Trump's trade team blocked adding DeepSeek to the Entity List to protect Beijing talks, while France's Mistral 5 Flash (co-trained with Nvidia, score 40.4) matched DeepSeek V4.1 Flash (40.6) on Artificial Analysis (CONFIRMED_ACTION).",
   "current": {
@@ -24,17 +24,17 @@
         "alibaba-qwen-cloud"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-29",
-      "note_2026-12-27": "WATCHING (UNCHANGED): No flagship V4 open-weight drop or independent Huawei Ascend-only inference audit in 36h; Ant Group InclusionAI/StartLux/WavPub adopted 'No Claude' MITNC-1.0 licenses escalating US-China open-source decoupling.",
+      "last_checked": "2026-12-30",
       "note_2026-12-28": "WATCHING (UNCHANGED): No flagship V4 full open-weight drop or independent Huawei Ascend-only inference audit in 36h.",
-      "note_2026-12-29": "WATCHING (UNCHANGED): No flagship V4 full open-weight release or independent Huawei Ascend-only inference audit in 36h."
+      "note_2026-12-29": "WATCHING (UNCHANGED): No flagship V4 full open-weight release or independent Huawei Ascend-only inference audit in 36h.",
+      "note_2026-12-30": "WATCHING (UNCHANGED): No flagship V4 full open-weight release or independent Huawei Ascend-only inference audit in 36h; Tencent's Xiaoyuan beta added native DeepSeek Harness support (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "huawei-ascend-ecosystem",
       "type": "native_inference_stack",
-      "weight": 8.75,
+      "weight": 8.61,
       "directness": 1,
       "last_activated": "2026-12-21",
       "activation_count": 4,
@@ -43,7 +43,7 @@
     {
       "to": "nvidia-china-corridor",
       "type": "efficiency_shock",
-      "weight": 7.58,
+      "weight": 7.46,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 5,
@@ -52,7 +52,7 @@
     {
       "to": "alibaba-qwen-cloud",
       "type": "open_weight_competition",
-      "weight": 5.77,
+      "weight": 5.67,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,

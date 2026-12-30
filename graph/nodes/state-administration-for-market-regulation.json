@@ -4,23 +4,24 @@
   "type": "institution",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-30",
   "plain_english_explainer": "China's unified antitrust, food safety, pricing, and market-conduct regulator overseeing both industrial supply chains and consumer tech platforms. In 2026 it has become the main enforcement arm for Beijing's 'anti-involution' crackdown on below-cost dumping and predatory platform subsidy wars.",
-  "summary": "2026-12-17: SAMR fined Kuaishou RMB 417M ($62M), froze new food-delivery merchant onboarding for 3 months, and levied RMB 3.27M personal fines on two executives over 3,740 unverified 'ghost' outlets (CONFIRMED_ACTION).",
+  "summary": "SAMR unveiled its 15th Five-Year Plan (2026-2030) antitrust agenda on Dec 30, putting Anti-Monopoly Law revisions on the docket to target algorithmic collusion, 'chain-leader' supplier bullying, personal cartel liability, and below-cost 'involution' price wars (CONFIRMED_ACTION).",
   "current": {
     "status": "Concluding public consultation in November 2026 on a sweeping Draft PRC Food Safety Law overhaul (154 to 191 articles) targeting online delivery and livestreaming platforms, following over RMB 3.6 billion in April platform fines and June anti-subsidy rules.",
-    "latest_enforcement": "RMB 417M fine + 3-month food-delivery onboarding freeze on Kuaishou (2026-12-17)"
+    "latest_enforcement": "RMB 417M fine + 3-month food-delivery onboarding freeze on Kuaishou (2026-12-17)",
+    "15th_fyp_aml_agenda": "Algorithmic collusion, chain-leader supplier squeeze, personal executive cartel liability, anti-involution; green-channel mergers for chips/robotics/batteries"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "anti-involution-campaign",
       "type": "regulatory_enforcement",
-      "weight": 5.77,
+      "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-11-26",
-      "activation_count": 4,
-      "context": "SAMR enforces RMB 3.6B+ platform fines and Nov 2026 Food Safety Law overhaul against subsidy wars."
+      "last_activated": "2026-12-30",
+      "activation_count": 5,
+      "context": "CONFIRMED_ACTION (+1.5): SAMR put Anti-Monopoly Law revisions on 15th FYP agenda targeting algorithmic collusion, chain-leader bullying, and neijuan price wars."
     }
   ],
   "recent_signals": [
@@ -63,6 +64,17 @@
       "headline": "Freshfields flags two-stage post-SAMR private antitrust litigation trap after SPC's RMB 464M Tetra Pak ruling",
       "detail": "Freshfields (Dec 21) highlighted rising private follow-on civil damages exposure after the SPC's final RMB 464M (~$70M) judgment in Greatview v. Tetra Pak combined with Dec 1 Fair Competition Review implementing measures.",
       "source": "Freshfields (2026-12-21)"
+    },
+    {
+      "date": "2026-12-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "SAMR placed Anti-Monopoly Law revisions on its 15th FYP (2026-2030) agenda targeting algorithmic collusion, chain-leader supplier bullying, personal cartel liability, and neijuan price wars.",
+      "sources": [
+        "MLex (2026-12-30)",
+        "Mysteel / BigGo Finance (2026-12-30)",
+        "Lianhe Zaobao (2026-12-29)"
+      ]
     }
   ],
   "historical_summaries": [

@@ -4,20 +4,31 @@
   "type": "cyber_security_event",
   "cluster": "economy",
   "created": "2026-12-28",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-30",
   "plain_english_explainer": "In late December 2026, AI-assisted hackers breached corporate settlement accounts at more than 50 mainland Chinese payment providers and companies by exploiting direct ERP-to-bank software links (such as Kingdee and Yonyou). As mainland China's first major disclosed AI-driven attack on corporate banking rails, it triggered urgent People's Bank of China (PBOC) alerts and forced Chinese banks to raise 2027 cybersecurity budgets.",
-  "summary": "2026-12-28: AI-assisted hackers breached 50+ Chinese payment providers and corporates via Kingdee/Yonyou ERP-to-bank links on Dec 24, causing millions of yuan in losses, prompting PBOC manual-verification warnings and 2027 bank cybersecurity budget hikes (CONFIRMED_ACTION).",
+  "summary": "Beijing urged firms to unplug breached networks after AI-assisted attacks hit ERP systems (Kingdee/Yonyou) at 50+ third-party payment firms; HKMA announced a 2027 'AI vs AI' cybersecurity track in its generative AI sandbox on Dec 30 (CONFIRMED_ACTION).",
   "current": {
     "affected_entities": "50+ mainland third-party payment providers and corporates",
     "attack_vector": "AI-assisted exploitation of direct ERP/OA-to-bank links (Kingdee, Yonyou)",
-    "regulatory_response": "PBOC urgent alerts & manual-verification directives; Chinese banks hiking 2027 cyber budgets"
+    "regulatory_response": "PBOC urgent alerts & manual-verification directives; Chinese banks hiking 2027 cyber budgets",
+    "scope": "50+ third-party payment firms' ERP systems (Kingdee/Yonyou)",
+    "hkma_response": "2027 'AI vs AI' cybersecurity track in GenAI sandbox (Dec 30)"
   },
   "active_triggers": [],
   "top_edges": [
     {
+      "to": "minimax",
+      "type": "ai_cyber_risk",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-30",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): AI attacks hit 50+ payment firms' ERPs as MiniMax disclosed automated AI red-team breaches."
+    },
+    {
       "to": "china-ai-law-2026",
       "type": "regulatory_catalyst",
-      "weight": 2.46,
+      "weight": 2.42,
       "directness": 1,
       "last_activated": "2026-12-28",
       "activation_count": 1,
@@ -26,7 +37,7 @@
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "fintech_cyber_risk",
-      "weight": 2.46,
+      "weight": 2.42,
       "directness": 1,
       "last_activated": "2026-12-28",
       "activation_count": 1,
@@ -43,6 +54,16 @@
         "Caixin Global (2026-12-27)",
         "Reuters (2026-12-28)",
         "SCMP (2026-12-28)"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "AI-assisted cyberattacks hit ERP systems at 50+ Chinese payment firms; HKMA launched a 2027 'AI vs AI' cybersecurity sandbox track as MiniMax also overhauled defenses.",
+      "sources": [
+        "SCMP (2026-12-30)",
+        "China Daily / Business Standard (2026-12-30)"
       ]
     }
   ],

@@ -1,0 +1,42 @@
+{
+  "id": "mongolia-10th-bogd-china",
+  "name": "Mongolia 10th Bogd Enthronement & China Ties",
+  "type": "geopolitical_flashpoint",
+  "cluster": "wider_world",
+  "created": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "plain_english_explainer": "A live religious-diplomatic flashpoint on China's northern border triggered by Mongolia's enthronement of an 11-year-old US-born boy recognized by the Dalai Lama as the 10th Jebtsundamba Khutuktu (Bogd), Mongolia's highest Tibetan Buddhist leader. Because Beijing insists only the CCP can approve Tibetan Buddhist reincarnations, the move tests China's economic leverage over landlocked Mongolia ahead of the 91-year-old Dalai Lama's succession.",
+  "summary": "On Dec 29 (Mongolia's 115th Independence Day), Gandantegchinlen Monastery enthroned the Dalai Lama-recognized 10th Bogd without government officials present; China's MOFA immediately warned Ulaanbaatar to oppose 'the Dalai Lama clique' (CONFIRMED_ACTION).",
+  "current": {
+    "event_date": "2026-12-29",
+    "reincarnation_figure": "10th Jebtsundamba Khutuktu (A. Altannar, age 11, US-born Mongolian)",
+    "mongolian_gov_posture": "Officials absent to avoid 2016-style Chinese border-fee retaliation",
+    "beijing_response": "MOFA spokesperson Mao Ning urged Mongolia to oppose 'the Dalai Lama clique'"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "xi-jinping",
+      "type": "sovereignty_religious_flashpoint",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-30",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Mongolia enthroned Dalai Lama-recognized 10th Bogd on Dec 29; Beijing MOFA issued immediate warning."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Mongolia's Gandantegchinlen Monastery enthroned the Dalai Lama-recognized 10th Bogd on Dec 29 Independence Day with officials absent; Beijing's MOFA issued an immediate warning.",
+      "sources": [
+        "The Japan Times (2026-12-30)",
+        "CNN (2026-12-29)",
+        "Anadolu Agency (2026-12-29)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

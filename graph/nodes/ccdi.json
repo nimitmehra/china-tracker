@@ -4,13 +4,15 @@
   "type": "institution",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "plain_english_explainer": "The Chinese Communist Party's powerful internal anti-corruption and political-loyalty watchdog, operating outside the regular court system to detain and investigate Party officials. Its standard phrase—\"suspected serious violations of discipline and law\"—serves as the definitive public signal that a senior official's political career is over.",
-  "summary": "2026-12-28: Triple anti-graft wave hit provincial and R&D elites: former Inner Mongolia Party Chief Sun Shaocheng indicted for bribery, former Jiangxi Exec Vice Gov Ren Zhufeng probed by CCDI, and NSFC science-grant official Yan Jinding dismissed (CONFIRMED_ACTION).",
+  "summary": "Ex-Hainan Party Secretary-General Ni Qiang received a suspended death sentence (Dec 29) for RMB 196M+ ($29.4M) in bribes; People's Daily warned young cadres against 'self-design' promotion timetables (CONFIRMED_ACTION); Caixin reported 5 nursing homes closing/day in H1 2026 (REPORTED).",
   "current": {
     "status": "Post-Fifth Plenum anti-graft and counter-espionage deterrence actively targeting Politburo technocrats (Chen Jining), central-ministry officials, and Tier-1 central SOE executives (CR Land).",
     "latest_high_profile_expulsion": "Yi Lianhong (former Zhejiang/Jiangxi Party Secretary, 20th CC) double-expelled Dec 21-22",
-    "latest_cases": "Sun Shaocheng indicted (Dec 28); Ren Zhufeng probed (Dec 27); NSFC's Yan Jinding dismissed (Dec 28)"
+    "latest_cases": "Sun Shaocheng indicted (Dec 28); Ren Zhufeng probed (Dec 27); NSFC's Yan Jinding dismissed (Dec 28)",
+    "ni_qiang_verdict": "Suspended death sentence (2-yr reprieve) for RMB 196M+ ($29.4M) bribes (Dec 29)",
+    "cadre_discipline": "People's Daily Dec 29 editorial warned young cadres against 'self-design' promotion timetables"
   },
   "active_triggers": [],
   "top_edges": [
@@ -65,6 +67,17 @@
       "sources": [
         "Lianhe Zaobao (2026-12-29)",
         "Caixin Global (2026-12-29)"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Guangxi court gave ex-Hainan Party Secretary-General Ni Qiang a suspended death sentence for RMB 196M+ bribes (Dec 29); People's Daily warned young cadres against 'self-design' promotion timetables.",
+      "sources": [
+        "China Daily (2026-12-29)",
+        "Lianhe Zaobao (2026-12-29)",
+        "SCMP (2026-12-30)"
       ]
     }
   ],

@@ -4,7 +4,7 @@
   "type": "geopolitical_flashpoint",
   "cluster": "wider_world",
   "created": "2026-12-18",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "plain_english_explainer": "On December 18, 2026, Japanese Prime Minister Sanae Takaichi's Cabinet formally approved revised national security documents committing ¥66.3 trillion (~$411 billion, a 54% jump) over five years starting FY2027. Drawing on Ukraine war lessons, Tokyo is funding civilian-factory munitions conversion, mass autonomous drones, coastal standoff missiles, vertical-launch missile submarines, and a 2027 decision track on nuclear-powered submarines. It is Japan's largest military buildup since WWII and directly complicates PLA Navy breakout through the First Island Chain around Taiwan.",
   "summary": "2026-12-28: South Korea overtook Japan in Chinese tourists (6.57M Jan-Nov, 10-yr high) amid the Beijing-Tokyo rift (CONFIRMED_ACTION), while a Nikkei Asia panel warned a Taiwan crisis or prolonged PRC curbs could force Japanese rare-earth rationing (REPORTED).",
   "current": {
@@ -18,16 +18,16 @@
     {
       "condition": "Japan formally approves nuclear-powered submarine acquisition in FY2027 or deploys long-range counterstrike missiles to southwestern islands facing Taiwan",
       "status": "watching",
-      "last_checked": "2026-12-29",
-      "note_2026-12-28": "WATCHING (UNCHANGED): No nuclear-sub approval or southwestern missile deployment in 36h; tourism diversion to ROK & rare-earth rationing warning logged.",
-      "note_2026-12-29": "WATCHING (UNCHANGED ON NUCLEAR SUB/MISSILES): No nuclear-sub approval or southwestern missile deployment; Japan set Feb 27, 2027 H3 launch for first military Space Domain Awareness satellite tracking Chinese/Russian orbital threats (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-30",
+      "note_2026-12-29": "WATCHING (UNCHANGED ON NUCLEAR SUB/MISSILES): No nuclear-sub approval or southwestern missile deployment; Japan set Feb 27, 2027 H3 launch for first military Space Domain Awareness satellite tracking Chinese/Russian orbital threats (CONFIRMED_ACTION).",
+      "note_2026-12-30": "WATCHING (UNCHANGED ON NUCLEAR SUB/MISSILES): No nuclear-sub approval or southwestern missile deployment in 36h; Tokyo reportedly delayed China's new Osaka consul general (REPORTED)."
     }
   ],
   "top_edges": [
     {
       "to": "taiwan-cross-strait-politics",
       "type": "first_island_chain_deterrence",
-      "weight": 4.84,
+      "weight": 4.76,
       "directness": 1,
       "last_activated": "2026-12-27",
       "activation_count": 2,
@@ -36,7 +36,7 @@
     {
       "to": "mofcom-critical-mineral-controls",
       "type": "bilateral_economic_coercion",
-      "weight": 2.34,
+      "weight": 2.3,
       "directness": 1,
       "last_activated": "2026-12-25",
       "activation_count": 1,
@@ -45,7 +45,7 @@
     {
       "to": "sanae-takaichi",
       "type": "flagship_defense_policy",
-      "weight": 2.08,
+      "weight": 2.05,
       "directness": 1,
       "last_activated": "2026-12-18",
       "activation_count": 1,
@@ -54,7 +54,7 @@
     {
       "to": "type-003-fujian",
       "type": "counter_carrier_deterrence",
-      "weight": 1.25,
+      "weight": 1.23,
       "directness": 2,
       "last_activated": "2026-12-18",
       "activation_count": 1,

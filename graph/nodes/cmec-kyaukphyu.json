@@ -4,14 +4,15 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "plain_english_explainer": "CMEC is China's strategic corridor linking landlocked Yunnan province to the Bay of Bengal via oil-gas pipelines, planned railways, and the Kyaukphyu deep-sea port and Special Economic Zone in Myanmar's Rakhine State. It gives Beijing vital Indian Ocean access bypassing the Malacca Strait, making Myanmar's civil war a direct threat to Chinese energy security.",
-  "summary": "2026-12-28: Myanmar junta chief Min Aung Hlaing signed nine 'MLC 2.0' pacts with Premier Li Qiang in Guilin Dec 28, reinforcing Beijing's security and infrastructure leverage over Myanmar's Bay of Bengal corridor; no Arakan Army breach at Kyaukphyu (CONFIRMED_ACTION).",
+  "summary": "Myanmar junta chief Min Aung Hlaing made his first official visit to Hong Kong on Dec 30 (meeting CE John Lee on trade and anti-scam ties) as a resistance drone strike halted Loikaw peace talks; Pentagon CMPR listed Myanmar among 21 PLA basing-exploration nations (CONFIRMED_ACTION).",
   "current": {
     "status": "In early Nov 2026, Chinese Foreign Minister Wang Yi pressed junta Investment Minister Aung Kyaw Hoe to accelerate CMEC and protect Chinese assets even as the Arakan Army encircles Kyaukphyu.",
     "inland_security": "Myingyan PDF destroyed junta guard post at China–Myanmar pipeline offtake near Taung Tha (Irrawaddy, Dec 11, REPORTED)",
     "guilin_lmc_visit": "Min Aung Hlaing visiting Guilin Dec 27-29 for 5th LMC Leaders' Meeting",
-    "uwsa_friction": "Junta reportedly rejected Wa statehood, proposing 'Union Territory' status (The Irrawaddy, Dec 24, REPORTED)"
+    "uwsa_friction": "Junta reportedly rejected Wa statehood, proposing 'Union Territory' status (The Irrawaddy, Dec 24, REPORTED)",
+    "min_aung_hlaing_hk": "First official Hong Kong visit Dec 30 (met CE John Lee) amid Loikaw drone strike halting peace talks"
   },
   "active_triggers": [
     {
@@ -24,17 +25,17 @@
         "chinese-ior-dual-use-survey-fleet"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-29",
-      "note_2026-12-27": "WATCHING (UNCHANGED ON KYAUKPHYU): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines; Min Aung Hlaing opened Dec 27-29 Guilin LMC summit talks with Chinese officials (CONFIRMED_ACTION).",
+      "last_checked": "2026-12-30",
       "note_2026-12-28": "WATCHING (UNCHANGED ON KYAUKPHYU): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines; Min Aung Hlaing signed 9 MLC 2.0 pacts in Guilin (CONFIRMED_ACTION).",
-      "note_2026-12-29": "WATCHING (UNCHANGED ON KYAUKPHYU): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines; Premier Li Qiang pledged 'mutual trust' with Min Aung Hlaing after Guilin LMC summit (CONFIRMED_ACTION)."
+      "note_2026-12-29": "WATCHING (UNCHANGED ON KYAUKPHYU): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines; Premier Li Qiang pledged 'mutual trust' with Min Aung Hlaing after Guilin LMC summit (CONFIRMED_ACTION).",
+      "note_2026-12-30": "WATCHING (UNCHANGED ON KYAUKPHYU): No Arakan Army breach of Kyaukphyu port/pipelines in 36h; Min Aung Hlaing made first official visit to Hong Kong Dec 30 (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "cpec-2-0",
       "type": "malacca_bypass_pair",
-      "weight": 5.77,
+      "weight": 5.67,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -81,6 +82,17 @@
       "sources": [
         "Xinhua (2026-12-29)",
         "The Irrawaddy (2026-12-28)"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Myanmar junta ruler Min Aung Hlaing made his first official visit to Hong Kong (Dec 30) as a resistance drone strike halted Loikaw peace talks; Pentagon CMPR named Myanmar among PLA basing-exploration targets.",
+      "sources": [
+        "HK Gov / RTHK (2026-12-30)",
+        "SCMP (2026-12-30)",
+        "The Irrawaddy (2026-12-29)"
       ]
     }
   ],

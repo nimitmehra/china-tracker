@@ -29,7 +29,7 @@
     {
       "to": "smic",
       "type": "compute_wall_spillover",
-      "weight": 7.92,
+      "weight": 7.79,
       "directness": 1,
       "last_activated": "2026-12-15",
       "activation_count": 4,
@@ -38,7 +38,7 @@
     {
       "to": "deepseek",
       "type": "export_control_sliding_ceiling",
-      "weight": 6.24,
+      "weight": 6.14,
       "directness": 1,
       "last_activated": "2026-12-18",
       "activation_count": 3,
@@ -47,7 +47,7 @@
     {
       "to": "megaspeed-international",
       "type": "export_control_leakage",
-      "weight": 5.46,
+      "weight": 5.37,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 3,

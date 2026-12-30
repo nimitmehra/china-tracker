@@ -4,19 +4,21 @@
   "type": "company",
   "cluster": "hardtech_space",
   "importance": "high",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "plain_english_explainer": "Energy Singularity is a Shanghai-based private commercial nuclear-fusion startup building compact donut-shaped reactors (tokamaks) using all-high-temperature superconducting (all-HTS) magnets. Unlike legacy state-run fusion labs, it leverages China's private superconducting-magnet supply chain to rapidly iterate toward net-energy reactors (HH170).",
-  "summary": "On Dec 11, 2026, Energy Singularity sustained steady-state plasma in its HH70 all-HTS tokamak for 19,835 seconds (~5.5 hours), breaking Japan's 23-year-old TRIAM-1M world record (18,974s) — the first private firm to hold the record. While run at ~10M C (below ignition), it validates China's private HTS magnet endurance ahead of HH170.",
+  "summary": "CAS Hefei's Chixiao (SWORD) superconducting linear plasma device hit 10^25 particles/m2/s for fusion-wall testing (Dec 30), while CNNC entered full Phase I build at the world's first nuclear-petrochemical hub in Jiangsu Xuwei (CONFIRMED_ACTION).",
   "current": {
     "latest_record_seconds": 19835,
     "plasma_temp_c": "10M C (0.9 keV)",
-    "next_reactor": "HH170 (targeting Q>10)"
+    "next_reactor": "HH170 (targeting Q>10)",
+    "chixiao_milestone": "10^25 particles/m2/s plasma flux density at CAS Hefei (Dec 30)",
+    "cnnc_xuwei": "Full Phase I build (2 Hualong One + 1 Chilong One HTGR) for nuclear-petrochemical steam/power"
   },
   "top_edges": [
     {
       "to": "china-unified-green-power-market",
       "type": "supports",
-      "weight": 2.3,
+      "weight": 2.26,
       "directness": 2,
       "last_activated": "2026-12-13",
       "activation_count": 2,
@@ -44,6 +46,16 @@
         "BigGo Finance (2026-12-29)",
         "Interesting Engineering (2026-12-27)",
         "BioPharma APAC (2026-12-28)"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "CAS Hefei's Chixiao plasma device reached 10^25 particles/m2/s for fusion divertor testing; CNNC entered full Phase I build at Jiangsu Xuwei nuclear-petrochemical hub.",
+      "sources": [
+        "CGTN (2026-12-30)",
+        "World Nuclear News (2026-12-30)"
       ]
     }
   ],

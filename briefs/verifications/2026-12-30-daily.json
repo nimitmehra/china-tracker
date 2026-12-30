@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-30",
+  "edition": "daily",
+  "status": "PASS",
+  "claims_checked": 92,
+  "critical_issues": [],
+  "minor_issues": [
+    "Markets table: Copper Futures (HG=F) was rounded to $5.51; updated to $5.5095 to match market_data_compact verbatim.",
+    "Markets table: China 10-Year Government Bond Yield daily move '+0.01% (1D)' clarified to '+0.01 pct pts (1D)' to distinguish percentage-point yield moves from relative percent changes.",
+    "Plain-English & length polish: glossed TSMC on first mention ('Taiwanese chip giant TSMC'), replaced 'blue-water gap' with 'open-ocean gap' in the Type 004 carrier card, and trimmed India Card #2 by ~9 words to clear the 185-word lint warning."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9.5,
+  "word_count": 3291,
+  "render_stats": {
+    "total_words": 3292,
+    "total_points": 13,
+    "max_point_words": 188,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 2
+  },
+  "elapsed_s": 394.7
+}

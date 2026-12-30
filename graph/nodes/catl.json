@@ -4,9 +4,9 @@
   "type": "company_champion",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-30",
   "plain_english_explainer": "CATL is the world's largest electric-vehicle and grid energy-storage battery manufacturer, anchoring China's global dominance across lithium refining and cell production. Its equity performance and production schedules act as a leading indicator for global EV demand, battery-chemical pricing, and industrial overcapacity pressure.",
-  "summary": "2026-12-20: CATL sued the US Pentagon in Washington on Dec 19 to overturn its Section 1260H 'Chinese military company' label, citing lost US auto/energy deals ahead of 2027 procurement bans as shares fell -12.48% 1M to RMB 205.30 (CONFIRMED_ACTION).",
+  "summary": "CATL (300750.SZ) rose +4.42% 1D to RMB 215.85 on Dec 30 on Beijing's 2027 direct EV subsidy revival, while CATL-backed AutoFlight completed Hong Kong's first public 2-ton cargo eVTOL flight (CONFIRMED_ACTION).",
   "current": {
     "status": "300750.SZ RMB 205.02 (-3.13% 1D, -22.36% 1M, -43.61% 3M, Dec 4) amid EV/battery margin squeeze and escalating US/EU IP & passport walls.",
     "equity_300750_sz": "RMB 205.02 (-3.13% 1D, -22.36% 1M, -43.61% 3M, 2026-12-04)",
@@ -17,14 +17,15 @@
     "solid_state_standard": "Dec 10 kickoff for national solid-state battery safety standard with BYD/Gotion/CALB/Sunwoda (REPORTED)",
     "change_1d": "+0.73%",
     "change_1m": "-12.56%",
-    "share_price_sz": "RMB 205.30 (-0.69% 1D, -12.48% 1M, 2026-12-18)"
+    "share_price_sz": "RMB 205.30 (-0.69% 1D, -12.48% 1M, 2026-12-18)",
+    "sz_price_300750": "RMB 215.85 (+4.42% 1D, +2.92% 1W on 2026-12-30)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "catl-debrecen",
       "type": "eu_localization",
-      "weight": 5.77,
+      "weight": 5.67,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -33,7 +34,7 @@
     {
       "to": "catl-indonesia-karawang",
       "type": "asean_localization",
-      "weight": 1.95,
+      "weight": 1.91,
       "directness": 1,
       "last_activated": "2026-12-14",
       "activation_count": 1,
@@ -61,6 +62,16 @@
         "market-data.json (2026-12-15)"
       ],
       "significance": "medium"
+    },
+    {
+      "date": "2026-12-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "300750.SZ rallied +4.42% to RMB 215.85 following NDRC/MoF's 2027 direct EV subsidy restoration; CATL-backed AutoFlight flew Hong Kong's first 2-ton cargo eVTOL.",
+      "sources": [
+        "CnEVPost (2026-12-29)",
+        "market-data.json (2026-12-30)"
+      ]
     }
   ],
   "historical_summaries": [

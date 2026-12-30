@@ -1,0 +1,42 @@
+{
+  "id": "plan-type-004-carrier",
+  "name": "PLAN Type 004 Aircraft Carrier",
+  "type": "military_program",
+  "cluster": "pla_maritime",
+  "created": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "plain_english_explainer": "China's fourth aircraft carrier under construction at Dalian Shipyard, widely assessed by Western intelligence and OSINT analysts as the PLA Navy's first nuclear-powered supercarrier. Equipped with four electromagnetic catapults (EMALS) on a ~336-339m hull rivaling US Ford-class carriers, it would give Beijing sustained blue-water airpower across the Western Pacific and Indian Ocean.",
+  "summary": "Dec 29 Dalian Shipyard satellite imagery shows Type 004's flight deck largely closed out with four EMALS catapult tracks and three elevator cutouts, putting China's likely first nuclear supercarrier on track for a potential 2027 launch (CONFIRMED_ACTION).",
+  "current": {
+    "shipyard": "Dalian Shipyard (Liaoning)",
+    "hull_length": "~336-339 meters",
+    "catapults": "4 electromagnetic catapult (EMALS) tracks",
+    "propulsion_assessment": "Likely nuclear-powered (twin reactor compartments per DoD 2026 CMPR/CSIS; unconfirmed by Beijing)",
+    "projected_launch": "As early as 2027"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "type-003-fujian",
+      "type": "naval_capability_progression",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-30",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): Type 004 deck closed out with 4 EMALS catapults & likely nuclear power, stepping up from 3-catapult conventional Fujian."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Dec 29 Dalian satellite imagery shows Type 004 flight deck largely closed out with 4 EMALS catapults and 3 elevator cutouts; DoD 2026 CMPR and CSIS assess likely nuclear propulsion with potential 2027 launch.",
+      "sources": [
+        "SCMP (2026-12-30)",
+        "US DoD 2026 CMPR / CSIS (2026-12-29)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

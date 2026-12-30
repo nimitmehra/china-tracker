@@ -32,7 +32,7 @@
     {
       "to": "byd",
       "type": "ev_oil_displacement",
-      "weight": 1.82,
+      "weight": 1.79,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 1,
@@ -41,7 +41,7 @@
     {
       "to": "china-unified-green-power-market",
       "type": "energy_transition_link",
-      "weight": 1.76,
+      "weight": 1.73,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 1,

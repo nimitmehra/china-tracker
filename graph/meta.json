@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-29",
-  "total_nodes": 160,
-  "total_edges": 272,
+  "last_updated": "2026-12-30",
+  "total_nodes": 163,
+  "total_edges": 279,
   "total_theses": 7,
   "haystack_clusters": 5,
   "open_triggers": 17,
-  "briefs_generated": 38,
+  "briefs_generated": 39,
   "node_types": {
     "alliance_mechanism": 1,
     "arena": 2,
@@ -18,7 +18,7 @@
     "commercial_contract": 1,
     "commodity_chokepoint": 5,
     "company": 2,
-    "company_champion": 11,
+    "company_champion": 12,
     "company_entity": 1,
     "corridor_zone": 6,
     "cyber_security_event": 1,
@@ -30,7 +30,7 @@
     "flashpoint": 1,
     "geopolitical_arena": 1,
     "geopolitical_event": 1,
-    "geopolitical_flashpoint": 4,
+    "geopolitical_flashpoint": 5,
     "industrial_asset": 1,
     "influence_vector": 1,
     "infrastructure": 2,
@@ -44,6 +44,7 @@
     "macro_pillar": 13,
     "market_benchmark": 1,
     "military_branch": 1,
+    "military_program": 1,
     "official": 1,
     "person": 5,
     "policy": 5,
@@ -75,16 +76,16 @@
     "weapon_system": 1
   },
   "clusters": {
-    "ai_semis": 19,
+    "ai_semis": 20,
     "ccp": 11,
     "economy": 20,
     "hardtech": 2,
     "hardtech_space": 24,
     "india_direct": 15,
     "markets_commodities": 14,
-    "pla_maritime": 12,
+    "pla_maritime": 13,
     "sasia_influence": 16,
-    "wider_world": 27
+    "wider_world": 28
   },
   "layer_thresholds": {
     "layer_1_min_connections": 8,

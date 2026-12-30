@@ -4,20 +4,21 @@
   "type": "geopolitical_flashpoint",
   "cluster": "wider_world",
   "created": "2026-12-29",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "plain_english_explainer": "After US F-35s struck a Havana naval shipyard and drone facility on Dec 28, 2026—where analysts identified a $200 Chinese Skywalker X8 foam commercial drone kit in Pentagon imagery—Beijing condemned the strike and joined Russia in forcing an emergency UN Security Council session. Yet Foreign Minister Wang Yi simultaneously praised 2026 as a 'historic' year in US-China ties, illustrating Beijing's choice to protect its US trade truce rather than extend military backing to distant partners.",
-  "summary": "FM Wang Yi condemned the Dec 28 US Havana airstrike and joined Russia in forcing an emergency UNSC briefing while hailing 'historic' 2026 US-China ties; analysts identified a $200 Chinese Skywalker X8 commercial drone kit in Pentagon imagery.",
+  "summary": "Following Dec 28 US strikes on Havana, Air China—the sole Chinese carrier flying regularly to Cuba—cancelled flight CA865 (Beijing-Madrid-Havana) on Dec 29-30 citing airspace risks (CONFIRMED_ACTION).",
   "current": {
     "beijing_posture": "Diplomatic/UNSC condemnation only; zero military aid",
     "us_china_truce_expiry": "2027-07-10",
-    "weibo_views_24h": ">300M"
+    "weibo_views_24h": ">300M",
+    "air_china_ca865": "Cancelled Dec 29-30 citing airspace risks"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "miami-g20-trump-xi-summit",
       "type": "geopolitical_compartmentalization",
-      "weight": 2.5,
+      "weight": 2.46,
       "directness": 1,
       "last_activated": "2026-12-29",
       "activation_count": 1,
@@ -34,6 +35,16 @@
         "SCMP (2026-12-29)",
         "The Hindu (2026-12-29)",
         "Security Council Report (2026-12-29)"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Air China cancelled Beijing-Madrid-Havana flight CA865 on Dec 29-30 citing airspace risks after US strikes on Havana.",
+      "sources": [
+        "SCMP (2026-12-30)",
+        "BBC (2026-12-30)"
       ]
     }
   ],

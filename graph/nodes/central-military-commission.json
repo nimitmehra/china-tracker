@@ -4,15 +4,16 @@
   "type": "institution",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "plain_english_explainer": "The Central Military Commission is the Chinese Communist Party's supreme command organ that directly controls the People's Liberation Army, meaning the armed forces answer to the Party rather than the state. Watching CMC vacancies and PLA Daily loyalty editorials is the primary barometer of Xi Jinping's trust in his senior generals and Beijing's appetite for high-risk military operations.",
-  "summary": "2026-12-28: 5 of 7 CMC seats remain vacant with no new uniformed appointments, yet Dalian MSA extended Bohai/Yellow Sea military closures through Jan 10, 2027 (~1 month continuous) and ISF deployed a unified combat-data network (CONFIRMED_ACTION).",
+  "summary": "US DoD's 2026 CMPR (Dec 29) confirmed Xi's purge left a hollowed 2-man CMC (Xi + Zhang Shengmin, 5 of 7 seats vacant) causing short-term command friction without stalling 2027 PLA modernization (CONFIRMED_ACTION).",
   "current": {
     "dpct_talks": "20th US–China Defense Policy Coordination Talks held in Beijing Dec 10–11",
     "zhuhai_debuts": "PLAN confirmed YJ-20 skip-glide Mach 5+ VLS profile; CS-200/CS-500 swarm drones showcased",
     "dpct_readout_delta": "war.gov (Dec 12) reaffirmed Pacific defense readiness & strategic stability—omitted in Beijing's readout",
     "elite_continuity": "Peng Liyuan re-elected CFLAC vice-chair (Dec 10) after rare PLA major-general uniform appearance",
-    "plaaf_tanker_order": "PLAAF reportedly ordered Russian Il-78MK-90A aerial refueling tankers (2027 deliveries) alongside domestic YY-20s (REPORTED, Janes/SCMP)"
+    "plaaf_tanker_order": "PLAAF reportedly ordered Russian Il-78MK-90A aerial refueling tankers (2027 deliveries) alongside domestic YY-20s (REPORTED, Janes/SCMP)",
+    "cmpr_2026_assessment": "Hollowed 2-man CMC caused command friction without stalling 2027 modernization or Taiwan/SCS tempo"
   },
   "active_triggers": [
     {
@@ -26,15 +27,15 @@
         "type-003-fujian"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-29",
-      "note_2026-12-29": "WATCHING (UNCHANGED ON VACANCIES): 5 of 7 CMC seats remain vacant; CMC issued Dec 28 circular setting strict political-integrity and combat-readiness vetting rules for 2027 21st Party Congress PLA delegates (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-30",
+      "note_2026-12-30": "WATCHING (UNCHANGED ON VACANCIES): 5 of 7 CMC seats remain vacant; Pentagon 2026 CMPR (Dec 29) confirmed hollowed 2-man CMC caused friction without stalling 2027 modernization (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "pla-rocket-force",
       "type": "purge_vs_expansion",
-      "weight": 5.77,
+      "weight": 5.67,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -43,7 +44,7 @@
     {
       "to": "pla-tibetan-xinjiang-lac-infrastructure",
       "type": "frontier_modernization",
-      "weight": 5.77,
+      "weight": 5.67,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -52,7 +53,7 @@
     {
       "to": "type-003-fujian",
       "type": "modernization_continuity",
-      "weight": 5.77,
+      "weight": 5.67,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -61,24 +62,23 @@
     {
       "to": "china-maritime-militia",
       "type": "low_risk_coercion",
-      "weight": 3.46,
+      "weight": 3.4,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 4,
       "context": "CMC leadership caution favors persistent below-threshold maritime militia coercion over kinetic war."
+    },
+    {
+      "to": "plan-type-004-carrier",
+      "type": "modernization_resilience",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-30",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Pentagon 2026 CMPR confirms CMC purges did not stall Type 004 carrier or 2027 PLA modernization."
     }
   ],
   "recent_signals": [
-    {
-      "date": "2026-12-26",
-      "headline": "PLAAF reportedly ordered modernized Russian Il-78MK-90A aerial refueling tankers (2027 initial deliveries) alongside domestic YY-20 production to close long-range endurance gaps ahead of 2027.",
-      "epistemic": "REPORTED",
-      "sources": [
-        "Janes via SCMP (2026-12-26)",
-        "IndiaTimes (2026-12-26)"
-      ],
-      "significance": "medium"
-    },
     {
       "date": "2026-12-19",
       "headline": "Xi signed CMC Regulations on Chinese-Foreign Joint Military Training (eff Jan 1, 2027) and Military Healthcare (eff Feb 1, 2027) despite 5 of 7 CMC seats staying vacant.",
@@ -97,6 +97,16 @@
       "sources": [
         "Xinhua (2026-12-28)",
         "PRC MoD (2026-12-27)"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Pentagon 2026 CMPR confirmed 5 of 7 CMC seats remain vacant (only Xi and Zhang Shengmin active), causing command friction without stalling 2027 modernization.",
+      "sources": [
+        "US DoD 2026 CMPR (2026-12-29)",
+        "SCMP (2026-12-30)"
       ]
     }
   ],

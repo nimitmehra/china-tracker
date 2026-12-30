@@ -4,12 +4,10 @@
   "type": "company_champion",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-30",
   "plain_english_explainer": "BYD is China's largest electric-vehicle and plug-in hybrid automaker, vertically integrated from battery cells to finished cars. Its pricing behavior and overseas factory acquisitions serve as a real-time diagnostic of China's domestic auto price war and Beijing's strategy for routing industrial exports around Western tariff barriers.",
-  "summary": "2026-12-28: BYD launched free-for-life mapless 'God's Eye C' city-navigation OTA for ~3M EVs Dec 27 and opened its 3,000th 1,500 kW highway flash-charging station in sub-zero Jilin; 1211.HK fell -3.51% to HK$55.00 in broader HK tech selloff (CONFIRMED_ACTION).",
+  "summary": "BYD (1211.HK) surged +6.37% 1D to HK$59.25 on Dec 30 after NDRC and MoF front-loaded RMB 89B for 2027 trade-ins, dropped all gasoline cars, and restored 6% direct EV purchase rebates (cap RMB 13,000) for the first time since 2022 (CONFIRMED_ACTION).",
   "current": {
-    "status": "1211.HK HK$55.75 (-6.93% 1D, -22.94% 1M); Nov sales 500,170 (domestic ~-6% YoY, exports +31% YoY to 172,834); likely to miss 5.0M–5.5M 2026 target.",
-    "hk_price": "HK$58.15 (-2.10% 1D, -10.68% 1M, 2026-12-15)",
     "stock_hk": "HK$55.25 (+3.37% 1D, -20.16% 1M, 2026-12-10)",
     "share_price_hkd": "56.15 (+1.63% 1D, -16.88% 1M, 2026-12-11)",
     "china_auto_exports_ytd": "10.303M units Jan–Nov 2026 (+62.4% YoY, $190.6B, 50.2% NEV share)",
@@ -19,14 +17,16 @@
     "share_price_hk": "HK$57.00 (+0.80% 1D, +3.07% 1W, -28.30% 3M, 2026-12-24)",
     "eu_ip_litigation": "Rotterdam rejected JLR copyright bid vs Fangchengbao Ti7 (Dec 22–23), but The Hague EU-wide design-rights sales ban holds",
     "hk_share_price": "HK$55.00 (-3.51% 1D, -29.58% 3M on 2026-12-28)",
-    "adas_and_charging": "Free lifetime God's Eye C city-navigation OTA (~3M cars); 3,000th 1,500 kW highway flash charger opened in Jilin"
+    "adas_and_charging": "Free lifetime God's Eye C city-navigation OTA (~3M cars); 3,000th 1,500 kW highway flash charger opened in Jilin",
+    "hk_price_1211": "HK$59.25 (+6.37% 1D, +5.52% 1W on 2026-12-30)",
+    "2027_nev_subsidy": "6% direct purchase rebate (cap RMB 13k), 8% trade-in (RMB 15k), 12% scrappage (RMB 20k); gasoline cars cut to 0"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "eu-hybrid-safeguard-2026-2614",
       "type": "export_surge_friction",
-      "weight": 9.51,
+      "weight": 9.36,
       "directness": 1,
       "last_activated": "2026-12-26",
       "activation_count": 4,
@@ -35,11 +35,20 @@
     {
       "to": "byd-global-factories",
       "type": "tariff_bypass_expansion",
-      "weight": 5.77,
+      "weight": 5.67,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
       "context": "BYD builds Hungary & Brazil complexes (plus INEOS France talks) to bypass EU/LatAm tariffs."
+    },
+    {
+      "to": "horizon-robotics",
+      "type": "oem_anchor_demand",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-30",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): BYD mass-market EVs drove Horizon Journey 6 adoption to 282k Nov installations."
     }
   ],
   "recent_signals": [
@@ -74,6 +83,17 @@
         "GlobalChinaEV / CABIA (2026-12-15)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "1211.HK jumped +6.37% to HK$59.25 after NDRC/MoF restored 6% direct EV purchase subsidies (max RMB 13,000) and eliminated gasoline-car subsidies for 2027.",
+      "sources": [
+        "Yicai Global (2026-12-29)",
+        "CnEVPost (2026-12-29)",
+        "market-data.json (2026-12-30)"
+      ]
     }
   ],
   "historical_summaries": [

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -371,7 +371,7 @@
     {
       "id": "transnational-influence-and-export-evasion",
       "title": "Transnational Censorship, Intelligence-Swap & Concealed-GPU-Buyer Allegations",
-      "status": "collecting",
+      "status": "corroborated_pattern",
       "linked_nodes": [
         "nvidia-china-corridor",
         "xi-jinping"
@@ -629,6 +629,24 @@
           "weight": 0.0,
           "detail": "Taiwan NSB warned against Beijing politicizing religion across 25 sites tied to pro-China parties (Taipei Times/Taiwan News, Dec 28); CEPA/Tech Policy Press flagged Chinese AI-deepfake/content-farm ops; WSJ (Dec 29, [HEADLINE ONLY]) reported Western crackdown on covert networks recruiting retired Western aviators for PLA (all 0.0 weight).",
           "source": "Taipei Times / CEPA / WSJ / Desks 05 & 08 (2026-12-28/29)"
+        },
+        {
+          "date": "2026-12-30",
+          "epistemic": "CORROBORATED_PATTERN",
+          "channel": "customs_mirror_trade_data",
+          "summary": "10x China-Japan yttrium oxide customs gap in 11M26 (China logged 26.2t exported to Japan vs Japan importing 261.6t of Chinese-origin yttrium oxide, SCMP Dec 30), indicating third-country transshipment bypassing MOFCOM curbs."
+        },
+        {
+          "date": "2026-12-30",
+          "epistemic": "REPORTED",
+          "channel": "semiconductor_smuggling_press",
+          "summary": "FT (Dec 30) and NYT (Dec 29) detailed how Singapore-based Megaspeed and shadow conduits ('Alice Huang' pipeline) funneled Nvidia chips into China's AI sector."
+        },
+        {
+          "date": "2026-12-30",
+          "epistemic": "REPORTED",
+          "channel": "transnational_repression_sea",
+          "summary": "Exiled investigative journalist Bai Zhaodong told HKFP (Dec 30) Thai officials said Beijing blocked his UN-backed third-country resettlement flights from Thailand."
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

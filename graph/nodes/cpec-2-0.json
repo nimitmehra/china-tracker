@@ -4,7 +4,7 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "plain_english_explainer": "CPEC is China's flagship Belt and Road overland corridor connecting Xinjiang to Pakistan's Arabian Sea port of Gwadar via highways, energy grids, and planned railways. Its \"CPEC 2.0\" rebrand shifts focus from debt-heavy infrastructure toward agriculture, IT, and Balochistan minerals, but it remains critical as a strategic bypass of the Malacca Strait and a barometer of Beijing's debt exposure in Islamabad.",
   "summary": "2026-12-28: Pakistan's apex trade chamber FPCCI urged Islamabad Dec 27-28 to renegotiate FTAs—including the China-Pakistan FTA (CPFTA)—over domestic manufacturing erosion, adding to recent $300M loan-rollover friction (CONFIRMED_ACTION).",
   "current": {
@@ -25,16 +25,16 @@
         "shenzhou-24-suparco"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-29",
-      "note_2026-12-28": "WATCHING (UNCHANGED ON KINETIC/ML-1): No insurgent halt of CPEC workforces or ML-1 financing close; FPCCI demanded CPFTA renegotiation (CONFIRMED_ACTION).",
-      "note_2026-12-29": "WATCHING (UNCHANGED ON KINETIC/ML-1): No insurgent halt of Chinese CPEC workforces or ML-1 financing close; CRSS 2026 report logged 3,801 fatalities (+11% YoY, deadliest since 2015) concentrated in Balochistan/KP CPEC corridors (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-30",
+      "note_2026-12-29": "WATCHING (UNCHANGED ON KINETIC/ML-1): No insurgent halt of Chinese CPEC workforces or ML-1 financing close; CRSS 2026 report logged 3,801 fatalities (+11% YoY, deadliest since 2015) concentrated in Balochistan/KP CPEC corridors (CONFIRMED_ACTION).",
+      "note_2026-12-30": "WATCHING (UNCHANGED ON KINETIC/ML-1): No insurgent halt of CPEC workforces or ML-1 financing close in 36h; Pentagon 2026 CMPR highlighted Operation Sindoor Pakistan backing & PLA basing exploration (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "hangor-class-submarines",
       "type": "iron_brother_security",
-      "weight": 5.77,
+      "weight": 5.67,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -43,7 +43,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "space_diplomacy",
-      "weight": 5.77,
+      "weight": 5.67,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -52,7 +52,7 @@
     {
       "to": "reko-diq-balochistan-security",
       "type": "corridor_security_spillover",
-      "weight": 3.52,
+      "weight": 3.47,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 2,
@@ -60,17 +60,6 @@
     }
   ],
   "recent_signals": [
-    {
-      "date": "2026-12-28",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "medium",
-      "summary": "FPCCI President S.M. Tanveer urged PM Sharif (Dec 27-28) to renegotiate FTAs including CPFTA to protect local industry.",
-      "sources": [
-        "Dawn (2026-12-28)",
-        "The Nation (2026-12-28)",
-        "Arab News PK (2026-12-28)"
-      ]
-    },
     {
       "date": "2026-12-27",
       "epistemic": "REPORTED",
@@ -98,6 +87,16 @@
       "sources": [
         "Dawn (2026-12-29)",
         "Arab News Pakistan (2026-12-29)"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Pentagon 2026 CMPR confirmed China's on-site technical/intelligence/J-10 backing for Pakistan during May 2025 Operation Sindoor and listed Pakistan among 21 PLA basing-exploration nations.",
+      "sources": [
+        "US DoD 2026 CMPR (2026-12-29)",
+        "India Today / Hindustan Times (2026-12-30)"
       ]
     }
   ],

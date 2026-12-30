@@ -1,0 +1,41 @@
+{
+  "id": "horizon-robotics",
+  "name": "Horizon Robotics (ADAS AI Chips)",
+  "type": "company_champion",
+  "cluster": "ai_semis",
+  "created": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "plain_english_explainer": "China's leading domestic designer of automotive artificial-intelligence chips that power advanced driver-assistance (ADAS) and smart-driving features in electric vehicles. Its rapid adoption in mass-market Chinese EVs makes it the clearest commercial bellwether for domestic silicon displacing Nvidia at the edge.",
+  "summary": "Horizon Robotics overtook Nvidia for the first time in China's NEV smart-driving (ADAS) domain-controller chips in Nov 2026 (29.6% share / 282k units vs. Nvidia's 18.8% / 179k), led by Journey 6 chips in BYD and VW CARIZON models (CONFIRMED_ACTION).",
+  "current": {
+    "china_nev_adas_share_nov2026": "29.6% (282,000 installations, #1)",
+    "nvidia_share_nov2026": "18.8% (179,000 installations, #2)",
+    "huawei_share_nov2026": "13.6% (#3)",
+    "flagship_silicon": "Journey 6 (6B/6M/6H) in RMB 100k-class EVs"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "nvidia-china-corridor",
+      "type": "domestic_silicon_displacement",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-30",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): Horizon Robotics overtook Nvidia for #1 in China NEV ADAS chips (29.6% vs 18.8% in Nov 2026)."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Nov 2026 NE Times data shows Horizon Robotics overtook Nvidia for #1 in China NEV ADAS chips (29.6% vs. 18.8%), driven by Journey 6 deployments in BYD and VW CARIZON vehicles.",
+      "sources": [
+        "TechNode (2026-12-30)",
+        "BigGo Finance / China Daily (2026-12-30)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

@@ -4,20 +4,21 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-12-04",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-30",
   "plain_english_explainer": "MiniMax is a Hong Kong-listed Shanghai frontier AI lab and one of China's leading 'AI Tigers' competing with DeepSeek and Alibaba Qwen. It matters because its new 2.74T-parameter M4 model is co-designed natively for Huawei Ascend and Alibaba Zhenwu chips, showing Chinese labs can work around US HBM and Nvidia curbs via software-hardware co-design.",
-  "summary": "2026-12-24: MiniMax partnered with 4 domestic EDA firms (Empyrean, Primarius, Giga, Xpeedic) and National EDA Innovation Center on AI chip-design agents, using M4 to assist a multi-million-gate accelerator validated on FPGAs (CONFIRMED_ACTION).",
+  "summary": "Shanghai AI lab MiniMax disclosed on WeChat (Dec 29) that internal automated AI-attack simulations breached its defenses at 'penetration speed far exceeding expectations,' forcing a multi-week security overhaul (CONFIRMED_ACTION).",
   "current": {
     "status": "M4 launched Dec 4; HK shares surged up to +42%; open weights pending safety review.",
     "m4_status": "Restricted high-risk capabilities and delayed open-sourcing on Dec 7 over AI-assisted cryptanalysis/encryption fears.",
-    "trace_act_pushback": "Open-source lead Ryan Lee criticized US TRACE Act KYC mandate (Dec 11)"
+    "trace_act_pushback": "Open-source lead Ryan Lee criticized US TRACE Act KYC mandate (Dec 11)",
+    "cyber_red_team_2026_12": "Automated AI-attack simulations breached defenses faster than expected; multi-week overhaul underway"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "alibaba-qwen-cloud",
       "type": "native_silicon_codesign",
-      "weight": 1.65,
+      "weight": 1.62,
       "directness": 1,
       "last_activated": "2026-12-04",
       "activation_count": 1,
@@ -26,7 +27,7 @@
     {
       "to": "huawei-ascend-ecosystem",
       "type": "native_silicon_codesign",
-      "weight": 1.65,
+      "weight": 1.62,
       "directness": 1,
       "last_activated": "2026-12-04",
       "activation_count": 1,
@@ -34,27 +35,6 @@
     }
   ],
   "recent_signals": [
-    {
-      "date": "2026-12-24",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "medium",
-      "summary": "MiniMax partnered with 4 Chinese EDA vendors (Empyrean, Primarius, Giga, Xpeedic) on M4 AI chip-design agents validated on FPGAs.",
-      "sources": [
-        "SCMP (2026-12-23)",
-        "Pandaily (2026-12-23)"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "headline": "China's open-weight era cools: MiniMax M4 among 5 flagships debuting without day-one weights — Artificial Analysis and industry reports documented 10-30 day weights lags and custom commercial licenses replacing MIT/Apache 2.0 across Kimi K3.1 Pro, MiniMax M4, upper-tier Qwen, and GLM-5.3.",
-      "epistemic": "CORROBORATED_PATTERN",
-      "sources": [
-        "Artificial Analysis via The Defiant (2026-12-12)",
-        "explainx.ai (2026-12-13)",
-        "HK AI Podcast (2026-12-12)"
-      ],
-      "significance": "high"
-    },
     {
       "date": "2026-12-12",
       "headline": "MiniMax open-source lead Ryan Lee slammed the US TRACE Act's Hugging Face/GitHub KYC mandate for Chinese open-weight models.",
@@ -95,6 +75,28 @@
         "Global Times (2026-12-04)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "MiniMax disclosed on WeChat that internal automated AI-attack simulations breached its defenses faster than expected, triggering a multi-week security overhaul.",
+      "sources": [
+        "SCMP (2026-12-29)",
+        "China Daily / Business Standard (2026-12-30)"
+      ]
+    }
+  ],
+  "historical_summaries": [
+    {
+      "period": "2026-12",
+      "summary": "MiniMax partnered with 4 Chinese EDA vendors (Empyrean, Primarius, Giga, Xpeedic) on M4 AI chip-design agents validated on FPGAs.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "",
+      "signal_count": 1
     }
   ]
 }

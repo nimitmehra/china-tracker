@@ -17,7 +17,7 @@
     {
       "to": "anti-involution-campaign",
       "type": "supply_side_enforcement",
-      "weight": 2.38,
+      "weight": 2.34,
       "directness": 1,
       "last_activated": "2026-12-26",
       "activation_count": 1,
@@ -26,7 +26,7 @@
     {
       "to": "catl",
       "type": "consolidation_tailwind",
-      "weight": 1.43,
+      "weight": 1.4,
       "directness": 2,
       "last_activated": "2026-12-26",
       "activation_count": 1,
@@ -35,7 +35,7 @@
     {
       "to": "india-solar-almm-chinese-cells",
       "type": "upstream_cost_squeeze",
-      "weight": 1.43,
+      "weight": 1.4,
       "directness": 2,
       "last_activated": "2026-12-26",
       "activation_count": 1,
