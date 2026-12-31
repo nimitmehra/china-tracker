@@ -5,7 +5,7 @@
   "camp_b": "Local sovereignty politics, IMF debt guardrails, active civil war in Myanmar, and Indian counter-diplomacy sharply cap Beijing's durable control",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "summary": "Weekly audit (Dec 26) maintains balanced: Bangladesh's $2.3B G2G J-10CE fighter contract, record $271.8B (+33.4%) 11M26 Russia–China trade, the 6-month Busan truce extension, Geely's 75% Ghent hub, and Deep Sea No. 1's central IOR survey are counterbalanced by Japan's record ¥151.7T FY2027 budget (¥13.4T defense + ¥370B Minamitori rare-earth push), Taiwan's 2028 Chinese drone-part ban and 214k reservist overhaul, the EU's €1.91B TikTok fine and WTO dairy dispute, and ROK alarm over Goguryeo–Balhae institutes.",
   "evidence_for_a": [
     {
@@ -142,7 +142,12 @@
       "epistemic": "CONFIRMED_ACTION",
       "detail": "Pak-SBAS achieved 0.39m accuracy; China MOFA's 'non-interference' posture insulated J-10CE ties amid Dhaka-Delhi Hasina friction as SAIC/MG shipped Pakistan-assembled cars to Bangladesh; Li Qiang pledged 'mutual trust' with Myanmar's junta."
     },
-    "2026-12-30: Pentagon 2026 CMPR flagged PLA basing exploration in Pakistan, Bangladesh, Myanmar & Sri Lanka plus Operation Sindoor Pakistan backing; Min Aung Hlaing visited Hong Kong; Kim Jong Un elevated China ties (CONFIRMED_ACTION)."
+    "2026-12-30: Pentagon 2026 CMPR flagged PLA basing exploration in Pakistan, Bangladesh, Myanmar & Sri Lanka plus Operation Sindoor Pakistan backing; Min Aung Hlaing visited Hong Kong; Kim Jong Un elevated China ties (CONFIRMED_ACTION).",
+    {
+      "date": "2026-12-31",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "China extended Canadian farm/seafood tariff suspensions through 2028 (G7 wedge); Myanmar junta and CITIC renewed Kyaukphyu deep-sea port implementation pacts Dec 29."
+    }
   ],
   "evidence_for_b": [
     {
@@ -301,6 +306,11 @@
       "date": "2026-12-29",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "Japan set Feb 27, 2027 H3 launch for its first military Space Domain Awareness satellite tracking Chinese/Russian orbital threats; Indian Amb. Doraiswami pitched BRICS cooperation alongside e-B1 visa resumption."
+    },
+    {
+      "date": "2026-12-31",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "Trump signed PORCUPINE Act (Taiwan NATO-Plus arms) and H.R. 8730 (2042 Chinese car ban); Taiwan DPP/KMT united to probe CUPP; Japan-China Osaka-Chongqing consular standoff; Nepal deported 27 Chinese nationals."
     }
   ],
   "falsifiers": {

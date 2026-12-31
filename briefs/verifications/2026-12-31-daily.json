@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-31",
+  "edition": "daily",
+  "status": "PASS",
+  "claims_checked": 68,
+  "critical_issues": [],
+  "minor_issues": [
+    "Takeaway #2: Changed 'delivered just 5' to 'will deliver just 5' to match the Dec 31 Reuters report and Card 6 wording verbatim.",
+    "Section I ('Also Making News' \u2014 Oil/Diesel card): Clarified that January 2027 diesel (+40%) and gasoline (-80%) export shifts are forecasts ('are forecast to use') rather than completed flows.",
+    "Python lint non-critical warnings noted: Card 6 is 191 words (target <=185) and total brief is 3,317 words (target 3,200); neither triggers FAIL."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9.5,
+  "word_count": 3320,
+  "render_stats": {
+    "total_words": 3317,
+    "total_points": 12,
+    "max_point_words": 191,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 2
+  },
+  "elapsed_s": 237.0
+}

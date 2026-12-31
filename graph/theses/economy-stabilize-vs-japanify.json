@@ -5,7 +5,7 @@
   "camp_b": "Fourth-year property collapse (-21.6%), stalled retail (+0.4%), and 1.62% 10Y CGB yields lock China into a prolonged balance-sheet deflation trap",
   "current_lean": "leaning_b",
   "confidence": "high",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "summary": "Weekly audit (Dec 26) maintains leaning_b: PBOC holding LPRs flat for a 19th month and issuing its first warning against 'irrational trading' in CGBs (10Y pinned at 1.54%–1.56%, -348 bps vs US 10Y), Jinke's SZSE delisting, Vanke sliding to HK$1.76 (-5.38% 1W) ahead of its Dec 28 vote, STA's RMB 160B+ offshore-trust tax hunt, and Qiushi Issue 24 codifying no return to property stimulus outweigh the 6-month Busan truce extension, Q1 RMB 1.30T local bond front-loading, MIIT's 2027 solar/battery capacity curbs (TAN +11.72% 1M), and coal dropping below 50% of China's power mix.",
   "evidence_for_a": [
     {
@@ -155,7 +155,12 @@
       "epistemic": "CONFIRMED_ACTION",
       "detail": "Five futures exchanges cut CGB margin fees to 0% and raised CGB collateral ratio to 90% (Dec 29); NEA 11M26 market-based power trading topped 7.16T kWh (+18.7% YoY); China on track for first-ever machinery trade surplus with Germany."
     },
-    "2026-12-30: NDRC/MoF front-loaded RMB 89B for 2027 trade-ins and restored 6% direct EV subsidies (lifting BYD +6.37%, CATL +4.42%); SAMR put anti-involution AML revisions on 15th FYP agenda (CONFIRMED_ACTION)."
+    "2026-12-30: NDRC/MoF front-loaded RMB 89B for 2027 trade-ins and restored 6% direct EV subsidies (lifting BYD +6.37%, CATL +4.42%); SAMR put anti-involution AML revisions on 15th FYP agenda (CONFIRMED_ACTION).",
+    {
+      "date": "2026-12-31",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "SAMR issued Ten Rules banning below-cost food-delivery subsidies (fining Meituan/Ele.me RMB 2M each); 6 ministries extended 4 loan-interest subsidy programs through 2027 + RMB 10B guarantee fund."
+    }
   ],
   "evidence_for_b": [
     {
@@ -322,7 +327,12 @@
       "epistemic": "CONFIRMED_ACTION",
       "detail": "China Vanke pivoted to holistic RMB 13.034B ($1.9B) onshore restructuring across 13 bonds after Fitch RD cut (2202.HK HK$1.51, -20.73% 1W; A-shares 20-yr low RMB 2.31); Zhang Xin offshore-trust tax bill quantified at ~RMB 2.6B."
     },
-    "2026-12-30: 10Y CGB stayed pinned at 1.55% (-351 bps vs US 10Y 5.064%), Vanke (2202.HK) fell -6.29% to HK$1.415, and Beijing dropped petrol cars/appliances from 2027 subsidies amid fiscal limits (CONFIRMED_ACTION)."
+    "2026-12-30: 10Y CGB stayed pinned at 1.55% (-351 bps vs US 10Y 5.064%), Vanke (2202.HK) fell -6.29% to HK$1.415, and Beijing dropped petrol cars/appliances from 2027 subsidies amid fiscal limits (CONFIRMED_ACTION).",
+    {
+      "date": "2026-12-31",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "Dec NBS Mfg PMI contracted a 3rd month (49.5; output prices 45.2), 10Y CGB held ~1.57% (-349 bps vs US 10Y), Trump imposed 15% copper tariff & signed 2042 connected-car ban, and Vanke hit HK$1.40 (-22.22% 1W)."
+    }
   ],
   "falsifiers": {
     "favors_a_if": [

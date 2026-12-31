@@ -4,9 +4,9 @@
   "type": "institution",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "plain_english_explainer": "China's unified antitrust, food safety, pricing, and market-conduct regulator overseeing both industrial supply chains and consumer tech platforms. In 2026 it has become the main enforcement arm for Beijing's 'anti-involution' crackdown on below-cost dumping and predatory platform subsidy wars.",
-  "summary": "SAMR unveiled its 15th Five-Year Plan (2026-2030) antitrust agenda on Dec 30, putting Anti-Monopoly Law revisions on the docket to target algorithmic collusion, 'chain-leader' supplier bullying, personal cartel liability, and below-cost 'involution' price wars (CONFIRMED_ACTION).",
+  "summary": "SAMR issued 'Ten Rules' on Dec 30 banning prolonged below-cost food-delivery subsidies and algorithmic coercion of merchants/couriers, while Beijing and Shanghai regulators fined Meituan and Alibaba's Taobao Instant Commerce RMB 2M each (CONFIRMED_ACTION).",
   "current": {
     "status": "Concluding public consultation in November 2026 on a sweeping Draft PRC Food Safety Law overhaul (154 to 191 articles) targeting online delivery and livestreaming platforms, following over RMB 3.6 billion in April platform fines and June anti-subsidy rules.",
     "latest_enforcement": "RMB 417M fine + 3-month food-delivery onboarding freeze on Kuaishou (2026-12-17)",
@@ -19,23 +19,12 @@
       "type": "regulatory_enforcement",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-12-30",
-      "activation_count": 5,
-      "context": "CONFIRMED_ACTION (+1.5): SAMR put Anti-Monopoly Law revisions on 15th FYP agenda targeting algorithmic collusion, chain-leader bullying, and neijuan price wars."
+      "last_activated": "2026-12-31",
+      "activation_count": 6,
+      "context": "CONFIRMED_ACTION (+1.5, cap 10.0): SAMR issued Ten Rules banning below-cost food-delivery subsidies and fined Meituan/Ele.me RMB 2M each."
     }
   ],
   "recent_signals": [
-    {
-      "date": "2026-12-21",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "detail": "Four central ministries (incl. SAMR) summoned Harbin officials as police detained 60 suspects (15 arrested) in diseased-pork scandal; separately, joint SAMR/MIIT/CAC probe forced JAC Motors to recall 25,321 Huawei-backed Maextro luxury EVs over snapping plastic brake-pedal brackets (JAC shares -7%+).",
-      "sources": [
-        "BBC (2026-12-21)",
-        "China Daily (2026-12-21)",
-        "Caixin Global (2026-12-21)"
-      ]
-    },
     {
       "date": "2026-12-18",
       "epistemic": "CONFIRMED_ACTION",
@@ -75,12 +64,27 @@
         "Mysteel / BigGo Finance (2026-12-30)",
         "Lianhe Zaobao (2026-12-29)"
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "SAMR issued Ten Rules curbing food-delivery subsidy wars (7-day disclosure, no below-cost/coerced promos) and fined Meituan and Taobao Instant Commerce RMB 2M each.",
+      "sources": [
+        "Xinhua / Yicai Global (2026-12-30)",
+        "Lianhe Zaobao / The Edge Malaysia (2026-12-30)"
+      ]
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "Concluding public consultation in November 2026 on a sweeping Draft PRC Food Safety Law overhaul (154 to 191 articles) targeting online delivery and livestreaming platforms, following over RMB 3.6 billion in April platform fines and June an",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "",
       "signal_count": 1
     }
   ]

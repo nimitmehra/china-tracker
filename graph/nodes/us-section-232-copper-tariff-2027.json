@@ -1,0 +1,43 @@
+{
+  "id": "us-section-232-copper-tariff-2027",
+  "name": "US Section 232 Refined Copper Tariff (15% in 2027 / 30% in 2028)",
+  "type": "trade_shock",
+  "cluster": "markets_commodities",
+  "created": "2026-12-31",
+  "last_updated": "2026-12-31",
+  "plain_english_explainer": "Invoking Section 232 national-security trade authority, President Trump imposed a 15% US tariff on refined copper and alloys starting Jan 1, 2027, escalating to 30% in 2028. Because China buys ~55% of global refined copper for its power grid, EVs, and factories, the tariff triggers global physical hoarding into US warehouses, driving COMEX and Shanghai copper prices sharply higher and squeezing Chinese smelters already facing record-low processing fees.",
+  "summary": "Trump imposed a 15% Section 232 tariff on refined copper eff. Jan 1, 2027 (30% in 2028), sending COMEX copper +12.77% 1D to $6.126/lb and SHFE copper limit-up +9%, squeezing Chinese smelters as wire/cable operating rates hit 80.37% (CONFIRMED_ACTION).",
+  "current": {
+    "tariff_2027": "15% (eff. 2027-01-01)",
+    "tariff_2028": "30% (eff. 2028-01-01)",
+    "comex_hg_f": "$6.126/lb (+12.77% 1D, +11.30% 1M)",
+    "shfe_move": "+9% limit-up (2026-12-31)",
+    "china_wire_cable_rate": "80.37% (SMM)"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "china-cgb-lgfv-debt-complex",
+      "type": "industrial_input_cost_shock",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-31",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): US 15% refined-copper tariff spiked HG=F +12.77% and SHFE +9% limit-up, squeezing Chinese smelters amid 49.5 PMI contraction."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-31",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "White House imposed 15% Section 232 tariff on refined copper eff. Jan 1, 2027 (30% in 2028); HG=F jumped +12.77% 1D to $6.126/lb, SHFE hit +9% limit-up, and SMM reported China wire/cable operating rates at 80.37%.",
+      "sources": [
+        "White House Proclamation (2026-12-30)",
+        "market-data.json HG=F (2026-12-31)",
+        "Mining.com / SMM (2026-12-31)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

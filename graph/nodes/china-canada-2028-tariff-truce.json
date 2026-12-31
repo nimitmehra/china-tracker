@@ -1,0 +1,39 @@
+{
+  "id": "china-canada-2028-tariff-truce",
+  "name": "China–Canada Two-Year Agri-Seafood Tariff Truce (Through 2028)",
+  "type": "trade_diplomacy",
+  "cluster": "wider_world",
+  "created": "2026-12-31",
+  "last_updated": "2026-12-31",
+  "plain_english_explainer": "On Dec 31, 2026, China's Finance and Commerce Ministries extended tariff suspensions on Canadian farm and seafood imports (canola meal, peas, lobster, crab, shrimp, pork) through Dec 31, 2028, reciprocating Ottawa's exemptions on Chinese steel and aluminum. The deal illustrates Beijing's strategy of using targeted agricultural relief to pull G7 middle powers away from Washington's trade-decoupling orbit.",
+  "summary": "China's MoF and MOFCOM extended tariff suspensions on Canadian canola meal, peas, lobster, crab, shrimp, and pork through Dec 31, 2028, reciprocating Ottawa's steel/aluminum exemptions (CONFIRMED_ACTION).",
+  "current": {
+    "expiry": "2028-12-31",
+    "covered_goods": "Canola meal, peas (100% off), lobster, crab (25% off), shrimp, mollusks, pork"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "eu-hybrid-safeguard-2026-2614",
+      "type": "g7_trade_wedge_contrast",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2026-12-31",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Beijing's 2-year tariff truce with G7 member Canada contrasts with hardening US/EU auto and tech walls."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-31",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "China MoF/MOFCOM extended tariff suspensions on Canadian farm and seafood imports through Dec 31, 2028, reciprocating Ottawa's steel/aluminum exemptions after Carney-Xi talks.",
+      "sources": [
+        "The Standard HK / Gov.cn (2026-12-31)",
+        "CBC News / Canada.ca (2026-12-31)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

@@ -4,7 +4,7 @@
   "type": "commodity_chokepoint",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "plain_english_explainer": "MOFCOM is China's central trade ministry that administers export licenses and dual-use technology controls across global supply chains. Because China controls roughly 90% of global rare-earth refining and supplies ~85% of India's permanent magnets, MOFCOM licensing decisions directly dictate production risk for Indian EV, wind, and defense manufacturers.",
   "summary": "2026-12-25: REMX eased -0.59% 1D to $47.28 (+8.12% 1M) as the Busan truce keeps the formal rare-earth cliff at Jul 10, 2027; however, Trump's chip-bill confirmation and Beijing's countermeasure vow keep early retaliation risk elevated for Indian/global OEMs (CONFIRMED_ACTION).",
   "current": {
@@ -24,17 +24,16 @@
         "india-dgtr-igcr-trade-remedies"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-30",
-      "note_2026-12-28": "WATCHING (UNCHANGED ON CLIFF): No new Indian OEM magnet-licensing blocks in 36h; Jan 27 / Jul 10, 2027 cliffs intact.",
-      "note_2026-12-29": "WATCHING (UNCHANGED ON CLIFF): No new Indian OEM magnet-licensing blocks in 36h; July 10, 2027 cliff intact.",
-      "note_2026-12-30": "WATCHING (UNCHANGED ON CLIFF): No new Indian OEM magnet-licensing blocks in 36h; July 10, 2027 cliff intact; Midwest Energy Hyderabad magnets launching 20%-25% pricier than China (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-31",
+      "note_2026-12-30": "WATCHING (UNCHANGED ON CLIFF): No new Indian OEM magnet-licensing blocks in 36h; July 10, 2027 cliff intact; Midwest Energy Hyderabad magnets launching 20%-25% pricier than China (CONFIRMED_ACTION).",
+      "note_2026-12-31": "WATCHING (UNCHANGED ON CLIFF): No new Indian OEM magnet-licensing blocks in 36h; July 10, 2027 cliff intact."
     }
   ],
   "top_edges": [
     {
       "to": "india-repm-magnet-scheme",
       "type": "supply_chain_response",
-      "weight": 8.95,
+      "weight": 8.8,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 6,
@@ -43,7 +42,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "export_control_escalation",
-      "weight": 2.93,
+      "weight": 2.88,
       "directness": 1,
       "last_activated": "2026-11-28",
       "activation_count": 2,

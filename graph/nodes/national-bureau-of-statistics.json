@@ -4,9 +4,9 @@
   "type": "institution",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-31",
   "plain_english_explainer": "China's central government agency responsible for collecting and publishing official macroeconomic statistics including GDP, inflation, retail sales, investment, and industrial output. Its monthly releases set the official baseline for Beijing's economic narrative and are cross-checked by analysts against corporate earnings and private surveys for real-economy truth.",
-  "summary": "2026-12-27: NBS reported Jan–Nov industrial profits rose +14.8% YoY to RMB 7.45T (margin 5.68%), but Nov single-month growth slowed sharply to +4.9% YoY (from +20.1% Oct); AI/electronics surged +103.1% (+10.0 pp contribution) while auto profits plunged -28.5% YoY and utilities fell -17.6% (CONFIRMED_ACTION).",
+  "summary": "NBS reported Dec official Manufacturing PMI at 49.5 (3rd consecutive contraction), with Production at 51.2 colliding against shrinking New Orders (49.3) and plunging Output Prices (45.2); Non-Manufacturing hit 50.0 and Composite 50.4 (CONFIRMED_ACTION).",
   "current": {
     "status": "Two-speed industrial profit split: 11M26 +14.8% YoY (Nov slowed to +4.9% from +20.1% Oct); electronics +103.1% vs autos -28.5% and utilities -17.6%.",
     "nov_mfg_pmi": "49.4",
@@ -17,7 +17,10 @@
     "jan_nov_fai_yoy": "-8.9%",
     "nov_handsets_yoy": "-30.7% (20.9M units, CAICT)",
     "nov_industrial_profits_yoy": "+4.9% (down from +20.1% in Oct)",
-    "jan_nov_industrial_profits": "RMB 7.45T (+14.8% YoY; electronics +103.1%, autos -28.5%, utilities -17.6%)"
+    "jan_nov_industrial_profits": "RMB 7.45T (+14.8% YoY; electronics +103.1%, autos -28.5%, utilities -17.6%)",
+    "mfg_pmi_dec_2026": 49.5,
+    "output_prices_dec_2026": 45.2,
+    "non_mfg_pmi_dec_2026": 50.0
   },
   "active_triggers": [],
   "top_edges": [
@@ -26,14 +29,14 @@
       "type": "macro_deflation_signal",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-12-27",
-      "activation_count": 8,
-      "context": "CONFIRMED_ACTION (+1.5): Nov industrial profits slowed to +4.9% YoY (autos -28.5%) keeping 10Y CGB pinned at 1.54%-1.56%."
+      "last_activated": "2026-12-31",
+      "activation_count": 9,
+      "context": "CONFIRMED_ACTION (+1.5, cap 10.0): Dec NBS Mfg PMI 49.5 (3rd contraction; output prices 45.2) kept 10Y CGB near ~1.57% (-349 bps vs US 10Y)."
     },
     {
       "to": "kweichow-moutai",
       "type": "defensive_rotation",
-      "weight": 2.55,
+      "weight": 2.51,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -41,16 +44,6 @@
     }
   ],
   "recent_signals": [
-    {
-      "date": "2026-12-27",
-      "headline": "NBS Nov industrial profits slowed sharply to +4.9% YoY (11M26 +14.8%, RMB 7.45T): AI/electronics doubled (+103.1%) while auto profits plunged -28.5% and utilities fell -17.6%.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "NBS / Xinhua (2026-12-27)",
-        "China Daily / RTHK / Business Times (2026-12-27)"
-      ],
-      "significance": "high"
-    },
     {
       "date": "2026-12-15",
       "headline": "NBS Nov data misses across the board (retail +0.5%, IP +4.6%, Jan–Nov FAI -8.9%); CAICT reports Nov mainland smartphone shipments plunged 30.7% YoY to 20.9M units.",
@@ -94,6 +87,16 @@
         "Bloomberg / Economic Times (2026-11-28)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-31",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Dec official Mfg PMI printed 49.5 (3rd contraction; Production 51.2, New Orders 49.3, Export Orders 48.5, Output Prices 45.2); Non-Mfg 50.0, Composite 50.4.",
+      "sources": [
+        "NBS / Lianhe Zaobao (2026-12-31)",
+        "Trading Economics (2026-12-31)"
+      ]
     }
   ],
   "historical_summaries": [
@@ -105,6 +108,11 @@
     {
       "period": "2026-11",
       "summary": "Released October 2026 macro prints in November showing a stark split between +17.6% high-tech industrial growth and +5.7% PPI versus +0.4% retail sales, -8.1% FAI, and a contracting 49.3 Manufacturing PMI.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "",
       "signal_count": 1
     }
   ]

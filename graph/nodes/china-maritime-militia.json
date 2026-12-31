@@ -4,9 +4,9 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
-  "summary": "PLA Southern Theater Command and CCG ran coordinated combat-readiness and 'law-enforcement' patrols around Scarborough Shoal on Dec 30, while China's ~3 km Antelope Reef (Paracels) military runway nears 2027 completion (CONFIRMED_ACTION).",
+  "summary": "Japan Coast Guard confirmed Chinese government ships operated near the Senkaku/Diaoyu Islands for a record 358 days in 2026 (missing only 7 typhoon days), while Taiwan tracked 12 Chinese ships on Dec 31 and PLAN Type 039 subs deployed on year-end patrols (CONFIRMED_ACTION).",
   "current": {
     "scs_activity": "CCG Wanshan rescued 4 Malaysian sailors 110 nm NW of Scarborough Shoal (Dec 24); undated Sabina Shoal patrol video",
     "east_of_taiwan_standoff": "Dec 23-26 MOT/CCG patrol (>1,075 nm) concluded Dec 26 after skirting ~95 nm off Philippines' Mavulis Island Dec 24; Taiwan MOFA condemned UNCLOS violation",
@@ -26,8 +26,8 @@
         "type-076-sichuan"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-30",
-      "note_2026-12-30": "WATCHING (UNCHANGED ON KINETIC BREACH): No fatal collision, blockade, or cable cut; Dec 30 PLA STC/CCG Scarborough Shoal patrols & ~3 km Antelope Reef runway nearing 2027 completion (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-31",
+      "note_2026-12-31": "WATCHING (UNCHANGED ON KINETIC BREACH): No fatal collision/blockade/cable cut; CCG hit record 358 days near Senkaku in 2026; 12 PRC ships around Taiwan Dec 31 (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -43,7 +43,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "east_taiwan_gray_zone",
-      "weight": 7.13,
+      "weight": 7.02,
       "directness": 1,
       "last_activated": "2026-12-27",
       "activation_count": 3,
@@ -52,7 +52,7 @@
     {
       "to": "japan-2026-defense-overhaul",
       "type": "maritime_counter_buildup",
-      "weight": 2.26,
+      "weight": 2.22,
       "directness": 1,
       "last_activated": "2026-12-24",
       "activation_count": 1,
@@ -60,17 +60,6 @@
     }
   ],
   "recent_signals": [
-    {
-      "date": "2026-12-26",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "Taipei told commercial ships to defy Chinese maritime traffic-control orders east of Taiwan and shadowed CCG 2102/MOT vessels; CCG spotlighted Sabina Shoal patrols.",
-      "sources": [
-        "Focus Taiwan (2026-12-25)",
-        "Taipei Times (2026-12-26)",
-        "Lianhe Zaobao (2026-12-26)"
-      ]
-    },
     {
       "date": "2026-12-29",
       "epistemic": "CONFIRMED_ACTION",
@@ -91,6 +80,17 @@
         "Xinhua / Global Times (2026-12-30)",
         "Philippine Daily Inquirer (2026-12-30)",
         "The Guardian (2026-12-30)"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "JCG confirmed CCG/PRC ships sighted near Senkaku/Diaoyu a record 358 days in 2026 (beating 357 in 2025); Taiwan tracked 12 PRC ships Dec 31; PLAN NTC Type 039 subs deployed on year-end patrols.",
+      "sources": [
+        "Japan Coast Guard / Kyodo (2026-12-31)",
+        "Taiwan MND / Taiwan News (2026-12-31)",
+        "Zona Militar (2026-12-30)"
       ]
     }
   ],

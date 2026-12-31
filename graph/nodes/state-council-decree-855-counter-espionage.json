@@ -1,0 +1,53 @@
+{
+  "id": "state-council-decree-855-counter-espionage",
+  "name": "State Council Decree No. 855 (Counter-Espionage Implementing Rules)",
+  "type": "regulatory_policy",
+  "cluster": "ccp",
+  "created": "2026-12-31",
+  "last_updated": "2026-12-31",
+  "plain_english_explainer": "State Council Decree No. 855 is a 46-article cabinet regulation signed by Premier Li Qiang (effective Feb 1, 2027) that operationalizes China's expanded 2023 Counter-Espionage Law. It grants the Ministry of State Security (MSS—China's top civilian intelligence agency) explicit authority to inspect financial and digital assets and brings AI, drones, cross-border data flows, and unlicensed satellite terminals under anti-spy enforcement, sharply raising compliance risks for multinationals and tech firms.",
+  "summary": "Premier Li Qiang signed 46-article State Council Decree No. 855 (eff. Feb 1, 2027), empowering the MSS to inspect financial/digital assets and pulling AI, drones, and cross-border data under counter-espionage enforcement (CONFIRMED_ACTION).",
+  "current": {
+    "effective_date": "2027-02-01",
+    "articles": 46,
+    "scope": "MSS financial/digital asset inspection; AI, drones, cross-border data, unlicensed satellite terminals; mandatory key-unit vetting"
+  },
+  "active_triggers": [
+    {
+      "id": "decree-855-foreign-tech-enforcement",
+      "condition": "MSS uses Decree No. 855 after Feb 1, 2027 to raid, freeze assets of, or detain executives at a major foreign multinational, due-diligence firm, or AI lab",
+      "status": "watching",
+      "cascade": [
+        "state-council-decree-855-counter-espionage",
+        "ccdi"
+      ],
+      "added": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "note_2026-12-31": "WATCHING (NEW): Promulgated Dec 30 via Xinhua; takes effect Feb 1, 2027 (CONFIRMED_ACTION)."
+    }
+  ],
+  "top_edges": [
+    {
+      "to": "ccdi",
+      "type": "security_governance_expansion",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2026-12-31",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): Decree No. 855 codifies MSS financial/digital asset inspection and AI/drone counter-espionage powers eff. Feb 1, 2027."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2026-12-31",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Xinhua published 46-article State Council Decree No. 855 signed by Premier Li Qiang (eff. Feb 1, 2027), empowering MSS financial/digital asset inspections and targeting AI, drones, cross-border data, and unlicensed satellite terminals.",
+      "sources": [
+        "Xinhua / SCMP (2026-12-30/31)",
+        "ClashReport / AsiaOne (2026-12-30/31)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

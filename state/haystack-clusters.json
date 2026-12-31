@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -150,6 +150,14 @@
           "weight": 0.0,
           "detail": "NewsMeter (2026-12-26) published a 2026 year-in-review documenting AI deepfake campaigns targeting Indian political and military leadership; no verified Chinese attribution in this window.",
           "source": "NewsMeter / Desk 07 (2026-12-26)"
+        },
+        {
+          "date": "2026-12-31",
+          "channel": "India-Maldives Consular Narrative Dispute",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "Maldivian aide Latheef alleged Chennai Airport officers grilled him on promoting Chinese interests; Indian press/RaajjeMV rebutted citing 'India Out' blacklist (0.0 weight).",
+          "source": "Firstpost / Swarajya / Desk 08 (2026-12-31)"
         }
       ],
       "falsifier": "Independent attribution showing campaigns are purely commercial click-farms unrelated to CCP United Front / MPS networks."
@@ -289,6 +297,14 @@
           "weight": 0.0,
           "detail": "GEODNET's $500/year social-media recruitment of Taiwanese rooftop hosts near 70 military bases flagged for potential PLA BeiDou targeting tasking (direct PLA tasking unverified at 0.0 weight; NSB removal of 47 antennas is CONFIRMED_ACTION).",
           "source": "Focus Taiwan / Taipei Times / Desk 06 (2026-12-27)"
+        },
+        {
+          "date": "2026-12-31",
+          "channel": "PRC Maritime Think Tank Narrative (Huayang Center)",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "Huayang Center accused 30+ Filipino fishing boats under Manila's Kadiwa program of acting as a 'maritime militia' without vessel names or evidence; PCG blasted it as projection.",
+          "source": "IntelliNews / Inquirer / Desk 05 (2026-12-31)"
         }
       ],
       "falsifier": "No official MFA/CCG echo and absence of CMM/CCG patrol expansion north of Luzon over next 90 days."
@@ -647,6 +663,14 @@
           "epistemic": "REPORTED",
           "channel": "transnational_repression_sea",
           "summary": "Exiled investigative journalist Bai Zhaodong told HKFP (Dec 30) Thai officials said Beijing blocked his UN-backed third-country resettlement flights from Thailand."
+        },
+        {
+          "date": "2026-12-31",
+          "channel": "Taiwan NSB / Media / PRC State Media",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "Taiwan NSB mapped CUPP united-front temple infiltration (unconfirmed in court); CommonWealth Magazine flagged coordinated Taiwan narrative-pushing; Yuyuan Tantian claimed >80% domestic AI chip share without proof (all 0.0 weight).",
+          "source": "Taipei Times / CommonWealth / SCMP / Desks 03, 06, 08 (2026-12-31)"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

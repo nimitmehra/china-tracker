@@ -5,7 +5,7 @@
   "camp_b": "17.2% youth unemployment across 12.7M graduates, sub-8M births, wage compression, and cascading elite purges erode quiet legitimacy and cadre initiative",
   "current_lean": "leaning_b",
   "confidence": "medium",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "summary": "Weekly audit (Dec 26) maintains leaning_b: the Harbin diseased-pork scandal (60 detentions, 5 officials under liuzhi, censorship backlash), STA's RMB 160B+ offshore-trust tax hunt, CCDI expulsions (Yi Lianhong, Hu Henghua), the fatal Yuncheng chemical blast, Shanghai ride-hailing cap backlash, and pre-LNY labor-advocate sentencing outweigh 30 central rule-of-law measures banning 'deep-sea fishing' fines, Xi's Gansu quake winter-resettlement PSC order, WHO-confirmed Urumqi MERS containment (367 contacts negative), and 478 Myawaddy scam-suspect repatriations.",
   "evidence_for_a": [
     {
@@ -89,6 +89,11 @@
       "date": "2026-12-29",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "Shaanxi prosecutors paid RMB 760,347 state compensation and apologized after villager Zhang Heng's self-defense acquittal in illegal-demolition clash; NIA expanded HK/Macau talent-endorsement visas nationwide."
+    },
+    {
+      "date": "2026-12-31",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "SAMR issued Ten Rules fining Meituan and Alibaba's Ele.me RMB 2M each to shield small restaurants and gig couriers from predatory below-cost subsidy wars."
     }
   ],
   "evidence_for_b": [
@@ -237,7 +242,12 @@
       "epistemic": "CONFIRMED_ACTION",
       "detail": "SPP announced bribery indictment of former NDRC Secretary-General Wu Hao, extending year-end anti-graft sweeps into China's core economic planner."
     },
-    "2026-12-30: Ex-Hainan Party Secretary-General Ni Qiang got a suspended death sentence for RMB 196M+ bribes and People's Daily warned young cadres against 'self-design' promotion timetables (CONFIRMED_ACTION)."
+    "2026-12-30: Ex-Hainan Party Secretary-General Ni Qiang got a suspended death sentence for RMB 196M+ bribes and People's Daily warned young cadres against 'self-design' promotion timetables (CONFIRMED_ACTION).",
+    {
+      "date": "2026-12-31",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "State Council Decree No. 855 expanded MSS anti-spy inspection powers (eff. Feb 1, 2027); Beijing blocked Hamilton's 2027 mainland/HK tour amid NRTA microdrama purge."
+    }
   ],
   "falsifiers": {
     "favors_a_if": [

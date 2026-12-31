@@ -4,9 +4,9 @@
   "type": "policy_regime",
   "cluster": "hardtech_space",
   "created": "2026-12-01",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "plain_english_explainer": "A joint Ministry of Commerce (MOFCOM) and Customs export-control circular placing high-performance legged/wheel-legged robots, high-torque integrated joints, dexterous hands, and embodied-AI training/OS software under dual-use export licensing effective December 29, 2026. It matters because Beijing is extending its export-control weaponization from critical minerals into physical AI hardware where Chinese firms dominate global supply.",
-  "summary": "MOFCOM/GACC Announcement No. 63 entered force Dec 29, 2026 without postponement, requiring export licenses for heavy legged robots (>=80kg), high-torque joints (>200Nm), dexterous hands, and embodied-AI software—coinciding with a Georgetown CSET audit showing PLA procurement of commercial Unitree and Deep Robotics quadrupeds.",
+  "summary": "MOFCOM Announcement No. 63 entered Day 2–3 rollout on Dec 30–31 with mandatory customs screening and localized temporary clearance holds at Chinese ports for >80 kg quadrupeds, >200 N·m actuators, and robot-OS software under Entry 2B905; no outright license denials confirmed yet (CONFIRMED_ACTION).",
   "current": {
     "status": "Announced Nov 30, 2026; takes effect Dec 29, 2026 (individual dual-use export licensing).",
     "market_impact": "Unitree Robotics -8% to -9% intraday; UBTECH -3% to -3.8%.",
@@ -23,17 +23,16 @@
         "mofcom-critical-mineral-controls"
       ],
       "added": "2026-12-01",
-      "last_checked": "2026-12-30",
-      "note_2026-12-28": "WATCHING (UNCHANGED): 1 day ahead of 2026-12-29 effective date; no postponement or new MOFCOM exemptions issued in 36h.",
-      "note_2026-12-29": "ACTIVE (ENFORCEMENT STARTED 2026-12-29): MOFCOM Announcement No. 63 entered force today without postponement; no Day-1 overseas shipment blocks confirmed yet; CSET audit documented PLA quadruped buying (CONFIRMED_ACTION).",
-      "note_2026-12-30": "ACTIVE (UNCHANGED DAY 2): MOFCOM Announcement No. 63 in force since Dec 29; no Day-2 overseas shipment blocks or license denials confirmed on Dec 30."
+      "last_checked": "2026-12-31",
+      "note_2026-12-30": "ACTIVE (UNCHANGED DAY 2): MOFCOM Announcement No. 63 in force since Dec 29; no Day-2 overseas shipment blocks or license denials confirmed on Dec 30.",
+      "note_2026-12-31": "ACTIVE (DAY 2-3 ROLLOUT): Mandatory customs screening & localized clearance holds began Dec 30-31 under Entry 2B905; no outright license denials confirmed yet (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "unitree-robotics",
       "type": "export_licensing_drag",
-      "weight": 7.38,
+      "weight": 7.25,
       "directness": 1,
       "last_activated": "2026-12-29",
       "activation_count": 3,
@@ -79,6 +78,15 @@
       "sources": [
         "MOFCOM / GACC (2026-12-29)",
         "AI Weekly / CSET (2026-12-28)"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Mandatory customs screening and localized temporary clearance holds began at Chinese ports Dec 30–31 under Entry 2B905 for controlled quadrupeds, actuators, and robot-OS software; no outright license denials confirmed yet.",
+      "sources": [
+        "Desk 04 / Trade & Customs Reports (2026-12-30/31)"
       ]
     }
   ],

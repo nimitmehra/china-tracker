@@ -5,7 +5,7 @@
   "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "summary": "Weekly audit (Dec 26) maintains leaning_a: DeepSeek V4.1-Flash hybrid Nvidia+Ascend training (3.57x AI-written kernels), Kimi K3.2 Flash (-85–88% API cut), MiniMax M4 + 4 EDA partners, and the 38-nation WAICO launch preserve domestic momentum—though US S.6088 (Export Controls Modernization Act, Trump signature confirmed), Singapore CDSA charges on Megaspeed, US AI training-data vendor exits (SourceX/Mercor/Surge AI), ByteDance Seed chief Wu Yonghui's resignation, and the EU's €1.91B TikTok DSA fine sharply tighten external walls.",
   "evidence_for_a": [
     {
@@ -170,7 +170,12 @@
       "epistemic": "CONFIRMED_ACTION",
       "detail": "Pentagon removed CXMT from Section 1260H blacklist 'without prejudice'; Tencent bought RMB 2.16B ($322M) of Enflame AI chips (86.17% of sales); Moore Threads unveiled MTT S6000/100k-GPU blueprint; Alkaidsemi jumped +94.3% on HK IPO; CNSA logged record 99 space launches (66 commercial)."
     },
-    "2026-12-30: Huawei topped RMB 1T 2026 revenue with Ascend 950/Atlas 950 at scale; Horizon Robotics overtook Nvidia (29.6% vs 18.8%) in China NEV ADAS chips; HKEX chip IPOs CVA (+107%) & XTX (+60-103%) surged (CONFIRMED_ACTION)."
+    "2026-12-30: Huawei topped RMB 1T 2026 revenue with Ascend 950/Atlas 950 at scale; Horizon Robotics overtook Nvidia (29.6% vs 18.8%) in China NEV ADAS chips; HKEX chip IPOs CVA (+107%) & XTX (+60-103%) surged (CONFIRMED_ACTION).",
+    {
+      "date": "2026-12-31",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "Tencent pledged 2027 company-wide AI overhaul (Hunyuan >100T daily tokens) & launched Xiaoyuan agent; NovaFusionX hit First Plasma on compact FRC-SMR; CNSA targeted 100+ launches in 2027."
+    }
   ],
   "evidence_for_b": [
     {
@@ -339,6 +344,11 @@
       "date": "2026-12-29",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "US MATCH Act maintenance ban on installed immersion DUV tools (<=28nm) at SMIC/Hua Hong and remote-access GPU-rental TPP caps take effect Jan 1; Moore Threads filings admit zero commercial revenue yet for new GPU lineup."
+    },
+    {
+      "date": "2026-12-31",
+      "epistemic": "CONFIRMED_ACTION",
+      "detail": "Reuters corroborated Yuliangsheng will deliver only 5 DUV scanners in 2026 (vs 20 target) ahead of Jan 1 US curbs; Pentagon CMPR flagged PLA pursuit of DeepSeek/Qwen; AI-EDA benchmarks show US frontier-model reliance; Decree No. 855 pulls AI under MSS anti-spy rules."
     }
   ],
   "falsifiers": {

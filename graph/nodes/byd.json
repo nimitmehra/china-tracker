@@ -26,7 +26,7 @@
     {
       "to": "eu-hybrid-safeguard-2026-2614",
       "type": "export_surge_friction",
-      "weight": 9.36,
+      "weight": 9.2,
       "directness": 1,
       "last_activated": "2026-12-26",
       "activation_count": 4,
@@ -35,7 +35,7 @@
     {
       "to": "byd-global-factories",
       "type": "tariff_bypass_expansion",
-      "weight": 5.67,
+      "weight": 5.58,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -44,7 +44,7 @@
     {
       "to": "horizon-robotics",
       "type": "oem_anchor_demand",
-      "weight": 2.5,
+      "weight": 2.46,
       "directness": 1,
       "last_activated": "2026-12-30",
       "activation_count": 1,

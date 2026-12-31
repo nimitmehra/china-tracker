@@ -4,11 +4,11 @@
   "type": "legislation",
   "cluster": "wider_world",
   "created": "2026-12-19",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-31",
   "plain_english_explainer": "The PORCUPINE Act (S. 1744) is bipartisan US legislation amending the Arms Export Control Act to grant Taiwan 'NATO-Plus' status. It cuts congressional arms-sale review windows from 30 to 15 days and eases third-party transfers of US weapons from allies like Japan and Australia, directly targeting Taiwan's multi-billion-dollar US weapons backlog.",
-  "summary": "2026-12-19: US Congress passed the bipartisan PORCUPINE Act (S. 1744) granting Taiwan 'NATO-Plus' 15-day arms-sale reviews and easier allied transfers, sending it to President Trump (CONFIRMED_ACTION).",
+  "summary": "President Trump signed the bipartisan PORCUPINE Act (S. 1744) on Dec 30, granting Taiwan NATO-Plus arms-export status (15-day congressional review, easier allied third-party transfers) (CONFIRMED_ACTION).",
   "current": {
-    "status": "Passed US Congress (Dec 16–17); awaiting presidential signature",
+    "status": "Signed into law 2026-12-30",
     "key_provisions": "15-day congressional arms-sale review (down from 30); eased third-party allied transfers"
   },
   "active_triggers": [],
@@ -16,7 +16,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "arms_fast_track",
-      "weight": 2.08,
+      "weight": 2.05,
       "directness": 1,
       "last_activated": "2026-12-19",
       "activation_count": 1,
@@ -34,6 +34,16 @@
         "Focus Taiwan (2026-12-19)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-31",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Trump signed S. 1744 (PORCUPINE Act) Dec 30, halving Taiwan arms-sale congressional review to 15 days and easing allied third-party transfers.",
+      "sources": [
+        "Focus Taiwan / CNA (2026-12-31)",
+        "Lianhe Zaobao (2026-12-31)"
+      ]
     }
   ],
   "historical_summaries": []

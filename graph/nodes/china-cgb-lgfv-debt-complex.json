@@ -4,16 +4,17 @@
   "type": "macro_pillar",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "plain_english_explainer": "Chinese Government Bonds are Beijing's sovereign debt benchmarks and serve as the cleanest real-time gauge of domestic deflation expectations, while Local Government Financing Vehicles (LGFVs) are off-balance-sheet municipal borrowing arms used to fund infrastructure. Beijing's multi-year program swapping opaque LGFV debt into official municipal bonds lowers systemic default risk but channels cautious banks and insurers heavily into long-dated sovereign bonds.",
-  "summary": "10Y CGB held 1.55% (+1 bp; 30Y 1.91%) on Dec 30 (-351 bps vs US 10Y 5.064%), while buyer commodities split (Copper +2.45%, BDRY +6.87%; Brent -3.58%, NatGas -11.56%, Aluminum -3.54%) and Fitch/Nikkei flagged 4.4% 2027 GDP consensus ahead of Dec 31 NBS PMI (CONFIRMED_ACTION).",
+  "summary": "10Y CGB edged up +2 bps to ~1.57% (30Y ~1.94%, -349 bps vs US 10Y 5.056%) on Dec 31 after Dec NBS Manufacturing PMI contracted for a 3rd month (49.5; output prices 45.2), while US 15% copper tariff spiked HG=F +12.77% to $6.126/lb (CONFIRMED_ACTION).",
   "current": {
-    "cgb_30y_yield": "1.91% (-2 bps on 2026-12-30)",
-    "copper_hg_f": "$5.5095 (+2.45% 1D on Shanghai tightness)",
-    "brent_bz_f": "$86.17 (-3.58% 1D, -8.23% 1W)",
-    "aluminum_ali_f": "$2,575.50 (-3.54% 1D, -9.72% 1W)",
-    "bdry_dry_bulk": "$15.40 (+6.87% 1D, +19.94% 1M)",
-    "gdp_2027_consensus": "4.4% (Fitch/Nikkei, REPORTED)"
+    "cgb_30y_yield": "~1.94% (2026-12-31)",
+    "copper_hg_f": "$6.126/lb (+12.77% 1D, +11.30% 1M on US Sec. 232 tariff)",
+    "brent_bz_f": "$87.86 (+0.95% 1D, -7.31% 1M)",
+    "aluminum_ali_f": "$2,631.25 (-1.45% 1D, -7.76% 1W)",
+    "bdry_dry_bulk": "$15.50 (+0.65% 1D, +19.14% 1M)",
+    "gdp_2027_consensus": "4.4% (Fitch/Nikkei, REPORTED)",
+    "cgb_10y_yield": "~1.57% (+2 bps on 2026-12-31, -349 bps vs US 10Y 5.056%)"
   },
   "active_triggers": [
     {
@@ -26,15 +27,16 @@
         "anti-involution-campaign"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-30",
-      "note_2026-12-30": "ACTIVE (UNCHANGED ON <1.50% BREACH): 10Y CGB held 1.55% (+1 bp; 30Y 1.91%, -351 bps vs US 10Y 5.064%); Copper +2.45%, BDRY +6.87%, Brent -3.58%, NatGas -11.56%, Aluminum -3.54% (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-31",
+      "note_2026-12-30": "ACTIVE (UNCHANGED ON <1.50% BREACH): 10Y CGB held 1.55% (+1 bp; 30Y 1.91%, -351 bps vs US 10Y 5.064%); Copper +2.45%, BDRY +6.87%, Brent -3.58%, NatGas -11.56%, Aluminum -3.54% (CONFIRMED_ACTION).",
+      "note_2026-12-31": "ACTIVE (UNCHANGED ON <1.50% BREACH): 10Y CGB ~1.57% (+2 bps; 30Y ~1.94%, -349 bps vs US 10Y 5.056%) after 49.5 PMI; HG=F +12.77% on US copper tariff (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "peoples-bank-of-china",
       "type": "yield_gap_easing_constraint",
-      "weight": 4.68,
+      "weight": 4.6,
       "directness": 1,
       "last_activated": "2026-12-26",
       "activation_count": 2,
@@ -43,7 +45,7 @@
     {
       "to": "zhuhai-huafa-group",
       "type": "credit_contagion",
-      "weight": 3.96,
+      "weight": 3.89,
       "directness": 1,
       "last_activated": "2026-12-16",
       "activation_count": 2,
@@ -52,7 +54,7 @@
     {
       "to": "cmrg-iron-ore-leverage",
       "type": "deflation_liquidity_divergence",
-      "weight": 3.28,
+      "weight": 3.22,
       "directness": 2,
       "last_activated": "2026-12-11",
       "activation_count": 3,
@@ -89,6 +91,17 @@
         "market-data.json (2026-12-30)",
         "Trading Economics (2026-12-30)",
         "SHMET / SunSirs (2026-12-30)"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "10Y CGB held ~1.57% (30Y ~1.94%, -349 bps vs US 10Y 5.056%) after Dec NBS Mfg PMI 49.5 (output prices 45.2); HG=F +12.77% on US 15% copper tariff; six ministries extended 4 loan-interest subsidies through 2027 + RMB 10B guarantee fund.",
+      "sources": [
+        "NBS / Trading Economics (2026-12-31)",
+        "market-data.json (2026-12-31)",
+        "State Council gov.cn (2026-12-30)"
       ]
     }
   ],

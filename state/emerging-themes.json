@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,24 +13,24 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-30",
-      "brief_appearances_14d": 33,
+      "last_seen": "2026-12-31",
+      "brief_appearances_14d": 34,
       "urgency": "high",
       "summary": "MAC barred Shanghai TAO leaders ahead of Dec 16 Twin-City Forum; Taiwan Democracy Foundation tightened >NT$1M grant vetting over KMT Chair Cheng Li-wun's China-trip bid amid KMT 'red, not blue' revolt (CONFIRMED_ACTION).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race.",
-      "latest_development": "Lai Ching-te ('Taiwan is Taiwan') rebuked Trump's 'made in China (Taiwan!)' remark (Dec 29) as China's TAO accused DPP of 'betraying' chipmakers over US chip curbs (Dec 30)."
+      "latest_development": "Trump signed PORCUPINE Act Dec 30 (15-day arms reviews) while DPP and KMT united to probe pro-Beijing CUPP after 32 gang-linked attendees found at Dec 27 Taipei forum (CONFIRMED_ACTION)."
     },
     {
       "id": "iran-us-conflict-china-oil-sanctions",
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-30",
-      "brief_appearances_14d": 31,
+      "last_seen": "2026-12-31",
+      "brief_appearances_14d": 32,
       "urgency": "high",
       "summary": "US Treasury Sec. Bessent declared Dec 12 the naval blockade halted Iranian crude exports to China (corroborated by Iran International: loadings stopped post-Oct, non-oil trade -70% YoY); Brent plunged -7.92% 1D to $83.04/bbl as Iran's president signaled readiness to end the war (CONFIRMED_ACTION).",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions.",
-      "latest_development": "US naval blockade & shadow-banking sanctions around Hormuz continue depressing China's Iranian crude imports as Brent (-3.58%) retreated from Dec 28 tanker-attack spikes."
+      "latest_development": "Strait of Hormuz tanker fires pushed Brent to $87.86/bbl as Trump weighed Iran strikes, threatening China's Gulf crude as Xi & Putin pledged 'close exchanges' in 2027 (CONFIRMED_ACTION)."
     },
     {
       "id": "china-antitrust-foreign-mncs",
@@ -271,12 +271,12 @@
       "title": "US House Bipartisan Ban on Chinese Connected Vehicles Through 2042 (H.R. 8730)",
       "status": "event_section",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-18",
-      "brief_appearances_14d": 4,
+      "last_seen": "2026-12-31",
+      "brief_appearances_14d": 5,
       "urgency": "high",
       "summary": "MOFCOM summoned GM and other US automakers on Dec 12 to protest their lobbying for H.R. 8730, warning of 'necessary measures' (CONFIRMED_ACTION).",
       "china_angle": "Locks Chinese automakers (BYD, Geely) out of the US market for a generation and threatens Western OEMs with Chinese software JVs.",
-      "latest_development": "US House passed Senate-amended H.R. 8730 405–7 (Dec 17), sending 15-year (through 2042) Chinese-linked connected-car ban to Trump."
+      "latest_development": "Trump signed H.R. 8730 into law Dec 30 banning Chinese-linked connected vehicles/software/hardware until 2042; BIS rules start Jan 1, 2027 (CONFIRMED_ACTION)."
     },
     {
       "id": "state-council-crypto-gambling-rules",
@@ -459,7 +459,7 @@
     {
       "id": "india-us-interim-trade-deal-2026",
       "title": "India–US Interim Trade Deal (17% vs. 20%+ China Tariff Wedge)",
-      "status": "event_section",
+      "status": "retired",
       "urgency": "high",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
@@ -473,7 +473,7 @@
     {
       "id": "xinjiang-amnesty-institutional-control",
       "title": "Amnesty International 2026 Xinjiang Institutional Control Report",
-      "status": "watching",
+      "status": "retired",
       "urgency": "medium",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
@@ -487,7 +487,7 @@
     {
       "id": "canada-blocks-china-argentina-lithium",
       "title": "Canada Blocks China Union Holdings' $175M Argentine Lithium Buyout",
-      "status": "watching",
+      "status": "retired",
       "urgency": "medium",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
@@ -511,7 +511,7 @@
     {
       "id": "zimbabwe-lithium-export-ban",
       "title": "Chinese Miners Seek Reprieve on Zimbabwe's Jan 1 Raw Lithium Export Ban",
-      "status": "watching",
+      "status": "retired",
       "urgency": "medium",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
@@ -585,12 +585,12 @@
       "title": "Japan ¥66.3T ($411B) FY2027–2031 Defense Overhaul",
       "status": "event_section",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27",
-      "brief_appearances_14d": 9,
+      "last_seen": "2026-12-31",
+      "brief_appearances_14d": 10,
       "urgency": "high",
       "summary": "PM Takaichi's Cabinet formally approved Japan's ¥66.3T ($411B, +54%) 5-year defense buildup (VLS missile subs, coastal standoff missiles, mass drones, wartime factory conversion, 2027 nuclear-sub decision track; CONFIRMED_ACTION).",
       "china_angle": "Largest Japanese military buildup since WWII directly complicates PLAN First Island Chain breakout around Taiwan.",
-      "latest_development": "Japan designated 35 more civilian airports and seaports (92 total) for SDF/JCG emergency use (CONFIRMED_ACTION) while NATO proposed a first joint defense-procurement treaty (REPORTED)."
+      "latest_development": "Beijing-Tokyo deadlocked in Osaka-Chongqing consular standoff as JCG logged a record 358 days of PRC ships near Senkaku in 2026 (CONFIRMED_ACTION)."
     },
     {
       "id": "philippines-sara-duterte-ouster",
@@ -957,12 +957,12 @@
       "title": "Beijing & Hong Kong Block Hamilton's 2027 Tour Amid Cultural Freeze",
       "status": "watching",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-31",
+      "brief_appearances_14d": 2,
       "urgency": "medium",
       "summary": "Producers cancelled Hamilton's 2027 runs in Shanghai, Beijing, and Hong Kong after mainland regulators ignored permits and HK venues cited a 'policy change,' widening a cultural freeze alongside Dune: Part Three cancellations (CONFIRMED_ACTION).",
       "china_angle": "Shows Beijing's ideological red lines extending into Hong Kong's commercial arts calendar ahead of the 2027 21st Party Congress.",
-      "latest_development": "Lead producer Jeffrey Seller cancelled 2027 Shanghai, Beijing, and Hong Kong runs on Dec 26 (CONFIRMED_ACTION)."
+      "latest_development": "Producer Jeffrey Seller confirmed 2027 mainland/HK tour cancellation amid NRTA's year-end microdrama purge (CONFIRMED_ACTION)."
     },
     {
       "id": "sino-russian-far-east-nationalism",
@@ -1053,10 +1053,46 @@
       "status": "watching",
       "urgency": "medium",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "brief_appearances_14d": 1,
+      "last_seen": "2026-12-31",
+      "brief_appearances_14d": 2,
       "china_angle": "Maldivian President Muizzu's aide alleged 6-hour Chennai detention and questioning over 'promoting China,' risking renewed Malé-New Delhi friction.",
-      "latest_development": "Indian MEA is reviewing the Dec 27 Chennai entry denial while Indian sources cited visa irregularities."
+      "latest_development": "Indian press and RaajjeMV rebutted Latheef's 'Chinese interests' claim citing 'India Out' blacklisting; MEA reviewing (CONFIRMED_ACTION / ALLEGED_NARRATIVE_OP)."
+    },
+    {
+      "id": "state-council-decree-855-counter-espionage",
+      "title": "State Council Decree No. 855: MSS AI, Drone & Financial-Asset Anti-Spy Rules",
+      "status": "event_section",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "brief_appearances_14d": 1,
+      "urgency": "high",
+      "summary": "Premier Li Qiang signed 46-article Counter-Espionage Law implementing rules (eff. Feb 1, 2027), empowering MSS to inspect financial/digital assets and targeting AI, drones, and cross-border data (CONFIRMED_ACTION).",
+      "china_angle": "Sharply raises legal and compliance exposure for multinationals, due-diligence firms, and AI labs operating in China.",
+      "latest_development": "Published Dec 30 via Xinhua; takes effect Feb 1, 2027 (CONFIRMED_ACTION)."
+    },
+    {
+      "id": "us-section-232-copper-tariff-2027",
+      "title": "US 15% Section 232 Refined-Copper Tariff & Global Smelter Squeeze",
+      "status": "event_section",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "brief_appearances_14d": 1,
+      "urgency": "high",
+      "summary": "Trump imposed a 15% Section 232 tariff on refined copper eff. Jan 1, 2027 (30% in 2028), sending COMEX copper +12.77% 1D to $6.126/lb and SHFE copper limit-up +9% (CONFIRMED_ACTION).",
+      "china_angle": "China buys ~55% of global refined copper; US warehouse hoarding tightens cathode supply and squeezes Chinese smelters.",
+      "latest_development": "HG=F +12.77% 1D and SHFE +9% limit-up on Dec 31 as SMM reported wire/cable operating rates at 80.37% (CONFIRMED_ACTION)."
+    },
+    {
+      "id": "china-canada-2028-tariff-truce",
+      "title": "China–Canada Two-Year Agri-Seafood Tariff Truce Through 2028",
+      "status": "watching",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "China extended tariff suspensions on Canadian canola meal, peas, lobster, crab, shrimp, and pork through Dec 31, 2028, reciprocating Ottawa's steel/aluminum exemptions (CONFIRMED_ACTION).",
+      "china_angle": "Uses targeted agricultural relief to pull a G7 ally away from Washington's trade-decoupling orbit.",
+      "latest_development": "Announced Dec 31 by MoF/MOFCOM and welcomed by Ottawa (CONFIRMED_ACTION)."
     }
   ]
 }

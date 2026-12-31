@@ -4,9 +4,9 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "plain_english_explainer": "DeepSeek is a Hangzhou frontier AI laboratory spun out of a quantitative hedge fund that specializes in ultra-low-cost, open-weight Mixture-of-Experts and reasoning models. It matters because its aggressive open releases and low API pricing repeatedly compress global AI monetization margins while demonstrating China's ability to train near-frontier models despite US GPU export controls.",
-  "summary": "2026-12-17/18: US Commerce Sec. Lutnick testified Trump's trade team blocked adding DeepSeek to the Entity List to protect Beijing talks, while France's Mistral 5 Flash (co-trained with Nvidia, score 40.4) matched DeepSeek V4.1 Flash (40.6) on Artificial Analysis (CONFIRMED_ACTION).",
+  "summary": "DeepSeek V4 full open-weight release remains pending; Pentagon 2026 CMPR flagged 2025 PLA pursuit of DeepSeek and Alibaba Qwen models under Military-Civil Fusion, while PKU/HKUST AI-EDA benchmarks show US frontier models still outperform DeepSeek V4.1 on end-to-end chip layout (CONFIRMED_ACTION).",
   "current": {
     "status": "3-tier safety policy (Dec 3) raises closed-source bar for L3 frontier models; DeepInfer live on Ascend 950DT; full V4 open weights still pending.",
     "ipo_report": "Reportedly preparing Shanghai STAR Market IPO at $250B valuation (early Feb 2027 filing, REPORTED)",
@@ -24,17 +24,15 @@
         "alibaba-qwen-cloud"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-30",
-      "note_2026-12-28": "WATCHING (UNCHANGED): No flagship V4 full open-weight drop or independent Huawei Ascend-only inference audit in 36h.",
-      "note_2026-12-29": "WATCHING (UNCHANGED): No flagship V4 full open-weight release or independent Huawei Ascend-only inference audit in 36h.",
-      "note_2026-12-30": "WATCHING (UNCHANGED): No flagship V4 full open-weight release or independent Huawei Ascend-only inference audit in 36h; Tencent's Xiaoyuan beta added native DeepSeek Harness support (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-31",
+      "note_2026-12-31": "WATCHING (UNCHANGED ON V4 WEIGHTS): No V4 open-weight release or Ascend-only audit; Pentagon CMPR flagged PLA pursuit of DeepSeek under MCF (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "huawei-ascend-ecosystem",
       "type": "native_inference_stack",
-      "weight": 8.61,
+      "weight": 8.46,
       "directness": 1,
       "last_activated": "2026-12-21",
       "activation_count": 4,
@@ -43,7 +41,7 @@
     {
       "to": "nvidia-china-corridor",
       "type": "efficiency_shock",
-      "weight": 7.46,
+      "weight": 7.33,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 5,
@@ -52,7 +50,7 @@
     {
       "to": "alibaba-qwen-cloud",
       "type": "open_weight_competition",
-      "weight": 5.67,
+      "weight": 5.58,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -60,15 +58,6 @@
     }
   ],
   "recent_signals": [
-    {
-      "date": "2026-12-26",
-      "epistemic": "REPORTED",
-      "significance": "medium",
-      "summary": "Palo Alto Networks / FT (Dec 25) reported an attacker paired open-weight DeepSeek and Zhipu GLM with Cairn framework to target 19 organizations (10 breached, one in 25 min).",
-      "sources": [
-        "Palo Alto Networks / FT syndication (2026-12-25)"
-      ]
-    },
     {
       "date": "2026-12-23",
       "epistemic": "CONFIRMED_ACTION",
@@ -89,6 +78,16 @@
         "Caixin Global (2026-12-18)"
       ],
       "significance": "high"
+    },
+    {
+      "date": "2026-12-31",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Pentagon 2026 CMPR flagged PLA pursuit of DeepSeek and Qwen models under MCF for cyber/Taiwan ops; PKU/HKUST AI-EDA benchmarks showed US frontier models still outperform DeepSeek V4.1 on end-to-end chip layout.",
+      "sources": [
+        "US DoD 2026 CMPR / The Defense Post (2026-12-31)",
+        "SCMP / TMCnet (2026-12-30)"
+      ]
     }
   ],
   "historical_summaries": [

@@ -4,9 +4,9 @@
   "type": "company_champion",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "plain_english_explainer": "SMIC is China's largest state-backed contract semiconductor foundry, responsible for fabricating advanced logic chips for domestic designers cut off from Taiwan's TSMC. It matters because SMIC's ability to squeeze 5nm-class output out of older Deep Ultraviolet (DUV) lithography machines sets the physical volume ceiling for China's domestic AI accelerators.",
-  "summary": "SMIC (0981.HK) edged +1.04% 1D to HK$42.56 (-23.59% 1M) ahead of Jan 1 US chip-tool curbs, while mainland chipmakers CVA Innovation (+107%) and XTX Technology (+60%-103%) surged on Dec 30 Hong Kong IPO debuts (CONFIRMED_ACTION).",
+  "summary": "Dec 31 Reuters reporting corroborated Shanghai's Yuliangsheng will deliver only 5 domestic immersion DUV scanners in 2026 (vs 20-unit target), leaving SMIC reliant on ASML parts-salvaging hours before the Jan 1 US Export Controls Modernization Act; 0981.HK fell -20.08% 1M (CONFIRMED_ACTION).",
   "current": {
     "share_price_hkd": "50.05 (2026-12-11, -2.63% 1D, -20.74% 3M)",
     "capacity_signal": "Huawei Eric Xu (Dec 12) flagged wafer-fab capacity and equipment as primary Ascend scaling bottleneck",
@@ -15,7 +15,7 @@
     "hk_stock_0981": "HK$44.04 (-0.99% 1D, -12.10% 1W, -30.97% 3M as of 2026-12-24)",
     "yield_assessment": "Counterpoint Research estimates ~40% SMIC 7nm large-die (~400mm2) yields",
     "domestic_duv_bottleneck": "SemiAnalysis (Dec 24, REPORTED): Yuliangsheng immersion DUV output stalled at ~5 units vs 12 target",
-    "stock_0981_hk": "HK$44.04 (-0.99% 1D, -12.10% 1W, -30.97% 3M as of 2026-12-24)",
+    "stock_0981_hk": "HK$42.60 (+0.09% 1D, -20.08% 1M on 2026-12-31)",
     "s6088_servicing_risk": "US S.6088 / MATCH Act threatens ASML DUV Installed Base Management servicing for Chinese fabs",
     "hk_share_price": "HK$41.58 (-5.59% 1D, -17.01% 1W, -34.36% 3M on 2026-12-28)",
     "hk_price_0981": "HK$42.56 (+1.04% 1D, -7.36% 1W, -23.59% 1M on 2026-12-30)",
@@ -26,7 +26,7 @@
     {
       "to": "huawei-ascend-ecosystem",
       "type": "foundry_ceiling",
-      "weight": 7.09,
+      "weight": 6.98,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -34,38 +34,6 @@
     }
   ],
   "recent_signals": [
-    {
-      "date": "2026-12-28",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "0981.HK fell -5.59% to HK$41.58 (-17.01% 1W) leading offshore HK tech selloff (3033.HK -3.44%) after Trump let S.6088 become law Jan 1.",
-      "sources": [
-        "market-data.json (2026-12-28)",
-        "SCMP (2026-12-28)",
-        "The Standard (2026-12-28)"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "epistemic": "REPORTED",
-      "significance": "medium",
-      "summary": "Market/policy analysis highlighted US S.6088 threat to ASML DUV servicing at Chinese fabs alongside Beijing's floated 'China-FDPR' counter-threat; 0981.HK -12.10% 1W.",
-      "sources": [
-        "TradingView / TradingKey (2026-12-26)",
-        "Pekingnology (2026-12-25)",
-        "market-data.json (2026-12-24)"
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "SMIC (0981.HK) fell -0.99% 1D (-12.10% 1W) to HK$44.04 on US chip-bill confirmation; SemiAnalysis (REPORTED) cut Yuliangsheng immersion DUV output to ~5 units.",
-      "sources": [
-        "market-data.json (2026-12-24)",
-        "SCMP / BigGo citing SemiAnalysis (2026-12-24)"
-      ]
-    },
     {
       "date": "2026-12-29",
       "epistemic": "CONFIRMED_ACTION",
@@ -87,27 +55,27 @@
         "SCMP (2026-12-30)",
         "The Edge Singapore (2026-12-30)"
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Reuters corroborated Yuliangsheng will deliver only 5 immersion DUV scanners in 2026 (vs 20 target), leaving fabs reliant on ASML parts-salvaging ahead of Jan 1 US chip/maintenance bans.",
+      "sources": [
+        "Reuters / Business Times (2026-12-31)",
+        "SemiAnalysis / SCMP (2026-12-24)"
+      ]
     }
   ],
   "historical_summaries": [
     {
-      "period": "2026-11",
-      "summary": "SMIC (0981.HK) climbed +4.31% to HK$55.70 (+29.60% 1M), leading mainland/HK chip-localization rotation during Beijing's equity rescue.",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-11",
-      "summary": "Mainland advanced packaging/substrate IPO wave (Xinde Semiconductor +28% HKEX debut; AaltoSemi IPO kickoff) channels equity capital into 2.5D/3D chiplet workarounds; SMIC (0981.HK) surged +16.39% 1D / +18.77% 1M to HK$53",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-11",
-      "summary": "SMIC (0981.HK) surged +16.39% 1D (+18.77% 1M) to HK$53.40 on Guangdong's 2,500-EFlops domestic-chip plan, +100.9% electronics industrial profit surge, and Dutch resistance to US ASML servicing curbs.",
+      "period": "2026-12",
+      "summary": "SMIC fell -3.18% (-11.00% 1W) to HK$44.48 on S. 6088 overhang; Counterpoint flagged ~40% 7nm large-die yields.",
       "signal_count": 1
     },
     {
       "period": "2026-12",
-      "summary": "SMIC fell -3.18% (-11.00% 1W) to HK$44.48 on S. 6088 overhang; Counterpoint flagged ~40% 7nm large-die yields.",
+      "summary": "0981.HK fell -5.59% to HK$41.58 (-17.01% 1W) leading offshore HK tech selloff (3033.HK -3.44%) after Trump let S.6088 become law Jan 1.",
       "signal_count": 1
     }
   ]

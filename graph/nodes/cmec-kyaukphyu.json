@@ -4,9 +4,9 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "plain_english_explainer": "CMEC is China's strategic corridor linking landlocked Yunnan province to the Bay of Bengal via oil-gas pipelines, planned railways, and the Kyaukphyu deep-sea port and Special Economic Zone in Myanmar's Rakhine State. It gives Beijing vital Indian Ocean access bypassing the Malacca Strait, making Myanmar's civil war a direct threat to Chinese energy security.",
-  "summary": "Myanmar junta chief Min Aung Hlaing made his first official visit to Hong Kong on Dec 30 (meeting CE John Lee on trade and anti-scam ties) as a resistance drone strike halted Loikaw peace talks; Pentagon CMPR listed Myanmar among 21 PLA basing-exploration nations (CONFIRMED_ACTION).",
+  "summary": "Myanmar's junta and China's CITIC Group signed Dec 29 pacts extending the Kyaukphyu deep-sea port implementation period despite Arakan Army control across Rakhine State, without disclosing financing or construction dates (CONFIRMED_ACTION).",
   "current": {
     "status": "In early Nov 2026, Chinese Foreign Minister Wang Yi pressed junta Investment Minister Aung Kyaw Hoe to accelerate CMEC and protect Chinese assets even as the Arakan Army encircles Kyaukphyu.",
     "inland_security": "Myingyan PDF destroyed junta guard post at China–Myanmar pipeline offtake near Taung Tha (Irrawaddy, Dec 11, REPORTED)",
@@ -25,17 +25,15 @@
         "chinese-ior-dual-use-survey-fleet"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-30",
-      "note_2026-12-28": "WATCHING (UNCHANGED ON KYAUKPHYU): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines; Min Aung Hlaing signed 9 MLC 2.0 pacts in Guilin (CONFIRMED_ACTION).",
-      "note_2026-12-29": "WATCHING (UNCHANGED ON KYAUKPHYU): No Arakan Army breach of Kyaukphyu port or Rakhine pipelines; Premier Li Qiang pledged 'mutual trust' with Min Aung Hlaing after Guilin LMC summit (CONFIRMED_ACTION).",
-      "note_2026-12-30": "WATCHING (UNCHANGED ON KYAUKPHYU): No Arakan Army breach of Kyaukphyu port/pipelines in 36h; Min Aung Hlaing made first official visit to Hong Kong Dec 30 (CONFIRMED_ACTION)."
+      "last_checked": "2026-12-31",
+      "note_2026-12-31": "WATCHING (CONTRACTUAL DELTA / NO KINETIC BREACH): Junta & CITIC extended Kyaukphyu port implementation pacts Dec 29; no Arakan Army breach of port/pipelines in 36h (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "cpec-2-0",
       "type": "malacca_bypass_pair",
-      "weight": 5.67,
+      "weight": 5.58,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -43,37 +41,6 @@
     }
   ],
   "recent_signals": [
-    {
-      "date": "2026-12-28",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "medium",
-      "summary": "Min Aung Hlaing signed 9 MLC 2.0 pacts in Guilin Dec 28, institutionalizing Beijing's borderland security and corridor leverage.",
-      "sources": [
-        "China Daily (2026-12-28)",
-        "Bangkok Post (2026-12-28)"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "medium",
-      "summary": "China–Myanmar–Thailand repatriated 478 Myawaddy scam suspects ahead of Dec 27–29 Guilin LMC summit amid Chinese frustration over junta northern border-trade blockades.",
-      "sources": [
-        "China Daily / CGTN (2026-12-25)",
-        "Lianhe Zaobao (2026-12-26)",
-        "The Irrawaddy (2026-12-26)"
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "medium",
-      "summary": "Min Aung Hlaing confirmed for Dec 27-29 Guilin LMC summit; junta reportedly rejected UWSA statehood for 'Union Territory' status.",
-      "sources": [
-        "The Irrawaddy (2026-12-24)",
-        "PRC MFA / gov.cn (2026-12-24)"
-      ]
-    },
     {
       "date": "2026-12-29",
       "epistemic": "CONFIRMED_ACTION",
@@ -94,17 +61,27 @@
         "SCMP (2026-12-30)",
         "The Irrawaddy (2026-12-29)"
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Myanmar Finance Minister Kan Zaw and CITIC Chairman Xi Guohua extended Kyaukphyu SEZ deep-sea port implementation agreements Dec 29 in Naypyitaw without financing/construction timelines.",
+      "sources": [
+        "The Irrawaddy (2026-12-30)",
+        "Global New Light of Myanmar / MDN (2026-12-29/30)"
+      ]
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
-      "summary": "Thai immigration detained ULA/Arakan Army second vice-chairman Kyaw Han in Bangkok on Dec 5 (reported Dec 8) on a Myanmar junta warrant; Czech refugee status complicates extradition while raising dipl",
+      "summary": "Naypyitaw China-Myanmar Trade Expo flopped with locals over scarce stock/high prices as junta troops clashed with RCSS/SSA in Southern Shan.",
       "signal_count": 1
     },
     {
       "period": "2026-12",
-      "summary": "Naypyitaw China-Myanmar Trade Expo flopped with locals over scarce stock/high prices as junta troops clashed with RCSS/SSA in Southern Shan.",
+      "summary": "Min Aung Hlaing signed 9 MLC 2.0 pacts in Guilin Dec 28, institutionalizing Beijing's borderland security and corridor leverage.",
       "signal_count": 1
     }
   ]
