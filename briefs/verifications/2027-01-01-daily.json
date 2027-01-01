@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-01",
+  "edition": "daily",
+  "status": "FLAG",
+  "claims_checked": 78,
+  "critical_issues": [],
+  "minor_issues": [
+    "Markets table precision: China Vanke (2202.HK) price was rounded to HK$1.40 instead of verbatim HK$1.395 from market_data_compact; corrected inline.",
+    "Markets table precision: US Natural Gas (NG=F) price was rounded to $2.69/MMBtu instead of verbatim $2.689/MMBtu from market_data_compact; corrected inline.",
+    "Markets table precision: SMIC (0981.HK) 1M move was rounded to -20.1% (verbatim -20.08%), Nvidia (NVDA) 1M move to -13.9% (verbatim -13.93%), and Baidu (9888.HK) 3M move to -34.0% (verbatim -34.03%); all three corrected inline to match market_data_compact verbatim.",
+    "Section IV bullet 2 converted Xi Jinping's ~148 trillion yuan GDP projection to '($21 trillion)', which was not in the Stage-1 shortlist and is slightly off at the brief's own 6.665 USD/CNY rate (~$22.2 trillion); removed the ungrounded USD parenthetical inline.",
+    "Python linter flagged 5 non-critical length warnings (4 cards between 187 and 209 words vs. 185-word soft target; total brief 3,448 words vs. 3,200 soft cap)."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9.2,
+  "word_count": 3445,
+  "render_stats": {
+    "total_words": 3448,
+    "total_points": 12,
+    "max_point_words": 209,
+    "market_rows": 9,
+    "critical_lint_count": 0,
+    "warning_lint_count": 5
+  },
+  "elapsed_s": 318.6
+}

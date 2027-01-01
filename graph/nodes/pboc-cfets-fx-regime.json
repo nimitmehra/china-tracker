@@ -4,11 +4,11 @@
   "type": "institution",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "plain_english_explainer": "The PBOC is China's central bank, which manages the onshore yuan through the China Foreign Exchange Trade System (CFETS) by setting a daily midpoint fixing with a strict plus-or-minus 2% trading band. Monitoring the gap between the daily fix, onshore CNY, and freely traded offshore CNH reveals whether Beijing is absorbing capital-flight pressure or actively steering currency expectations.",
-  "summary": "PBOC set its Dec 31 USD/CNY midpoint at 6.6988 (strongest since July 2022) yet weaker than onshore spot (6.6678, -0.56% 1D) and offshore CNH (6.6320) to smooth year-end exporter FX inflows, with LPRs flat at 3.00%/3.50% (CONFIRMED_ACTION).",
+  "summary": "Effective Jan 1, 2027, CFETS raised the euro weight to 18.375% and cut USD to 15.946%—the euro's first time leading the yuan basket since 2015—while PBOC held its Dec 31 midpoint at 6.6988 (strongest since July 2022) as USD/CNY strengthened -0.60% 1D to 6.665 (CONFIRMED_ACTION).",
   "current": {
-    "usd_cny": "6.6787 (-0.40% 1D, -0.48% 1W as of 2026-12-24)",
+    "usd_cny": "6.665 (-0.60% 1D on 2027-01-01); CNH=F 6.631 (+0.11% 1D); PBOC fix 6.6988 (2026-12-31)",
     "usd_cnh": "6.6400 (-0.43% 1D, -0.39% 1W as of 2026-12-24)",
     "pboc_midpoint": "~6.7087 (2026-12-18)",
     "pboc_fix": "6.7083 (2026-12-21)",
@@ -21,7 +21,8 @@
     "lpr_1y_5y": "3.00% / 3.50% (19th straight hold)",
     "cfets_fix": "6.7017 (+13 pips weaker on 2026-12-28)",
     "pboc_fix_2026_12_31": 6.6988,
-    "usd_cnh_fut": 6.632
+    "usd_cnh_fut": 6.632,
+    "cfets_basket_2027": "EUR 18.375% (top weight for 1st time since 2015) vs USD 15.946% (eff. 2027-01-01)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -30,14 +31,14 @@
       "type": "anchors",
       "weight": 10.0,
       "directness": 1,
-      "last_activated": "2026-12-31",
-      "activation_count": 5,
-      "context": "CONFIRMED_ACTION (+1.5, cap 10.0): PBOC set 6.6988 fix (strongest since July 2022, weaker than 6.6678 spot) while 10Y CGB held ~1.57%."
+      "last_activated": "2027-01-01",
+      "activation_count": 6,
+      "context": "CONFIRMED_ACTION (+1.5): CFETS lifted EUR above USD (18.375% vs 15.946%) eff. Jan 1 as PBOC held 6.6988 fix despite -363 bps US–China 10Y yield gap."
     },
     {
       "to": "ustr-section-301-excess-capacity-2026",
       "type": "tariff_fx_tension",
-      "weight": 2.51,
+      "weight": 2.47,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -45,6 +46,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Euro overtook USD in China's CFETS yuan basket for the first time since 2015 (EUR 18.375% vs USD 15.946%, eff. Jan 1); PBOC held midpoint at 6.6988 as USD/CNY firmed -0.60% 1D to 6.665.",
+      "sources": [
+        "The Straits Times (2027-01-01)",
+        "IntelliNews (2027-01-01)",
+        "market-data.json (2027-01-01)"
+      ]
+    },
     {
       "date": "2026-12-29",
       "epistemic": "CONFIRMED_ACTION",

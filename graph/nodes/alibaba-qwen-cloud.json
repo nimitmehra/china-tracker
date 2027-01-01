@@ -4,9 +4,9 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-20",
+  "last_updated": "2027-01-01",
   "plain_english_explainer": "Alibaba Cloud is China's largest cloud infrastructure provider, and its Qwen research team produces one of the world's most widely adopted families of open-weight large language models. It matters because Alibaba sits at the intersection of China's global open-source AI influence and the severe capital-allocation strain of funding massive power-intensive data centers amid a brutal domestic token price war.",
-  "summary": "2026-12-20: Meta's Apache 2.0 Muse Glimmer 1.5 (30B, 1M context, single GPU) dethroned Qwen 4 on Artificial Analysis v5.1 under 40B (Dec 18-19, CONFIRMED_ACTION), while Alibaba's HappyWan undercut ByteDance Seedance 2.6 in video AI (REPORTED).",
+  "summary": "China Mobile plans to procure servers with 11,000 Alibaba T-Head AI accelerator cards (Caixin, REPORTED), validating a second domestic silicon pillar alongside Huawei Ascend even as Bernstein flagged Big Tech's $174B 2026 AI capex hits a 2027 ECMA inflection (CONFIRMED_ACTION).",
   "current": {
     "status": "On 2026-11-26, Alibaba sold $482M in ZTO Express shares—its second major divestment in two months—to sharpen capital focus on its Qwen3.8 model family, proprietary Zhenwu V900 silicon, and 20 GW global data-center buildout.",
     "equity_9988_hk": "HK$83.75 (-2.84% 1D, -23.24% 1M, 2026-12-04)",
@@ -19,6 +19,16 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2027-01-01",
+      "epistemic": "REPORTED",
+      "significance": "medium",
+      "summary": "China Mobile plans to buy servers with 11,000 Alibaba T-Head AI accelerator cards (Caixin, Dec 31), expanding domestic silicon beyond Huawei Ascend as ECMA squeezes Chinese Big Tech's $174B 2026 AI capex.",
+      "sources": [
+        "Caixin Global (2026-12-31)",
+        "SCMP / Bernstein (2027-01-01)"
+      ]
+    },
     {
       "date": "2026-12-19",
       "headline": "Meta's Apache 2.0 Muse Glimmer 1.5 (30B) dethrones Alibaba Qwen 4 on Artificial Analysis v5.1 under 40B",

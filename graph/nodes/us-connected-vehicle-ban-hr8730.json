@@ -4,9 +4,9 @@
   "type": "regulatory_chokepoint",
   "cluster": "wider_world",
   "created": "2026-12-10",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "plain_english_explainer": "The Connected Vehicle Security Act of 2026 (H.R. 8730) is bipartisan US legislation passed by the House on Dec 9, 2026, that bars the import, manufacture, sale, or resale of internet-connected vehicles, software, and connectivity hardware tied to China (plus Russia, Iran, and North Korea) through at least 2042. By capping Chinese equity in covered automakers at 20% (dropping to 15% from 2030), it closes Mexican and domestic-plant workarounds for Chinese EV makers like BYD and Geely while raising compliance risks for Western OEMs with Chinese software joint ventures.",
-  "summary": "President Trump signed the bipartisan Connected Vehicle Security Act (H.R. 8730) on Dec 30, banning Chinese-linked connected vehicles, software, and hardware in the US until at least 2042; BIS rules start Jan 1, 2027 (CONFIRMED_ACTION).",
+  "summary": "Following Trump's Dec 30 signature banning Chinese-linked connected vehicles/software until 2042, MOFCOM escalated Jan 1 beyond MFA protests, vowing 'resolute countermeasures' backed by CAAM (CONFIRMED_ACTION).",
   "current": {
     "status": "Signed into law 2026-12-30; BIS rules start 2027-01-01; ban through 2042",
     "duration": "2027 through at least 2042",
@@ -18,16 +18,25 @@
     {
       "to": "byd",
       "type": "market_exclusion_wall",
-      "weight": 10.0,
+      "weight": 9.9,
       "directness": 1,
       "last_activated": "2026-12-18",
       "activation_count": 5,
       "context": "CONFIRMED_ACTION (+1.5): US House passed Senate-amended H.R. 8730 405–7 (Dec 17), sending 2042 ban to Trump; BYD -13.05% 1M."
     },
     {
+      "to": "mofcom-critical-mineral-controls",
+      "type": "retaliation_escalation",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2027-01-01",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+1.5): MOFCOM vowed 'resolute countermeasures' Jan 1 over US 2042 car ban, raising snapback risk ahead of Jan 27 mineral cliff."
+    },
+    {
       "to": "eu-hybrid-safeguard-2026-2614",
       "type": "transatlantic_auto_wall",
-      "weight": 1.76,
+      "weight": 1.73,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 1,
@@ -35,6 +44,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "MOFCOM vowed 'resolute countermeasures' on Jan 1 against the US 2042 Connected Vehicle Security Act, backed by auto association CAAM, escalating Beijing's response from diplomatic protest to trade-ministry retaliation territory.",
+      "sources": [
+        "Reuters (2027-01-01)",
+        "Lianhe Zaobao / Global Times (2027-01-01)"
+      ]
+    },
     {
       "date": "2026-12-13",
       "headline": "MOFCOM summons GM and US automakers over backing of H.R. 8730 connected-vehicle ban — On Dec 12, MOFCOM summoned GM and other US automakers to protest their lobbying for H.R. 8730, warning Beijing will take 'necessary measures' to defend Chinese firms.",

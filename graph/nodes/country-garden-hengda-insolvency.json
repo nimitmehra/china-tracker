@@ -1,0 +1,49 @@
+{
+  "id": "country-garden-hengda-insolvency",
+  "name": "Hengda Bankruptcy & Country Garden Offshore Payment Halt",
+  "type": "corporate_crisis",
+  "cluster": "economy",
+  "created": "2027-01-01",
+  "last_updated": "2027-01-01",
+  "plain_english_explainer": "Hengda Real Estate Group is the main mainland operating arm of collapsed developer China Evergrande, while Country Garden was formerly China's largest private homebuilder. Their simultaneous year-end insolvency shocks—Hengda's formal bankruptcy and Country Garden's re-default one year after restructuring—show that China's housing slump remains too deep for private developers to service even heavily restructured debt.",
+  "summary": "A Guangzhou court declared Evergrande's core mainland arm Hengda bankrupt against ~RMB 1.2T ($171B) in claims vs. RMB 380M cash, hours after Country Garden halted payments on >$12B in restructured offshore debt effective Dec 30 (CONFIRMED_ACTION).",
+  "current": {
+    "hengda_status": "Declared bankrupt by Guangzhou Intermediate People's Court (~RMB 1.2T claims vs RMB 380M cash, 2027-01-01)",
+    "country_garden_status": "Halted payments on >$12B offshore debt effective 2026-12-30 (1 year post-restructuring); hired CICC HK & Linklaters"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "china-cgb-lgfv-debt-complex",
+      "type": "deflation_drag",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2027-01-01",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+1.5): Year-end developer insolvency double-shock reinforces balance-sheet deflation and sub-1.60% 10Y CGB pricing."
+    },
+    {
+      "to": "china-vanke",
+      "type": "property_contagion",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2027-01-01",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+1.5): Hengda bankruptcy (~RMB 1.2T claims) & Country Garden >$12B offshore payment halt dragged Vanke (2202.HK) to HK$1.395 (-50.00% 3M)."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2027-01-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Guangzhou court declared Hengda Real Estate Group bankrupt (~RMB 1.2T claims vs RMB 380M cash) hours after Country Garden halted >$12B in offshore debt payments one year after its Dec 30, 2025 restructuring.",
+      "sources": [
+        "Reuters (2027-01-01)",
+        "Caixin Global (2026-12-31)",
+        "HKEX / Lianhe Zaobao (2026-12-31)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

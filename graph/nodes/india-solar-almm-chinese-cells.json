@@ -4,9 +4,9 @@
   "type": "supply_chain_chokepoint",
   "cluster": "india_direct",
   "created": "2026-12-14",
-  "last_updated": "2026-12-30",
+  "last_updated": "2027-01-01",
   "plain_english_explainer": "India's Approved List of Models and Manufacturers (ALMM List-II) is a domestic-sourcing mandate enforced by the Ministry of New and Renewable Energy (MNRE) whose exemption for imported (mostly Chinese) solar cells expires December 31, 2026. Because India has ~135–235 GW of module assembly capacity but only ~23.7–49 GW of domestic cell capacity (~3.7 GW open-market), the cliff exposes the upstream 'missing middle' in India's solar decoupling from China.",
-  "summary": "MNRE held firm on its Jan 1, 2027 ALMM List-II domestic solar-cell mandate while the Finance Ministry left DGTR's 23%-30% ADD unnotified; Lok Sabha flagged Chinese NTBs at WTO and a $112.16B FY26 deficit despite drops in steel (-34%) and bulk-drug (-4.5%) imports (CONFIRMED_ACTION).",
+  "summary": "Jan 1, 2027 bilateral regulatory reset: India's ALMM List-II domestic solar-cell mandate took effect alongside China's stricter PV efficiency floors, battery VAT export-rebate removal, and interim tariff cuts on 936 categories (pharma/chemicals) (CONFIRMED_ACTION).",
   "current": {
     "status": "Dec 31, 2026 imported-cell exemption cliff pending; REMAI seeking 1-year extension to Dec 31, 2027; MNRE resisting",
     "module_capacity_gw": "135-235 GW",
@@ -21,7 +21,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "upstream_dependency_pinch",
-      "weight": 1.88,
+      "weight": 1.85,
       "directness": 1,
       "last_activated": "2026-12-14",
       "activation_count": 1,
@@ -29,6 +29,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Jan 1 regulatory reset hit India–China flows: India's ALMM List-II domestic solar-cell mandate started as China enforced stricter PV efficiency floors, removed battery VAT export rebates, and cut interim tariffs on 936 pharma/chemical categories.",
+      "sources": [
+        "LiveMint (2026-12-31)",
+        "Saur Energy (2026-12-31)",
+        "KNN India (2026-12-31)"
+      ]
+    },
     {
       "date": "2026-12-24",
       "epistemic": "CONFIRMED_ACTION",

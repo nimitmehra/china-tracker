@@ -4,9 +4,9 @@
   "type": "company_champion",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "plain_english_explainer": "One of China's largest and historically most financially conservative property developers, backed by state-owned Shenzhen Metro Group. Because markets long viewed Vanke as a bellwether for surviving state-affiliated developers, its recurring debt extensions signal how deeply the property slump continues to drain sector liquidity.",
-  "summary": "China Vanke (2202.HK) slipped -1.06% 1D to HK$1.40 (-22.22% 1W, -31.03% 1M) on Dec 31 ahead of its Feb 15 debt grace-period deadline following its Dec 28 RMB 13.034B 13-bond restructuring pivot (CONFIRMED_ACTION).",
+  "summary": "2202.HK slipped -1.41% 1D to HK$1.395 (-22.50% 1W, -31.28% 1M, -50.00% 3M) on Dec 31 amid Country Garden's >$12B offshore payment halt and Hengda's bankruptcy; Jan 27 & Feb 15 grace periods intact (CONFIRMED_ACTION).",
   "current": {
     "hk_share_price": "HK$1.53 (-13.07% 1D, -20.73% 1W, -37.42% 3M on 2026-12-28)",
     "sector_readthrough": "Jinke Property triggered mandatory SZSE par-value delisting (<RMB 1 for 20 days) 1 year after RMB 147B restructuring (9M26 rev -93.9% YoY)",
@@ -16,7 +16,8 @@
     "a_share_price": "RMB 2.31 (20-year low)",
     "restructuring_scope": "RMB 13.034B ($1.9B) across 13 onshore bonds (7 corporate, 6 MTNs)",
     "rating": "Fitch Restricted Default (RD)",
-    "stock_2202_hk": "HK$1.40 (-1.06% 1D, -22.22% 1W, -31.03% 1M on 2026-12-31)"
+    "stock_2202_hk": "HK$1.40 (-1.06% 1D, -22.22% 1W, -31.03% 1M on 2026-12-31)",
+    "share_price_hk": "HK$1.395 (-1.41% 1D, -22.50% 1W, -31.28% 1M, -50.00% 3M on 2026-12-31)"
   },
   "active_triggers": [
     {
@@ -29,9 +30,9 @@
         "peoples-bank-of-china"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-31",
-      "note_2026-12-30": "ACTIVE (PRICE FOLLOW-THROUGH): 2202.HK fell -6.29% 1D to HK$1.415 (-23.92% 1W) after Dec 28 RMB 13.034B 13-bond restructuring pivot; no new Dec 30 filing; Feb 15 grace period intact (CONFIRMED_ACTION).",
-      "note_2026-12-31": "ACTIVE (PRICE FOLLOW-THROUGH): 2202.HK -1.06% 1D to HK$1.40 (-22.22% 1W, -31.03% 1M); no new filing; Feb 15 grace period intact (CONFIRMED_ACTION)."
+      "last_checked": "2027-01-01",
+      "note_2026-12-31": "ACTIVE (PRICE FOLLOW-THROUGH): 2202.HK -1.06% 1D to HK$1.40 (-22.22% 1W, -31.03% 1M); no new filing; Feb 15 grace period intact (CONFIRMED_ACTION).",
+      "note_2027-01-01": "ACTIVE (PRICE FOLLOW-THROUGH): 2202.HK -1.41% 1D to HK$1.395 (-22.50% 1W, -31.28% 1M, -50.00% 3M) amid Country Garden payment halt; no new filing; Feb 15 grace period intact (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -46,6 +47,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Vanke (2202.HK) fell -1.41% 1D to HK$1.395 (-50.00% 3M) on Dec 31 amid Country Garden's >$12B offshore payment halt and Hengda's bankruptcy; Feb 15 grace period intact.",
+      "sources": [
+        "market-data.json (2026-12-31)",
+        "Caixin Global (2026-12-31)"
+      ]
+    },
     {
       "date": "2026-12-25",
       "epistemic": "CONFIRMED_ACTION",
@@ -66,42 +77,13 @@
         "market-data.json (2026-12-24)",
         "The Edge Malaysia (2026-12-23)"
       ]
-    },
-    {
-      "date": "2026-12-29",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "Vanke announced holistic restructuring of RMB 13.034B ($1.9B) across 13 onshore bonds after Fitch RD downgrade; 2202.HK hit HK$1.51 (-20.73% 1W) and A-shares hit 20-yr low RMB 2.31, contrasting with SOE Poly Development raising >RMB 50B.",
-      "sources": [
-        "Yicai Global (2026-12-29)",
-        "The Edge Malaysia (2026-12-29)",
-        "Investing.com (2026-12-29)"
-      ]
-    },
-    {
-      "date": "2026-12-30",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "2202.HK fell -6.29% 1D to HK$1.415 (-23.92% 1W) in continued selloff after Dec 28 RMB 13.034B 13-bond restructuring pivot; no new Dec 30 creditor vote or filing.",
-      "sources": [
-        "market-data.json (2026-12-30)"
-      ]
-    },
-    {
-      "date": "2026-12-31",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "medium",
-      "summary": "2202.HK fell -1.06% 1D to HK$1.40 (-22.22% 1W, -31.03% 1M); no new Dec 31 bond filing; Feb 15 grace period intact.",
-      "sources": [
-        "market-data.json 2202.HK (2026-12-31)"
-      ]
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
       "summary": "Vanke (2202.HK) fell -3.14% to HK$1.85 amid Guangdong SOE bond delays; Beijing completed its 'new property development model' framework as Nov NBS Tier-1 new home prices posted +0.",
-      "signal_count": 1
+      "signal_count": 4
     },
     {
       "period": "2026-12",

@@ -4,20 +4,21 @@
   "type": "policy_initiative",
   "cluster": "economy",
   "created": "2026-12-15",
-  "last_updated": "2026-12-15",
+  "last_updated": "2027-01-01",
   "plain_english_explainer": "A landmark Chinese fiscal reform announced in December 2026 that shifts consumption-tax collection on passenger cars, motorcycles, yachts, and luxury jewelry from factories and ports to the retail point of sale starting January 1, 2027. Because China's 1994 tax system sent 100% of consumption tax to Beijing at the production source, moving collection to retail lays the groundwork to share revenue with cash-strapped local governments and incentivize them to boost household spending instead of subsidizing excess factory capacity.",
-  "summary": "2026-12-15: MoF, GAC, and STA announced that effective Jan 1, 2027, consumption taxes on cars, motorcycles, yachts, and luxury jewelry shift from factories/imports to the retail stage, freeing automaker working capital and preparing local revenue-sharing.",
+  "summary": "Effective Jan 1, 2027, MoF shifted consumption tax on cars, motorcycles, yachts, and luxury jewelry to the retail stage, launched narrowed RMB 40B trade-ins (dropping smartphones/PCs/appliances/petrol cars), and cut NEV VAT export rebates 13%->9% (CONFIRMED_ACTION).",
   "current": {
     "effective_date": "2027-01-01",
     "scope": "Passenger cars, motorcycles, yachts, high-end jewelry (used cars & exports exempt)",
-    "revenue_sharing": "Temporarily central while data is gathered, transitioning to local revenue-sharing"
+    "revenue_sharing": "Temporarily central while data is gathered, transitioning to local revenue-sharing",
+    "status": "In force 2027-01-01 alongside narrowed RMB 40B trade-ins and NEV VAT export-rebate cut (13%->9%)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "ministry-of-finance-china",
       "type": "fiscal_reform",
-      "weight": 1.91,
+      "weight": 1.88,
       "directness": 1,
       "last_activated": "2026-12-15",
       "activation_count": 1,
@@ -26,7 +27,7 @@
     {
       "to": "byd",
       "type": "automaker_cashflow_relief",
-      "weight": 1.15,
+      "weight": 1.13,
       "directness": 2,
       "last_activated": "2026-12-15",
       "activation_count": 1,
@@ -35,7 +36,7 @@
     {
       "to": "local-government-financing-vehicles",
       "type": "local_revenue_realignment",
-      "weight": 1.15,
+      "weight": 1.13,
       "directness": 2,
       "last_activated": "2026-12-15",
       "activation_count": 1,
@@ -43,6 +44,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Jan 1 MoF fiscal overhaul took effect: retail-stage consumption tax on autos/luxury items, narrowed 2027 trade-ins (RMB 40B bonds; electronics/appliances/petrol cars dropped), and NEV VAT export rebate cut 13%->9%.",
+      "sources": [
+        "SCMP (2027-01-01)",
+        "Business Times Singapore / Trading Economics (2027-01-01)"
+      ]
+    },
     {
       "date": "2026-12-15",
       "headline": "MoF, GAC, and STA announce consumption tax on cars, motorcycles, yachts, and luxury jewelry shifts from production/import to retail stage effective Jan 1, 2027.",

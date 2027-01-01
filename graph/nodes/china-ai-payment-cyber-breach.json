@@ -4,9 +4,9 @@
   "type": "cyber_security_event",
   "cluster": "economy",
   "created": "2026-12-28",
-  "last_updated": "2026-12-30",
+  "last_updated": "2027-01-01",
   "plain_english_explainer": "In late December 2026, AI-assisted hackers breached corporate settlement accounts at more than 50 mainland Chinese payment providers and companies by exploiting direct ERP-to-bank software links (such as Kingdee and Yonyou). As mainland China's first major disclosed AI-driven attack on corporate banking rails, it triggered urgent People's Bank of China (PBOC) alerts and forced Chinese banks to raise 2027 cybersecurity budgets.",
-  "summary": "Beijing urged firms to unplug breached networks after AI-assisted attacks hit ERP systems (Kingdee/Yonyou) at 50+ third-party payment firms; HKMA announced a 2027 'AI vs AI' cybersecurity track in its generative AI sandbox on Dec 30 (CONFIRMED_ACTION).",
+  "summary": "MIIT issued its second urgent NVDB cyber alert in 3 days (Dec 31) over AI hackers exploiting Kingdee/Yonyou ERP bank-enterprise direct connections (>50 payment firms hit since Dec 24; one Shanghai firm lost >RMB 18M across 400+ transfers) (CONFIRMED_ACTION).",
   "current": {
     "affected_entities": "50+ mainland third-party payment providers and corporates",
     "attack_vector": "AI-assisted exploitation of direct ERP/OA-to-bank links (Kingdee, Yonyou)",
@@ -19,7 +19,7 @@
     {
       "to": "minimax",
       "type": "ai_cyber_risk",
-      "weight": 2.46,
+      "weight": 2.42,
       "directness": 1,
       "last_activated": "2026-12-30",
       "activation_count": 1,
@@ -28,7 +28,7 @@
     {
       "to": "china-ai-law-2026",
       "type": "regulatory_catalyst",
-      "weight": 2.38,
+      "weight": 2.34,
       "directness": 1,
       "last_activated": "2026-12-28",
       "activation_count": 1,
@@ -37,7 +37,7 @@
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "fintech_cyber_risk",
-      "weight": 2.38,
+      "weight": 2.34,
       "directness": 1,
       "last_activated": "2026-12-28",
       "activation_count": 1,
@@ -45,6 +45,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "MIIT issued its second urgent NVDB alert in 3 days (Dec 31) urging firms to suspend off-hours automated bank-enterprise ERP links after AI hackers hit >50 payment firms (including >RMB 18M stolen from a Shanghai company).",
+      "sources": [
+        "SCMP / MIIT NVDB (2026-12-31)",
+        "SiliconANGLE / Anadolu Agency (2026-12-31)"
+      ]
+    },
     {
       "date": "2026-12-28",
       "epistemic": "CONFIRMED_ACTION",

@@ -4,9 +4,9 @@
   "type": "macro_pillar",
   "cluster": "wider_world",
   "created": "2026-12-10",
-  "last_updated": "2026-12-28",
+  "last_updated": "2027-01-01",
   "plain_english_explainer": "China is the world's largest crude oil importer, making its fuel demand a primary driver of global oil prices and Middle East geopolitical risk. Sinopec's Economics & Development Research Institute (SEDRI)—the research arm of China's top state refiner—projected in December 2026 that China's oil demand fell a record ~8% in 2026 to 716M metric tons as Iran-war Hormuz disruptions collided with rapid EV adoption, implying Chinese oil demand peaked in 2025 five years ahead of Beijing's 2030 goal.",
-  "summary": "2026-12-28: Global energy plunged (US NatGas NG=F -15.42% to $2.913; Brent BZ=F -2.68% to $88.37/bbl) on US-Iran talk signals easing Hormuz fears and China's ~8% 2026 oil contraction driven by EVs and LNG trucks (CONFIRMED_ACTION).",
+  "summary": "Brent crude (BZ=F) jumped +3.79% 1D to $90.33/bbl on Dec 31 amid US–Iran strike fears and Hormuz shipping risks, raising China's crude import bill even as US NatGas fell -2.15% 1D (-24.10% 1W) to $2.689 (CONFIRMED_ACTION).",
   "current": {
     "demand_2026_proj": "716M metric tons (-8% YoY, steepest drop on record)",
     "demand_2027_proj": "~720M metric tons (slight rebound)",
@@ -25,14 +25,15 @@
     "us_ethane_share": "~100% (9.2Mt Jan-Nov, +80% YoY)",
     "iran_crude_to_china": "<100,000 bpd (down from ~1.4M bpd under US naval blockades)",
     "replacement_suppliers": "Saudi Arabia ~2.3–2.93M bpd (+~60% YoY); Iraq ~1.2M bpd (+>50% YoY)",
-    "us_natgas": "$2.913 (-15.42% 1D, -18.43% 1W on 2026-12-28)"
+    "us_natgas": "$2.689/MMBtu (-2.15% 1D, -24.10% 1W)",
+    "brent_bz_f": "$90.33/bbl (+3.79% 1D on 2026-12-31)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "byd",
       "type": "ev_oil_displacement",
-      "weight": 1.76,
+      "weight": 1.73,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 1,
@@ -41,7 +42,7 @@
     {
       "to": "china-unified-green-power-market",
       "type": "energy_transition_link",
-      "weight": 1.7,
+      "weight": 1.68,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 1,
@@ -49,6 +50,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Brent crude broke $90/bbl (+3.79% 1D to $90.33) on Dec 31 amid US–Iran strike fears and Hormuz disruption risks, exposing China's Gulf crude imports.",
+      "sources": [
+        "market-data.json (2026-12-31)",
+        "MoneyMorning / TradingEconomics (2026-12-31)",
+        "ANI News (2027-01-01)"
+      ]
+    },
     {
       "date": "2026-12-28",
       "epistemic": "CONFIRMED_ACTION",
@@ -70,24 +82,13 @@
         "Middle East Eye (2026-12-25)",
         "CGTN / Xinhua (2026-12-26)"
       ]
-    },
-    {
-      "date": "2026-12-21",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "detail": "China GAC data (Dec 21) showed Iran-war Hormuz naphtha/LPG disruptions drove China's US ethane dependence to ~100% of imports (9.2M tons Jan-Nov, +80% YoY), while Nov Saudi crude jumped +60% YoY to 12.04M tonnes, overtaking Russia (9.76M tonnes); Brent fell -2.90% to $87.41/bbl.",
-      "sources": [
-        "OilPrice.com (2026-12-21)",
-        "Forbes Middle East / China GAC (2026-12-21)",
-        "Market Data Snapshot (2026-12-21)"
-      ]
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
       "summary": "Sinopec SEDRI projected China's 2026 oil demand will fall a record ~8% to 716M metric tons (gasoline -9.5%, diesel -12%) amid Iran-war Hormuz disruptions and EV adoption, signaling a 2025 peak.",
-      "signal_count": 2
+      "signal_count": 3
     },
     {
       "period": "2026-12",

@@ -17,7 +17,7 @@
     {
       "to": "china-peak-oil-iran-shock",
       "type": "overland_energy_hedge",
-      "weight": 2.34,
+      "weight": 2.3,
       "directness": 1,
       "last_activated": "2026-12-27",
       "activation_count": 1,
@@ -26,7 +26,7 @@
     {
       "to": "russia-china-financial-dialogue",
       "type": "bilateral_energy_lockin",
-      "weight": 1.4,
+      "weight": 1.38,
       "directness": 2,
       "last_activated": "2026-12-27",
       "activation_count": 1,

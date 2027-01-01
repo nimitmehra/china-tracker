@@ -5,7 +5,7 @@
   "camp_b": "Capital-starved AI price war and bubble compression with weak enterprise monetization, 20–30% HBM yields, and shrinking cloud margins",
   "current_lean": "leaning_a",
   "confidence": "medium",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "summary": "Weekly audit (Dec 26) maintains leaning_a: DeepSeek V4.1-Flash hybrid Nvidia+Ascend training (3.57x AI-written kernels), Kimi K3.2 Flash (-85–88% API cut), MiniMax M4 + 4 EDA partners, and the 38-nation WAICO launch preserve domestic momentum—though US S.6088 (Export Controls Modernization Act, Trump signature confirmed), Singapore CDSA charges on Megaspeed, US AI training-data vendor exits (SourceX/Mercor/Surge AI), ByteDance Seed chief Wu Yonghui's resignation, and the EU's €1.91B TikTok DSA fine sharply tighten external walls.",
   "evidence_for_a": [
     {
@@ -175,7 +175,8 @@
       "date": "2026-12-31",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "Tencent pledged 2027 company-wide AI overhaul (Hunyuan >100T daily tokens) & launched Xiaoyuan agent; NovaFusionX hit First Plasma on compact FRC-SMR; CNSA targeted 100+ launches in 2027."
-    }
+    },
+    "2027-01-01 (CONFIRMED_ACTION): Tencent ordered a 2027 all-division AI overhaul and Rednote's Dots Studio hit ~11M Hugging Face downloads."
   ],
   "evidence_for_b": [
     {
@@ -349,7 +350,8 @@
       "date": "2026-12-31",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "Reuters corroborated Yuliangsheng will deliver only 5 DUV scanners in 2026 (vs 20 target) ahead of Jan 1 US curbs; Pentagon CMPR flagged PLA pursuit of DeepSeek/Qwen; AI-EDA benchmarks show US frontier-model reliance; Decree No. 855 pulls AI under MSS anti-spy rules."
-    }
+    },
+    "2027-01-01 (CONFIRMED_ACTION): US ECMA entered force Jan 1 squeezing Chinese Big Tech's $174B 2026 AI capex (Bernstein), TrendForce estimated ~60% higher SMIC ASML replacement costs, and Baidu hit a 52-wk low HK$56.60."
   ],
   "falsifiers": {
     "favors_a_if": [

@@ -4,7 +4,7 @@
   "type": "judicial_flashpoint",
   "cluster": "ccp",
   "created": "2026-12-24",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "plain_english_explainer": "A landmark appeal before Hong Kong's Court of Final Appeal (CFA)—the city's highest court—testing the statutory boundaries of Beijing's 2020 National Security Law (NSL). By granting 11 jailed 'Hong Kong 47' pro-democracy defendants leave to appeal their subversion convictions on four legal points, the CFA will determine how much common-law procedural autonomy survives in Hong Kong.",
   "summary": "2026-12-24: Hong Kong's Court of Final Appeal granted 11 'Hong Kong 47' activists (incl. Leung Kwok-hung, Gwyneth Ho, Owen Chow, Gordon Ng) leave to appeal NSL Article 22 subversion convictions on four certified legal points; hearing set for April 7, 2027 (CONFIRMED_ACTION).",
   "current": {
@@ -23,16 +23,17 @@
         "xi-jinping"
       ],
       "added": "2026-12-24",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "note_2026-12-30": "WATCHING (UNCHANGED): No new CFA filings or NPC Standing Committee NSL interpretation in 36h (April 7, 2027 hearing intact).",
-      "note_2026-12-31": "WATCHING (UNCHANGED): No new CFA filings or NPC Standing Committee NSL interpretation in 36h (April 7, 2027 hearing intact)."
+      "note_2026-12-31": "WATCHING (UNCHANGED): No new CFA filings or NPC Standing Committee NSL interpretation in 36h (April 7, 2027 hearing intact).",
+      "note_2027-01-01": "WATCHING (UNCHANGED): No new CFA filings or NPCSC NSL interpretation in 36h (April 7, 2027 hearing intact)."
     }
   ],
   "top_edges": [
     {
       "to": "uk-china-strategic-thaw",
       "type": "hk_rule_of_law_friction",
-      "weight": 1.33,
+      "weight": 1.31,
       "directness": 2,
       "last_activated": "2026-12-24",
       "activation_count": 1,
@@ -41,7 +42,7 @@
     {
       "to": "xi-jinping",
       "type": "nsl_judicial_boundary",
-      "weight": 1.33,
+      "weight": 1.31,
       "directness": 2,
       "last_activated": "2026-12-24",
       "activation_count": 1,

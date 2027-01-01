@@ -4,13 +4,13 @@
   "type": "commodity_chokepoint",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "plain_english_explainer": "MOFCOM is China's central trade ministry that administers export licenses and dual-use technology controls across global supply chains. Because China controls roughly 90% of global rare-earth refining and supplies ~85% of India's permanent magnets, MOFCOM licensing decisions directly dictate production risk for Indian EV, wind, and defense manufacturers.",
-  "summary": "2026-12-25: REMX eased -0.59% 1D to $47.28 (+8.12% 1M) as the Busan truce keeps the formal rare-earth cliff at Jul 10, 2027; however, Trump's chip-bill confirmation and Beijing's countermeasure vow keep early retaliation risk elevated for Indian/global OEMs (CONFIRMED_ACTION).",
+  "summary": "Ex-China heavy rare-earth timelines slipped to 2029 as Aclara delayed US/Chile projects (REMX +2.41% 1D to $48.38, CONFIRMED_ACTION); Reliance, Vedanta & Adani reportedly eye Andhra Pradesh's coastal monazite corridor (REPORTED); July 10 cliff intact.",
   "current": {
     "status": "As of November 2026, MOFCOM extended its temporary suspension of secondary rare-earth export curbs by only two months to January 10, 2027, while maintaining strict export licensing on heavy rare earths vital for permanent magnets.",
     "suspension_cliff": "Extended from 2027-01-10 to 2027-07-10 via Busan truce extension (2026-12-24)",
-    "remx_etf": "$47.28 (-0.59% 1D, +8.12% 1M on 2026-12-24)",
+    "remx_etf": "$48.38 (+2.41% 1D, +0.81% 1M on 2026-12-31)",
     "formal_cliff": "2027-07-10 under Busan truce (early retaliation risk elevated)"
   },
   "active_triggers": [
@@ -24,16 +24,16 @@
         "india-dgtr-igcr-trade-remedies"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-31",
-      "note_2026-12-30": "WATCHING (UNCHANGED ON CLIFF): No new Indian OEM magnet-licensing blocks in 36h; July 10, 2027 cliff intact; Midwest Energy Hyderabad magnets launching 20%-25% pricier than China (CONFIRMED_ACTION).",
-      "note_2026-12-31": "WATCHING (UNCHANGED ON CLIFF): No new Indian OEM magnet-licensing blocks in 36h; July 10, 2027 cliff intact."
+      "last_checked": "2027-01-01",
+      "note_2026-12-31": "WATCHING (UNCHANGED ON CLIFF): No new Indian OEM magnet-licensing blocks in 36h; July 10, 2027 cliff intact.",
+      "note_2027-01-01": "WATCHING (UNCHANGED ON CLIFF): No new Indian OEM magnet-licensing blocks in 36h; July 10, 2027 cliff intact; Aclara delayed US/Chile rare-earth projects to 2029 (REMX +2.41% 1D, CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "india-repm-magnet-scheme",
       "type": "supply_chain_response",
-      "weight": 8.8,
+      "weight": 8.65,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 6,
@@ -42,7 +42,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "export_control_escalation",
-      "weight": 2.88,
+      "weight": 2.84,
       "directness": 1,
       "last_activated": "2026-11-28",
       "activation_count": 2,
@@ -50,6 +50,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Aclara delayed US/Chile heavy rare-earth projects to 2029 (REMX +2.41% 1D to $48.38), extending Beijing's refining leverage; Reliance, Vedanta & Adani reportedly eye Andhra Pradesh monazite corridor (REPORTED).",
+      "sources": [
+        "Mining.com (2026-12-31)",
+        "market-data.json (2026-12-31)",
+        "Industry Odisha / AlCircle (2027-01-01)"
+      ]
+    },
     {
       "date": "2026-12-25",
       "epistemic": "CONFIRMED_ACTION",
@@ -71,34 +82,13 @@
         "SCMP (2026-12-24)",
         "Mining.com (2026-12-23)"
       ]
-    },
-    {
-      "date": "2026-12-04",
-      "headline": "State-owned IREL announced Dec 3 pilot plans to procure Vietnamese rare-earth concentrates for permanent-magnet trials ahead of China's Jan 10, 2027 secondary rare-earth export-control cliff.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "PSU Watch (2026-12-03)",
-        "NDTV Profit (2026-12-03)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-11-29",
-      "headline": "Jan 10, 2027 secondary rare-earth cliff unchanged; India's Union Cabinet approved Rs 11,000-cr CIE/TBM localization scheme (Nov 25) after MOFCOM's Nov 18 TBM controls, drawing Global Times pushback (Nov 27).",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "PIB India (2026-11-25)",
-        "The Indian Express (2026-11-27)",
-        "Global Times (2026-11-27)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "As of November 2026, MOFCOM extended its temporary suspension of secondary rare-earth export curbs by only two months to January 10, 2027, while maintaining strict export licensing on heavy rare earths vital for permanen",
-      "signal_count": 1
+      "signal_count": 3
     }
   ]
 }

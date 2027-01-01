@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -158,6 +158,14 @@
           "weight": 0.0,
           "detail": "Maldivian aide Latheef alleged Chennai Airport officers grilled him on promoting Chinese interests; Indian press/RaajjeMV rebutted citing 'India Out' blacklist (0.0 weight).",
           "source": "Firstpost / Swarajya / Desk 08 (2026-12-31)"
+        },
+        {
+          "date": "2027-01-01",
+          "channel": "Indian Digital Portal (Single Uncorroborated Outlet)",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "tennews.in (2027-01-01) alleged Pakistan's ISI is targeting Indian students in academia (single uncorroborated outlet, 0.0 weight).",
+          "source": "tennews.in / Desk 08 (2027-01-01)"
         }
       ],
       "falsifier": "Independent attribution showing campaigns are purely commercial click-farms unrelated to CCP United Front / MPS networks."
@@ -671,6 +679,14 @@
           "weight": 0.0,
           "detail": "Taiwan NSB mapped CUPP united-front temple infiltration (unconfirmed in court); CommonWealth Magazine flagged coordinated Taiwan narrative-pushing; Yuyuan Tantian claimed >80% domestic AI chip share without proof (all 0.0 weight).",
           "source": "Taipei Times / CommonWealth / SCMP / Desks 03, 06, 08 (2026-12-31)"
+        },
+        {
+          "date": "2027-01-01",
+          "channel": "US Local TV / Mainland Censorship / Media-Influence Monitors",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "ABC7 LA (Jan 1) noted unverified report alleging Nvidia CEO targeted in Chinese spy plot (no DOJ/FBI confirmation); China Digital Times (Dec 31) logged mall Christmas-decoration removals; RSF (Dec 31) alleged PRC filling Afghan media vacuum; Tibetan Review (Dec 31) alleged state-backed 'Tibetology' narratives in Cambodia/Myanmar (all 0.0 weight).",
+          "source": "ABC7 LA / China Digital Times / RSF / Tibetan Review / Desks 01, 03, 08 (2026-12-31/2027-01-01)"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

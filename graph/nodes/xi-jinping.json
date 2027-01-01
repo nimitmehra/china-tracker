@@ -4,19 +4,20 @@
   "type": "person",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-27",
+  "last_updated": "2027-01-01",
   "plain_english_explainer": "General Secretary of the Chinese Communist Party, President of China, and Chairman of the Central Military Commission, serving as China's paramount leader since 2012. His governance relies on centralized ideological discipline and relentless anti-corruption purges that increasingly target even senior technocrats and military officers he personally promoted.",
-  "summary": "2026-12-20: Hong Kong CE John Lee (final shuzhi before 2027 election) and Macau CE Sam Hou Fai began Dec 20-22 Beijing duty visits to report to Xi, while CCDI expanded science purges into MOST/NSFC civilian grant agencies (CONFIRMED_ACTION).",
+  "summary": "In his Dec 31 New Year address, Xi anchored 2027 on the 21st CCP National Congress and August PLA centenary, projected 2026 GDP at ~RMB 148T (~4.6%), and softened Taiwan phrasing toward 'peaceful development' without escalatory threats (CONFIRMED_ACTION).",
   "current": {
     "status": "Using the Fifth Plenum discipline mandate and sweeping CCDI investigations—including Chen Jining's November 2026 ouster—to enforce loyalty and tighten delegate vetting ahead of an expected fourth term at the late-2027 21st Party Congress.",
-    "hk_john_lee_duty_visit": "Praised Lee Dec 22 and urged 15th FYP alignment, but withheld 2027 second-term endorsement"
+    "hk_john_lee_duty_visit": "Praised Lee Dec 22 and urged 15th FYP alignment, but withheld 2027 second-term endorsement",
+    "2027_new_year_address": "Anchored 2027 on 21st Party Congress & PLA centenary; projected 2026 GDP ~RMB 148T; softer Taiwan phrasing (2026-12-31)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "ccdi",
       "type": "institutional_control",
-      "weight": 6.98,
+      "weight": 6.86,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -25,7 +26,7 @@
     {
       "to": "central-military-commission",
       "type": "command_purge",
-      "weight": 6.98,
+      "weight": 6.86,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -34,7 +35,7 @@
     {
       "to": "fifteenth-five-year-plan",
       "type": "strategic_direction",
-      "weight": 5.58,
+      "weight": 5.49,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -43,7 +44,7 @@
     {
       "to": "miami-g20-trump-xi-summit",
       "type": "leads",
-      "weight": 3.7,
+      "weight": 3.64,
       "directness": 1,
       "last_activated": "2026-12-13",
       "activation_count": 2,
@@ -52,7 +53,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "cross_strait_coercion",
-      "weight": 2.93,
+      "weight": 2.88,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -60,6 +61,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Xi Jinping's Dec 31 New Year address centered 2027 on the 21st Party Congress and PLA centenary, projected ~RMB 148T 2026 GDP, and softened Taiwan phrasing toward 'peaceful development' (rebutted Jan 1 by Taiwan Pres. Lai).",
+      "sources": [
+        "gov.cn / Xinhua (2026-12-31)",
+        "SCMP (2026-12-31)",
+        "Al Jazeera / AP (2027-01-01)"
+      ]
+    },
     {
       "date": "2026-12-27",
       "epistemic": "CONFIRMED_ACTION",
@@ -81,25 +93,6 @@
         "Nikkei Asia (2026-12-22)",
         "China Daily (2026-12-22)"
       ]
-    },
-    {
-      "date": "2026-12-20",
-      "headline": "HK CE John Lee and Macau CE Sam Hou Fai begin Dec 20-22 Beijing duty visits ahead of 2027 HK election",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "The Standard (2026-12-20)",
-        "SCMP (2026-12-19)",
-        "Lianhe Zaobao (2026-12-19)"
-      ],
-      "significance": "medium"
-    },
-    {
-      "date": "2026-12-16",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "headline": "Qiushi No. 24 published Xi industrial-modernization directive warning against blind scale; HK/Macau CEs depart for Dec 20-22 duty visits",
-      "detail": "Qiushi Issue No. 24 (Dec 16) compiled Xi directives warning cadres against blind scale and trendy-sector overinvestment ahead of the 15th FYP (2026-2030); HK CE John Lee and Macau CE Sam Hou Fai departed for Dec 20-22 Beijing duty visits.",
-      "source": "Qiushi / Xinhua / SCMP / Lianhe Zaobao (2026-12-16/19)"
     }
   ],
   "historical_summaries": [

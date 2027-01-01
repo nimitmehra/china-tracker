@@ -4,9 +4,9 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-12-02",
-  "last_updated": "2026-12-11",
+  "last_updated": "2027-01-01",
   "plain_english_explainer": "China's orbiting kinetic anti-satellite (ASAT) weapon is a space-based spacecraft designed to physically strike or disable another satellite in low-Earth orbit using a projectile rather than a ground-launched missile. It matters because an orbital platform compresses warning times against US and allied reconnaissance, navigation, and broadband constellations (like Starlink/Starshield) while avoiding the international backlash of a debris-generating 2007-style ground-launched test.",
-  "summary": "2026-12-11: China executed back-to-back Long March-4B launches orbiting 6 Yaogan-56 dual-use ISR satellites (Dec 10) and Gaofen-7 02 (Dec 11) as a US Space Force nominee warned of widening counter-space weapons, while Hainan's 140m rocket-recovery ship Tianju was detailed.",
+  "summary": "Integrity ISR & LeoLabs revealed Dec 31 that Shiyan-32 02/03 conducted <1 km orbital RPO Dec 25 and deployed subsatellite object 90207 as China closed 2026 with a record 99 orbital launches (66 commercial) and Trump signed the $26.07B NASA Authorization Act (CONFIRMED_ACTION).",
   "current": {
     "status": "On-the-record USINDOPACOM confirmation (Adm. Paparo, Dec 5-6) of late-Oct Shiyan-33 orbital kinetic interceptor test + surface-launch smokescreen.",
     "latest_test": "Shiyan-33 orbital kinetic anti-missile interceptor test (Oct 31, 2026; disclosed Dec 4-5)",
@@ -19,7 +19,7 @@
     {
       "to": "central-military-commission",
       "type": "strategic_capability",
-      "weight": 4.94,
+      "weight": 4.86,
       "directness": 1,
       "last_activated": "2026-12-06",
       "activation_count": 3,
@@ -28,7 +28,7 @@
     {
       "to": "qianfan-guowang-constellations",
       "type": "orbital_domain_synergy",
-      "weight": 0.93,
+      "weight": 0.91,
       "directness": 2,
       "last_activated": "2026-12-02",
       "activation_count": 1,
@@ -36,6 +36,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Trackers revealed Shiyan-32 02/03 closed within 1 km Dec 25 and released subsatellite object 90207 as China hit a record 99 orbital launches in 2026 (66 commercial) and the US enacted the $26.07B NASA Authorization Act.",
+      "sources": [
+        "SpaceNews / Integrity ISR / LeoLabs (2026-12-31)",
+        "NASA / White House / SCMP (2027-01-01)"
+      ]
+    },
     {
       "date": "2026-12-11",
       "headline": "Back-to-back Long March-4B launches orbited 6 Yaogan-56 dual-use ISR satellites (Dec 10) and Gaofen-7 02 (Dec 11) amid US Space Force counter-space warnings; 140m rocket-recovery ship Tianju detailed.",
@@ -79,18 +89,13 @@
         "SCMP (2026-12-02)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-05",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "detail": "Pentagon and LeoLabs/Vantor confirmed China's Shiyan-33 satellite conducted a space-to-atmosphere kinetic interceptor test on Oct 31 against an ascending Taiyuan missile, fueling US Golden Dome urgency.",
-      "sources": [
-        "Reuters (2026-12-04)",
-        "Breaking Defense (2026-12-04)",
-        "SpaceNews (2026-12-05)"
-      ]
     }
   ],
-  "historical_summaries": []
+  "historical_summaries": [
+    {
+      "period": "2026-12",
+      "summary": "",
+      "signal_count": 1
+    }
+  ]
 }

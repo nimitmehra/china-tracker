@@ -5,7 +5,7 @@
   "camp_b": "Balochistan insurgent attacks, circular power debt, and stalled Gwadar/ML-1 projects turn CPEC into an unviable financial sinkhole",
   "current_lean": "balanced",
   "confidence": "high",
-  "last_updated": "2026-12-29",
+  "last_updated": "2027-01-01",
   "summary": "Weekly audit (Dec 26) maintains balanced: the 15th CPEC JCC's $1.12B Thar coal-to-fertilizer corporate JV, Moqpondas SEZ designation, and Pakistani astronaut Zeeshan Ali's Beijing SCIO briefing sustain strategic lock-in—offset by Barrick's Reko Diq force majeure, ML-1's 5-phase split without Chinese financing close, IMF power-distributor privatization/tax pressure, Khyber suicide bombings (20+ dead), and Dawn's disclosure that 596/778 PSDP projects are delayed >40 months with only 15% of Hangzhou MoUs in execution.",
   "evidence_for_a": [
     {
@@ -211,7 +211,8 @@
       "date": "2026-12-29",
       "epistemic": "CONFIRMED_ACTION",
       "detail": "CRSS 2026 Annual Security Report logged 3,801 violence-linked fatalities (+11% YoY, deadliest since 2015), concentrated in Balochistan and KP CPEC corridors."
-    }
+    },
+    "2027-01-01 (CONFIRMED_ACTION): Pakistan FBR missed its 6MFY27 tax target by Rs486B ($1.75B) and Pakistan Railways logged 100 accidents in 2026 (highest since 2019), clashing with Beijing's CPEC 2.0 New Year optimism."
   ],
   "falsifiers": {
     "favors_a_if": [

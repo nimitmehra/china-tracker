@@ -4,9 +4,9 @@
   "type": "arena",
   "cluster": "wider_world",
   "created": "2026-11-29",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "plain_english_explainer": "Taiwan's domestic electoral balance between the independence-leaning Democratic Progressive Party (DPP) and the Beijing-friendly Kuomintang (KMT) directly shapes Beijing's cross-strait coercion versus United Front outreach. It matters because local mayoral races serve as a mid-term referendum ahead of the 2028 presidential election, while energy votes determine Taiwan's resilience against a potential PLA blockade.",
-  "summary": "Trump signed the bipartisan PORCUPINE Act (S. 1744) on Dec 30 granting Taiwan NATO-Plus 15-day arms-sale reviews, while Taiwan's DPP and KMT united to probe the pro-Beijing CUPP after police found 32 gang-linked attendees at its Dec 27 Taipei forum (CONFIRMED_ACTION).",
+  "summary": "In his Jan 1 'Peace through Strength' address, President Lai Ching-te countered Xi's Dec 31 reunification pitch, cited HK's 30th handover anniversary, and rebutted Trump's 'Made in China (Taiwan!)' chip remark as Taipei confirmed its $14B US arms package stays on track (CONFIRMED_ACTION).",
   "current": {
     "polls_2028": "Late-Dec polls show President Lai Ching-te leading KMT rivals for 2028",
     "us_taiwan_trade": "US imports from Taiwan $293.3B (+66.8% YoY) surpassed China $289.5B (-15.5% YoY) through Oct 2026 (34-year first)",
@@ -19,16 +19,16 @@
     {
       "condition": "Beijing announces new cross-strait trade/ECFA tariff suspensions or large-scale Joint Sword encirclement drills explicitly tied to Taiwan's post-election political trajectory",
       "status": "watching",
-      "last_checked": "2026-12-31",
-      "note_2026-12-30": "WATCHING (DIPLOMATIC DELTA): No ECFA suspensions or Joint Sword drills; acute Taipei-Beijing-US clash over Trump's remark and US Export Controls Modernization Act (CONFIRMED_ACTION).",
-      "note_2026-12-31": "WATCHING (POLITICAL DELTA): No ECFA/Joint Sword moves; Trump signed PORCUPINE Act Dec 30 & DPP/KMT united to probe CUPP (CONFIRMED_ACTION)."
+      "last_checked": "2027-01-01",
+      "note_2026-12-31": "WATCHING (POLITICAL DELTA): No ECFA/Joint Sword moves; Trump signed PORCUPINE Act Dec 30 & DPP/KMT united to probe CUPP (CONFIRMED_ACTION).",
+      "note_2027-01-01": "WATCHING (POLITICAL DELTA): No ECFA/Joint Sword moves; Xi/Lai New Year speeches sharpened divergence as Lai rebutted Trump on TSMC and confirmed $14B US arms track (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "nvidia-china-corridor",
       "type": "enforces",
-      "weight": 3.35,
+      "weight": 3.3,
       "directness": 1,
       "last_activated": "2026-12-07",
       "activation_count": 2,
@@ -37,7 +37,7 @@
     {
       "to": "luzon-strait-bashi-channel",
       "type": "blockade_resilience",
-      "weight": 1.76,
+      "weight": 1.73,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -46,7 +46,7 @@
     {
       "to": "china-maritime-militia",
       "type": "gray_zone_quarantine",
-      "weight": 1.49,
+      "weight": 1.47,
       "directness": 1,
       "last_activated": "2026-11-30",
       "activation_count": 1,
@@ -54,6 +54,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Taiwan Pres. Lai Ching-te's Jan 1 address rejected subordination to Beijing, cited HK's 30th handover anniversary, and rebutted Trump's 'Made in China (Taiwan!)' TSMC remark; Taipei confirmed $14B US arms track.",
+      "sources": [
+        "ROC Presidential Office / Focus Taiwan (2027-01-01)",
+        "Al Jazeera / The Hindu (2027-01-01)"
+      ]
+    },
     {
       "date": "2026-12-26",
       "epistemic": "CONFIRMED_ACTION",
@@ -74,34 +84,13 @@
         "Taipei Times (2026-12-28)",
         "Taiwan News (2026-12-28)"
       ]
-    },
-    {
-      "date": "2026-12-30",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "Lai Ching-te rebuked Trump's 'made in China (Taiwan!)' post (Dec 29) as Beijing's TAO accused DPP of 'betraying' chipmakers over US chip curbs (Dec 30); two Taiwan F-16Vs collided in Arizona.",
-      "sources": [
-        "Focus Taiwan (2026-12-29)",
-        "Reuters (2026-12-30)",
-        "SCMP (2026-12-30)"
-      ]
-    },
-    {
-      "date": "2026-12-31",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "Trump signed PORCUPINE Act Dec 30 (15-day arms reviews, easier allied transfers); DPP and KMT united Dec 30 to probe pro-Beijing CUPP after 32 gang-linked attendees found at Dec 27 forum.",
-      "sources": [
-        "Focus Taiwan / Lianhe Zaobao (2026-12-31)",
-        "Taipei Times / Liberty Times (2026-12-30)"
-      ]
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
       "summary": "Taiwan local governments took office Dec 25 (KMT-TPP aligned in Taipei, DPP held Kaohsiung); MAC rejected 'one country, two systems' and rebutted TAO's WWII claim.",
-      "signal_count": 1
+      "signal_count": 3
     }
   ]
 }

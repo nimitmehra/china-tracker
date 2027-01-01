@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,24 +13,24 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-31",
-      "brief_appearances_14d": 34,
+      "last_seen": "2027-01-01",
+      "brief_appearances_14d": 35,
       "urgency": "high",
       "summary": "MAC barred Shanghai TAO leaders ahead of Dec 16 Twin-City Forum; Taiwan Democracy Foundation tightened >NT$1M grant vetting over KMT Chair Cheng Li-wun's China-trip bid amid KMT 'red, not blue' revolt (CONFIRMED_ACTION).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race.",
-      "latest_development": "Trump signed PORCUPINE Act Dec 30 (15-day arms reviews) while DPP and KMT united to probe pro-Beijing CUPP after 32 gang-linked attendees found at Dec 27 Taipei forum (CONFIRMED_ACTION)."
+      "latest_development": "Taiwan Pres. Lai Ching-te's Jan 1 'Peace through Strength' address countered Xi's reunification pitch, cited HK's 30th handover anniversary, and rebutted Trump's 'Made in China (Taiwan!)' chip remark (CONFIRMED_ACTION)."
     },
     {
       "id": "iran-us-conflict-china-oil-sanctions",
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-31",
-      "brief_appearances_14d": 32,
+      "last_seen": "2027-01-01",
+      "brief_appearances_14d": 33,
       "urgency": "high",
       "summary": "US Treasury Sec. Bessent declared Dec 12 the naval blockade halted Iranian crude exports to China (corroborated by Iran International: loadings stopped post-Oct, non-oil trade -70% YoY); Brent plunged -7.92% 1D to $83.04/bbl as Iran's president signaled readiness to end the war (CONFIRMED_ACTION).",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions.",
-      "latest_development": "Strait of Hormuz tanker fires pushed Brent to $87.86/bbl as Trump weighed Iran strikes, threatening China's Gulf crude as Xi & Putin pledged 'close exchanges' in 2027 (CONFIRMED_ACTION)."
+      "latest_development": "Brent crude (BZ=F) jumped +3.79% 1D to $90.33/bbl on Dec 31 amid US–Iran strike fears and Hormuz shipping risks, raising China's crude import bill (CONFIRMED_ACTION)."
     },
     {
       "id": "china-antitrust-foreign-mncs",
@@ -48,12 +48,12 @@
       "title": "Kim Jong-un First Formal State Visit to China (Nov 30–Dec 3)",
       "status": "event_section",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-30",
-      "brief_appearances_14d": 20,
+      "last_seen": "2027-01-01",
+      "brief_appearances_14d": 21,
       "urgency": "high",
       "summary": "Daily NK (Dec 12) reported a Dandong rush for border-resident IDs (RMB 8,000/day duty-free trade) post-Kim visit while NK News (Dec 11) spotted two KPA attachés inspecting aero-engine hardware at Zhuhai Airshow (REPORTED).",
       "china_angle": "Tests Beijing's effort to reassert diplomatic leverage over Pyongyang amid deepening DPRK-Russia alignment ahead of 2027 US-China talks.",
-      "latest_development": "Kim Jong Un's Dec 30 SPA speech slammed US Cuba strikes, put 2 new ICBM units on Jan 2027 combat alert, backed Russia's war, and called China ties DPRK's 'foremost strategic task.'"
+      "latest_development": "Kim Jong Un vowed 'all possible assistance' to Putin and backed Cuba on Jan 1, tightening DPRK–Russia–China alignment after naming China ties Pyongyang's 'first strategic task' (CONFIRMED_ACTION)."
     },
     {
       "id": "mv-star-line-bay-of-bengal-proliferation",
@@ -271,12 +271,12 @@
       "title": "US House Bipartisan Ban on Chinese Connected Vehicles Through 2042 (H.R. 8730)",
       "status": "event_section",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-31",
-      "brief_appearances_14d": 5,
+      "last_seen": "2027-01-01",
+      "brief_appearances_14d": 6,
       "urgency": "high",
       "summary": "MOFCOM summoned GM and other US automakers on Dec 12 to protest their lobbying for H.R. 8730, warning of 'necessary measures' (CONFIRMED_ACTION).",
       "china_angle": "Locks Chinese automakers (BYD, Geely) out of the US market for a generation and threatens Western OEMs with Chinese software JVs.",
-      "latest_development": "Trump signed H.R. 8730 into law Dec 30 banning Chinese-linked connected vehicles/software/hardware until 2042; BIS rules start Jan 1, 2027 (CONFIRMED_ACTION)."
+      "latest_development": "MOFCOM escalated Jan 1 beyond MFA protests, vowing 'resolute countermeasures' against the US 2042 connected-car ban, backed by CAAM (CONFIRMED_ACTION)."
     },
     {
       "id": "state-council-crypto-gambling-rules",
@@ -559,7 +559,7 @@
     {
       "id": "brazil-us-rare-earth-export-curbs",
       "title": "Brazil Weighs US-Bound Rare-Earth Export Curbs (Serra Verde)",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "brief_appearances_14d": 1,
@@ -571,7 +571,7 @@
     {
       "id": "csis-pla-recruitment-duggan-extradition",
       "title": "Five Eyes Counter-PLA Recruitment Crackdown (Duggan Extradition & CSIS Speech)",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "brief_appearances_14d": 1,
@@ -585,12 +585,12 @@
       "title": "Japan ¥66.3T ($411B) FY2027–2031 Defense Overhaul",
       "status": "event_section",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-31",
-      "brief_appearances_14d": 10,
+      "last_seen": "2027-01-01",
+      "brief_appearances_14d": 11,
       "urgency": "high",
       "summary": "PM Takaichi's Cabinet formally approved Japan's ¥66.3T ($411B, +54%) 5-year defense buildup (VLS missile subs, coastal standoff missiles, mass drones, wartime factory conversion, 2027 nuclear-sub decision track; CONFIRMED_ACTION).",
       "china_angle": "Largest Japanese military buildup since WWII directly complicates PLAN First Island Chain breakout around Taiwan.",
-      "latest_development": "Beijing-Tokyo deadlocked in Osaka-Chongqing consular standoff as JCG logged a record 358 days of PRC ships near Senkaku in 2026 (CONFIRMED_ACTION)."
+      "latest_development": "Chinese state broadcaster CCTV escalated Jan 1 urging 'firm action to deter Japan's new militarism' against PM Takaichi's ~¥66.3T five-year defense surge (CONFIRMED_ACTION)."
     },
     {
       "id": "philippines-sara-duterte-ouster",
@@ -669,12 +669,12 @@
       "title": "US House Stalls $1.15T FY2027 NDAA Over Iran War, Jeopardizing China Chip Curbs",
       "status": "event_section",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-28",
-      "brief_appearances_14d": 8,
+      "last_seen": "2027-01-01",
+      "brief_appearances_14d": 9,
       "urgency": "high",
       "summary": "US House voted 205–216 against the $1.15T FY2027 NDAA over Iran war funding, stalling embedded bipartisan China chip bills (AI Overwatch, Chip Security, MATCH Acts) (CONFIRMED_ACTION).",
       "china_angle": "Leaves US chip-tracking and allied-equipment curbs as reversible executive rules rather than permanent statutes.",
-      "latest_development": "Trump refused to sign S.6088 calling it 'misguided' but declined to veto, letting statutory AI-chip bans and location tracking become law Jan 1, 2027; SMIC fell -5.59% and Hang Seng Tech -3.44% (CONFIRMED_ACTION)."
+      "latest_development": "US Export Controls Modernization Act (ECMA / S. 6088) entered force Jan 1, squeezing Chinese Big Tech's $174B 2026 AI capex (Bernstein) as SMIC's ASML replacement costs run ~60% higher (CONFIRMED_ACTION)."
     },
     {
       "id": "waico-shanghai-ai-org",
@@ -993,12 +993,12 @@
       "title": "AI-Assisted Cyberattacks Breach 50+ Chinese Payment Providers",
       "status": "event_section",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-30",
-      "brief_appearances_14d": 2,
+      "last_seen": "2027-01-01",
+      "brief_appearances_14d": 3,
       "urgency": "high",
       "summary": "AI-assisted hackers breached settlement accounts at 50+ mainland payment providers and corporates via Kingdee/Yonyou ERP-to-bank links on Dec 24, triggering PBOC alerts and 2027 bank cybersecurity budget hikes (CONFIRMED_ACTION).",
       "china_angle": "Mainland China's first major disclosed AI-driven attack on corporate banking rails exposes systemic fintech middleware vulnerabilities.",
-      "latest_development": "AI attacks hit ERP systems at 50+ Chinese payment firms; MiniMax disclosed red-team breaches and HKMA launched a 2027 'AI vs AI' sandbox track."
+      "latest_development": "MIIT issued its second urgent NVDB cyber alert in 3 days (Dec 31) over AI hackers exploiting ERP bank-enterprise direct links (>50 payment firms hit; >RMB 18M stolen from a Shanghai firm) (CONFIRMED_ACTION)."
     },
     {
       "id": "us-havana-strike-china-cuba",
@@ -1050,13 +1050,13 @@
     {
       "id": "maldives-china-india-friction",
       "title": "India-Maldives Chennai Airport Detention Row Over China",
-      "status": "watching",
+      "status": "event_section",
       "urgency": "medium",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-31",
-      "brief_appearances_14d": 2,
+      "last_seen": "2027-01-01",
+      "brief_appearances_14d": 3,
       "china_angle": "Maldivian President Muizzu's aide alleged 6-hour Chennai detention and questioning over 'promoting China,' risking renewed Malé-New Delhi friction.",
-      "latest_development": "Indian press and RaajjeMV rebutted Latheef's 'Chinese interests' claim citing 'India Out' blacklisting; MEA reviewing (CONFIRMED_ACTION / ALLEGED_NARRATIVE_OP)."
+      "latest_development": "Former Pres. Nasheed and ex-VP Naseem publicly rebuked Pres. Muizzu on Dec 31 over his veiled anti-India 'thick red line' speech, constraining Malé's pro-Beijing swing (promoted to event_section at 3 appearances, CONFIRMED_ACTION)."
     },
     {
       "id": "state-council-decree-855-counter-espionage",
@@ -1093,6 +1093,30 @@
       "summary": "China extended tariff suspensions on Canadian canola meal, peas, lobster, crab, shrimp, and pork through Dec 31, 2028, reciprocating Ottawa's steel/aluminum exemptions (CONFIRMED_ACTION).",
       "china_angle": "Uses targeted agricultural relief to pull a G7 ally away from Washington's trade-decoupling orbit.",
       "latest_development": "Announced Dec 31 by MoF/MOFCOM and welcomed by Ottawa (CONFIRMED_ACTION)."
+    },
+    {
+      "id": "tan-qindong-rule-of-law-backlash",
+      "title": "Dr. Tan Qindong's Death Revives Rule-of-Law & Cross-Provincial Police-Abuse Backlash",
+      "status": "watching",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Former anesthesiologist Dr. Tan Qindong (detained 97 days in 2018 by Inner Mongolia police over a Hongmao Medicinal Liquor post) died Dec 28, sparking a nationwide Weibo and mainland-media outcry Dec 31–Jan 1 (CONFIRMED_ACTION).",
+      "china_angle": "Collides directly with Beijing's campaign against predatory cross-jurisdictional policing ('deep-sea fishing'), exposing persistent public distrust of local police accountability.",
+      "latest_development": "The Beijing News demanded safeguards against 'Tan Qindong-style' persecution while Hongmao scrubbed short-video listings (CONFIRMED_ACTION)."
+    },
+    {
+      "id": "china-nrdl-2027-biotech-gcp",
+      "title": "China's 2027 NRDL Drug Catalog & Global ICH E6(R3) Clinical-Trial Alignment",
+      "status": "watching",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "China's updated National Reimbursement Drug List (NRDL) and global ICH E6(R3) Good Clinical Practice rules took effect Jan 1 following a record 75+ Class 1 innovative drug approvals in 2026 (CONFIRMED_ACTION).",
+      "china_angle": "Global GCP alignment lets Chinese biotechs run multi-regional trials directly usable for US FDA and EU EMA filings, sustaining outbound drug licensing despite tech decoupling.",
+      "latest_development": "Updated NRDL and ICH E6(R3) trial rules entered force Jan 1, 2027 (CONFIRMED_ACTION)."
     }
   ]
 }

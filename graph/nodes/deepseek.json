@@ -4,7 +4,7 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "plain_english_explainer": "DeepSeek is a Hangzhou frontier AI laboratory spun out of a quantitative hedge fund that specializes in ultra-low-cost, open-weight Mixture-of-Experts and reasoning models. It matters because its aggressive open releases and low API pricing repeatedly compress global AI monetization margins while demonstrating China's ability to train near-frontier models despite US GPU export controls.",
   "summary": "DeepSeek V4 full open-weight release remains pending; Pentagon 2026 CMPR flagged 2025 PLA pursuit of DeepSeek and Alibaba Qwen models under Military-Civil Fusion, while PKU/HKUST AI-EDA benchmarks show US frontier models still outperform DeepSeek V4.1 on end-to-end chip layout (CONFIRMED_ACTION).",
   "current": {
@@ -24,15 +24,16 @@
         "alibaba-qwen-cloud"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-31",
-      "note_2026-12-31": "WATCHING (UNCHANGED ON V4 WEIGHTS): No V4 open-weight release or Ascend-only audit; Pentagon CMPR flagged PLA pursuit of DeepSeek under MCF (CONFIRMED_ACTION)."
+      "last_checked": "2027-01-01",
+      "note_2026-12-31": "WATCHING (UNCHANGED ON V4 WEIGHTS): No V4 open-weight release or Ascend-only audit; Pentagon CMPR flagged PLA pursuit of DeepSeek under MCF (CONFIRMED_ACTION).",
+      "note_2027-01-01": "WATCHING (UNCHANGED ON V4 WEIGHTS): No V4 open-weight release or Ascend-only audit in 36h; omit from brief."
     }
   ],
   "top_edges": [
     {
       "to": "huawei-ascend-ecosystem",
       "type": "native_inference_stack",
-      "weight": 8.46,
+      "weight": 8.32,
       "directness": 1,
       "last_activated": "2026-12-21",
       "activation_count": 4,
@@ -41,7 +42,7 @@
     {
       "to": "nvidia-china-corridor",
       "type": "efficiency_shock",
-      "weight": 7.33,
+      "weight": 7.21,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 5,
@@ -50,7 +51,7 @@
     {
       "to": "alibaba-qwen-cloud",
       "type": "open_weight_competition",
-      "weight": 5.58,
+      "weight": 5.49,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,

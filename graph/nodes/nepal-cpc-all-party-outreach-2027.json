@@ -1,0 +1,48 @@
+{
+  "id": "nepal-cpc-all-party-outreach-2027",
+  "name": "CPC All-Party Outreach in Nepal (Qu Qingshan Kathmandu Mission)",
+  "type": "diplomatic_initiative",
+  "cluster": "sasia_influence",
+  "created": "2027-01-01",
+  "last_updated": "2027-01-01",
+  "plain_english_explainer": "The International Department of the Chinese Communist Party (IDCPC) handles Beijing's party-to-party diplomacy abroad, while Qu Qingshan is a senior Central Committee member and chief Party ideologue. By inviting every Nepali federal parliamentary party to an all-party governance briefing in Kathmandu, Beijing is trying to rebuild broad political and BRI goodwill after Nepal's prime minister tilted toward Indian aid.",
+  "summary": "CPC Central Committee member Qu Qingshan and IDCPC will host a Jan 5–7 Kathmandu mission and Jan 6 all-party briefing (20 reps per federal party) to counter-program PM Balendra Shah's $1.6B Indian aid pivot (CONFIRMED_ACTION).",
+  "current": {
+    "visit_dates": "2027-01-05 to 2027-01-07 (Kathmandu)",
+    "lead_official": "Qu Qingshan (20th Central Committee member, President of Institute of Party History and Literature)"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "india-china-sr-eastern-corps-mechanism",
+      "type": "himalayan_influence_competition",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2027-01-01",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): CPC ideologue Qu Qingshan's Jan 5–7 Kathmandu all-party briefing counter-programs PM Balendra Shah's $1.6B Indian aid pivot."
+    },
+    {
+      "to": "xi-jinping",
+      "type": "party_diplomacy",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2027-01-01",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): IDCPC all-party governance briefing projects 20th CC 5th Plenum doctrine into Kathmandu ahead of 21st Party Congress."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2027-01-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "IDCPC invited 20 representatives per Nepali federal parliamentary party to a Jan 6 Kathmandu briefing led by senior CPC ideologue Qu Qingshan (Jan 5–7 visit), counter-programming PM Balendra Shah's tilt toward New Delhi.",
+      "sources": [
+        "The Kathmandu Post (2027-01-01)",
+        "Nepal Press (2026-12-31)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

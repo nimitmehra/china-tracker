@@ -4,9 +4,9 @@
   "type": "policy",
   "cluster": "economy",
   "created": "2026-11-29",
-  "last_updated": "2026-12-22",
+  "last_updated": "2027-01-01",
   "plain_english_explainer": "China's unified green electricity trading system merges inter- and intra-provincial power grids so wind and solar from western provinces can be sold directly to eastern industrial hubs under market-clearing prices. It matters because it cuts renewable curtailment and lowers power costs for AI data centers and export factories, while exposing overbuilt solar/wind developers to spot-price competition.",
-  "summary": "2026-12-18: NDRC and NEA launched monthly tradeable 'zero-carbon electricity certificates' for nuclear power starting 2027 (1,000 kWh each, 2-yr validity, separate from renewable GECs) to give Chinese exporters verifiable low-carbon baseload proof ahead of EU CBAM (CONFIRMED_ACTION).",
+  "summary": "Updated NEA grid-connection rules took effect Jan 1, tightening battery-storage reporting while curbing grid-monopoly delays; China's Virtual Power Plants hit 592 projects / 20.43 GW early, though Caixin flagged elusive profits (CONFIRMED_ACTION / REPORTED).",
   "current": {
     "status": "Inaugural 6.2B kWh unified green-power trade cleared Nov 26; NPC draft Renewable Energy Law and Jan 2027 NDRC spot-power rules shifting renewables from subsidies to market dispatch.",
     "renewable_capacity": ">2,500 GW installed; bottleneck shifted to grid flexibility, storage & provincial coal-plant politics",
@@ -19,7 +19,7 @@
     {
       "to": "anti-involution-campaign",
       "type": "subsidy_discipline",
-      "weight": 1.76,
+      "weight": 1.73,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -28,7 +28,7 @@
     {
       "to": "china-eu-cbam-probe",
       "type": "climate_trade_leverage",
-      "weight": 1.02,
+      "weight": 1.01,
       "directness": 2,
       "last_activated": "2026-12-08",
       "activation_count": 1,
@@ -36,6 +36,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Updated NEA grid-connection rules took effect Jan 1; China's VPPs reached 592 projects / 20.43 GW (beating 2027 20 GW target early), though Caixin (REPORTED) noted profits remain elusive.",
+      "sources": [
+        "Caixin Global (2027-01-01)",
+        "EnergyNews.pro / NEA (2027-01-01)"
+      ]
+    },
     {
       "date": "2026-12-03",
       "headline": "NDRC & NEA issued national Virtual Power Plant (VPP) trading guidelines granting independent market-entity status (building on 20.43 GW toward 50+ GW by 2030).",

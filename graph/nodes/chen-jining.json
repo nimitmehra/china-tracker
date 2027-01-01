@@ -4,11 +4,11 @@
   "type": "person",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "plain_english_explainer": "A 62-year-old UK-trained environmental scientist who rose from Tsinghua University President and Beijing Mayor to become Shanghai Communist Party Secretary and a sitting member of China's 24-seat Politburo. Because the Shanghai Party chief post is a traditional launching pad to China's supreme Politburo Standing Committee, his sudden purge jolts both 2027 succession math and foreign business confidence.",
-  "summary": "Placed under formal CCDI investigation on 2026-11-24; Beijing ended the 13-day Shanghai Party Secretary vacancy on Dec 7–8 by dispatching Vice Premier Zhang Guoqing concurrently, while probe-expansion risk to municipal/Tsinghua technocrats remains open.",
+  "summary": "Placed under CCDI probe Nov 24, 2026; NPCSC stripped Chen Jining of his NPC deputy seat Dec 31 after a Shanghai recall vote, removing parliamentary immunity ahead of prosecution while Shanghai's permanent Party Secretary remains unnamed (CONFIRMED_ACTION).",
   "current": {
-    "status": "Under CCDI investigation (Nov 24); Shanghai Party Secretary vacancy filled Dec 7–8 by concurrent Vice Premier Zhang Guoqing.",
+    "status": "Under CCDI investigation (Nov 24); stripped of NPC deputy seat Dec 31 (immunity removed); Vice Premier Zhang Guoqing remains concurrent Shanghai chief",
     "shanghai_spillover": "Shanghai watchdog probed Shanghai Land Group Chair Huang Yongping on Dec 23 — first senior Shanghai land/housing official targeted post-Chen ouster"
   },
   "active_triggers": [
@@ -22,9 +22,10 @@
         "xi-jinping"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "note_2026-12-30": "WATCHING (UNCHANGED): No permanent Shanghai Party Secretary named or new municipal/Tsinghua probes in 36h.",
-      "note_2026-12-31": "WATCHING (UNCHANGED): No permanent Shanghai Party Secretary named or new municipal/Tsinghua probes in 36h."
+      "note_2026-12-31": "WATCHING (UNCHANGED): No permanent Shanghai Party Secretary named or new municipal/Tsinghua probes in 36h.",
+      "note_2027-01-01": "WATCHING (PROCEDURAL DELTA): NPCSC stripped Chen Jining of NPC deputy seat Dec 31 (removing immunity); permanent Shanghai Party Secretary still unnamed (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -40,7 +41,7 @@
     {
       "to": "twentieth-politburo",
       "type": "elite_attrition",
-      "weight": 5.58,
+      "weight": 5.49,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -48,6 +49,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "NPCSC stripped purged Shanghai Party Secretary Chen Jining of his NPC deputy seat on Dec 31 following a Shanghai recall vote, clearing the legal path for prosecution; permanent successor still unnamed.",
+      "sources": [
+        "NPCSC Notice via Straits Times (2026-12-31)",
+        "Lianhe Zaobao (2026-12-31)"
+      ]
+    },
     {
       "date": "2026-12-24",
       "epistemic": "CONFIRMED_ACTION",

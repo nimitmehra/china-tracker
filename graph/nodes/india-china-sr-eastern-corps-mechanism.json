@@ -4,9 +4,9 @@
   "type": "institution",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "plain_english_explainer": "The Special Representatives channel—led by Indian NSA Ajit Doval and Chinese Foreign Minister Wang Yi—is the highest political dialogue for managing the India–China boundary dispute, supported operationally by local military Corps Commander talks. In 2026, expanding Corps Commander negotiations into the Eastern Sector created a formal crisis-management valve to prevent accidental clashes ahead of winter.",
-  "summary": "Indian Ambassador to China Vikram K. Doraiswami met Army Chief Gen. Dhiraj Seth on Dec 30 on LAC posture, while MEA placed two-session Wacha–Damai Eastern Sector commander flag meetings on the year-end record (CONFIRMED_ACTION).",
+  "summary": "On Dec 31, MND spokesperson Sr. Col. Zhang Xiaogang publicly reasserted Beijing's claim over Arunachal Pradesh ('Zangnan') following the Pentagon CMPR, even as Beijing hailed 2026 stabilization and assumed the 2027 BRICS chairship from India (CONFIRMED_ACTION).",
   "current": {
     "status": "Following the 25th SR Talks eight-point consensus in Beijing (Aug 25, 2026), Indian and Chinese military teams completed a second, nearly 10-day round of Eastern Sector Corps Commander talks in early-to-mid November 2026 to establish winter patrol protocols in Arunachal Pradesh.",
     "brics_2027": "India handed 2027 BRICS Chairship gavel to China in Jaipur (Dec 20)",
@@ -15,6 +15,16 @@
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2027-01-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "China's Defense Ministry spokesperson Zhang Xiaogang reasserted Beijing's claim over Arunachal Pradesh ('Zangnan') on Dec 31 after the Pentagon CMPR, exposing the gap between diplomatic thaw and Eastern LAC red lines.",
+      "sources": [
+        "ANI News (2026-12-31)",
+        "India Today (2026-12-31)"
+      ]
+    },
     {
       "date": "2026-12-28",
       "epistemic": "CONFIRMED_ACTION",
@@ -55,23 +65,13 @@
         "DD News (2026-12-28)",
         "SCMP (2026-12-29)"
       ]
-    },
-    {
-      "date": "2026-12-31",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "medium",
-      "summary": "Envoy Doraiswami met COAS Gen. Dhiraj Seth Dec 30 on LAC posture post-Pentagon CMPR; MEA formally logged two-session Wacha–Damai Eastern Sector commander flag meetings on year-end record.",
-      "sources": [
-        "The Tribune / ANI (2026-12-30/31)",
-        "News On AIR / MEA (2026-12-31)"
-      ]
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-11",
       "summary": "Sikkim's Nathu La border trade closes for winter on Nov 30, completing its first uneventful season since Aug 1 reopening; China's MND called the LAC 'generally stable' post-Eastern",
-      "signal_count": 1
+      "signal_count": 2
     },
     {
       "period": "2026-11",

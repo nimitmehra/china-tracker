@@ -4,9 +4,9 @@
   "type": "institution",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "plain_english_explainer": "The Central Military Commission is the Chinese Communist Party's supreme command organ that directly controls the People's Liberation Army, meaning the armed forces answer to the Party rather than the state. Watching CMC vacancies and PLA Daily loyalty editorials is the primary barometer of Xi Jinping's trust in his senior generals and Beijing's appetite for high-risk military operations.",
-  "summary": "US DoD's 2026 CMPR (Dec 29) confirmed Xi's purge left a hollowed 2-man CMC (Xi + Zhang Shengmin, 5 of 7 seats vacant) causing short-term command friction without stalling 2027 PLA modernization (CONFIRMED_ACTION).",
+  "summary": "PLA Daily's Jan 1 New Year editorial paired 'resolve and flexibility' with political rectification ahead of the August 2027 PLA centenary, while 5 of 7 CMC seats remain vacant (CONFIRMED_ACTION).",
   "current": {
     "dpct_talks": "20th US–China Defense Policy Coordination Talks held in Beijing Dec 10–11",
     "zhuhai_debuts": "PLAN confirmed YJ-20 skip-glide Mach 5+ VLS profile; CS-200/CS-500 swarm drones showcased",
@@ -27,16 +27,16 @@
         "type-003-fujian"
       ],
       "added": "2026-11-26",
-      "last_checked": "2026-12-31",
-      "note_2026-12-30": "WATCHING (UNCHANGED ON VACANCIES): 5 of 7 CMC seats remain vacant; Pentagon 2026 CMPR (Dec 29) confirmed hollowed 2-man CMC caused friction without stalling 2027 modernization (CONFIRMED_ACTION).",
-      "note_2026-12-31": "WATCHING (UNCHANGED ON VACANCIES): 5 of 7 CMC seats remain vacant with no new appointments in 36h."
+      "last_checked": "2027-01-01",
+      "note_2026-12-31": "WATCHING (UNCHANGED ON VACANCIES): 5 of 7 CMC seats remain vacant with no new appointments in 36h.",
+      "note_2027-01-01": "WATCHING (UNCHANGED ON VACANCIES): 5 of 7 CMC seats remain vacant with no new appointments in 36h; PLA Daily Jan 1 editorial locked focus on Aug 2027 centenary (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "pla-rocket-force",
       "type": "purge_vs_expansion",
-      "weight": 5.58,
+      "weight": 5.49,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -45,7 +45,7 @@
     {
       "to": "pla-tibetan-xinjiang-lac-infrastructure",
       "type": "frontier_modernization",
-      "weight": 5.58,
+      "weight": 5.49,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -54,7 +54,7 @@
     {
       "to": "type-003-fujian",
       "type": "modernization_continuity",
-      "weight": 5.58,
+      "weight": 5.49,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -63,7 +63,7 @@
     {
       "to": "china-maritime-militia",
       "type": "low_risk_coercion",
-      "weight": 3.35,
+      "weight": 3.29,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -72,7 +72,7 @@
     {
       "to": "plan-type-004-carrier",
       "type": "modernization_resilience",
-      "weight": 2.46,
+      "weight": 2.42,
       "directness": 1,
       "last_activated": "2026-12-30",
       "activation_count": 1,
@@ -80,6 +80,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "PLA Daily's Jan 1 editorial and Xi's Dec 31 speech locked focus on the Aug 2027 PLA centenary and ideological rectification while 5 of 7 CMC seats remain vacant.",
+      "sources": [
+        "PLA Daily via Lianhe Zaobao (2027-01-01)",
+        "China Daily / SCMP (2026-12-31)"
+      ]
+    },
     {
       "date": "2026-12-19",
       "headline": "Xi signed CMC Regulations on Chinese-Foreign Joint Military Training (eff Jan 1, 2027) and Military Healthcare (eff Feb 1, 2027) despite 5 of 7 CMC seats staying vacant.",
@@ -99,23 +109,13 @@
         "Xinhua (2026-12-28)",
         "PRC MoD (2026-12-27)"
       ]
-    },
-    {
-      "date": "2026-12-30",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "Pentagon 2026 CMPR confirmed 5 of 7 CMC seats remain vacant (only Xi and Zhang Shengmin active), causing command friction without stalling 2027 modernization.",
-      "sources": [
-        "US DoD 2026 CMPR (2026-12-29)",
-        "SCMP (2026-12-30)"
-      ]
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
       "summary": "Eastern and Central Theatre Commands and Tibet Military District pledged to eradicate 'lingering pernicious influence' (liudu) of ousted commanders; 5 of 7 CMC seats remain vacant.",
-      "signal_count": 1
+      "signal_count": 2
     },
     {
       "period": "2026-12",

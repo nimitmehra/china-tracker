@@ -1,0 +1,48 @@
+{
+  "id": "pla-launch-on-warning-ewcs",
+  "name": "PLA Early Warning Counterstrike (Launch-on-Warning) & 6th-Gen Naval Fighter",
+  "type": "military_doctrine",
+  "cluster": "pla_maritime",
+  "created": "2027-01-01",
+  "last_updated": "2027-01-01",
+  "plain_english_explainer": "Early Warning Counterstrike (EWCS)—functionally 'launch-on-warning'—is a nuclear posture allowing silo-based ballistic missiles to fire on satellite or radar warning of an incoming attack before enemy warheads detonate. Advancing EWCS backed by infrared early-warning satellites shifts China away from its historically relaxed no-first-use posture toward higher hair-trigger readiness.",
+  "summary": "Pentagon's 2026 China Military Power Report (detailed Dec 30–31) confirmed China is advancing launch-on-warning (EWCS) for silo-based DF-31BJ/DF-5C ICBMs backed by Huoyan-1 satellites, alongside PLAN studies for a carrier-based 6th-gen stealth fighter (CONFIRMED_ACTION).",
+  "current": {
+    "ewcs_posture": "Advancing launch-on-warning for DF-31BJ & DF-5C silo ICBMs backed by Huoyan-1 (TJS) infrared satellites",
+    "plan_6th_gen": "PLAN studying carrier-based 6th-gen stealth fighter following land-based prototype flights"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "pla-rocket-force",
+      "type": "nuclear_posture_shift",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2027-01-01",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+1.5): Pentagon 2026 CMPR confirmed PLA advancing launch-on-warning (EWCS) for silo-based DF-31BJ/DF-5C ICBMs."
+    },
+    {
+      "to": "central-military-commission",
+      "type": "command_readiness",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2027-01-01",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Launch-on-warning posture raises command-and-control stakes while 5 of 7 CMC seats remain vacant."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2027-01-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Pentagon 2026 CMPR specifics (Military Times, USNI News) detailed PLA progress toward 'early warning counterstrike' (launch-on-warning) for silo-based ICBMs and PLAN 6th-gen carrier fighter studies.",
+      "sources": [
+        "Military Times / DoD CMPR (2026-12-31)",
+        "USNI News / DoD CMPR (2026-12-30)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

@@ -4,9 +4,9 @@
   "type": "geopolitical_flashpoint",
   "cluster": "wider_world",
   "created": "2026-12-18",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "plain_english_explainer": "On December 18, 2026, Japanese Prime Minister Sanae Takaichi's Cabinet formally approved revised national security documents committing ¥66.3 trillion (~$411 billion, a 54% jump) over five years starting FY2027. Drawing on Ukraine war lessons, Tokyo is funding civilian-factory munitions conversion, mass autonomous drones, coastal standoff missiles, vertical-launch missile submarines, and a 2027 decision track on nuclear-powered submarines. It is Japan's largest military buildup since WWII and directly complicates PLA Navy breakout through the First Island Chain around Taiwan.",
-  "summary": "Beijing and Tokyo are deadlocked in a tit-for-tat Osaka–Chongqing consular standoff as Japan Coast Guard confirmed Chinese ships operated near the Senkaku Islands for a record 358 days in 2026 (CONFIRMED_ACTION).",
+  "summary": "CCTV escalated Jan 1 urging 'firm action to deter Japan's new militarism' over PM Takaichi's ~¥66.3T FY2027–2031 defense buildup, narrowing room for early-2027 bilateral détente (CONFIRMED_ACTION).",
   "current": {
     "us_host_nation_support": "¥1.66T ($10.25B) for FY2027-2031 (+>50% vs ~¥1.05-1.1T), funding base resilience & USFJ joint HQ (Dec 25)",
     "fy2027_draft_budget": "Record ¥151.7T ($937B, +24% YoY), including ¥13.4T ($82.7B, +~50%) defense budget approved Dec 25",
@@ -18,15 +18,16 @@
     {
       "condition": "Japan formally approves nuclear-powered submarine acquisition in FY2027 or deploys long-range counterstrike missiles to southwestern islands facing Taiwan",
       "status": "watching",
-      "last_checked": "2026-12-31",
-      "note_2026-12-31": "WATCHING (DIPLOMATIC/MARITIME DELTA): No nuclear-sub/missile delta; Osaka-Chongqing consular standoff confirmed & CCG hit record 358 days near Senkaku in 2026 (CONFIRMED_ACTION)."
+      "last_checked": "2027-01-01",
+      "note_2026-12-31": "WATCHING (DIPLOMATIC/MARITIME DELTA): No nuclear-sub/missile delta; Osaka-Chongqing consular standoff confirmed & CCG hit record 358 days near Senkaku in 2026 (CONFIRMED_ACTION).",
+      "note_2027-01-01": "WATCHING (RHETORICAL DELTA): No nuclear-sub/missile breach; CCTV escalated 'new militarism' warnings Jan 1 against PM Takaichi's defense buildup (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "taiwan-cross-strait-politics",
       "type": "first_island_chain_deterrence",
-      "weight": 4.68,
+      "weight": 4.6,
       "directness": 1,
       "last_activated": "2026-12-27",
       "activation_count": 2,
@@ -35,7 +36,7 @@
     {
       "to": "mofcom-critical-mineral-controls",
       "type": "bilateral_economic_coercion",
-      "weight": 2.26,
+      "weight": 2.22,
       "directness": 1,
       "last_activated": "2026-12-25",
       "activation_count": 1,
@@ -44,7 +45,7 @@
     {
       "to": "sanae-takaichi",
       "type": "flagship_defense_policy",
-      "weight": 2.01,
+      "weight": 1.98,
       "directness": 1,
       "last_activated": "2026-12-18",
       "activation_count": 1,
@@ -53,7 +54,7 @@
     {
       "to": "type-003-fujian",
       "type": "counter_carrier_deterrence",
-      "weight": 1.21,
+      "weight": 1.19,
       "directness": 2,
       "last_activated": "2026-12-18",
       "activation_count": 1,
@@ -61,6 +62,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Chinese state broadcaster CCTV escalated 'new militarism' warnings Jan 1 against PM Takaichi's ~¥66.3T five-year defense surge.",
+      "sources": [
+        "CCTV.com / China Daily (2027-01-01)",
+        "The Japan Times (2026-12-31)"
+      ]
+    },
     {
       "date": "2026-12-27",
       "epistemic": "CONFIRMED_ACTION",
@@ -81,23 +92,13 @@
         "SCMP (2026-12-29)",
         "Lianhe Zaobao (2026-12-29)"
       ]
-    },
-    {
-      "date": "2026-12-31",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "China MFA confirmed talks over Tokyo withholding Osaka consul-general approval (retaliating for Beijing stalling Japan's Chongqing nominee); JCG logged record 358 days of PRC ships near Senkaku in 2026.",
-      "sources": [
-        "SCMP / Lianhe Zaobao (2026-12-30)",
-        "Japan Coast Guard / Kyodo (2026-12-31)"
-      ]
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
       "summary": "Japan hiked 5-year US troop host-nation support >50% to record ¥1.66T ($10.25B) for FY2027-2031; Beijing protested Tokyo embassy-intruder verdict.",
-      "signal_count": 1
+      "signal_count": 2
     }
   ]
 }

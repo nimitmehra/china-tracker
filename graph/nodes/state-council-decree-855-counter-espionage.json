@@ -4,7 +4,7 @@
   "type": "regulatory_policy",
   "cluster": "ccp",
   "created": "2026-12-31",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "plain_english_explainer": "State Council Decree No. 855 is a 46-article cabinet regulation signed by Premier Li Qiang (effective Feb 1, 2027) that operationalizes China's expanded 2023 Counter-Espionage Law. It grants the Ministry of State Security (MSS—China's top civilian intelligence agency) explicit authority to inspect financial and digital assets and brings AI, drones, cross-border data flows, and unlicensed satellite terminals under anti-spy enforcement, sharply raising compliance risks for multinationals and tech firms.",
   "summary": "Premier Li Qiang signed 46-article State Council Decree No. 855 (eff. Feb 1, 2027), empowering the MSS to inspect financial/digital assets and pulling AI, drones, and cross-border data under counter-espionage enforcement (CONFIRMED_ACTION).",
   "current": {
@@ -22,15 +22,16 @@
         "ccdi"
       ],
       "added": "2026-12-31",
-      "last_checked": "2026-12-31",
-      "note_2026-12-31": "WATCHING (NEW): Promulgated Dec 30 via Xinhua; takes effect Feb 1, 2027 (CONFIRMED_ACTION)."
+      "last_checked": "2027-01-01",
+      "note_2026-12-31": "WATCHING (NEW): Promulgated Dec 30 via Xinhua; takes effect Feb 1, 2027 (CONFIRMED_ACTION).",
+      "note_2027-01-01": "WATCHING (UNCHANGED): No new enforcement actions ahead of Feb 1, 2027 effective date."
     }
   ],
   "top_edges": [
     {
       "to": "ccdi",
       "type": "security_governance_expansion",
-      "weight": 2.5,
+      "weight": 2.46,
       "directness": 1,
       "last_activated": "2026-12-31",
       "activation_count": 1,
