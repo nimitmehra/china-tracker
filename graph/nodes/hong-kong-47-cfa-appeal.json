@@ -23,17 +23,16 @@
         "xi-jinping"
       ],
       "added": "2026-12-24",
-      "last_checked": "2027-01-01",
-      "note_2026-12-30": "WATCHING (UNCHANGED): No new CFA filings or NPC Standing Committee NSL interpretation in 36h (April 7, 2027 hearing intact).",
-      "note_2026-12-31": "WATCHING (UNCHANGED): No new CFA filings or NPC Standing Committee NSL interpretation in 36h (April 7, 2027 hearing intact).",
-      "note_2027-01-01": "WATCHING (UNCHANGED): No new CFA filings or NPCSC NSL interpretation in 36h (April 7, 2027 hearing intact)."
+      "last_checked": "2027-01-02",
+      "note_2027-01-01": "WATCHING (UNCHANGED): No new CFA filings or NPCSC NSL interpretation in 36h (April 7, 2027 hearing intact).",
+      "note_2027-01-02": "WATCHING (UNCHANGED): No new CFA filings or NPCSC NSL interpretation in 36h; April 7, 2027 hearing intact."
     }
   ],
   "top_edges": [
     {
       "to": "uk-china-strategic-thaw",
       "type": "hk_rule_of_law_friction",
-      "weight": 1.31,
+      "weight": 1.29,
       "directness": 2,
       "last_activated": "2026-12-24",
       "activation_count": 1,
@@ -42,7 +41,7 @@
     {
       "to": "xi-jinping",
       "type": "nsl_judicial_boundary",
-      "weight": 1.31,
+      "weight": 1.29,
       "directness": 2,
       "last_activated": "2026-12-24",
       "activation_count": 1,

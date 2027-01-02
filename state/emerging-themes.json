@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "lifecycle_rules": {
     "watching": "Off-theme or global-shock story with a material China angle; appears under 'Also Making News (Outside Core Themes)'.",
     "event_section": "Promoted automatically when a theme hits high urgency OR recurs in 3+ briefs within 14 days; gets its own temporary standalone Event-Driven Section in the brief.",
@@ -13,24 +13,24 @@
       "title": "Taiwan Local Elections & Cross-Strait Political Realignment",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2027-01-01",
-      "brief_appearances_14d": 35,
+      "last_seen": "2027-01-02",
+      "brief_appearances_14d": 36,
       "urgency": "high",
       "summary": "MAC barred Shanghai TAO leaders ahead of Dec 16 Twin-City Forum; Taiwan Democracy Foundation tightened >NT$1M grant vetting over KMT Chair Cheng Li-wun's China-trip bid amid KMT 'red, not blue' revolt (CONFIRMED_ACTION).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race.",
-      "latest_development": "Taiwan Pres. Lai Ching-te's Jan 1 'Peace through Strength' address countered Xi's reunification pitch, cited HK's 30th handover anniversary, and rebutted Trump's 'Made in China (Taiwan!)' chip remark (CONFIRMED_ACTION)."
+      "latest_development": "TAO chief Song Tao hardened anti-separatist line Jan 2; EU warned east-of-Taiwan maritime ops threaten shipping; KMT urged a National Affairs Conference over the stalled NT$3.93T budget (CONFIRMED_ACTION)."
     },
     {
       "id": "iran-us-conflict-china-oil-sanctions",
       "title": "Iran–US Conflict: China's Energy Exposure & Hong Kong Shadow-Banking Sanctions",
       "status": "event_section",
       "first_seen": "2026-11-28",
-      "last_seen": "2027-01-01",
-      "brief_appearances_14d": 33,
+      "last_seen": "2027-01-02",
+      "brief_appearances_14d": 34,
       "urgency": "high",
       "summary": "US Treasury Sec. Bessent declared Dec 12 the naval blockade halted Iranian crude exports to China (corroborated by Iran International: loadings stopped post-Oct, non-oil trade -70% YoY); Brent plunged -7.92% 1D to $83.04/bbl as Iran's president signaled readiness to end the war (CONFIRMED_ACTION).",
       "china_angle": "Tests China's yuan-settled crude shield and exposes mainland/Hong Kong financial intermediaries to US secondary sanctions.",
-      "latest_development": "Brent crude (BZ=F) jumped +3.79% 1D to $90.33/bbl on Dec 31 amid US–Iran strike fears and Hormuz shipping risks, raising China's crude import bill (CONFIRMED_ACTION)."
+      "latest_development": "Early Jan 2 US-Israel joint airstrikes hit Fordow, IRGC targets, and leadership bunkers; IRGC banned Gulf tankers, sending weekend WTI +~8% and threatening a 'triple shock' for Chinese refiners and airlines (CONFIRMED_ACTION)."
     },
     {
       "id": "china-antitrust-foreign-mncs",
@@ -1005,12 +1005,12 @@
       "title": "US Precision Strike on Havana Military Shipyard Tests Beijing's Cuba Shield",
       "status": "event_section",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-30",
-      "brief_appearances_14d": 3,
+      "last_seen": "2027-01-02",
+      "brief_appearances_14d": 4,
       "urgency": "high",
       "summary": "Trump announced a Dec 28 US precision strike destroying a Havana military facility/naval shipyard tied to offensive drones and missiles, following US sanctions on Chinese firms cooperating with Cuba (CONFIRMED_ACTION).",
       "china_angle": "Directly tests Beijing's diplomatic and economic backing for Havana after US pressure in Venezuela.",
-      "latest_development": "Air China cancelled sole Beijing-Madrid-Havana flight CA865 on Dec 29-30 citing airspace risks."
+      "latest_development": "Chinese Amb. Hua Xin announced 85-MW solar-storage connected to Cuba's grid Jan 1 ('sunlight cannot be blockaded', CONFIRMED_ACTION) as declassified US intel linked China to Cuba-Nicaragua drones (REPORTED)."
     },
     {
       "id": "china-ndrc-crypto-supply-chain-ban",
@@ -1075,12 +1075,12 @@
       "title": "US 15% Section 232 Refined-Copper Tariff & Global Smelter Squeeze",
       "status": "event_section",
       "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "brief_appearances_14d": 1,
+      "last_seen": "2027-01-02",
+      "brief_appearances_14d": 2,
       "urgency": "high",
       "summary": "Trump imposed a 15% Section 232 tariff on refined copper eff. Jan 1, 2027 (30% in 2028), sending COMEX copper +12.77% 1D to $6.126/lb and SHFE copper limit-up +9% (CONFIRMED_ACTION).",
       "china_angle": "China buys ~55% of global refined copper; US warehouse hoarding tightens cathode supply and squeezes Chinese smelters.",
-      "latest_development": "HG=F +12.77% 1D and SHFE +9% limit-up on Dec 31 as SMM reported wire/cable operating rates at 80.37% (CONFIRMED_ACTION)."
+      "latest_development": "15% US Section 232 refined copper tariff took effect Jan 1 (30% in 2028); COMEX HG=F closed +10.11% ($5.9815/lb) and SHFE hit +9% limit-up, squeezing China's grid/EV/AI input costs (CONFIRMED_ACTION)."
     },
     {
       "id": "china-canada-2028-tariff-truce",
@@ -1117,6 +1117,42 @@
       "summary": "China's updated National Reimbursement Drug List (NRDL) and global ICH E6(R3) Good Clinical Practice rules took effect Jan 1 following a record 75+ Class 1 innovative drug approvals in 2026 (CONFIRMED_ACTION).",
       "china_angle": "Global GCP alignment lets Chinese biotechs run multi-regional trials directly usable for US FDA and EU EMA filings, sustaining outbound drug licensing despite tech decoupling.",
       "latest_development": "Updated NRDL and ICH E6(R3) trial rules entered force Jan 1, 2027 (CONFIRMED_ACTION)."
+    },
+    {
+      "id": "anhui-tv-ai-gala-labor-backlash",
+      "title": "Anhui TV's 100% AI-Generated New Year's Eve Gala Sparks Weibo Backlash",
+      "status": "watching",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Anhui TV aired a NYE gala built entirely by iQIYI's Nadou Pro AI (all hosts, performers, sets, and audience AI-generated), topping Weibo with tens of millions of views amid uncanny-valley and labor-displacement backlash (CONFIRMED_ACTION).",
+      "china_angle": "Highlights growing domestic cultural and labor unease over generative AI displacing human workers.",
+      "latest_development": "Hashtag topped Weibo Jan 1-2 with tens of millions of views (CONFIRMED_ACTION)."
+    },
+    {
+      "id": "china-lng-resale-arbitrage-hormuz",
+      "title": "China Resells Record >3M Tonnes LNG Amid Hormuz Shock Squeezing India & Pakistan",
+      "status": "watching",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "Cushioned by 39.5 bcm Russian Power of Siberia pipeline gas, China resold a record >3M tonnes of LNG in 2026 (>3x 2025) for arbitrage profits as Hormuz disruptions cut Qatari supplies to India and Pakistan (CONFIRMED_ACTION).",
+      "china_angle": "Shows China leveraging overland Russian gas insulation to profit from South Asian energy shortages.",
+      "latest_development": "2026 full-year resale milestone (>3M tonnes) reported Jan 2 alongside renewed Iran strikes (CONFIRMED_ACTION)."
+    },
+    {
+      "id": "brazil-byd-ev-tariffs-2027",
+      "title": "BYD Hits Brazil No. 4 Just as Accelerated 35% EV Kit Tariff Takes Effect",
+      "status": "watching",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "brief_appearances_14d": 1,
+      "urgency": "medium",
+      "summary": "BYD climbed to Brazil's No. 4 automaker in 2026 (243,972 units, 8.4% share) just as Brazil's accelerated 35% CKD/SKD EV kit tariff took effect Jan 1—18 months early (CONFIRMED_ACTION).",
+      "china_angle": "Illustrates rising Global South local-content tariff walls confronting Chinese EV export surges.",
+      "latest_development": "35% CKD/SKD tariff entered force Jan 1, pressuring BYD's Camacari localization (CONFIRMED_ACTION)."
     }
   ]
 }

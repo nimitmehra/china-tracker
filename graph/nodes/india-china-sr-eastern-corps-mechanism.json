@@ -4,17 +4,30 @@
   "type": "institution",
   "cluster": "india_direct",
   "created": "2026-11-26",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "plain_english_explainer": "The Special Representatives channel—led by Indian NSA Ajit Doval and Chinese Foreign Minister Wang Yi—is the highest political dialogue for managing the India–China boundary dispute, supported operationally by local military Corps Commander talks. In 2026, expanding Corps Commander negotiations into the Eastern Sector created a formal crisis-management valve to prevent accidental clashes ahead of winter.",
-  "summary": "On Dec 31, MND spokesperson Sr. Col. Zhang Xiaogang publicly reasserted Beijing's claim over Arunachal Pradesh ('Zangnan') following the Pentagon CMPR, even as Beijing hailed 2026 stabilization and assumed the 2027 BRICS chairship from India (CONFIRMED_ACTION).",
+  "summary": "India's MoD called the China LAC front 'stable' while unveiling a ₹31,000 cr underground hardening plan; Beijing ran dual-track New Year messaging pairing an Embassy peace video (Jan 1) with the PLA's unchanged 'Zangnan' claim (CONFIRMED_ACTION).",
   "current": {
     "status": "Following the 25th SR Talks eight-point consensus in Beijing (Aug 25, 2026), Indian and Chinese military teams completed a second, nearly 10-day round of Eastern Sector Corps Commander talks in early-to-mid November 2026 to establish winter patrol protocols in Arunachal Pradesh.",
     "brics_2027": "India handed 2027 BRICS Chairship gavel to China in Jaipur (Dec 20)",
-    "bilateral_trade_deficit": ">$106B (2026 year-end reviews)"
+    "bilateral_trade_deficit": ">$106B (2026 year-end reviews)",
+    "new_year_dual_track": "Chinese Embassy 'peace/harmony' video (Jan 1) vs PLA MND 'Zangnan' claim (Dec 31)",
+    "mod_lac_status": "India MoD Year-End Review assessed LAC as 'stable'"
   },
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
+    {
+      "date": "2027-01-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Beijing split New Year India messaging between Embassy 'peace' video (Jan 1) and PLA's 'Zangnan' claim (Dec 31) as India's MoD called the LAC 'stable' while unveiling ₹31,000 cr hardening.",
+      "sources": [
+        "ANI News (2027-01-01)",
+        "The Economic Times (2027-01-02)",
+        "The Daily Inqilab (2027-01-02)"
+      ]
+    },
     {
       "date": "2027-01-01",
       "epistemic": "CONFIRMED_ACTION",
@@ -45,37 +58,12 @@
         "Economic Times (2026-12-23)",
         "Business Standard / PTI (2026-12-23)"
       ]
-    },
-    {
-      "date": "2026-12-20",
-      "headline": "India formally hands 2027 BRICS Chairship gavel to China at Jaipur Sherpas meeting",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "MEA India (2026-12-20)",
-        "SarkariTel (2026-12-20)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-29",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "medium",
-      "summary": "Indian Ambassador Vikram Doraiswami pitched BRICS Dec 28 as a vehicle for India-China cooperation ('partners rather than rivals'), while FM Wang Yi's Dec 29 annual speech focused on US ties and Cuba.",
-      "sources": [
-        "DD News (2026-12-28)",
-        "SCMP (2026-12-29)"
-      ]
     }
   ],
   "historical_summaries": [
     {
-      "period": "2026-11",
-      "summary": "Sikkim's Nathu La border trade closes for winter on Nov 30, completing its first uneventful season since Aug 1 reopening; China's MND called the LAC 'generally stable' post-Eastern",
-      "signal_count": 2
-    },
-    {
-      "period": "2026-11",
-      "summary": "Following the 25th SR Talks eight-point consensus in Beijing (Aug 25, 2026), Indian and Chinese military teams completed a second, nearly 10-day round of Eastern Sector Corps Comma",
+      "period": "2026-12",
+      "summary": "",
       "signal_count": 1
     },
     {
@@ -85,7 +73,12 @@
     },
     {
       "period": "2026-12",
-      "summary": "",
+      "summary": "India formally hands 2027 BRICS Chairship gavel to China at Jaipur Sherpas meeting",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "Indian Ambassador Vikram Doraiswami pitched BRICS Dec 28 as a vehicle for India-China cooperation ('partners rather than rivals'), while FM Wang Yi's Dec 29 annual speech focused o",
       "signal_count": 1
     }
   ]

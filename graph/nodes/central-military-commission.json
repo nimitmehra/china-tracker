@@ -27,16 +27,16 @@
         "type-003-fujian"
       ],
       "added": "2026-11-26",
-      "last_checked": "2027-01-01",
-      "note_2026-12-31": "WATCHING (UNCHANGED ON VACANCIES): 5 of 7 CMC seats remain vacant with no new appointments in 36h.",
-      "note_2027-01-01": "WATCHING (UNCHANGED ON VACANCIES): 5 of 7 CMC seats remain vacant with no new appointments in 36h; PLA Daily Jan 1 editorial locked focus on Aug 2027 centenary (CONFIRMED_ACTION)."
+      "last_checked": "2027-01-02",
+      "note_2027-01-01": "WATCHING (UNCHANGED ON VACANCIES): 5 of 7 CMC seats remain vacant with no new appointments in 36h; PLA Daily Jan 1 editorial locked focus on Aug 2027 centenary (CONFIRMED_ACTION).",
+      "note_2027-01-02": "WATCHING (UNCHANGED ON VACANCIES): 5 of 7 CMC seats remain vacant with no new appointments in 36h."
     }
   ],
   "top_edges": [
     {
       "to": "pla-rocket-force",
       "type": "purge_vs_expansion",
-      "weight": 5.49,
+      "weight": 5.4,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -45,7 +45,7 @@
     {
       "to": "pla-tibetan-xinjiang-lac-infrastructure",
       "type": "frontier_modernization",
-      "weight": 5.49,
+      "weight": 5.4,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -54,7 +54,7 @@
     {
       "to": "type-003-fujian",
       "type": "modernization_continuity",
-      "weight": 5.49,
+      "weight": 5.4,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -63,7 +63,7 @@
     {
       "to": "china-maritime-militia",
       "type": "low_risk_coercion",
-      "weight": 3.29,
+      "weight": 3.24,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -72,7 +72,7 @@
     {
       "to": "plan-type-004-carrier",
       "type": "modernization_resilience",
-      "weight": 2.42,
+      "weight": 2.38,
       "directness": 1,
       "last_activated": "2026-12-30",
       "activation_count": 1,

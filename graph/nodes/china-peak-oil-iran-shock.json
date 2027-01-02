@@ -4,36 +4,34 @@
   "type": "macro_pillar",
   "cluster": "wider_world",
   "created": "2026-12-10",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "plain_english_explainer": "China is the world's largest crude oil importer, making its fuel demand a primary driver of global oil prices and Middle East geopolitical risk. Sinopec's Economics & Development Research Institute (SEDRI)—the research arm of China's top state refiner—projected in December 2026 that China's oil demand fell a record ~8% in 2026 to 716M metric tons as Iran-war Hormuz disruptions collided with rapid EV adoption, implying Chinese oil demand peaked in 2025 five years ahead of Beijing's 2030 goal.",
-  "summary": "Brent crude (BZ=F) jumped +3.79% 1D to $90.33/bbl on Dec 31 amid US–Iran strike fears and Hormuz shipping risks, raising China's crude import bill even as US NatGas fell -2.15% 1D (-24.10% 1W) to $2.689 (CONFIRMED_ACTION).",
+  "summary": "Early Jan 2 US-Israel joint strikes on Iran (Fordow, IRGC, leadership bunkers) and an IRGC Gulf tanker ban sent weekend WTI +~8% (atop Brent's $90.33 Dec 31 close), upending 2027 oil-surplus forecasts and squeezing Chinese refiners (CONFIRMED_ACTION).",
   "current": {
-    "demand_2026_proj": "716M metric tons (-8% YoY, steepest drop on record)",
-    "demand_2027_proj": "~720M metric tons (slight rebound)",
-    "peak_assessment": "2025 (5 years ahead of Beijing's 2030 goal)",
-    "brent_crude": "$88.37/bbl (-2.68% 1D, -6.60% 1M on 2026-12-28)",
-    "teapot_quotas": "Shandong independent refiners swapping Iraqi Basrah cargoes before Dec 31 quota cutoffs",
-    "africa_supply_risk": "Niger junta sanctioned CNPC over $5B oil proceeds, revoking undeveloped Agadem rights",
-    "expert_consensus": ">50% in CREA/ISETS Dec 8 survey say China coal & oil peaked; 83% expect exceeding 2035 NDC",
-    "brent_usd": 83.04,
-    "brent_1d": "-7.92%",
-    "brent_3m": "-21.42%",
-    "nov_coal_output": "396.26Mt (-7.7% YoY; Jan–Nov 4.22Bt, -4.2% YoY)",
-    "bdry_etf": "$14.08 (+3.07% 1D, +11.75% 1M)",
-    "bdry_shipping": "$14.43 (+2.49% 1D, +12.21% 1M on 2026-12-17)",
     "nov_top_crude_supplier": "Saudi Arabia (12.04Mt) > Russia (9.76Mt)",
     "us_ethane_share": "~100% (9.2Mt Jan-Nov, +80% YoY)",
     "iran_crude_to_china": "<100,000 bpd (down from ~1.4M bpd under US naval blockades)",
     "replacement_suppliers": "Saudi Arabia ~2.3–2.93M bpd (+~60% YoY); Iraq ~1.2M bpd (+>50% YoY)",
     "us_natgas": "$2.689/MMBtu (-2.15% 1D, -24.10% 1W)",
-    "brent_bz_f": "$90.33/bbl (+3.79% 1D on 2026-12-31)"
+    "brent_bz_f": "$90.33/bbl (+3.79% 1D on 2026-12-31)",
+    "iran_strikes_2027_01_02": "US-Israel strikes on Fordow/IRGC/leadership; IRGC banned Gulf tankers; weekend WTI +~8%",
+    "china_refiner_buffer": "EV-led ~8% oil-demand drop + strategic reserves cushion panic buying"
   },
   "active_triggers": [],
   "top_edges": [
     {
+      "to": "china-cgb-lgfv-debt-complex",
+      "type": "energy_input_cost_shock",
+      "weight": 5.0,
+      "directness": 1,
+      "last_activated": "2027-01-02",
+      "activation_count": 2,
+      "context": "CONFIRMED_ACTION (+2.0): Jan 2 US-Israel strikes on Iran and IRGC Gulf tanker ban sent weekend WTI +~8%, squeezing Chinese refiners."
+    },
+    {
       "to": "byd",
       "type": "ev_oil_displacement",
-      "weight": 1.73,
+      "weight": 1.7,
       "directness": 1,
       "last_activated": "2026-12-10",
       "activation_count": 1,
@@ -42,7 +40,7 @@
     {
       "to": "china-unified-green-power-market",
       "type": "energy_transition_link",
-      "weight": 1.68,
+      "weight": 1.65,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 1,
@@ -50,6 +48,18 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "US-Israel airstrikes on Iran and an IRGC Gulf tanker ban on Jan 2 sent weekend WTI up ~8%, threatening a 'triple shock' for Chinese refiners, petrochemicals, and airlines.",
+      "sources": [
+        "SCMP (2027-01-02)",
+        "Global Times (2027-01-02)",
+        "Lianhe Zaobao (2027-01-02)",
+        "Chosun Ilbo (2027-01-02)"
+      ]
+    },
     {
       "date": "2027-01-01",
       "epistemic": "CONFIRMED_ACTION",
@@ -71,25 +81,9 @@
         "Gulf News (2026-12-28)",
         "NDTV Profit (2026-12-28)"
       ]
-    },
-    {
-      "date": "2026-12-26",
-      "epistemic": "CORROBORATED_PATTERN",
-      "significance": "high",
-      "summary": "Iranian crude to China plunged <100k bpd as Saudi (~2.93M bpd) and Iraq (~1.2M bpd) captured teapot share; Iranian Speaker Qalibaf courted Beijing for US-free regional order.",
-      "sources": [
-        "Al-Monitor (2026-12-26)",
-        "Middle East Eye (2026-12-25)",
-        "CGTN / Xinhua (2026-12-26)"
-      ]
     }
   ],
   "historical_summaries": [
-    {
-      "period": "2026-12",
-      "summary": "Sinopec SEDRI projected China's 2026 oil demand will fall a record ~8% to 716M metric tons (gasoline -9.5%, diesel -12%) amid Iran-war Hormuz disruptions and EV adoption, signaling a 2025 peak.",
-      "signal_count": 3
-    },
     {
       "period": "2026-12",
       "summary": "Brent crude (BZ=F) fell -6.00% 1D to $84.77 (-19.79% 3M) on cooling Middle East risk and Sinopec's -8% 2026 China demand forecast.",
@@ -98,11 +92,6 @@
     {
       "period": "2026-12",
       "summary": "Brent (BZ=F) plunged -6.79% to $84.06/bbl (-20.46% 3M) on Iran de-escalation signals and Sinopec's -8% 2026 China demand forecast, forcing Shandong teapots to swap Iraqi cargoes before Dec 31 quota cu",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
-      "summary": "",
       "signal_count": 1
     }
   ]

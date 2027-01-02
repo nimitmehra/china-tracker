@@ -20,17 +20,16 @@
         "india-china-sr-eastern-corps-mechanism"
       ],
       "added": "2026-11-26",
-      "last_checked": "2027-01-01",
-      "note_2026-12-30": "WATCHING (UNCHANGED ON DIVERSION): No new satellite OSINT of river diversion/cofferdam closure in 36h; Pentagon 2026 CMPR flagged Yarlung Tsangpo dam & Arunachal 'core interest' claims (CONFIRMED_ACTION).",
-      "note_2026-12-31": "WATCHING (UNCHANGED ON DIVERSION): No new satellite OSINT of river diversion/cofferdam closure in 36h.",
-      "note_2027-01-01": "WATCHING (UNCHANGED ON DIVERSION): No new satellite OSINT of primary river diversion or cofferdam closure in 36h."
+      "last_checked": "2027-01-02",
+      "note_2027-01-01": "WATCHING (UNCHANGED ON DIVERSION): No new satellite OSINT of primary river diversion or cofferdam closure in 36h.",
+      "note_2027-01-02": "WATCHING (UNCHANGED ON DIVERSION): No new satellite OSINT of primary river diversion or cofferdam closure at Namcha Barwa/Medog in 36h."
     }
   ],
   "top_edges": [
     {
       "to": "india-china-sr-eastern-corps-mechanism",
       "type": "water_security_friction",
-      "weight": 5.49,
+      "weight": 5.4,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,

@@ -4,17 +4,18 @@
   "type": "capability",
   "cluster": "pla_maritime",
   "created": "2026-11-26",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "plain_english_explainer": "The China Maritime Militia is a state-funded, military-trained paramilitary fleet of reinforced steel fishing trawlers that operate alongside the PLA Navy and China Coast Guard in a coordinated 'Iron Triangle.' By swarming disputed reefs and blocking resupply boats under civilian cover, the CMM lets Beijing coerce neighbors below the threshold of armed conflict.",
-  "summary": "Taiwan MND 2026 data showed PLA aerial sorties fell 50.3% YoY to 2,713 while PRC government/CCG ships surged >200%, paired with Dec 27 Penghu recovery of a Xi'an Tianhe Defense 5m UUV (CONFIRMED_ACTION); Yomiuri Shimbun (REPORTED) flagged CCG ECS-to-SCS redeployments.",
+  "summary": "PLA Southern Theater Command advertised Scarborough Shoal patrols during US Boxer ARG's SCS transit—dismissed as 'lies' by PCG's Tarriela—while Taiwan logged zero PLA air sorties Jan 1–2 (5 PLAN ships daily + 1 balloon) amid an EU shipping warning (CONFIRMED_ACTION).",
   "current": {
-    "scs_activity": "CCG Wanshan rescued 4 Malaysian sailors 110 nm NW of Scarborough Shoal (Dec 24); undated Sabina Shoal patrol video",
     "east_of_taiwan_standoff": "Dec 23-26 MOT/CCG patrol (>1,075 nm) concluded Dec 26 after skirting ~95 nm off Philippines' Mavulis Island Dec 24; Taiwan MOFA condemned UNCLOS violation",
     "sabina_shoal": "CCG publicized routine cutter Yongshu patrols at Sabina Shoal (Dec 25–26)",
     "indsr_2026_baseline": "881 PRC government-vessel detections around Taiwan in Jan-Nov 2026 (3.4x surge, ~4/day since June)",
     "scarborough_shoal_dec30": "Coordinated PLA Southern Theater Command + CCG air-sea patrols",
     "antelope_reef_runway": "~3 km military runway in Paracels on track for 2027 completion",
-    "taiwan_2026_shift": "PLA aerial sorties -50.3% YoY (2,713), PRC gov/CCG ships >200% surge; 5m Tianhe Defense UUV recovered on Penghu Dec 27"
+    "taiwan_2026_shift": "PLA aerial sorties -50.3% YoY (2,713), PRC gov/CCG ships >200% surge; 5m Tianhe Defense UUV recovered on Penghu Dec 27",
+    "scarborough_jan1": "US Boxer ARG transited SCS; PCG Rear Adm. Tarriela rejected PLA Scarborough patrol claims as 'lies'",
+    "taiwan_jan1_2": "Zero PLA aircraft sorties across two 24h windows; 5 PLAN ships daily + 1 balloon Jan 2"
   },
   "active_triggers": [
     {
@@ -27,9 +28,8 @@
         "type-076-sichuan"
       ],
       "added": "2026-11-26",
-      "last_checked": "2027-01-01",
-      "note_2026-12-31": "WATCHING (UNCHANGED ON KINETIC BREACH): No fatal collision/blockade/cable cut; CCG hit record 358 days near Senkaku in 2026; 12 PRC ships around Taiwan Dec 31 (CONFIRMED_ACTION).",
-      "note_2027-01-01": "WATCHING (MODALITY SHIFT / NO KINETIC BREACH): No fatal collision/blockade/cable cut; 2026 Taiwan data showed PLA sorties -50.3% while PRC gov/CCG ships surged >200% + Penghu UUV recovery (CONFIRMED_ACTION)."
+      "last_checked": "2027-01-02",
+      "note_2027-01-02": "WATCHING (NO KINETIC BREACH): No fatal collision/blockade/cable cut; PCG disputed PLA Scarborough patrol claims during US Boxer ARG transit, while Taiwan logged 0 PLA air sorties Jan 1–2 (5 PLAN ships daily) (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -45,7 +45,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "east_taiwan_gray_zone",
-      "weight": 6.9,
+      "weight": 6.79,
       "directness": 1,
       "last_activated": "2026-12-27",
       "activation_count": 3,
@@ -54,7 +54,7 @@
     {
       "to": "japan-2026-defense-overhaul",
       "type": "maritime_counter_buildup",
-      "weight": 2.19,
+      "weight": 2.15,
       "directness": 1,
       "last_activated": "2026-12-24",
       "activation_count": 1,
@@ -62,6 +62,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "PCG's Tarriela publicly dismissed PLA's Scarborough Shoal patrol claims during US Boxer ARG's SCS transit; Taiwan logged zero PLA air sorties Jan 1–2 (5 PLAN ships daily) as EU warned on shipping safety.",
+      "sources": [
+        "USNI News (2027-01-01)",
+        "Taiwan MND (2027-01-02)",
+        "Reuters (2027-01-01)"
+      ]
+    },
     {
       "date": "2027-01-01",
       "epistemic": "CONFIRMED_ACTION",
@@ -82,17 +93,6 @@
         "SCMP (2026-12-28)",
         "Taiwan News (2026-12-28)",
         "Japan MoD via Kyiv Post (2026-12-28)"
-      ]
-    },
-    {
-      "date": "2026-12-30",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "PLA Southern Theater Command and CCG ran coordinated Scarborough Shoal patrols (Dec 30) as China's ~3 km Antelope Reef runway in the Paracels nears 2027 completion.",
-      "sources": [
-        "Xinhua / Global Times (2026-12-30)",
-        "Philippine Daily Inquirer (2026-12-30)",
-        "The Guardian (2026-12-30)"
       ]
     }
   ],

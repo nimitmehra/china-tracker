@@ -4,15 +4,18 @@
   "type": "corridor_zone",
   "cluster": "sasia_influence",
   "created": "2026-11-26",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "plain_english_explainer": "CPEC is China's flagship Belt and Road overland corridor connecting Xinjiang to Pakistan's Arabian Sea port of Gwadar via highways, energy grids, and planned railways. Its \"CPEC 2.0\" rebrand shifts focus from debt-heavy infrastructure toward agriculture, IT, and Balochistan minerals, but it remains critical as a strategic bypass of the Malacca Strait and a barometer of Beijing's debt exposure in Islamabad.",
-  "summary": "On Jan 1, Pakistan's FBR logged a Rs486B ($1.75B) 6MFY27 revenue shortfall and Pakistan Railways hit 100 accidents in 2026 (7-yr high), contrasting with Ambassador Jiang Zaidong's upbeat CPEC 2.0 New Year message (CONFIRMED_ACTION).",
+  "summary": "Jan 2 US-Israel strikes on Iran hit Pakistan's western flank; ISPR killed 30 TTP militants in KP; snow/landslides blocked the Karakoram Highway; NEPRA raised CY27 base power tariff to Rs33.49/unit (CONFIRMED_ACTION).",
   "current": {
     "imf_disbursement": "$1.2B approved Dec 12 ($1B EFF + $205M RSF; ~$6B total disbursed)",
     "disco_privatization": "May 2027 bid deadline for 3 state power distributors under $7B IMF program (Dec 24-25)",
     "security_toll": "Khyber Bara funeral suicide blast toll rose past 20 killed, 30 injured (Dec 25)",
     "trade_deficit_5m_fy27": "$8.27B China deficit on $9.51B imports (+23.36% YoY, SBP data; REPORTED)",
-    "commercial_loan_rollover": "Islamabad declined $300M of $1.3B Chinese commercial loan rollover over high interest rates (REPORTED)"
+    "commercial_loan_rollover": "Islamabad declined $300M of $1.3B Chinese commercial loan rollover over high interest rates (REPORTED)",
+    "kkh_status": "Blocked by snow/landslides in Diamer/Hunza (2027-01-02)",
+    "nepra_tariff_cy27": "Raised 11 paisa to Rs33.49/unit (Rs3.349T DISCO revenue requirement)",
+    "kp_security": "ISPR killed 30 TTP militants in KP (2027-01-02)"
   },
   "active_triggers": [
     {
@@ -25,16 +28,15 @@
         "shenzhou-24-suparco"
       ],
       "added": "2026-11-26",
-      "last_checked": "2027-01-01",
-      "note_2026-12-31": "WATCHING (UNCHANGED ON KINETIC/ML-1): No insurgent halt of CPEC workforces or ML-1 financing close in 36h.",
-      "note_2027-01-01": "WATCHING (FISCAL/INFRA STRAIN / NO KINETIC OR ML-1 BREACH): Pakistan FBR missed 6MFY27 tax target by Rs486B and railways logged 100 accidents in 2026; no insurgent halt or ML-1 financing close in 36h (CONFIRMED_ACTION)."
+      "last_checked": "2027-01-02",
+      "note_2027-01-02": "WATCHING (SECURITY/INFRA STRAIN / NO KINETIC WORKFORCE HALT OR ML-1 CLOSE): ISPR killed 30 TTP in KP, snow closed KKH, and NEPRA hiked CY27 power tariff to Rs33.49/unit; no CPEC workforce halt or ML-1 close in 36h (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "hangor-class-submarines",
       "type": "iron_brother_security",
-      "weight": 5.49,
+      "weight": 5.4,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -43,7 +45,7 @@
     {
       "to": "shenzhou-24-suparco",
       "type": "space_diplomacy",
-      "weight": 5.49,
+      "weight": 5.4,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -52,7 +54,7 @@
     {
       "to": "reko-diq-balochistan-security",
       "type": "corridor_security_spillover",
-      "weight": 3.35,
+      "weight": 3.3,
       "directness": 1,
       "last_activated": "2026-12-08",
       "activation_count": 2,
@@ -60,6 +62,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "Jan 2 Iran strikes complicated Pakistan's western flank as ISPR killed 30 TTP in KP, snow closed the KKH, and NEPRA raised CY27 base power tariffs to Rs33.49/unit.",
+      "sources": [
+        "Dawn Pakistan (2027-01-02)",
+        "Kabul Tribune / Radio Pakistan (2027-01-02)"
+      ]
+    },
     {
       "date": "2027-01-01",
       "epistemic": "CONFIRMED_ACTION",
@@ -79,15 +91,6 @@
       "sources": [
         "Pakistan Today / Investify (2026-12)",
         "Geo News / ARY News (2026-12)"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "medium",
-      "summary": "Pakistani parliamentary disclosures (Dawn, Dec 26) showed 596 of 778 PSDP 2026–27 projects delayed >40 months and only 15% ($1.2B of $7.96B) of Hangzhou China–Pakistan MoUs in execution.",
-      "sources": [
-        "Dawn (2026-12-26)"
       ]
     }
   ],

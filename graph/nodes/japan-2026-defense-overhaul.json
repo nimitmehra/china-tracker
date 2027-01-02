@@ -18,16 +18,16 @@
     {
       "condition": "Japan formally approves nuclear-powered submarine acquisition in FY2027 or deploys long-range counterstrike missiles to southwestern islands facing Taiwan",
       "status": "watching",
-      "last_checked": "2027-01-01",
-      "note_2026-12-31": "WATCHING (DIPLOMATIC/MARITIME DELTA): No nuclear-sub/missile delta; Osaka-Chongqing consular standoff confirmed & CCG hit record 358 days near Senkaku in 2026 (CONFIRMED_ACTION).",
-      "note_2027-01-01": "WATCHING (RHETORICAL DELTA): No nuclear-sub/missile breach; CCTV escalated 'new militarism' warnings Jan 1 against PM Takaichi's defense buildup (CONFIRMED_ACTION)."
+      "last_checked": "2027-01-02",
+      "note_2027-01-01": "WATCHING (RHETORICAL DELTA): No nuclear-sub/missile breach; CCTV escalated 'new militarism' warnings Jan 1 against PM Takaichi's defense buildup (CONFIRMED_ACTION).",
+      "note_2027-01-02": "WATCHING (UNCHANGED): No nuclear-sub approval or southwestern-island counterstrike missile deployment in 36h."
     }
   ],
   "top_edges": [
     {
       "to": "taiwan-cross-strait-politics",
       "type": "first_island_chain_deterrence",
-      "weight": 4.6,
+      "weight": 4.52,
       "directness": 1,
       "last_activated": "2026-12-27",
       "activation_count": 2,
@@ -36,7 +36,7 @@
     {
       "to": "mofcom-critical-mineral-controls",
       "type": "bilateral_economic_coercion",
-      "weight": 2.22,
+      "weight": 2.19,
       "directness": 1,
       "last_activated": "2026-12-25",
       "activation_count": 1,
@@ -45,7 +45,7 @@
     {
       "to": "sanae-takaichi",
       "type": "flagship_defense_policy",
-      "weight": 1.98,
+      "weight": 1.95,
       "directness": 1,
       "last_activated": "2026-12-18",
       "activation_count": 1,
@@ -54,7 +54,7 @@
     {
       "to": "type-003-fujian",
       "type": "counter_carrier_deterrence",
-      "weight": 1.19,
+      "weight": 1.17,
       "directness": 2,
       "last_activated": "2026-12-18",
       "activation_count": 1,

@@ -25,16 +25,16 @@
         "chinese-ior-dual-use-survey-fleet"
       ],
       "added": "2026-11-26",
-      "last_checked": "2027-01-01",
-      "note_2026-12-31": "WATCHING (CONTRACTUAL DELTA / NO KINETIC BREACH): Junta & CITIC extended Kyaukphyu port implementation pacts Dec 29; no Arakan Army breach of port/pipelines in 36h (CONFIRMED_ACTION).",
-      "note_2027-01-01": "WATCHING (UNCHANGED ON KINETIC/FINANCING): No Arakan Army breach of Kyaukphyu port/pipelines or financing disclosure in 36h."
+      "last_checked": "2027-01-02",
+      "note_2027-01-01": "WATCHING (UNCHANGED ON KINETIC/FINANCING): No Arakan Army breach of Kyaukphyu port/pipelines or financing disclosure in 36h.",
+      "note_2027-01-02": "WATCHING (UNCHANGED ON KINETIC/FINANCING): No Arakan Army breach of Kyaukphyu port/pipelines in 36h."
     }
   ],
   "top_edges": [
     {
       "to": "cpec-2-0",
       "type": "malacca_bypass_pair",
-      "weight": 5.49,
+      "weight": 5.4,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,

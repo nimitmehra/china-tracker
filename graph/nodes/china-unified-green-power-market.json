@@ -4,22 +4,24 @@
   "type": "policy",
   "cluster": "economy",
   "created": "2026-11-29",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "plain_english_explainer": "China's unified green electricity trading system merges inter- and intra-provincial power grids so wind and solar from western provinces can be sold directly to eastern industrial hubs under market-clearing prices. It matters because it cuts renewable curtailment and lowers power costs for AI data centers and export factories, while exposing overbuilt solar/wind developers to spot-price competition.",
-  "summary": "Updated NEA grid-connection rules took effect Jan 1, tightening battery-storage reporting while curbing grid-monopoly delays; China's Virtual Power Plants hit 592 projects / 20.43 GW early, though Caixin flagged elusive profits (CONFIRMED_ACTION / REPORTED).",
+  "summary": "Effective Jan 1, NDRC/NEA/SAMR activated power-retail antitrust caps and mandatory 2-working-day fair grid access for distributed renewables (CONFIRMED_ACTION) as Caixin flagged elusive Virtual Power Plant profits (REPORTED).",
   "current": {
     "status": "Inaugural 6.2B kWh unified green-power trade cleared Nov 26; NPC draft Renewable Energy Law and Jan 2027 NDRC spot-power rules shifting renewables from subsidies to market dispatch.",
     "renewable_capacity": ">2,500 GW installed; bottleneck shifted to grid flexibility, storage & provincial coal-plant politics",
     "nuclear_certs": "Launching 2027 (1 cert = 1,000 kWh, 2-yr validity, separate from renewable GECs)",
     "power_2026_proj": "10.8T kWh (record)",
-    "coal_share_2026": "<50% (first time ever)"
+    "coal_share_2026": "<50% (first time ever)",
+    "jan1_2027_rules": "Power-retail single-controller caps & 2-working-day distributed-renewable grid-access clock live",
+    "vpp_profitability": "Caixin (Jan 1) flagged elusive VPP profits despite rapid buildout (REPORTED)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "anti-involution-campaign",
       "type": "subsidy_discipline",
-      "weight": 1.73,
+      "weight": 1.7,
       "directness": 2,
       "last_activated": "2026-11-29",
       "activation_count": 2,
@@ -28,7 +30,7 @@
     {
       "to": "china-eu-cbam-probe",
       "type": "climate_trade_leverage",
-      "weight": 1.01,
+      "weight": 0.99,
       "directness": 2,
       "last_activated": "2026-12-08",
       "activation_count": 1,
@@ -36,6 +38,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "NDRC/NEA/SAMR power-retail antitrust caps and 2-working-day fair grid access rules took effect Jan 1 to curb neijuan; Caixin flagged elusive VPP profits (REPORTED).",
+      "sources": [
+        "SXCoal / EnergyNews.pro (2027-01-01)",
+        "Caixin Global (2027-01-01)"
+      ]
+    },
     {
       "date": "2027-01-01",
       "epistemic": "CONFIRMED_ACTION",
@@ -66,17 +78,15 @@
         "China Daily (2026-11-26)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-22",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "HIGH",
-      "headline": "NEA penalizes 'Big Five' state power subsidiaries across 6 provinces for collusive bidding",
-      "detail": "On Dec 21, the National Energy Administration exposed and penalized subsidiaries of SPIC, Huadian, Datang, and Huaneng across Jilin, Fujian, Shandong, Anhui, Chongqing, and Xinjiang for bid-rigging and directed retail trades ahead of the 2027 unified national power market.",
-      "source": "NEA / BigGo Finance / MLex (2026-12-21/22)"
     }
   ],
-  "historical_summaries": [],
+  "historical_summaries": [
+    {
+      "period": "2026-12",
+      "summary": "NEA penalizes 'Big Five' state power subsidiaries across 6 provinces for collusive bidding",
+      "signal_count": 1
+    }
+  ],
   "signals": [
     {
       "date": "2026-12-17",

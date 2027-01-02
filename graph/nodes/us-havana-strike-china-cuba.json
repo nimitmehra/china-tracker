@@ -4,21 +4,23 @@
   "type": "geopolitical_flashpoint",
   "cluster": "wider_world",
   "created": "2026-12-29",
-  "last_updated": "2026-12-30",
+  "last_updated": "2027-01-02",
   "plain_english_explainer": "After US F-35s struck a Havana naval shipyard and drone facility on Dec 28, 2026—where analysts identified a $200 Chinese Skywalker X8 foam commercial drone kit in Pentagon imagery—Beijing condemned the strike and joined Russia in forcing an emergency UN Security Council session. Yet Foreign Minister Wang Yi simultaneously praised 2026 as a 'historic' year in US-China ties, illustrating Beijing's choice to protect its US trade truce rather than extend military backing to distant partners.",
-  "summary": "Following Dec 28 US strikes on Havana, Air China—the sole Chinese carrier flying regularly to Cuba—cancelled flight CA865 (Beijing-Madrid-Havana) on Dec 29-30 citing airspace risks (CONFIRMED_ACTION).",
+  "summary": "Chinese Amb. Hua Xin announced 85-MW Chinese solar-storage connected to Cuba's grid Jan 1 ('sunlight cannot be blockaded', CONFIRMED_ACTION) as declassified US intel (Jan 2) linked China to Cuba-Nicaragua drones (REPORTED).",
   "current": {
     "beijing_posture": "Diplomatic/UNSC condemnation only; zero military aid",
     "us_china_truce_expiry": "2027-07-10",
     "weibo_views_24h": ">300M",
-    "air_china_ca865": "Cancelled Dec 29-30 citing airspace risks"
+    "air_china_ca865": "Cancelled Dec 29-30 citing airspace risks",
+    "cuba_solar_aid": "85-MW Chinese solar-storage connected to Cuba grid (2027-01-01)",
+    "us_drone_intel": "Declassified US intel linked China/possibly Russia to Cuba-Nicaragua drones (2027-01-02, REPORTED)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "miami-g20-trump-xi-summit",
       "type": "geopolitical_compartmentalization",
-      "weight": 2.38,
+      "weight": 2.34,
       "directness": 1,
       "last_activated": "2026-12-29",
       "activation_count": 1,
@@ -26,6 +28,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Amb. Hua Xin announced 85-MW Chinese solar-storage connected to Cuba's grid post-Havana strike; declassified US intel linked China to Cuba-Nicaragua drones (REPORTED).",
+      "sources": [
+        "SCMP (2027-01-01)",
+        "Asharq Al-Awsat (2027-01-01)",
+        "NBC News / RFE/RL (2027-01-02)"
+      ]
+    },
     {
       "date": "2026-12-29",
       "epistemic": "CONFIRMED_ACTION",

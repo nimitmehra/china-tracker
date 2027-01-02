@@ -1,0 +1,51 @@
+{
+  "id": "india-mod-underground-hardening-2027",
+  "name": "India MoD ₹31,000 Cr Underground Military Hardening Program",
+  "type": "defense_program",
+  "cluster": "india_direct",
+  "created": "2027-01-02",
+  "last_updated": "2027-01-02",
+  "plain_english_explainer": "India's Ministry of Defence unveiled a ₹31,000 crore (~$3.6B) subterranean hardening program in its Jan 2027 Year-End Review to move four ammunition echelons (10,000 MT) and western-border shelters underground. Designed to protect war reserves from satellite surveillance, swarm drones, and precision strikes, it shows New Delhi institutionalizing two-front deterrence even while calling the China Line of Actual Control (LAC) stable.",
+  "summary": "India's MoD unveiled a ₹31,000 cr (~$3.6B) underground military hardening plan (₹27,500 cr CCS ammo echelons + ₹3,500 cr shelters) while assessing the China LAC front as 'stable' (CONFIRMED_ACTION).",
+  "current": {
+    "budget_inr_crore": 31000,
+    "ammo_echelons_inr_crore": 27500,
+    "western_shelters_inr_crore": 3500,
+    "lac_assessment": "Stable; PLA deployments consistent with historical patterns"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "pla-tibetan-xinjiang-lac-infrastructure",
+      "type": "two_front_deterrence_response",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2027-01-02",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): India MoD unveiled ₹31,000 cr underground hardening against ISR/precision strikes while calling LAC 'stable'."
+    },
+    {
+      "to": "india-china-sr-eastern-corps-mechanism",
+      "type": "calibrated_deterrence_link",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2027-01-02",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): New Delhi pairs border hardening with diplomatic stabilization ahead of BRICS 2027."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2027-01-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "India MoD Year-End Review unveiled ₹31,000 cr (~$3.6B) subterranean war-reserve and shelter hardening against ISR/precision strikes while calling China LAC 'stable'.",
+      "sources": [
+        "The Economic Times (2027-01-02)",
+        "The Tribune India (2027-01-01)",
+        "Daily Pioneer (2027-01-01)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

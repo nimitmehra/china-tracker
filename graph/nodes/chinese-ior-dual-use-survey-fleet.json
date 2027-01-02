@@ -17,7 +17,7 @@
     {
       "to": "pla-tibetan-xinjiang-lac-infrastructure",
       "type": "two_front_maritime_land",
-      "weight": 2.47,
+      "weight": 2.43,
       "directness": 2,
       "last_activated": "2026-11-26",
       "activation_count": 3,
@@ -26,7 +26,7 @@
     {
       "to": "cmec-kyaukphyu",
       "type": "monitors",
-      "weight": 2.19,
+      "weight": 2.15,
       "directness": 2,
       "last_activated": "2026-12-13",
       "activation_count": 2,
@@ -35,7 +35,7 @@
     {
       "to": "india-s5-ssbn-deterrent",
       "type": "deterrence_response",
-      "weight": 1.59,
+      "weight": 1.57,
       "directness": 1,
       "last_activated": "2026-12-05",
       "activation_count": 1,
@@ -44,7 +44,7 @@
     {
       "to": "sri-lanka-research-vessel-moratorium",
       "type": "regional_science_diplomacy",
-      "weight": 1.36,
+      "weight": 1.33,
       "directness": 2,
       "last_activated": "2026-12-26",
       "activation_count": 1,

@@ -4,9 +4,9 @@
   "type": "company_champion",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-30",
+  "last_updated": "2027-01-02",
   "plain_english_explainer": "BYD is China's largest electric-vehicle and plug-in hybrid automaker, vertically integrated from battery cells to finished cars. Its pricing behavior and overseas factory acquisitions serve as a real-time diagnostic of China's domestic auto price war and Beijing's strategy for routing industrial exports around Western tariff barriers.",
-  "summary": "BYD (1211.HK) surged +6.37% 1D to HK$59.25 on Dec 30 after NDRC and MoF front-loaded RMB 89B for 2027 trade-ins, dropped all gasoline cars, and restored 6% direct EV purchase rebates (cap RMB 13,000) for the first time since 2022 (CONFIRMED_ACTION).",
+  "summary": "BYD's 2026 NEV sales flatlined at 4,605,774 (+0.07% YoY) rescued by a +76.5% overseas jump to 1.85M; BYD hit No. 4 in Brazil (243,972 units, 8.4% share) just as Brazil's accelerated 35% EV kit tariff took effect Jan 1 (CONFIRMED_ACTION).",
   "current": {
     "stock_hk": "HK$55.25 (+3.37% 1D, -20.16% 1M, 2026-12-10)",
     "share_price_hkd": "56.15 (+1.63% 1D, -16.88% 1M, 2026-12-11)",
@@ -18,15 +18,17 @@
     "eu_ip_litigation": "Rotterdam rejected JLR copyright bid vs Fangchengbao Ti7 (Dec 22–23), but The Hague EU-wide design-rights sales ban holds",
     "hk_share_price": "HK$55.00 (-3.51% 1D, -29.58% 3M on 2026-12-28)",
     "adas_and_charging": "Free lifetime God's Eye C city-navigation OTA (~3M cars); 3,000th 1,500 kW highway flash charger opened in Jilin",
-    "hk_price_1211": "HK$59.25 (+6.37% 1D, +5.52% 1W on 2026-12-30)",
-    "2027_nev_subsidy": "6% direct purchase rebate (cap RMB 13k), 8% trade-in (RMB 15k), 12% scrappage (RMB 20k); gasoline cars cut to 0"
+    "hk_price_1211": "HK$59.85 (+1.01% 1D, +5.84% 1W on 2026-12-31)",
+    "2027_nev_subsidy": "6% direct purchase rebate (cap RMB 13k), 8% trade-in (RMB 15k), 12% scrappage (RMB 20k); gasoline cars cut to 0",
+    "2026_full_year_sales": "4,605,774 NEVs (+0.07% YoY); overseas 1,852,552 (+76.5% YoY)",
+    "brazil_2026_rank": "No. 4 automaker (243,972 units, 8.4% share); 35% CKD/SKD tariff active 2027-01-01"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "eu-hybrid-safeguard-2026-2614",
       "type": "export_surge_friction",
-      "weight": 9.05,
+      "weight": 8.9,
       "directness": 1,
       "last_activated": "2026-12-26",
       "activation_count": 4,
@@ -35,7 +37,7 @@
     {
       "to": "byd-global-factories",
       "type": "tariff_bypass_expansion",
-      "weight": 5.49,
+      "weight": 5.4,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -44,7 +46,7 @@
     {
       "to": "horizon-robotics",
       "type": "oem_anchor_demand",
-      "weight": 2.42,
+      "weight": 2.38,
       "directness": 1,
       "last_activated": "2026-12-30",
       "activation_count": 1,
@@ -52,6 +54,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "BYD 2026 NEV sales stalled at +0.07% YoY (4.61M) as +76.5% exports (1.85M) offset domestic price wars; BYD hit No. 4 in Brazil as Brazil's 35% CKD/SKD tariff took effect Jan 1.",
+      "sources": [
+        "BYD / CnEVPost (2027-01-01)",
+        "China-Global South Project (2027-01-02)",
+        "SCMP (2027-01-01)"
+      ]
+    },
     {
       "date": "2026-12-28",
       "epistemic": "CONFIRMED_ACTION",
@@ -83,27 +96,11 @@
         "GlobalChinaEV / CABIA (2026-12-15)"
       ],
       "significance": "high"
-    },
-    {
-      "date": "2026-12-30",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "1211.HK jumped +6.37% to HK$59.25 after NDRC/MoF restored 6% direct EV purchase subsidies (max RMB 13,000) and eliminated gasoline-car subsidies for 2027.",
-      "sources": [
-        "Yicai Global (2026-12-29)",
-        "CnEVPost (2026-12-29)",
-        "market-data.json (2026-12-30)"
-      ]
     }
   ],
   "historical_summaries": [
     {
       "period": "2026-12",
-      "summary": "BYD (1211.HK) fell -2.82% 1D (-25.71% 1M, -34.66% 3M) to HK$53.45 amid domestic EV slump, gasoline car sales plunging 48%–55% YoY, and Brussels' Dec 9 DiversifyEU/ReadyEU trade kill-switch.",
-      "signal_count": 1
-    },
-    {
-      "period": "2026-12",
       "summary": "",
       "signal_count": 1
     },
@@ -115,6 +112,11 @@
     {
       "period": "2026-12",
       "summary": "",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "1211.HK jumped +6.37% to HK$59.25 after NDRC/MoF restored 6% direct EV purchase subsidies (max RMB 13,000) and eliminated gasoline-car subsidies for 2027.",
       "signal_count": 1
     }
   ]

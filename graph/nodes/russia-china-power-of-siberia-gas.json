@@ -4,20 +4,21 @@
   "type": "commodity_chokepoint",
   "cluster": "wider_world",
   "created": "2026-12-27",
-  "last_updated": "2026-12-27",
+  "last_updated": "2027-01-02",
   "plain_english_explainer": "The Power of Siberia and newly finalized Far Eastern gas pipelines carry overland natural gas from Russia's Gazprom directly into China's domestic grid. They matter because record overland Russian gas insulates China from maritime choke points like the Strait of Hormuz and US sanctions on seaborne LNG, allowing Beijing to curb expensive spot LNG purchases while keeping leverage over Moscow on the stalled Power of Siberia 2 pipeline.",
-  "summary": "2026-12-27: Gazprom's Power of Siberia gas deliveries to China hit an all-time annual record of 39.5 bcm in 2026 (up from 38.84 bcm in 2025) alongside the finalized Far Eastern route, curbing Chinese spot LNG buying as US NatGas plunged -11.77% 1D (CONFIRMED_ACTION).",
+  "summary": "Cushioned by 39.5 bcm of Russian Power of Siberia pipeline gas and record domestic output, China resold an all-time high >3M tonnes of LNG in 2026 (>3x 2025) as Hormuz shortages bit India and Pakistan (CONFIRMED_ACTION).",
   "current": {
     "power_of_siberia_2026": "Record 39.5 bcm annual deliveries (up from 38.84 bcm in 2025)",
     "far_eastern_route": "Finalized ahead of Jan 2027 flows (+12 bcm/yr)",
-    "market_impact": "Curbed Chinese spot LNG buying; NG=F -11.77% 1D ($3.126); Brent -2.99% 1D ($87.94/bbl)"
+    "market_impact": "Curbed Chinese spot LNG buying; NG=F -11.77% 1D ($3.126); Brent -2.99% 1D ($87.94/bbl)",
+    "lng_resale_2026": ">3M tonnes LNG resold (>3x 2025) cushioned by 39.5 bcm Russian pipeline gas"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "china-peak-oil-iran-shock",
       "type": "overland_energy_hedge",
-      "weight": 2.3,
+      "weight": 2.26,
       "directness": 1,
       "last_activated": "2026-12-27",
       "activation_count": 1,
@@ -26,7 +27,7 @@
     {
       "to": "russia-china-financial-dialogue",
       "type": "bilateral_energy_lockin",
-      "weight": 1.38,
+      "weight": 1.36,
       "directness": 2,
       "last_activated": "2026-12-27",
       "activation_count": 1,
@@ -34,6 +35,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Cushioned by 39.5 bcm Russian pipeline gas, Chinese terminals resold a record >3M tonnes of LNG in 2026 (>3x 2025) for arbitrage profits while Hormuz cuts squeezed India and Pakistan.",
+      "sources": [
+        "IntelliNews (2027-01-02)",
+        "Reuters / OilPrice (2027-01-02)"
+      ]
+    },
     {
       "date": "2026-12-27",
       "epistemic": "CONFIRMED_ACTION",

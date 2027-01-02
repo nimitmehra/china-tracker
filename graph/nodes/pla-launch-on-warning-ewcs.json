@@ -16,7 +16,7 @@
     {
       "to": "pla-rocket-force",
       "type": "nuclear_posture_shift",
-      "weight": 5.0,
+      "weight": 4.92,
       "directness": 1,
       "last_activated": "2027-01-01",
       "activation_count": 2,
@@ -25,7 +25,7 @@
     {
       "to": "central-military-commission",
       "type": "command_readiness",
-      "weight": 1.5,
+      "weight": 1.48,
       "directness": 2,
       "last_activated": "2027-01-01",
       "activation_count": 1,

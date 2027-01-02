@@ -4,9 +4,9 @@
   "type": "company_champion",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2026-12-30",
+  "last_updated": "2027-01-02",
   "plain_english_explainer": "CATL is the world's largest electric-vehicle and grid energy-storage battery manufacturer, anchoring China's global dominance across lithium refining and cell production. Its equity performance and production schedules act as a leading indicator for global EV demand, battery-chemical pricing, and industrial overcapacity pressure.",
-  "summary": "CATL (300750.SZ) rose +4.42% 1D to RMB 215.85 on Dec 30 on Beijing's 2027 direct EV subsidy revival, while CATL-backed AutoFlight completed Hong Kong's first public 2-ton cargo eVTOL flight (CONFIRMED_ACTION).",
+  "summary": "CATL-backed AutoFlight's 2-ton V2000 hybrid eVTOL set a 905.6 km nonstop flight record (4h 27m) using a CATL hybrid battery, unlocking inter-city low-altitude cargo (CONFIRMED_ACTION).",
   "current": {
     "status": "300750.SZ RMB 205.02 (-3.13% 1D, -22.36% 1M, -43.61% 3M, Dec 4) amid EV/battery margin squeeze and escalating US/EU IP & passport walls.",
     "equity_300750_sz": "RMB 205.02 (-3.13% 1D, -22.36% 1M, -43.61% 3M, 2026-12-04)",
@@ -18,14 +18,15 @@
     "change_1d": "+0.73%",
     "change_1m": "-12.56%",
     "share_price_sz": "RMB 205.30 (-0.69% 1D, -12.48% 1M, 2026-12-18)",
-    "sz_price_300750": "RMB 215.85 (+4.42% 1D, +2.92% 1W on 2026-12-30)"
+    "sz_price_300750": "RMB 214.77 (-0.50% 1D, +4.05% 1W on 2026-12-31)",
+    "evtol_milestone": "AutoFlight V2000 hybrid eVTOL flew 905.6 km nonstop with CATL hybrid battery (announced 2027-01-01)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "catl-debrecen",
       "type": "eu_localization",
-      "weight": 5.49,
+      "weight": 5.4,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -34,7 +35,7 @@
     {
       "to": "catl-indonesia-karawang",
       "type": "asean_localization",
-      "weight": 1.85,
+      "weight": 1.82,
       "directness": 1,
       "last_activated": "2026-12-14",
       "activation_count": 1,
@@ -42,6 +43,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "medium",
+      "summary": "CATL-backed AutoFlight V2000 2-ton hybrid eVTOL completed a 905.6 km nonstop flight (4h 27m) in Shandong using a CATL hybrid battery.",
+      "sources": [
+        "AutoFlight / PR Newswire (2027-01-01)",
+        "CnEVPost (2027-01-01)"
+      ]
+    },
     {
       "date": "2026-12-19",
       "headline": "CATL sues US Pentagon over Section 1260H military-company designation amid -12.48% 1M share slide",

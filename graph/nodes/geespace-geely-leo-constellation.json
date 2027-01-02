@@ -20,7 +20,7 @@
     {
       "to": "ehang-caac-low-altitude",
       "type": "low_altitude_comms",
-      "weight": 1.38,
+      "weight": 1.36,
       "directness": 2,
       "last_activated": "2026-12-27",
       "activation_count": 1,
@@ -29,7 +29,7 @@
     {
       "to": "qianfan-guowang-constellations",
       "type": "commercial_leo_complement",
-      "weight": 1.38,
+      "weight": 1.36,
       "directness": 2,
       "last_activated": "2026-12-27",
       "activation_count": 1,

@@ -1,0 +1,50 @@
+{
+  "id": "plan-type-052d-jiujiang-111",
+  "name": "PLAN Type 052D Destroyer Jiujiang (Hull 111)",
+  "type": "military_asset",
+  "cluster": "pla_maritime",
+  "created": "2027-01-02",
+  "last_updated": "2027-01-02",
+  "plain_english_explainer": "Jiujiang (Hull 111) is the People's Liberation Army Navy's (PLAN) newest Type 052D guided-missile destroyer, unveiled on January 1, 2027 in live-fire Yellow Sea drills. Equipped with phased-array radars and 64 universal vertical launch cells for air-defense and strike missiles, its commissioning demonstrates that China's naval shipyard output remains insulated from senior Central Military Commission purges entering the PLA's August 2027 centenary year.",
+  "summary": "CCTV and Global Times unveiled newly commissioned Type 052D destroyer Jiujiang (Hull 111) on Jan 1 in live-fire Yellow Sea drills, reinforcing steady PLAN output entering the PLA centenary year (CONFIRMED_ACTION).",
+  "current": {
+    "hull_number": "111",
+    "class": "Type 052D guided-missile destroyer",
+    "status": "Commissioned; Yellow Sea live-fire drills unveiled 2027-01-01"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "central-military-commission",
+      "type": "shipyard_purge_insulation",
+      "weight": 2.5,
+      "directness": 1,
+      "last_activated": "2027-01-02",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+2.0): Jiujiang (Hull 111) commissioning on Jan 1 shows PLAN naval output remains insulated from 5/7 CMC vacancies."
+    },
+    {
+      "to": "type-003-fujian",
+      "type": "carrier_escort_expansion",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2027-01-02",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Type 052D escort fleet expansion supports PLAN carrier strike groups beyond the First Island Chain."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2027-01-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "PLAN unveiled newly commissioned Type 052D destroyer Jiujiang (Hull 111) in Yellow Sea live-fire air-defense and main-gun drills on Day 1 of the PLA's centenary year.",
+      "sources": [
+        "CCTV / Global Times (2027-01-01)",
+        "ThePrint (2027-01-01)",
+        "Interesting Engineering (2027-01-01)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

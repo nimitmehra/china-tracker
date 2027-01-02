@@ -5,7 +5,7 @@
   "camp_b": "Fourth-year property collapse (-21.6%), stalled retail (+0.4%), and 1.62% 10Y CGB yields lock China into a prolonged balance-sheet deflation trap",
   "current_lean": "leaning_b",
   "confidence": "high",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "summary": "Weekly audit (Dec 26) maintains leaning_b: PBOC holding LPRs flat for a 19th month and issuing its first warning against 'irrational trading' in CGBs (10Y pinned at 1.54%–1.56%, -348 bps vs US 10Y), Jinke's SZSE delisting, Vanke sliding to HK$1.76 (-5.38% 1W) ahead of its Dec 28 vote, STA's RMB 160B+ offshore-trust tax hunt, and Qiushi Issue 24 codifying no return to property stimulus outweigh the 6-month Busan truce extension, Q1 RMB 1.30T local bond front-loading, MIIT's 2027 solar/battery capacity curbs (TAN +11.72% 1M), and coal dropping below 50% of China's power mix.",
   "evidence_for_a": [
     {
@@ -334,7 +334,8 @@
       "epistemic": "CONFIRMED_ACTION",
       "detail": "Dec NBS Mfg PMI contracted a 3rd month (49.5; output prices 45.2), 10Y CGB held ~1.57% (-349 bps vs US 10Y), Trump imposed 15% copper tariff & signed 2042 connected-car ban, and Vanke hit HK$1.40 (-22.22% 1W)."
     },
-    "2027-01-01 (CONFIRMED_ACTION): Guangzhou court declared Evergrande's Hengda bankrupt (~RMB 1.2T claims), Country Garden halted >$12B offshore debt 1 year post-restructuring, 2027 trade-ins dropped electronics/appliances, and US–China 10Y spread hit -363 bps."
+    "2027-01-01 (CONFIRMED_ACTION): Guangzhou court declared Evergrande's Hengda bankrupt (~RMB 1.2T claims), Country Garden halted >$12B offshore debt 1 year post-restructuring, 2027 trade-ins dropped electronics/appliances, and US–China 10Y spread hit -363 bps.",
+    "2027-01-02 (CONFIRMED_ACTION): Jan 2 US-Israel strikes on Iran & IRGC Gulf tanker ban sent weekend WTI +~8%; US 15% copper tariff lifted COMEX HG=F +10.11% ($5.9815/lb) & SHFE +9%; US 10Y hit 5.20% (-363 bps vs 10Y CGB ~1.57%); BYD 2026 NEV sales stalled at +0.07% YoY."
   ],
   "falsifiers": {
     "favors_a_if": [

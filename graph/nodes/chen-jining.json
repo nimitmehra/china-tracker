@@ -22,10 +22,9 @@
         "xi-jinping"
       ],
       "added": "2026-11-26",
-      "last_checked": "2027-01-01",
-      "note_2026-12-30": "WATCHING (UNCHANGED): No permanent Shanghai Party Secretary named or new municipal/Tsinghua probes in 36h.",
-      "note_2026-12-31": "WATCHING (UNCHANGED): No permanent Shanghai Party Secretary named or new municipal/Tsinghua probes in 36h.",
-      "note_2027-01-01": "WATCHING (PROCEDURAL DELTA): NPCSC stripped Chen Jining of NPC deputy seat Dec 31 (removing immunity); permanent Shanghai Party Secretary still unnamed (CONFIRMED_ACTION)."
+      "last_checked": "2027-01-02",
+      "note_2027-01-01": "WATCHING (PROCEDURAL DELTA): NPCSC stripped Chen Jining of NPC deputy seat Dec 31 (removing immunity); permanent Shanghai Party Secretary still unnamed (CONFIRMED_ACTION).",
+      "note_2027-01-02": "WATCHING (UNCHANGED): Dec 31 NPC seat removal covered Jan 1; Zhang Guoqing remains concurrent Shanghai chief with no new replacement or widened probe in 24h."
     }
   ],
   "top_edges": [
@@ -41,7 +40,7 @@
     {
       "to": "twentieth-politburo",
       "type": "elite_attrition",
-      "weight": 5.49,
+      "weight": 5.4,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,

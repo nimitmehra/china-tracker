@@ -4,21 +4,22 @@
   "type": "policy_legislation",
   "cluster": "ai_semis",
   "created": "2026-12-22",
-  "last_updated": "2026-12-28",
+  "last_updated": "2027-01-02",
   "plain_english_explainer": "China's first comprehensive national Artificial Intelligence Law, submitted by the State Council (cabinet) to the National People's Congress Standing Committee (top legislature) for first reading Dec 28-31, 2026. It replaces a patchwork of ministry-level rules (2023 generative-AI measures, 2025 labeling rules) with a unified statute governing compute, training data, algorithms, intellectual property, and AI supply-chain security. Its binding compliance baseline will shape both domestic Chinese AI champions and foreign firms operating in China ahead of expected 2027 passage.",
-  "summary": "2026-12-28: NPC Standing Committee opened first reading of China's 81-article Draft Artificial Intelligence Law (6 chapters, tiered governance, national coordination, lifecycle safety) alongside third reading of revised Banking Supervision Law (CONFIRMED_ACTION).",
+  "summary": "NPCSC released the full 81-article Draft AI Law on Jan 1 for public comment through Jan 29, codifying Art. 52 'extreme risk' model-destruction powers and Art. 71 anti-sanctions retaliation (CONFIRMED_ACTION).",
   "current": {
     "legislative_stage": "First reading scheduled Dec 28-31, 2026 (NPC Standing Committee 26th session)",
     "scope": "Data, compute, algorithms, IP, supply-chain security, high-risk AI uses",
     "expected_passage": "2027",
-    "legislative_status": "First reading opened at 26th NPCSC session (Dec 28-31, 2026); 6 chapters, 81 articles"
+    "legislative_status": "Public comment open 2027-01-01 through 2027-01-29 (81 articles)",
+    "key_provisions": "Art. 8 human control; Art. 52 extreme-risk kill-switches/model destruction; Art. 71 foreign-curb retaliation; self-assessments"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "deepseek",
       "type": "regulatory_framework",
-      "weight": 2.12,
+      "weight": 2.08,
       "directness": 1,
       "last_activated": "2026-12-22",
       "activation_count": 1,
@@ -27,7 +28,7 @@
     {
       "to": "xi-jinping",
       "type": "top_level_governance",
-      "weight": 2.12,
+      "weight": 2.08,
       "directness": 1,
       "last_activated": "2026-12-22",
       "activation_count": 1,
@@ -35,6 +36,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "NPCSC published full 81-article Draft AI Law for comment through Jan 29, empowering regulators to destroy 'extreme risk' models (Art. 52) and retaliate against foreign AI curbs (Art. 71).",
+      "sources": [
+        "The Guardian (2027-01-01)",
+        "Taipei Times (2027-01-01)",
+        "Geo News (2027-01-01)"
+      ]
+    },
     {
       "date": "2026-12-28",
       "epistemic": "CONFIRMED_ACTION",

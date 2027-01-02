@@ -4,22 +4,24 @@
   "type": "trade_shock",
   "cluster": "markets_commodities",
   "created": "2026-12-31",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-02",
   "plain_english_explainer": "Invoking Section 232 national-security trade authority, President Trump imposed a 15% US tariff on refined copper and alloys starting Jan 1, 2027, escalating to 30% in 2028. Because China buys ~55% of global refined copper for its power grid, EVs, and factories, the tariff triggers global physical hoarding into US warehouses, driving COMEX and Shanghai copper prices sharply higher and squeezing Chinese smelters already facing record-low processing fees.",
-  "summary": "Trump imposed a 15% Section 232 tariff on refined copper eff. Jan 1, 2027 (30% in 2028), sending COMEX copper +12.77% 1D to $6.126/lb and SHFE copper limit-up +9%, squeezing Chinese smelters as wire/cable operating rates hit 80.37% (CONFIRMED_ACTION).",
+  "summary": "Trump's 15% Section 232 refined copper tariff took effect Jan 1, 2027 (30% in 2028), sending COMEX HG=F +10.11% 1D to $5.9815/lb and SHFE copper limit-up (+9%), squeezing China's grid/EV/AI input costs (CONFIRMED_ACTION).",
   "current": {
     "tariff_2027": "15% (eff. 2027-01-01)",
     "tariff_2028": "30% (eff. 2028-01-01)",
     "comex_hg_f": "$6.126/lb (+12.77% 1D, +11.30% 1M)",
     "shfe_move": "+9% limit-up (2026-12-31)",
-    "china_wire_cable_rate": "80.37% (SMM)"
+    "china_wire_cable_rate": "80.37% (SMM)",
+    "effective_date": "2027-01-01 (15% refined copper; 30% on 2028-01-01)",
+    "copper_hg_f": "$5.9815/lb (+10.11% 1D, +10.54% 1W); SHFE +9% limit-up"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "china-cgb-lgfv-debt-complex",
       "type": "industrial_input_cost_shock",
-      "weight": 2.46,
+      "weight": 2.42,
       "directness": 1,
       "last_activated": "2026-12-31",
       "activation_count": 1,
@@ -27,6 +29,18 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "15% US Section 232 refined copper tariff entered force Jan 1, trapping metal in US warehouses and lifting COMEX HG=F +10.11% ($5.9815/lb) and SHFE +9% limit-up.",
+      "sources": [
+        "Mining.com (2027-01-01)",
+        "SCMP (2027-01-01)",
+        "Argus Media / StoneX (2027-01-01)",
+        "market-data.json (2026-12-31)"
+      ]
+    },
     {
       "date": "2026-12-31",
       "epistemic": "CONFIRMED_ACTION",

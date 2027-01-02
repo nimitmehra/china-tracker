@@ -4,23 +4,24 @@
   "type": "capability",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2026-12-30",
+  "last_updated": "2027-01-02",
   "plain_english_explainer": "Huawei's Ascend processor line and CloudMatrix super-clusters form China's primary domestic alternative to Nvidia's restricted AI graphics chips, backed by Huawei semiconductor chief He Tingbo's Tau Scaling Law (optimizing signal delay and 3D packaging rather than shrinking transistors). It matters because Huawei anchors Beijing's effort to build an end-to-end, sanctions-proof AI hardware and software stack spanning EDA tools, accelerators, and optical interconnects.",
-  "summary": "Huawei topped RMB 1 trillion (~$150B) in 2026 revenue; Rotating Chairman Eric Xu's Dec 30 New Year letter confirmed Ascend 950/Atlas 950 clusters serve major Chinese AI labs at scale under Huawei's 'Tau Scaling Law,' while warning advanced fab tools stay constrained (CONFIRMED_ACTION).",
+  "summary": "Industry reports (Jan 1) indicate Huawei pulled forward its Ascend 960 AI chip roadmap by up to 9 months (Ascend 960DT Q1 2027, 2x 950 claim) paired with 4,096-chip optical Atlas 960E SuperPoDs (REPORTED).",
   "current": {
     "hisilicon_q3_share": "6% global smartphone AP-SoC share (doubled from 3% YoY, Counterpoint Q3 2026)",
     "riscv_projection": "China RISC-V market projected to triple from $24B (2025) to $86.4B by 2031 (CAS)",
     "ascend_2026_shipments": ">1 million units (5-year goal: 10x to ~10M/yr, annual compute doubling)",
     "revenue_2026": ">RMB 1 trillion (~$150B, company high under sanctions)",
     "bottleneck": "Eric Xu warned materials, wafer-fab capacity, and advanced chipmaking equipment remain primary constraints",
-    "ai_compute_2027": "Ascend 950 / Atlas 950 at scale; 'Tau Scaling Law' interconnect focus; advanced fab tools still constrained"
+    "ai_compute_2027": "Ascend 950 / Atlas 950 at scale; 'Tau Scaling Law' interconnect focus; advanced fab tools still constrained",
+    "ascend_960_roadmap": "Ascend 960DT targeted Q1 2027 (2x 950 claim), 960PR/R Q3 2027; Atlas 960E optical SuperPoDs (REPORTED)"
   },
   "active_triggers": [],
   "top_edges": [
     {
       "to": "deepseek",
       "type": "native_compute_stack",
-      "weight": 6.86,
+      "weight": 6.75,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -29,7 +30,7 @@
     {
       "to": "smic",
       "type": "fab_capacity_ceiling",
-      "weight": 4.84,
+      "weight": 4.76,
       "directness": 1,
       "last_activated": "2026-12-30",
       "activation_count": 2,
@@ -38,7 +39,7 @@
     {
       "to": "nvidia-china-corridor",
       "type": "domestic_substitution",
-      "weight": 1.91,
+      "weight": 1.88,
       "directness": 1,
       "last_activated": "2026-12-16",
       "activation_count": 1,
@@ -46,6 +47,15 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-02",
+      "epistemic": "REPORTED",
+      "significance": "medium",
+      "summary": "Huawei reportedly accelerated Ascend 960DT to Q1 2027 (claiming 2x Ascend 950 compute) and 4,096-chip optical Atlas 960E SuperPoDs; yields/HBM remain unverified.",
+      "sources": [
+        "Wccftech / Huawei Central / NetworkWorld (2027-01-01)"
+      ]
+    },
     {
       "date": "2026-12-21",
       "epistemic": "CONFIRMED_ACTION",
@@ -75,34 +85,9 @@
       "sources": [
         "Reuters (2026-12-18)"
       ]
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "China Mobile shortlisted Huawei Ascend server partners (incl. Digital China Kuntai) for a ~$4B AI 'supernode' tender covering 52,160 accelerator cards (>2x prior batch).",
-      "epistemic": "REPORTED",
-      "sources": [
-        "Caixin Global (2026-12-16)",
-        "SCMP / Nomura (2026-12-15)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-30",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "Huawei Rotating Chairman Eric Xu confirmed 2026 revenue exceeded RMB 1T (~$150B) and Ascend 950/Atlas 950 clusters serve major Chinese AI labs at scale, while warning advanced chipmaking tools remain constrained.",
-      "sources": [
-        "SCMP (2026-12-30)",
-        "Lianhe Zaobao / Yahoo Finance (2026-12-30)"
-      ]
     }
   ],
   "historical_summaries": [
-    {
-      "period": "2026-11",
-      "summary": "China Telecom's Xingchen AGI Lab disclosed pre-training its 285B MoE model (Xing4.1-Preview) entirely on 8,192 Huawei Ascend 910C chips and began trillion-parameter Ascend training, though SemiAnalysi",
-      "signal_count": 1
-    },
     {
       "period": "2026-12",
       "summary": "DeepSeek's Apache 2.0 DeepInfer release validated commercial inference on Huawei Ascend 950DT (CANN 9.3/HCCL), while Reuters reported Tencent, Alibaba, and ByteDance are shifting 2",
@@ -111,6 +96,16 @@
     {
       "period": "2026-12",
       "summary": "Huawei HiSilicon doubled its Q3 2026 global smartphone AP-SoC share to 6% (Kirin 9050 Pro); CAS projected China's RISC-V chip market will triple to $86.4B by 2031.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "China Mobile shortlisted Huawei Ascend server partners (incl. Digital China Kuntai) for a ~$4B AI 'supernode' tender covering 52,160 accelerator cards (>2x prior batch).",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "Huawei Rotating Chairman Eric Xu confirmed 2026 revenue exceeded RMB 1T (~$150B) and Ascend 950/Atlas 950 clusters serve major Chinese AI labs at scale, while warning advanced chip",
       "signal_count": 1
     }
   ]

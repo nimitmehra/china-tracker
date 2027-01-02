@@ -4,16 +4,17 @@
   "type": "policy_instrument",
   "cluster": "ai_semis",
   "created": "2026-12-09",
-  "last_updated": "2026-12-28",
+  "last_updated": "2027-01-02",
   "plain_english_explainer": "The finalized Fiscal Year 2027 US National Defense Authorization Act (NDAA) embeds three bipartisan export-control laws—the AI Overwatch Act, MATCH Act, and Chip Security Act—into federal statute. It matters because it locks in an 18-month license denial for top AI chips, mandates chip location-tracking, and pressures Dutch and Japanese allies to halt advanced tool servicing at Chinese foundries like SMIC, limiting executive waivers.",
-  "summary": "2026-12-28: Trump refused to sign S.6088 (Export Controls Modernization Act) calling it 'misguided,' but declined to veto it—letting statutory AI-chip bans and location tracking become law Jan 1, 2027; MOFCOM/MFA vowed countermeasures (CONFIRMED_ACTION).",
+  "summary": "Following Jan 1 enactment of the unsigned US Export Controls Modernization Act (ECMA), Reuters detailed a 150-day compliance clock on allied fab-tool servicing (ASML/SMIC) and fresh risk to the 6-month Busan truce (CONFIRMED_ACTION).",
   "current": {
     "beijing_response": "MOFCOM & MFA warned Dec 25–26 of 'resolute countermeasures' and global supply-chain 'chaos'",
     "asml_lobbying": "ASML lobbying for case-by-case licensing & grandfathering of installed China DUV tools (Dec 23)",
     "japan_meti_cloud": "METI proposed 2027 Diet FEFTA amendment regulating cloud compute & remote AI access (Dec 23)",
     "market_impact": "Mainland A-shares worst week in 2 months (000001.SS -0.73% 1D, CNXT -6.60% 1W, SMIC -12.10% 1W)",
     "nvidia_sp_downgrade": "S&P cut Nvidia AA -> AA- (negative outlook) citing China-export compliance probes & governance (Dec 27)",
-    "s6088_status": "Becomes federal law Jan 1, 2027 unsigned (Trump declined veto Dec 27-28)"
+    "s6088_status": "Becomes federal law Jan 1, 2027 unsigned (Trump declined veto Dec 27-28)",
+    "ecma_allied_clock": "150-day compliance clock on Dutch/Japanese fab-equipment servicing and spares for Chinese fabs"
   },
   "active_triggers": [],
   "top_edges": [
@@ -37,6 +38,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Unsigned US ECMA puts allies (Netherlands, Japan) on a 150-day clock to curb servicing/spares for existing Chinese fab tools, drawing MOFCOM condemnation and risking the Busan truce.",
+      "sources": [
+        "Reuters via The Hindu / India Today (2027-01-02)",
+        "CBS News (2027-01-01)"
+      ]
+    },
     {
       "date": "2026-12-28",
       "epistemic": "CONFIRMED_ACTION",

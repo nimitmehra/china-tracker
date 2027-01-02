@@ -4,18 +4,18 @@
   "type": "macro_pillar",
   "cluster": "markets_commodities",
   "created": "2026-11-26",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "plain_english_explainer": "Chinese Government Bonds are Beijing's sovereign debt benchmarks and serve as the cleanest real-time gauge of domestic deflation expectations, while Local Government Financing Vehicles (LGFVs) are off-balance-sheet municipal borrowing arms used to fund infrastructure. Beijing's multi-year program swapping opaque LGFV debt into official municipal bonds lowers systemic default risk but channels cautious banks and insurers heavily into long-dated sovereign bonds.",
-  "summary": "US 10Y (^TNX) jumped +2.85% 1D to 5.20% vs China 10Y CGB ~1.57% (Dec 31 close; onshore closed Jan 1), widening the US–China spread to -363 bps; COMEX copper settled +10.11% ($5.9815/lb), Brent +3.79% ($90.33/bbl), Baidu -2.83% to 52-wk low HK$56.60 (CONFIRMED_ACTION).",
+  "summary": "Fed hike fears (~85% Jan odds) pushed US 10Y (^TNX) to 5.20% (-363 bps vs 10Y CGB ~1.57%, onshore closed Jan 1–2); USD/CNY held firm at 6.665 vs USD/CNH 6.631; gold's 3M dip (-14.41%) sparked China/India physical dip-buying (CONFIRMED_ACTION).",
   "current": {
-    "cgb_30y_yield": "~1.94% (2026-12-31)",
-    "copper_hg_f": "$5.9815/lb (+10.11% 1D, +8.68% 1M on 2026-12-31)",
     "brent_bz_f": "$90.33/bbl (+3.79% 1D, -4.71% 1M on 2026-12-31)",
     "aluminum_ali_f": "$2,631.25 (-1.45% 1D, -7.76% 1W)",
     "bdry_dry_bulk": "$15.55 (+0.32% 1D, +18.61% 1M on 2026-12-31)",
     "gdp_2027_consensus": "4.4% (Fitch/Nikkei, REPORTED)",
-    "cgb_10y_yield": "~1.57% (2026-12-31 close; onshore closed 2027-01-01; -363 bps vs US 10Y 5.20%)",
-    "baidu_9888_hk": "HK$56.60 (-2.83% 1D, -11.56% 1M, -34.03% 3M; 52-wk low)"
+    "cgb_10y_yield": "~1.57% (onshore closed Jan 1–2; -363 bps vs US 10Y 5.20%)",
+    "baidu_9888_hk": "HK$56.60 (-2.83% 1D, -11.56% 1M, -34.03% 3M; 52-wk low)",
+    "usd_cny_cnh": "USD/CNY 6.665 (-0.60% 1D Jan 2) vs USD/CNH 6.631 (340-pip offshore premium)",
+    "gold_gc_f": "$3,596.70 (+1.79% 1D, -14.41% 3M) sparking China/India physical dip-buying"
   },
   "active_triggers": [
     {
@@ -28,16 +28,15 @@
         "anti-involution-campaign"
       ],
       "added": "2026-11-26",
-      "last_checked": "2027-01-01",
-      "note_2026-12-31": "ACTIVE (UNCHANGED ON <1.50% BREACH): 10Y CGB ~1.57% (+2 bps; 30Y ~1.94%, -349 bps vs US 10Y 5.056%) after 49.5 PMI; HG=F +12.77% on US copper tariff (CONFIRMED_ACTION).",
-      "note_2027-01-01": "ACTIVE (UNCHANGED ON <1.50% BREACH): 10Y CGB ~1.57% (Dec 31 close; onshore closed Jan 1); US 10Y jump to 5.20% widened spread to -363 bps; Brent $90.33 (+3.79%), HG=F $5.9815 (+10.11%) (CONFIRMED_ACTION)."
+      "last_checked": "2027-01-02",
+      "note_2027-01-02": "ACTIVE (UNCHANGED ON <1.50% BREACH): Onshore bond market closed Jan 1–2; 10Y CGB ~1.57% (-363 bps vs US 10Y 5.20%); USD/CNY 6.665 vs CNH 6.631 (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
     {
       "to": "peoples-bank-of-china",
       "type": "yield_gap_easing_constraint",
-      "weight": 4.52,
+      "weight": 4.45,
       "directness": 1,
       "last_activated": "2026-12-26",
       "activation_count": 2,
@@ -46,7 +45,7 @@
     {
       "to": "zhuhai-huafa-group",
       "type": "credit_contagion",
-      "weight": 3.83,
+      "weight": 3.77,
       "directness": 1,
       "last_activated": "2026-12-16",
       "activation_count": 2,
@@ -55,7 +54,7 @@
     {
       "to": "cmrg-iron-ore-leverage",
       "type": "deflation_liquidity_divergence",
-      "weight": 3.17,
+      "weight": 3.12,
       "directness": 2,
       "last_activated": "2026-12-11",
       "activation_count": 3,
@@ -63,6 +62,17 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "85% Jan Fed hike odds kept US 10Y at 5.20% (-363 bps vs ~1.57% 10Y CGB), constraining PBOC LPR cuts; USD/CNY held 6.665 vs CNH 6.631 while gold's 3M drop sparked China/India physical buying.",
+      "sources": [
+        "market-data.json (2027-01-02)",
+        "Mining.com (2027-01-01)",
+        "TradingEconomics / CFETS (2027-01-01)"
+      ]
+    },
     {
       "date": "2027-01-01",
       "epistemic": "CONFIRMED_ACTION",
@@ -82,15 +92,6 @@
         "BigGo / Exchange Notices (2026-12-29)",
         "Caixin Global (2026-12-28)",
         "TradingEconomics (2026-12-29)"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "epistemic": "REPORTED",
-      "significance": "medium",
-      "summary": "Rhodium Group estimated China's actual 2026 real GDP growth at ~0.5% (vs. official ~4.6%) and forecast -0.5% to +0.5% in 2027 without early household demand stimulus.",
-      "sources": [
-        "Rhodium Group (2026-12-28)"
       ]
     }
   ],

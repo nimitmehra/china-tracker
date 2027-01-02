@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "clusters": [
     {
       "id": "anti-india-global-south-narrative",
@@ -166,6 +166,14 @@
           "weight": 0.0,
           "detail": "tennews.in (2027-01-01) alleged Pakistan's ISI is targeting Indian students in academia (single uncorroborated outlet, 0.0 weight).",
           "source": "tennews.in / Desk 08 (2027-01-01)"
+        },
+        {
+          "date": "2027-01-02",
+          "channel": "Regional Press (Unverified Diplomatic Rumor)",
+          "epistemic": "ALLEGED_NARRATIVE_OP",
+          "weight": 0.0,
+          "detail": "Unverified reports alleged Maldivian ministries curbed contact with India's High Commission following the Chennai Airport row; questioned by Malé (0.0 weight).",
+          "source": "Desk 08 (2027-01-02)"
         }
       ],
       "falsifier": "Independent attribution showing campaigns are purely commercial click-farms unrelated to CCP United Front / MPS networks."
@@ -687,6 +695,14 @@
           "weight": 0.0,
           "detail": "ABC7 LA (Jan 1) noted unverified report alleging Nvidia CEO targeted in Chinese spy plot (no DOJ/FBI confirmation); China Digital Times (Dec 31) logged mall Christmas-decoration removals; RSF (Dec 31) alleged PRC filling Afghan media vacuum; Tibetan Review (Dec 31) alleged state-backed 'Tibetology' narratives in Cambodia/Myanmar (all 0.0 weight).",
           "source": "ABC7 LA / China Digital Times / RSF / Tibetan Review / Desks 01, 03, 08 (2026-12-31/2027-01-01)"
+        },
+        {
+          "date": "2027-01-02",
+          "channel": "Declassified US Intelligence Disclosure",
+          "epistemic": "REPORTED",
+          "weight": 0.0,
+          "detail": "NBC News and RFE/RL (Jan 2) reported declassified US intelligence linking China (and possibly Russia) to drone programs in Cuba and Nicaragua; Havana denied offensive-drone claims (single-government disclosure).",
+          "source": "NBC News / RFE/RL / Desk 06 (2027-01-02)"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

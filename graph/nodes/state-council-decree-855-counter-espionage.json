@@ -22,16 +22,16 @@
         "ccdi"
       ],
       "added": "2026-12-31",
-      "last_checked": "2027-01-01",
-      "note_2026-12-31": "WATCHING (NEW): Promulgated Dec 30 via Xinhua; takes effect Feb 1, 2027 (CONFIRMED_ACTION).",
-      "note_2027-01-01": "WATCHING (UNCHANGED): No new enforcement actions ahead of Feb 1, 2027 effective date."
+      "last_checked": "2027-01-02",
+      "note_2027-01-01": "WATCHING (UNCHANGED): No new enforcement actions ahead of Feb 1, 2027 effective date.",
+      "note_2027-01-02": "WATCHING (UNCHANGED): No new MSS enforcement actions ahead of Feb 1, 2027 effective date."
     }
   ],
   "top_edges": [
     {
       "to": "ccdi",
       "type": "security_governance_expansion",
-      "weight": 2.46,
+      "weight": 2.42,
       "directness": 1,
       "last_activated": "2026-12-31",
       "activation_count": 1,

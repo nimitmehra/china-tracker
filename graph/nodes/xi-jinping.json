@@ -17,7 +17,7 @@
     {
       "to": "ccdi",
       "type": "institutional_control",
-      "weight": 6.86,
+      "weight": 6.75,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -26,7 +26,7 @@
     {
       "to": "central-military-commission",
       "type": "command_purge",
-      "weight": 6.86,
+      "weight": 6.75,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 5,
@@ -35,7 +35,7 @@
     {
       "to": "fifteenth-five-year-plan",
       "type": "strategic_direction",
-      "weight": 5.49,
+      "weight": 5.4,
       "directness": 1,
       "last_activated": "2026-11-26",
       "activation_count": 4,
@@ -44,7 +44,7 @@
     {
       "to": "miami-g20-trump-xi-summit",
       "type": "leads",
-      "weight": 3.64,
+      "weight": 3.58,
       "directness": 1,
       "last_activated": "2026-12-13",
       "activation_count": 2,
@@ -53,7 +53,7 @@
     {
       "to": "taiwan-cross-strait-politics",
       "type": "cross_strait_coercion",
-      "weight": 2.88,
+      "weight": 2.84,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 2,

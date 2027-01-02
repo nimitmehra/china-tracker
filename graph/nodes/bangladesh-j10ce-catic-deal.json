@@ -26,17 +26,16 @@
         "teesta-mongla-corridor"
       ],
       "added": "2026-12-24",
-      "last_checked": "2027-01-01",
-      "note_2026-12-30": "WATCHING (UNCHANGED ON DELIVERY/IMF): No J-10CE delivery or IMF defense-arrears delta in 36h; Dhaka crackdown & RANCON MG (SAIC) trial using China/Pakistan kits (CONFIRMED_ACTION).",
-      "note_2026-12-31": "WATCHING (UNCHANGED ON DELIVERY/IMF): No J-10CE delivery or IMF defense-arrears delta in 36h.",
-      "note_2027-01-01": "WATCHING (UNCHANGED ON DELIVERY/IMF): No J-10CE delivery or IMF defense-arrears delta in 36h."
+      "last_checked": "2027-01-02",
+      "note_2027-01-01": "WATCHING (UNCHANGED ON DELIVERY/IMF): No J-10CE delivery or IMF defense-arrears delta in 36h.",
+      "note_2027-01-02": "WATCHING (UNCHANGED ON DELIVERY/IMF): No J-10CE airframe delivery or IMF defense-arrears delta in 36h."
     }
   ],
   "top_edges": [
     {
       "to": "china-defense-industrial-base-sipri",
       "type": "defense_export_contract",
-      "weight": 4.38,
+      "weight": 4.3,
       "directness": 1,
       "last_activated": "2026-12-24",
       "activation_count": 2,
@@ -45,7 +44,7 @@
     {
       "to": "teesta-mongla-corridor",
       "type": "bay_of_bengal_alignment",
-      "weight": 1.31,
+      "weight": 1.29,
       "directness": 2,
       "last_activated": "2026-12-24",
       "activation_count": 1,

@@ -1,0 +1,51 @@
+{
+  "id": "bangladesh-china-abira-bridge",
+  "name": "9th Bangladesh-China Friendship Abira Bridge (Patuakhali)",
+  "type": "infrastructure_project",
+  "cluster": "sasia_influence",
+  "created": "2027-01-02",
+  "last_updated": "2027-01-02",
+  "plain_english_explainer": "The 9th Bangladesh-China Friendship Abira Bridge (Boga Bridge) is a 2.62 km river crossing in Patuakhali costing Tk 1,488.49 crore, funded primarily by a Tk 867.68 crore Chinese grant. Broken ground by Bangladeshi PM Tarique Rahman on January 2, 2027—one day after he pitched a 2027 bilateral 're-set' to Indian PM Modi—it illustrates Dhaka's active multi-alignment and Beijing's use of visible civilian grants alongside defense sales.",
+  "summary": "Bangladeshi PM Tarique Rahman broke ground Jan 2 on the Tk 1,488.49 cr Abira Bridge (Tk 867.68 cr Chinese grant) 24h after pitching a 2027 're-set' to Indian PM Modi (CONFIRMED_ACTION).",
+  "current": {
+    "total_cost_bdt_crore": 1488.49,
+    "china_grant_bdt_crore": 867.68,
+    "target_completion": "2030-12",
+    "status": "Foundation stone laid 2027-01-02"
+  },
+  "active_triggers": [],
+  "top_edges": [
+    {
+      "to": "bangladesh-j10ce-catic-deal",
+      "type": "dual_track_bri_engagement",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2027-01-02",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Beijing pairs Tk 867.68 cr civilian bridge grants with $2.3B J-10CE defense sales in Dhaka."
+    },
+    {
+      "to": "teesta-mongla-corridor",
+      "type": "bangladesh_infra_footprint",
+      "weight": 1.5,
+      "directness": 2,
+      "last_activated": "2027-01-02",
+      "activation_count": 1,
+      "context": "CONFIRMED_ACTION (+1.5): Abira Bridge groundbreaking expands China's civilian infrastructure footprint in southern Bangladesh."
+    }
+  ],
+  "recent_signals": [
+    {
+      "date": "2027-01-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "PM Tarique Rahman broke ground Jan 2 on the 2.62 km Abira Bridge (Tk 867.68 cr Chinese grant), 24h after sending Indian PM Modi a Jamdani gift and pitching a 2027 reset.",
+      "sources": [
+        "New Age BD (2027-01-02)",
+        "The Daily Star / bdnews24 (2027-01-02)",
+        "The Indian Express / PMIndia (2027-01-01)"
+      ]
+    }
+  ],
+  "historical_summaries": []
+}

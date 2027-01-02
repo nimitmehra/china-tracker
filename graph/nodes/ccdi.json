@@ -4,15 +4,16 @@
   "type": "institution",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2026-12-30",
+  "last_updated": "2027-01-02",
   "plain_english_explainer": "The Chinese Communist Party's powerful internal anti-corruption and political-loyalty watchdog, operating outside the regular court system to detain and investigate Party officials. Its standard phrase—\"suspected serious violations of discipline and law\"—serves as the definitive public signal that a senior official's political career is over.",
-  "summary": "Ex-Hainan Party Secretary-General Ni Qiang received a suspended death sentence (Dec 29) for RMB 196M+ ($29.4M) in bribes; People's Daily warned young cadres against 'self-design' promotion timetables (CONFIRMED_ACTION); Caixin reported 5 nursing homes closing/day in H1 2026 (REPORTED).",
+  "summary": "Xi Jinping's Jan 1 Qiushi lead article warned unchecked corruption risks the 'downfall of the party' and rejected claims that CCDI purges hurt growth, 24h after Chen Jining lost his NPC seat (CONFIRMED_ACTION).",
   "current": {
     "status": "Post-Fifth Plenum anti-graft and counter-espionage deterrence actively targeting Politburo technocrats (Chen Jining), central-ministry officials, and Tier-1 central SOE executives (CR Land).",
     "latest_high_profile_expulsion": "Yi Lianhong (former Zhejiang/Jiangxi Party Secretary, 20th CC) double-expelled Dec 21-22",
     "latest_cases": "Sun Shaocheng indicted (Dec 28); Ren Zhufeng probed (Dec 27); NSFC's Yan Jinding dismissed (Dec 28)",
     "ni_qiang_verdict": "Suspended death sentence (2-yr reprieve) for RMB 196M+ ($29.4M) bribes (Dec 29)",
-    "cadre_discipline": "People's Daily Dec 29 editorial warned young cadres against 'self-design' promotion timetables"
+    "cadre_discipline": "People's Daily Dec 29 editorial warned young cadres against 'self-design' promotion timetables",
+    "qiushi_2027_01_01": "Xi warned graft risks 'downfall of the party' (wangdang), rejecting 'lubricant' pushback"
   },
   "active_triggers": [],
   "top_edges": [
@@ -27,6 +28,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Xi's Jan 1 Qiushi article warned graft risks 'downfall of the party' and dismissed claims that CCDI purges slow growth, signaling zero let-up before the 21st Party Congress.",
+      "sources": [
+        "SCMP (2027-01-01)",
+        "Lianhe Zaobao (2027-01-01)"
+      ]
+    },
     {
       "date": "2026-12-28",
       "epistemic": "CONFIRMED_ACTION",
@@ -58,27 +69,6 @@
         "China Daily (2026-12-22)",
         "Economic Times (2026-12-22)"
       ]
-    },
-    {
-      "date": "2026-12-29",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "SPP announced Henan prosecutors indicted former NDRC Secretary-General Wu Hao on bribery charges tied to project approvals and stock-listing reviews, extending year-end anti-graft sweeps into China's top economic planner.",
-      "sources": [
-        "Lianhe Zaobao (2026-12-29)",
-        "Caixin Global (2026-12-29)"
-      ]
-    },
-    {
-      "date": "2026-12-30",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "Guangxi court gave ex-Hainan Party Secretary-General Ni Qiang a suspended death sentence for RMB 196M+ bribes (Dec 29); People's Daily warned young cadres against 'self-design' promotion timetables.",
-      "sources": [
-        "China Daily (2026-12-29)",
-        "Lianhe Zaobao (2026-12-29)",
-        "SCMP (2026-12-30)"
-      ]
     }
   ],
   "historical_summaries": [
@@ -94,12 +84,12 @@
     },
     {
       "period": "2026-12",
-      "summary": "",
+      "summary": "SPP announced Henan prosecutors indicted former NDRC Secretary-General Wu Hao on bribery charges tied to project approvals and stock-listing reviews, extending year-end anti-graft ",
       "signal_count": 1
     },
     {
       "period": "2026-12",
-      "summary": "",
+      "summary": "Guangxi court gave ex-Hainan Party Secretary-General Ni Qiang a suspended death sentence for RMB 196M+ bribes (Dec 29); People's Daily warned young cadres against 'self-design' pro",
       "signal_count": 1
     }
   ],

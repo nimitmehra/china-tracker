@@ -4,13 +4,14 @@
   "type": "policy_regime",
   "cluster": "hardtech_space",
   "created": "2026-12-01",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "plain_english_explainer": "A joint Ministry of Commerce (MOFCOM) and Customs export-control circular placing high-performance legged/wheel-legged robots, high-torque integrated joints, dexterous hands, and embodied-AI training/OS software under dual-use export licensing effective December 29, 2026. It matters because Beijing is extending its export-control weaponization from critical minerals into physical AI hardware where Chinese firms dominate global supply.",
-  "summary": "MOFCOM Announcement No. 63 entered Day 2–3 rollout on Dec 30–31 with mandatory customs screening and localized temporary clearance holds at Chinese ports for >80 kg quadrupeds, >200 N·m actuators, and robot-OS software under Entry 2B905; no outright license denials confirmed yet (CONFIRMED_ACTION).",
+  "summary": "Day 5 of MOFCOM Announcement No. 63 dual-use robotics export controls (no confirmed denials yet); SCMP reported robotics capital rotating from hardware price wars to embodied-AI 'robot brains' (Robbyant RMB 6B, REPORTED).",
   "current": {
     "status": "Announced Nov 30, 2026; takes effect Dec 29, 2026 (individual dual-use export licensing).",
     "market_impact": "Unitree Robotics -8% to -9% intraday; UBTECH -3% to -3.8%.",
-    "ccid_2026_projection": ">100,000 humanoid units (~90% global share; <20% productive factory use)"
+    "ccid_2026_projection": ">100,000 humanoid units (~90% global share; <20% productive factory use)",
+    "industry_pivot": "Capital rotating from humanoid hardware to VLA 'robot brains' (Robbyant RMB 6B, REPORTED)"
   },
   "active_triggers": [
     {
@@ -23,17 +24,16 @@
         "mofcom-critical-mineral-controls"
       ],
       "added": "2026-12-01",
-      "last_checked": "2027-01-01",
-      "note_2026-12-30": "ACTIVE (UNCHANGED DAY 2): MOFCOM Announcement No. 63 in force since Dec 29; no Day-2 overseas shipment blocks or license denials confirmed on Dec 30.",
-      "note_2026-12-31": "ACTIVE (DAY 2-3 ROLLOUT): Mandatory customs screening & localized clearance holds began Dec 30-31 under Entry 2B905; no outright license denials confirmed yet (CONFIRMED_ACTION).",
-      "note_2027-01-01": "ACTIVE (DAY 4 ROLLOUT / UNCHANGED): Customs screening continues under MOFCOM Announcement No. 63; no confirmed outright license denials in 36h."
+      "last_checked": "2027-01-02",
+      "note_2027-01-01": "ACTIVE (DAY 4 ROLLOUT / UNCHANGED): Customs screening continues under MOFCOM Announcement No. 63; no confirmed outright license denials in 36h.",
+      "note_2027-01-02": "ACTIVE (DAY 5 ROLLOUT / UNCHANGED): Customs screening continues under MOFCOM Announcement No. 63; no confirmed outright license denials in 36h."
     }
   ],
   "top_edges": [
     {
       "to": "unitree-robotics",
       "type": "export_licensing_drag",
-      "weight": 7.13,
+      "weight": 7.02,
       "directness": 1,
       "last_activated": "2026-12-29",
       "activation_count": 3,
@@ -41,6 +41,16 @@
     }
   ],
   "recent_signals": [
+    {
+      "date": "2027-01-02",
+      "epistemic": "REPORTED",
+      "significance": "medium",
+      "summary": "SCMP reported China's 400+ robotics firms are pivoting capital from hardware price wars to embodied-AI 'robot brains' (Ant Group's Robbyant RMB 6B) amid trimmed 2027 deployment forecasts.",
+      "sources": [
+        "SCMP (2027-01-02)",
+        "Chosun / Gasgoo (2027-01-01)"
+      ]
+    },
     {
       "date": "2026-12-28",
       "epistemic": "CONFIRMED_ACTION",
@@ -70,26 +80,18 @@
         "CnEVPost (2026-12-02)"
       ],
       "significance": "medium"
-    },
-    {
-      "date": "2026-12-29",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "MOFCOM/GACC Announcement No. 63 took effect Dec 29 licensing heavy legged robots, high-torque joints, dexterous hands, and ROS/swarm software; no Day-1 customs blocks confirmed yet.",
-      "sources": [
-        "MOFCOM / GACC (2026-12-29)",
-        "AI Weekly / CSET (2026-12-28)"
-      ]
-    },
-    {
-      "date": "2026-12-31",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "medium",
-      "summary": "Mandatory customs screening and localized temporary clearance holds began at Chinese ports Dec 30–31 under Entry 2B905 for controlled quadrupeds, actuators, and robot-OS software; no outright license denials confirmed yet.",
-      "sources": [
-        "Desk 04 / Trade & Customs Reports (2026-12-30/31)"
-      ]
     }
   ],
-  "historical_summaries": []
+  "historical_summaries": [
+    {
+      "period": "2026-12",
+      "summary": "MOFCOM/GACC Announcement No. 63 took effect Dec 29 licensing heavy legged robots, high-torque joints, dexterous hands, and ROS/swarm software; no Day-1 customs blocks confirmed yet",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "Mandatory customs screening and localized temporary clearance holds began at Chinese ports Dec 30–31 under Entry 2B905 for controlled quadrupeds, actuators, and robot-OS software; ",
+      "signal_count": 1
+    }
+  ]
 }

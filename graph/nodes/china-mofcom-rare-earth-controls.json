@@ -24,16 +24,16 @@
         "india-dgtr-igcr-trade-remedies"
       ],
       "added": "2026-11-26",
-      "last_checked": "2027-01-01",
-      "note_2026-12-31": "WATCHING (UNCHANGED ON CLIFF): No new Indian OEM magnet-licensing blocks in 36h; July 10, 2027 cliff intact.",
-      "note_2027-01-01": "WATCHING (UNCHANGED ON CLIFF): No new Indian OEM magnet-licensing blocks in 36h; July 10, 2027 cliff intact; Aclara delayed US/Chile rare-earth projects to 2029 (REMX +2.41% 1D, CONFIRMED_ACTION)."
+      "last_checked": "2027-01-02",
+      "note_2027-01-01": "WATCHING (UNCHANGED ON CLIFF): No new Indian OEM magnet-licensing blocks in 36h; July 10, 2027 cliff intact; Aclara delayed US/Chile rare-earth projects to 2029 (REMX +2.41% 1D, CONFIRMED_ACTION).",
+      "note_2027-01-02": "WATCHING (UNCHANGED ON CLIFF): No new Indian OEM magnet-licensing blocks in 36h; July 10, 2027 cliff intact."
     }
   ],
   "top_edges": [
     {
       "to": "india-repm-magnet-scheme",
       "type": "supply_chain_response",
-      "weight": 8.65,
+      "weight": 8.51,
       "directness": 1,
       "last_activated": "2026-11-29",
       "activation_count": 6,
@@ -42,7 +42,7 @@
     {
       "to": "india-dgtr-igcr-trade-remedies",
       "type": "export_control_escalation",
-      "weight": 2.84,
+      "weight": 2.79,
       "directness": 1,
       "last_activated": "2026-11-28",
       "activation_count": 2,

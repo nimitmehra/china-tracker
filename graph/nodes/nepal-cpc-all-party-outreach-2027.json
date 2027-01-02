@@ -16,7 +16,7 @@
     {
       "to": "india-china-sr-eastern-corps-mechanism",
       "type": "himalayan_influence_competition",
-      "weight": 1.5,
+      "weight": 1.48,
       "directness": 2,
       "last_activated": "2027-01-01",
       "activation_count": 1,
@@ -25,7 +25,7 @@
     {
       "to": "xi-jinping",
       "type": "party_diplomacy",
-      "weight": 1.5,
+      "weight": 1.48,
       "directness": 2,
       "last_activated": "2027-01-01",
       "activation_count": 1,

@@ -1,0 +1,25 @@
+{
+  "date": "2027-01-02",
+  "edition": "daily",
+  "status": "PASS",
+  "claims_checked": 45,
+  "critical_issues": [],
+  "minor_issues": [
+    "Xi Jinping Qiushi card: tightened quote provenance so 'drinking poison to quench thirst' is accurately attributed to the idea of tolerating graft as an economic lubricant rather than to complaints about anti-corruption sweeps themselves.",
+    "Bangladesh bridge card: glossed 'Tk' on first mention as 'Bangladeshi taka (Tk)' for cold general readers.",
+    "South Asia LNG resale card: glossed 'Rs33.49' on first mention as '33.49 Pakistani rupees (Rs33.49)' for cold general readers.",
+    "Python linter soft warnings (non-critical): Card #1 is 191 words (soft target <=185) and total brief is 3,307 words (soft target <=3,200)."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9.2,
+  "word_count": 3318,
+  "render_stats": {
+    "total_words": 3307,
+    "total_points": 14,
+    "max_point_words": 191,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 2
+  },
+  "elapsed_s": 466.3
+}
