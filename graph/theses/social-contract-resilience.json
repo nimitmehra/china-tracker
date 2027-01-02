@@ -6,7 +6,7 @@
   "current_lean": "leaning_b",
   "confidence": "medium",
   "last_updated": "2027-01-02",
-  "summary": "Weekly audit (Dec 26) maintains leaning_b: the Harbin diseased-pork scandal (60 detentions, 5 officials under liuzhi, censorship backlash), STA's RMB 160B+ offshore-trust tax hunt, CCDI expulsions (Yi Lianhong, Hu Henghua), the fatal Yuncheng chemical blast, Shanghai ride-hailing cap backlash, and pre-LNY labor-advocate sentencing outweigh 30 central rule-of-law measures banning 'deep-sea fishing' fines, Xi's Gansu quake winter-resettlement PSC order, WHO-confirmed Urumqi MERS containment (367 contacts negative), and 478 Myawaddy scam-suspect repatriations.",
+  "summary": "Weekly audit (Jan 2) maintains leaning_b: Xi's Jan 1 Qiushi essay rejecting cadre complaints over anti-graft growth drag, 5 nursing homes closing daily in H1 2026, Dr. Tan Qindong's death reviving 'distant-water fishing' grief, Zhou Qiren's rebuke of Shanghai ride-hailing caps, and Anhui TV's AI gala backlash outweigh the Jan 1 Trademark Law, Childcare Services Law, and NPCSC's Teachers Law draft.",
   "evidence_for_a": [
     {
       "date": "2026-11-25",
@@ -95,7 +95,8 @@
       "epistemic": "CONFIRMED_ACTION",
       "detail": "SAMR issued Ten Rules fining Meituan and Alibaba's Ele.me RMB 2M each to shield small restaurants and gig couriers from predatory below-cost subsidy wars."
     },
-    "2027-01-01 (CONFIRMED_ACTION): Revised Trademark Law & SPC rules took effect Jan 1 as MoJ advanced China's first Childcare Services Law."
+    "2027-01-01 (CONFIRMED_ACTION): Revised Trademark Law & SPC rules took effect Jan 1 as MoJ advanced China's first Childcare Services Law.",
+    "2026-12-31 (CONFIRMED_ACTION): NPCSC's 26th session deliberated the first comprehensive overhaul of China's 1993 Teachers Law to curb non-teaching inspections and protect teacher pay/safety."
   ],
   "evidence_for_b": [
     {
@@ -250,7 +251,8 @@
       "detail": "State Council Decree No. 855 expanded MSS anti-spy inspection powers (eff. Feb 1, 2027); Beijing blocked Hamilton's 2027 mainland/HK tour amid NRTA microdrama purge."
     },
     "2027-01-01 (CONFIRMED_ACTION): Whistleblower Dr. Tan Qindong's death ignited nationwide Weibo/media rule-of-law backlash against cross-provincial police abuse; NPCSC stripped Chen Jining of his NPC seat.",
-    "2027-01-02 (CONFIRMED_ACTION): Xi's Jan 1 Qiushi article warned graft risks 'downfall of the party' and rejected growth-drag pushback (reinforcing cadre risk aversion), while Anhui TV's 100% AI-generated NYE gala sparked a viral Weibo labor/cultural backlash."
+    "2027-01-02 (CONFIRMED_ACTION): Xi's Jan 1 Qiushi article warned graft risks 'downfall of the party' and rejected growth-drag pushback (reinforcing cadre risk aversion), while Anhui TV's 100% AI-generated NYE gala sparked a viral Weibo labor/cultural backlash.",
+    "2026-12-30 (CONFIRMED_ACTION): Caixin/Ministry of Civil Affairs showed 5 nursing homes closing daily in H1 2026, Dr. Tan Qindong's death revived Weibo/WeChat grief over cross-province 'distant-water fishing' police overreach, and economist Zhou Qiren blasted Shanghai's ride-hailing caps."
   ],
   "falsifiers": {
     "favors_a_if": [

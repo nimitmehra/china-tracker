@@ -4,13 +4,15 @@
   "type": "person",
   "cluster": "ccp",
   "created": "2026-11-26",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "plain_english_explainer": "General Secretary of the Chinese Communist Party, President of China, and Chairman of the Central Military Commission, serving as China's paramount leader since 2012. His governance relies on centralized ideological discipline and relentless anti-corruption purges that increasingly target even senior technocrats and military officers he personally promoted.",
-  "summary": "In his Dec 31 New Year address, Xi anchored 2027 on the 21st CCP National Congress and August PLA centenary, projected 2026 GDP at ~RMB 148T (~4.6%), and softened Taiwan phrasing toward 'peaceful development' without escalatory threats (CONFIRMED_ACTION).",
+  "summary": "Xi's Jan 1 Qiushi essay (from the 5th Plenum) directly rebutted bureaucratic grumbling that anti-graft purges hurt growth ahead of the 21st Party Congress, paired with pre-Congress provincial rotation (Heilongjiang Acting Gov. Shi Moujun) and NPCSC's first comprehensive Teachers Law revision (CONFIRMED_ACTION).",
   "current": {
     "status": "Using the Fifth Plenum discipline mandate and sweeping CCDI investigations—including Chen Jining's November 2026 ouster—to enforce loyalty and tighten delegate vetting ahead of an expected fourth term at the late-2027 21st Party Congress.",
     "hk_john_lee_duty_visit": "Praised Lee Dec 22 and urged 15th FYP alignment, but withheld 2027 second-term endorsement",
-    "2027_new_year_address": "Anchored 2027 on 21st Party Congress & PLA centenary; projected 2026 GDP ~RMB 148T; softer Taiwan phrasing (2026-12-31)"
+    "2027_new_year_address": "Anchored 2027 on 21st Party Congress & PLA centenary; projected 2026 GDP ~RMB 148T; softer Taiwan phrasing (2026-12-31)",
+    "qiushi_jan1_2027": "5th Plenum speech in Qiushi (Jan 1) rejected claims anti-graft purges paralyze growth; signaled zero discipline softening ahead of 21st Party Congress",
+    "provincial_npc_dec2026": "Shi Moujun named Heilongjiang Acting Gov. (Dec 29); NPCSC 26th session deliberated first overhaul of 1993 Teachers Law (Dec 28-31)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -65,6 +67,18 @@
       "date": "2027-01-01",
       "epistemic": "CONFIRMED_ACTION",
       "significance": "high",
+      "summary": "Xi's Jan 1 Qiushi essay (Fifth Plenum speech) rebutted cadre complaints that anti-graft purges drag growth, signaling zero discipline softening ahead of the 21st Party Congress; separately, Shi Moujun was named Heilongjiang Acting Gov. (Dec 29) and NPCSC deliberated a comprehensive Teachers Law overhaul (Dec 28–31).",
+      "sources": [
+        "Qiushi / Xinhua (2027-01-01)",
+        "Lianhe Zaobao (2027-01-01)",
+        "Caixin Global (2026-12-30)",
+        "SCMP (2027-01-02)"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
       "summary": "Xi Jinping's Dec 31 New Year address centered 2027 on the 21st Party Congress and PLA centenary, projected ~RMB 148T 2026 GDP, and softened Taiwan phrasing toward 'peaceful development' (rebutted Jan 1 by Taiwan Pres. Lai).",
       "sources": [
         "gov.cn / Xinhua (2026-12-31)",
@@ -82,21 +96,9 @@
         "The Standard HK / SCMP (2026-12-27)",
         "The Straits Times (2026-12-26)"
       ]
-    },
-    {
-      "date": "2026-12-23",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "medium",
-      "summary": "Xi praised HK CE John Lee during annual Beijing duty visit without signaling a 2027 second term, while CCDI expelled former Zhejiang boss Yi Lianhong.",
-      "sources": [
-        "People's Daily (2026-12-22)",
-        "Nikkei Asia (2026-12-22)",
-        "China Daily (2026-12-22)"
-      ]
     }
   ],
   "historical_summaries": [
-    "2026-11-26: Using the Fifth Plenum discipline mandate and sweeping CCDI investigations—including Chen Jining's November 2026 ouster—to enforce loyalty and tight",
     {
       "period": "2026-11",
       "summary": "Hong Kong High Court opened HK$120-127M Jimmy Lai NSL asset-forfeiture hearing as John Lee opened Hong Kong's first INTERPOL General Assembl",
@@ -105,6 +107,11 @@
     {
       "period": "2026-12",
       "summary": "US and China traded rival UN human-rights statements (Dec 6; Beijing mobilized ~88-nation counter-statement); Zhejiang cities deployed 'tidal schools' under Dec 2026 CCP/State Coun",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "Xi praised HK CE John Lee during annual Beijing duty visit without signaling a 2027 second term, while CCDI expelled former Zhejiang boss Yi Lianhong.",
       "signal_count": 1
     }
   ]

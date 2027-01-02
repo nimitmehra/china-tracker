@@ -1,0 +1,25 @@
+{
+  "date": "2027-01-02",
+  "edition": "weekly",
+  "status": "FLAG",
+  "claims_checked": 78,
+  "critical_issues": [],
+  "minor_issues": [
+    "Section VI ('The Big Picture: One Idea to Remember') contained literal '\\\\n\\\\n' escape characters instead of actual Markdown paragraph breaks; converted into proper paragraphs inline.",
+    "Takeaway 3 stated 'state telecoms backed Alibaba's homegrown AI chips' in the plural; tightened inline to 'China Mobile backed Alibaba's homegrown AI chips' (China Telecom's AI fund backed Ant's Robbyant, not the Alibaba chip tender).",
+    "In the Pakistan satellite card, '31,000-crore-rupee' used a South Asian numbering unit without an international gloss; added '(310-billion-rupee)' inline for cold-reader clarity.",
+    "Python linter noted a non-critical length warning (6,520 words vs. 6,500 target cap)."
+  ],
+  "unexplained_china_jargon": [],
+  "tone_score": 9.5,
+  "word_count": 6522,
+  "render_stats": {
+    "total_words": 6520,
+    "total_points": 17,
+    "max_point_words": 266,
+    "market_rows": 11,
+    "critical_lint_count": 0,
+    "warning_lint_count": 1
+  },
+  "elapsed_s": 322.6
+}

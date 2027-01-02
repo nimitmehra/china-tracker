@@ -4,9 +4,9 @@
   "type": "tech_lab",
   "cluster": "ai_semis",
   "created": "2026-11-26",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "plain_english_explainer": "Alibaba Cloud is China's largest cloud infrastructure provider, and its Qwen research team produces one of the world's most widely adopted families of open-weight large language models. It matters because Alibaba sits at the intersection of China's global open-source AI influence and the severe capital-allocation strain of funding massive power-intensive data centers amid a brutal domestic token price war.",
-  "summary": "China Mobile plans to procure servers with 11,000 Alibaba T-Head AI accelerator cards (Caixin, REPORTED), validating a second domestic silicon pillar alongside Huawei Ascend even as Bernstein flagged Big Tech's $174B 2026 AI capex hits a 2027 ECMA inflection (CONFIRMED_ACTION).",
+  "summary": "China Mobile issued a Dec 30 pre-qualification notice for 1,375 AI servers with 11,000 Alibaba T-Head PPU 1.5 (Zhenwu M890) AI accelerator cards (CONFIRMED_ACTION), validating a second domestic silicon pillar alongside Huawei Ascend even as 9988.HK slid to HK$81.05 (-23.97% 3M) under 2027 ECMA capex pressure.",
   "current": {
     "status": "On 2026-11-26, Alibaba sold $482M in ZTO Express shares—its second major divestment in two months—to sharpen capital focus on its Qwen3.8 model family, proprietary Zhenwu V900 silicon, and 20 GW global data-center buildout.",
     "equity_9988_hk": "HK$83.75 (-2.84% 1D, -23.24% 1M, 2026-12-04)",
@@ -14,19 +14,20 @@
     "hk_share_price": "HK$85.80 (+1.48% 1D, -17.97% 1M on 2026-12-08)",
     "latest_release": "HappyWan 45-second single-pass 1080p AI video model launched Dec 7–8 on Alibaba Cloud and Western platforms (fal, ComfyUI, Runway, Pika).",
     "change_1m": "-10.02%",
-    "share_price_hk": "HK$82.10 (-1.97% 1D, -22.69% 3M, 2026-12-16)"
+    "share_price_hk": "HK$81.05 (-0.67% 1D, -7.21% 1M, -23.97% 3M, 2026-12-31)",
+    "china_mobile_t_head_order": "1,375 AI servers / 11,000 T-Head PPU 1.5 (Zhenwu M890) cards (375x 144GB + 1,000x 96GB, 2027-2028; Dec 30 procurement notice)"
   },
   "active_triggers": [],
   "top_edges": [],
   "recent_signals": [
     {
-      "date": "2027-01-01",
-      "epistemic": "REPORTED",
-      "significance": "medium",
-      "summary": "China Mobile plans to buy servers with 11,000 Alibaba T-Head AI accelerator cards (Caixin, Dec 31), expanding domestic silicon beyond Huawei Ascend as ECMA squeezes Chinese Big Tech's $174B 2026 AI capex.",
+      "date": "2026-12-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "China Mobile issued a self-funded pre-qualification notice for 1,375 AI servers (2027–2028) using 11,000 Alibaba T-Head PPU 1.5 (Zhenwu M890) accelerator cards—a breakthrough external commercial win proving China's domestic AI silicon stack is broadening beyond Huawei.",
       "sources": [
-        "Caixin Global (2026-12-31)",
-        "SCMP / Bernstein (2027-01-01)"
+        "China Mobile procurement notice (2026-12-30)",
+        "Caixin Global (2026-12-31)"
       ]
     },
     {

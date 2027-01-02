@@ -703,6 +703,14 @@
           "weight": 0.0,
           "detail": "NBC News and RFE/RL (Jan 2) reported declassified US intelligence linking China (and possibly Russia) to drone programs in Cuba and Nicaragua; Havana denied offensive-drone claims (single-government disclosure).",
           "source": "NBC News / RFE/RL / Desk 06 (2027-01-02)"
+        },
+        {
+          "date": "2027-01-01",
+          "channel": "US DOJ / Counterintelligence Press",
+          "epistemic": "REPORTED",
+          "weight": 0.0,
+          "detail": "US DOJ/FBI are investigating former WilmerHale Beijing lawyer Tingting Liu over alleged Chinese 'honeypot' espionage targeting US diplomats (no criminal charges filed; Liu denied on LinkedIn; WilmerHale closed its Beijing office).",
+          "source": "CBS News (2027-01-01) / CNN (2026-12-31) / Weekly Gap-Check"
         }
       ],
       "falsifier": "Corporate registry audits or official indictments confirming or disproving concealed-buyer / state-directed links."

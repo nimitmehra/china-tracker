@@ -18,7 +18,7 @@
       "urgency": "high",
       "summary": "MAC barred Shanghai TAO leaders ahead of Dec 16 Twin-City Forum; Taiwan Democracy Foundation tightened >NT$1M grant vetting over KMT Chair Cheng Li-wun's China-trip bid amid KMT 'red, not blue' revolt (CONFIRMED_ACTION).",
       "china_angle": "Shapes Beijing's political outreach to KMT mayors vs. pressure on President Lai ahead of Taiwan's 2028 presidential race.",
-      "latest_development": "TAO chief Song Tao hardened anti-separatist line Jan 2; EU warned east-of-Taiwan maritime ops threaten shipping; KMT urged a National Affairs Conference over the stalled NT$3.93T budget (CONFIRMED_ACTION)."
+      "latest_development": "Taiwan VP Hsiao Bi-khim & FM Lin Chia-lung completed secret New Year trip to Austria (disclosed Jan 2) as TAO chief Song Tao hardened line, EU warned on east-of-Taiwan shipping, and KMT pushed National Affairs Conference (CONFIRMED_ACTION)."
     },
     {
       "id": "iran-us-conflict-china-oil-sanctions",
@@ -48,12 +48,12 @@
       "title": "Kim Jong-un First Formal State Visit to China (Nov 30–Dec 3)",
       "status": "event_section",
       "first_seen": "2026-11-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "brief_appearances_14d": 21,
       "urgency": "high",
       "summary": "Daily NK (Dec 12) reported a Dandong rush for border-resident IDs (RMB 8,000/day duty-free trade) post-Kim visit while NK News (Dec 11) spotted two KPA attachés inspecting aero-engine hardware at Zhuhai Airshow (REPORTED).",
       "china_angle": "Tests Beijing's effort to reassert diplomatic leverage over Pyongyang amid deepening DPRK-Russia alignment ahead of 2027 US-China talks.",
-      "latest_development": "Kim Jong Un vowed 'all possible assistance' to Putin and backed Cuba on Jan 1, tightening DPRK–Russia–China alignment after naming China ties Pyongyang's 'first strategic task' (CONFIRMED_ACTION)."
+      "latest_development": "Reuters (Jan 2) reported DPRK's uneven recovery is buoyed by parallel Russia-China ties while Daily NK (Jan 1) reported Pyongyang loosened its mobile-phone ban to permit WeChat (REPORTED), following Kim's Jan 1 pledge to Putin."
     },
     {
       "id": "mv-star-line-bay-of-bengal-proliferation",
@@ -226,12 +226,12 @@
       "title": "EU Dual Visits to Beijing (Tusk & Wadephul) Linking Trade to Ukraine",
       "status": "event_section",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-24",
+      "last_seen": "2027-01-02",
       "brief_appearances_14d": 6,
       "urgency": "high",
       "summary": "Xi clashed with von der Leyen and Costa at Miami G20 over Europe's €1B/day deficit and Ukraine while MOFCOM surgically delisted German ASML supplier Sindlhauser after Xi-Merz talks (CONFIRMED_ACTION).",
       "china_angle": "Tests whether Beijing can wedge European capitals bilaterally while withholding MOFCOM tariff retaliation.",
-      "latest_development": "EU requested WTO consultations on China's 7.4%–11.7% dairy duties while MOFCOM held an EU business roundtable (CONFIRMED_ACTION)."
+      "latest_development": "EU entered early-January implementation windows for DiversifyEU rapid-response supply-chain 'kill switches' (CORROBORATED_PATTERN) as Dec 27 Russian strikes blacked out 750k in Kyiv and Norway assumed the OSCE chair Jan 1 (CONFIRMED_ACTION)."
     },
     {
       "id": "china-transnational-repression-un",
@@ -595,7 +595,7 @@
     {
       "id": "philippines-sara-duterte-ouster",
       "title": "Philippine Senate Ousts VP Sara Duterte (15–4)",
-      "status": "event_section",
+      "status": "retired",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
       "brief_appearances_14d": 1,
@@ -607,7 +607,7 @@
     {
       "id": "wechat-candiru-badfriend-spyware",
       "title": "Citizen Lab Exposes Candiru 'BADFRIEND' AI-Assisted Zero-Click WeChat Spyware",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
       "brief_appearances_14d": 1,
@@ -619,7 +619,7 @@
     {
       "id": "mistral-5-western-open-weight-rival",
       "title": "Mistral 5 (Co-Trained with Nvidia) Challenges China's Open-Weight AI Moat",
-      "status": "watching",
+      "status": "retired",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
       "brief_appearances_14d": 1,
@@ -645,12 +645,12 @@
       "title": "China Film Bureau Cancels Dune: Part Three Previews Over Dalai Lama Remark",
       "status": "event_section",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-31",
       "brief_appearances_14d": 4,
       "urgency": "medium",
       "summary": "China's Film Bureau ordered theaters to cancel Dune: Part Three advance screenings and Beijing premiere events after the costume designer cited the Dalai Lama as inspiration (CONFIRMED_ACTION).",
       "china_angle": "Demonstrates Tibet ideological red lines instantly overriding commercial box-office incentives for Hollywood studios.",
-      "latest_development": "China Digital Times reported Dec 28 that China's Foreign Ministry scrubbed its press-briefing transcript on Dune: Part Three preview cancellations over a Dalai Lama costume reference (REPORTED)."
+      "latest_development": "Regulators canceled Beijing previews and Denis Villeneuve's promotional visit over a Dalai Lama costume reference, yet quietly allowed Dune: Part Three's wide theatrical release on Dec 31 (CONFIRMED_ACTION)."
     },
     {
       "id": "us-rok-dprk-2027-realignment",

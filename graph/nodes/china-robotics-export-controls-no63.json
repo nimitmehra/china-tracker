@@ -6,12 +6,12 @@
   "created": "2026-12-01",
   "last_updated": "2027-01-02",
   "plain_english_explainer": "A joint Ministry of Commerce (MOFCOM) and Customs export-control circular placing high-performance legged/wheel-legged robots, high-torque integrated joints, dexterous hands, and embodied-AI training/OS software under dual-use export licensing effective December 29, 2026. It matters because Beijing is extending its export-control weaponization from critical minerals into physical AI hardware where Chinese firms dominate global supply.",
-  "summary": "Day 5 of MOFCOM Announcement No. 63 dual-use robotics export controls (no confirmed denials yet); SCMP reported robotics capital rotating from hardware price wars to embodied-AI 'robot brains' (Robbyant RMB 6B, REPORTED).",
+  "summary": "Day 5 of MOFCOM Announcement No. 63 dual-use robotics export controls (no confirmed denials yet); Ant Group's Robbyant closed a RMB 6B (~$840–895M) Series A (CONFIRMED_ACTION) backed by China Telecom's AI fund and Shenzhen Capital Group, confirming capital rotation from humanoid hardware to embodied-AI 'robot brains'.",
   "current": {
     "status": "Announced Nov 30, 2026; takes effect Dec 29, 2026 (individual dual-use export licensing).",
     "market_impact": "Unitree Robotics -8% to -9% intraday; UBTECH -3% to -3.8%.",
     "ccid_2026_projection": ">100,000 humanoid units (~90% global share; <20% productive factory use)",
-    "industry_pivot": "Capital rotating from humanoid hardware to VLA 'robot brains' (Robbyant RMB 6B, REPORTED)"
+    "industry_pivot": "Ant Group's Robbyant closed RMB 6B (~$840-895M) Series A (Dec 29) for LingBot 'robot brains' (CONFIRMED_ACTION)"
   },
   "active_triggers": [
     {
@@ -42,13 +42,13 @@
   ],
   "recent_signals": [
     {
-      "date": "2027-01-02",
-      "epistemic": "REPORTED",
-      "significance": "medium",
-      "summary": "SCMP reported China's 400+ robotics firms are pivoting capital from hardware price wars to embodied-AI 'robot brains' (Ant Group's Robbyant RMB 6B) amid trimmed 2027 deployment forecasts.",
+      "date": "2026-12-29",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Ant Group-founded embodied-AI startup Robbyant closed a RMB 6B (~$840–895M) Series A backed by 20+ investors (incl. China Telecom AI fund, Shenzhen Capital Group) to build LingBot foundation models, confirming capital rotation from crowded humanoid hardware to embodied-AI software.",
       "sources": [
-        "SCMP (2027-01-02)",
-        "Chosun / Gasgoo (2027-01-01)"
+        "Caixin Global (2026-12-29)",
+        "SCMP (2027-01-02)"
       ]
     },
     {

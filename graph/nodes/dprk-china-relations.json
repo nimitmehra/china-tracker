@@ -13,7 +13,8 @@
     "dandong_trade": "Border-resident ID rush in Dandong for RMB 8,000/day duty-free trade (Daily NK, Dec 12, REPORTED)",
     "zhuhai_attaches": "Two KPA attachés photographed inspecting aero-engine hardware at Zhuhai (NK News, Dec 11, REPORTED)",
     "kim_spa_speech_dec30": "Called China ties 'foremost strategic task'; put 2 new ICBM units on Jan 2027 combat alert; slammed US Cuba strikes",
-    "economy_2027": "Uneven state-driven recovery via Russian war revenues & China trade >2019 levels (REPORTED)"
+    "economy_2027": "Uneven state-driven recovery via Russian war revenues & China trade >2019 levels (REPORTED)",
+    "wechat_mobile_loosening": "Pyongyang loosened mobile-phone ban to permit calls, texts, and WeChat (Daily NK, Jan 1; REPORTED)"
   },
   "active_triggers": [],
   "top_edges": [
@@ -32,6 +33,16 @@
       "date": "2027-01-02",
       "epistemic": "REPORTED",
       "significance": "medium",
+      "summary": "Reuters reported North Korea's uneven economic recovery is buoyed by parallel Russia and China ties, while Daily NK reported Pyongyang loosened its mobile-phone ban to permit calls, texts, and WeChat.",
+      "sources": [
+        "Reuters (2027-01-02)",
+        "Daily NK (2027-01-01)"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "epistemic": "REPORTED",
+      "significance": "medium",
       "summary": "Reuters reported DPRK's state-driven recovery is cushioned by Russian war revenues and China-DPRK trade above 2019 levels despite household currency/rice stress.",
       "sources": [
         "Reuters (2027-01-02)"
@@ -46,28 +57,6 @@
         "SCMP (2027-01-01)",
         "The Korea Times (2027-01-01)"
       ]
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "DPRK declared a nuclear posture 'reset' accelerating weapons production; ROK President Lee pressed Xi at G20 while Japan's PM Takaichi briefed Trump on Japan's revised National Security Strategy.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "France 24 (2026-12-15)",
-        "Japan Times / Kantei (2026-12-16)",
-        "Korea JoongAng Daily (2026-12-16)"
-      ],
-      "significance": "high"
-    },
-    {
-      "date": "2026-12-15",
-      "headline": "North Korea announces nuclear defense 'reset' and faster weapons buildup ahead of late-Dec plenum, naming Japan's counterstrike sites as targets and complicating Beijing's G20 stability messaging.",
-      "epistemic": "CONFIRMED_ACTION",
-      "sources": [
-        "France 24 (2026-12-15)",
-        "Al Jazeera (2026-12-15)",
-        "SCMP (2026-12-15)"
-      ],
-      "significance": "high"
     }
   ],
   "historical_summaries": [

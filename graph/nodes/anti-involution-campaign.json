@@ -4,15 +4,17 @@
   "type": "macro_pillar",
   "cluster": "economy",
   "created": "2026-11-26",
-  "last_updated": "2026-12-28",
+  "last_updated": "2027-01-02",
   "plain_english_explainer": "Beijing's cross-ministerial policy campaign aimed at halting destructive, zero-sum price wars ('involution' or neijuan) driven by chronic overcapacity across Chinese manufacturing and internet platforms. Its success or failure determines whether Chinese firms restore domestic profitability and reduce the export dumping fueling U.S. and European tariff retaliation.",
-  "summary": "2026-12-28: China Customs (GACC No. 167 & 168) upgrades ~300-product steel export catalog to full-chain compliance eff. Jan 1, 2027 (CONFIRMED_ACTION), while Livemint reported China's ~63% global lab-grown diamond rough monopoly and 10% winter price hike are squeezing Surat MSMEs (REPORTED).",
+  "summary": "Peking Univ. economist Zhou Qiren slammed Shanghai's Dec 20 ride-hailing volume caps as bureaucratic retrogression choking the gig-economy safety valve, while Ministry of Civil Affairs/Caixin data showed Chinese nursing homes closing at 5/day in H1 2026 (-922 facilities) amid unpaid local subsidies (CONFIRMED_ACTION).",
   "current": {
     "copper_smelters_cspt": "Skipped Q1 2027 TC/RC guidance (8th quarter); mulling >=10% capacity cuts amid negative spot TC/RCs",
     "tan_solar_etf": "$38.52 (+0.78% 1D, +11.72% 1M, 2026-12-24)",
     "auto_profits_11m26": "-28.5% YoY (worsened from -26.0% in 10M26)",
     "aluminum_futures": "$2,624.50/t (-4.78% 1D, -23.60% 3M; 15-month low)",
-    "lab_grown_diamonds": "63% global rough capacity (Zhengzhou); 90%-95% discount vs natural stones (REPORTED)"
+    "lab_grown_diamonds": "63% global rough capacity (Zhengzhou); 90%-95% discount vs natural stones (REPORTED)",
+    "shanghai_ride_hailing_cap": "Dec 20 total-volume caps drew rare public critique from economist Zhou Qiren (Dec 30) for choking gig-economy jobs",
+    "eldercare_contraction": "5 nursing homes/day closed in H1 2026 (-922 net; beds -615k since 2022 to 7.679M) on unpaid local subsidies & weak household spending"
   },
   "active_triggers": [],
   "top_edges": [
@@ -64,6 +66,16 @@
   ],
   "recent_signals": [
     {
+      "date": "2026-12-30",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
+      "summary": "Economist Zhou Qiren blasted Shanghai's Dec 20 ride-hailing caps for choking gig-economy livelihoods, while Ministry of Civil Affairs/Caixin data showed nursing homes closing at 5/day in H1 2026 (-922 net) due to unpaid local subsidies and weak household purchasing power.",
+      "sources": [
+        "Pekingnology / Lianhe Zaobao (2026-12-30)",
+        "Caixin Global / Ministry of Civil Affairs (2026-12-30)"
+      ]
+    },
+    {
       "date": "2026-12-28",
       "epistemic": "CONFIRMED_ACTION",
       "significance": "medium",
@@ -83,17 +95,6 @@
         "market-data.json (2026-12-24)",
         "Reuters (2026-12-27)"
       ]
-    },
-    {
-      "date": "2026-12-26",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "MIIT locked in 2027 solar/battery capacity curbs (TAN +11.72% 1M); CSPT copper smelters skipped Q1 TC/RC guidance for 8th quarter and weighed >=10% cuts.",
-      "sources": [
-        "Lianhe Zaobao (2026-12-26)",
-        "Mining.com / SMM (2026-12-25)",
-        "market-data.json (2026-12-24)"
-      ]
     }
   ],
   "historical_summaries": [
@@ -105,6 +106,11 @@
     {
       "period": "2026-12",
       "summary": "JD.com rescued cash-strapped Dreame Technology after cross-sector over-expansion; Shanghai's ride-hailing cap sparked gig-worker backlash.",
+      "signal_count": 1
+    },
+    {
+      "period": "2026-12",
+      "summary": "MIIT locked in 2027 solar/battery capacity curbs (TAN +11.72% 1M); CSPT copper smelters skipped Q1 TC/RC guidance for 8th quarter and weighed >=10% cuts.",
       "signal_count": 1
     }
   ]

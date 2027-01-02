@@ -6,23 +6,22 @@
   "created": "2026-11-29",
   "last_updated": "2027-01-02",
   "plain_english_explainer": "Taiwan's domestic electoral balance between the independence-leaning Democratic Progressive Party (DPP) and the Beijing-friendly Kuomintang (KMT) directly shapes Beijing's cross-strait coercion versus United Front outreach. It matters because local mayoral races serve as a mid-term referendum ahead of the 2028 presidential election, while energy votes determine Taiwan's resilience against a potential PLA blockade.",
-  "summary": "TAO chief Song Tao hardened Beijing's anti-separatist line Jan 2; EU warned Jan 1 China's east-of-Taiwan maritime ops threaten shipping; Taiwan's KMT urged a National Affairs Conference over the stalled NT$3.93T budget (CONFIRMED_ACTION).",
+  "summary": "Taiwan VP Hsiao Bi-khim & FM Lin Chia-lung completed a secret New Year trip to Austria (disclosed Jan 2) as TAO chief Song Tao hardened Beijing's anti-separatist line, the EU warned on east-of-Taiwan shipping safety, and KMT pushed a National Affairs Conference on the NT$3.93T budget (CONFIRMED_ACTION).",
   "current": {
     "us_taiwan_trade": "US imports from Taiwan $293.3B (+66.8% YoY) surpassed China $289.5B (-15.5% YoY) through Oct 2026 (34-year first)",
     "counter_intel": "NSB removed all 47 unauthorized GEODNET antennas; Cabinet advanced Anti-Infiltration Act amendments (up to 10-yr terms)",
-    "tao_chip_attack_dec30": "TAO accused DPP of 'betraying' Taiwan chip industry over US Export Controls Modernization Act",
     "lai_trump_pushback": "Lai Ching-te ('Taiwan is Taiwan') rebuked Trump's 'made in China (Taiwan!)' remark (Dec 29)",
-    "f16v_mishap": "Two Taiwan F-16Vs collided on Tucson taxiway during US training (Dec 29; 3 pilots safe)",
     "tao_jan2_message": "Song Tao vowed resolute crackdown on separatists and external interference",
     "eu_warning_jan1": "EU warned east-of-Taiwan CCG/MOT patrols risk regional stability and shipping safety",
-    "taiwan_budget_gridlock": "KMT urged National Affairs Conference on stalled NT$3.93T 2027 budget (~3.01% GDP defense)"
+    "taiwan_budget_gridlock": "KMT urged National Affairs Conference on stalled NT$3.93T 2027 budget (~3.01% GDP defense)",
+    "vp_austria_visit": "VP Hsiao Bi-khim & FM Lin Chia-lung completed unannounced New Year visit to Vienna/Graz (disclosed upon return Jan 2; 3rd Europe trip since May 2024)"
   },
   "active_triggers": [
     {
       "condition": "Beijing announces new cross-strait trade/ECFA tariff suspensions or large-scale Joint Sword encirclement drills explicitly tied to Taiwan's post-election political trajectory",
       "status": "watching",
       "last_checked": "2027-01-02",
-      "note_2027-01-02": "WATCHING (POLITICAL/DIPLOMATIC DELTA): No ECFA suspension or Joint Sword drill; TAO Song Tao hardened line Jan 2, EU warned on east-of-Taiwan shipping safety, and KMT pushed National Affairs Conference on NT$3.93T budget (CONFIRMED_ACTION)."
+      "note_2027-01-02": "WATCHING (POLITICAL/DIPLOMATIC DELTA): No ECFA suspension or Joint Sword drill; VP Hsiao Bi-khim completed secret Austria trip (disclosed Jan 2), TAO Song Tao hardened line, EU warned on east-of-Taiwan shipping, and KMT pushed National Affairs Conference (CONFIRMED_ACTION)."
     }
   ],
   "top_edges": [
@@ -59,6 +58,17 @@
       "date": "2027-01-02",
       "epistemic": "CONFIRMED_ACTION",
       "significance": "high",
+      "summary": "Taiwan VP Hsiao Bi-khim and FM Lin Chia-lung completed an unannounced New Year visit to Vienna and Graz, Austria (disclosed upon return Jan 2), normalizing 'stealth cultural diplomacy' in Europe without giving Beijing time for preemptive retaliation.",
+      "sources": [
+        "DW.com (2027-01-02)",
+        "The Straits Times (2027-01-02)",
+        "Taiwan News (2027-01-02)"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "epistemic": "CONFIRMED_ACTION",
+      "significance": "high",
       "summary": "TAO chief Song Tao hardened anti-separatist rhetoric Jan 2 while EU warned east-of-Taiwan patrols threaten shipping and KMT pushed a National Affairs Conference over the NT$3.93T budget.",
       "sources": [
         "Lianhe Zaobao (2027-01-02)",
@@ -75,17 +85,6 @@
         "ROC Presidential Office / Focus Taiwan (2027-01-01)",
         "Al Jazeera / The Hindu (2027-01-01)"
       ]
-    },
-    {
-      "date": "2026-12-26",
-      "epistemic": "CONFIRMED_ACTION",
-      "significance": "high",
-      "summary": "Taiwan banned Chinese drone parts from govt procurement by 2028, faced backlash over 214,000 reservist call-ups, and saw Taipei Mayor Chiang Wan-an exit 2028 polls.",
-      "sources": [
-        "Taipei Times (2026-12-25)",
-        "SCMP (2026-12-26)",
-        "Taiwan News / ICRT (2026-12-26)"
-      ]
     }
   ],
   "historical_summaries": [
@@ -93,6 +92,11 @@
       "period": "2026-12",
       "summary": "Taiwan local governments took office Dec 25 (KMT-TPP aligned in Taipei, DPP held Kaohsiung); MAC rejected 'one country, two systems' and rebutted TAO's WWII claim.",
       "signal_count": 3
+    },
+    {
+      "period": "2026-12",
+      "summary": "Taiwan banned Chinese drone parts from govt procurement by 2028, faced backlash over 214,000 reservist call-ups, and saw Taipei Mayor Chiang Wan-an exit 2028 po",
+      "signal_count": 1
     }
   ]
 }
